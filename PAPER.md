@@ -60,6 +60,21 @@ We fitted a [24-knot table plus a quadratic](lookup/README.md) with 894 coeffici
 
 On longer nights with predicted state, differences between the two models in order and heater effects were unresolved. For all four metrics, the error change induced by switching from reference to streaming state in the network exceeded the difference between the two approximations at the same state. The comparison reuses inspected synthetic cases. Independent appearance, runtime and temporal evidence remain necessary.
 
+### 4.6 How much of the surface error comes from weather prediction?
+
+Each row holds the weather state source fixed and changes only the material approximation. Each column holds the approximation fixed and changes the source of its input. The target is the analytic material driven by the two-second replay. Both outcomes are mean absolute errors after idling, with 128 paired nights per group. Smaller values indicate closer agreement with the synthetic target.
+
+| Events | Input state | Roughness, table | Roughness, network | Normal angle, table | Normal angle, network |
+|---|---|---:|---:|---:|---:|
+| Ordinary | 2 s replay | 0.000051 | 0.000734 | 0.03143° | 0.04847° |
+| Ordinary | 60 s replay | 0.048050 | 0.048253 | 0.33954° | 0.35006° |
+| Ordinary | Streaming estimate | 0.034530 | 0.034773 | 0.24335° | 0.25613° |
+| Longer | 2 s replay | 0.000059 | 0.000844 | 0.03547° | 0.05644° |
+| Longer | 60 s replay | 0.030271 | 0.030705 | 0.22735° | 0.24437° |
+| Longer | Streaming estimate | 0.030500 | 0.030858 | 0.22086° | 0.23650° |
+
+On ordinary nights, using the streaming estimate instead of the two-second replay increased the network’s roughness error by 0.034038. At that same streaming estimate, switching from the network to the table reduced the error by 0.000243. The larger change came from the state input. This comparison depends on the chosen analytic target and has no calibrated threshold for what a player would notice. The [paired results](lookup/results.txt) include uncertainty intervals and both intervention measures.
+
 ## 5. Evaluation still required
 
 The [proposed experiment](PROTOCOL.md) compares predictor and renderer independently, then together. The decisive outcome would be improved realism with correct physical contrasts, stable moving views and a measurable cost advantage over competitive alternatives. A negative result could show that an ordinary solver with neural shading is preferable, or that physical material control already accounts for the apparent gain.
