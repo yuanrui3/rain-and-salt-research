@@ -79,10 +79,33 @@ def table_surface(f, ids, table):
     return out
 
 
+def canonical_quadratic(coeff):
+    """Eliminate the four redundant cos² columns using cos² = 1 - sin²."""
+    out = coeff.copy()
+    i, j = np.triu_indices(9)
+    diag = 10 + np.flatnonzero(i == j)
+    for sin2, cos2 in zip(diag[:4], diag[4:8]):
+        out[9] += out[cos2]
+        out[sin2] -= out[cos2]
+        out[cos2] = 0
+    return out
+
+
+def check_quadratic(x, y, saved):
+    design = _basis(x, True)
+    rebuilt = ridge(design, y)
+    # Retain the release-wide coefficient bound, then check both the identifiable
+    # coefficients and every unmasked output at the stricter original precision.
+    np.testing.assert_allclose(rebuilt, saved, atol=2e-6, rtol=1e-5)
+    np.testing.assert_allclose(canonical_quadratic(rebuilt), canonical_quadratic(saved),
+                               rtol=0, atol=1e-10)
+    np.testing.assert_allclose(design @ rebuilt, design @ saved, rtol=0, atol=1e-10)
+
+
 def verify(x, y, table, net):
     n_mlp = sum(v.size for key,v in net.items() if key.startswith(('w','b')))
     assert n_mlp == 915 and sum(a.size for a in table) == 894
-    np.testing.assert_allclose(ridge(_basis(x, True), y),net['procedural'],rtol=0,atol=1e-10)
+    check_quadratic(x, y, net['procedural'])
     rng = np.random.default_rng(9182)
     uv = rng.random((2048,2))
     f = rng.random(2048)

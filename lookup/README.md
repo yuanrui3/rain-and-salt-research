@@ -42,3 +42,9 @@ python3 -B "$d/trial.py" | diff -u "$d/results.txt" -
 ```
 
 Keep the new storm groups sealed. A future material comparison needs an independent appearance source with measured light or a documented camera model, a matched conventional alternative, and a separate motion check.
+
+## Cross-platform reproduction
+
+A second CPU platform found a maximum raw quadratic coefficient difference of 2.70 × 10⁻⁸. The original check against the frozen coefficients failed at 10⁻¹⁰. This basis contains four exact redundancies. Each wave contributes a squared sine and a squared cosine whose sum equals the intercept column. Floating-point changes can move weights between these columns.
+
+The verifier retains the general release tolerance on the raw fit. It then folds each squared cosine into the intercept and its paired squared sine and checks **every identifiable coefficient** to absolute tolerance 10⁻¹⁰. It also compares all three unclipped predictions on each of the 24,576 training examples at the same tolerance. The prespecified checks on table interpolation, permutation, zero support, unit normals and published scores are unchanged. The stored weights and reports are unchanged.
