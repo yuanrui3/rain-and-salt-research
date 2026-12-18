@@ -107,6 +107,8 @@ def main():
                                ('lookup/trial.py', 'lookup/results.txt')]:
             execute(work, script, report=report)
         execute(work, 'shelter/verify.py')
+        execute(work, 'exposure/study.py', '--check')
+        execute(work, 'exposure/verify.py')
     print('All CPU checks passed.')
 
 

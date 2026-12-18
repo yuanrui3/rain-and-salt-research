@@ -45,6 +45,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | When does predicted frost fail to clear? | [Post hoc thaw analysis](coupled/melt.txt) | `python coupled/melt.py` |
 | Is learning the thermal update worthwhile? | [Free rollout versus physical solvers](transition/README.md) | `python transition/rollout.py` |
 | Can prior observations identify wind exposure? | [Discrete inverse problem](shelter/README.md) | `python shelter/check.py` |
+| Does the benefit survive measurement noise and intermediate sites? | [Exposure sensitivity](exposure/REPORT.md) | `python exposure/study.py --check` |
 | How does a table compare at similar size? | [Matched material control](lookup/README.md) | `python lookup/trial.py` |
 
 The single training commands in the subfolders can replace stored outputs. Use the top-level runner for a clean reproduction.

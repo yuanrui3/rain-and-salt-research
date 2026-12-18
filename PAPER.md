@@ -75,6 +75,10 @@ Each row holds the weather state source fixed and changes only the material appr
 
 On ordinary nights, using the streaming estimate instead of the two-second replay increased the network’s roughness error by 0.034038. At that same streaming estimate, switching from the network to the table reduced the error by 0.000243. The larger change came from the state input. This comparison depends on the chosen analytic target and has no calibrated threshold for what a player would notice. The [paired results](lookup/results.txt) include uncertainty intervals and both intervention measures.
 
+### Sensitivity to the measurement process
+
+A [follow-up](exposure/README.md) asks whether the earlier readings still help when the true exposure is between candidate values. We vary measurement noise, remove the first observation or weaken the wind that reveals exposure. The [results index](exposure/REPORT.md) collects the paired effects as each condition is verified. This reuses training storms. A difference between two fits here would establish neither transfer to new weather nor a learned advantage.
+
 ## 5. Evaluation still required
 
 The [proposed experiment](PROTOCOL.md) compares predictor and renderer independently, then together. The decisive outcome would be improved realism with correct physical contrasts, stable moving views and a measurable cost advantage over competitive alternatives. A negative result could show that an ordinary solver with neural shading is preferable, or that physical material control already accounts for the apparent gain.
