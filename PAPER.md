@@ -1,0 +1,69 @@
+# Learning Persistent Environmental Dynamics for Physically Consistent Neural Rendering
+
+Rain & Salt Research · exploratory working paper · 18 December 2026
+
+## Abstract
+
+Interactive environments can advance hours between observations of a surface. A renderer that sees only the final weather cannot tell whether rain fell before or after a freeze. We ask whether learned changes in surface state and appearance preserve the effect of weather order while remaining insensitive to when images are requested. We separate three possible errors by testing state evolution, surface registration and local shading independently and together. In an exploratory coupling test, a learned material approximated a synthetic target yet carried a large erroneous frost signal through 11 of 181 clear histories. In a second experiment a learned update improved rime prediction over coarse pond physics but increased heat and order errors. A direct solution of the local equations was a stronger control. These findings motivate an evaluation of what each learned component adds to physical simulation. They leave open the effects on realism, frame time and perception in motion.
+
+## 1. Research question
+
+Can a low-cost learned model maintain the physical consequences of weather and activity across irregular time intervals and use that memory to improve the realism of a game in motion? The environment must retain its geometry, contacts and deterministic rules. A wet tyre track should stay under the wheel, a washed-away print should stay gone, and a change in viewpoint should alter reflections without moving the surface pattern.
+
+## 2. Related work and scope
+
+[Deep-OSG](https://arxiv.org/abs/2302.03358) studies the composition of learned operators for autonomous dynamics at varying time intervals. Here the input can change throughout a skip. The comparison must preserve the entire forcing path. [Rainfall–runoff prediction at multiple timescales](https://hess.copernicus.org/articles/25/2045/2021/) provides a precedent for testing consistency across temporal resolutions in environmental prediction.
+
+[Liu and Ritschel](https://arxiv.org/abs/2410.07128) study the evolution of material appearance, including relightable textures. Their [capture notes](https://github.com/ryushinn/ode-appearance/blob/main/data/README.md) describe melting ice and drying clay. We use no images from those datasets. The question here is whether a method can follow an external forcing history, track a local intervention and keep surface detail registered. Novelty remains open.
+
+## 3. Proposed method
+
+For a surface element with a stable identifier and local coordinates u, store compact state z. Let H contain the ordered local forcing and actions over an interval, including durations. Let G denote the fixed scene geometry and material support, and c the camera and illumination. A candidate implementation learns
+
+    z_end = F(z_start, H)
+    material(u) = bound(base(u) + support(u) × D(z_end, u, base(u)))
+    image = engine_render(G, material, c)
+
+The first experiment restricts D to shading-normal and roughness corrections. Give each surface a fixed detail seed. Keep the macro footprint, visibility support, depth, collision mesh and gameplay state under engine control. Use physically bounded material values and normalized shading normals. Freeze the material state between same-time camera views. Specular highlights may move with the eye. The underlying surface detail must remain registered.
+
+For consecutive subsequences A and B, compare F(z, A followed by B) with F(F(z, A), B). Both calls receive all the same events, including any intervention between images. Compare decoded physical quantities and appearance under a common camera. Also supervise the signed difference between runs of A then B and B then A against paired reference differences. A constant state can satisfy the first constraint. A model that invents a difference on every pair can appear sensitive to order. Absolute targets, same-history controls and pairs whose reference effects vanish are therefore necessary.
+
+## 4. Existing evidence
+
+In the [exploratory frost experiment](DATA.md), the ordered and unordered regressors had held-out mean absolute errors of 0.0857 and 0.3617 in a unitless frost intensity after idling. A coarse physical solver achieved 0.0903. The [paired interval](metrics.txt) for the solver’s error minus the ordered regressor’s error spanned −0.0195 to +0.0279. In the longer-event set the coarse solver had lower mean error. All large ordinary-test contrasts favored rain first, leaving a shortcut.
+
+The regressor was given an event-order bit and predicted three fixed outputs. The release starts from simulated intensity labels. This demonstrates information loss under an unordered input. It leaves open the value of a learned state update, neural enhancement, generalization to new surfaces and interactive cost.
+
+### 4.1 Separating state error from appearance error
+
+We trained a [streaming readout](dynamics/README.md) on the earlier frost histories and a [915-parameter material network](materials/README.md) on a separate analytic surface family. The readout uses fixed exponential histories including heater state. The material takes a scalar, a fixed surface phase and local coordinates, predicting a constrained normal and roughness. Four phase seeds were withheld from material fitting. With the same reference intensity as input, the network reduced ordinary-group roughness error from 0.01266 for a quadratic fit to 0.00073. The exact target itself has zero error. The target and the network both use tanh nonlinearities.
+
+In the [crossed test](coupled/README.md), using the predicted intensity raised the network's roughness error to 0.03477. The coarse solver with the same network gave 0.04825. On longer events these values were 0.03086 and 0.03070. Paired intervals for all four longer-event differences included zero. A subsequent [release diagnostic](coupled/melt.txt) counted predicted intensity above 0.2 in 11 of 181 branches with zero intensity in two physical replays. Coarse physics had no such large errors. The material releases detail exactly at zero input. State prediction decides when zero is reached if coverage is unconstrained.
+
+### 4.2 Learning the update
+
+We trained a [recurrent correction](transition/README.md) to the coarse heat and rime update of an isolated pond cell on 512 generated pairs and evaluated 128 development pairs. A shared warm segment cleared all ice. Before that segment the change in absolute error relative to the coarse step was −0.00956 for rime, +0.01464 mm equivalent for heat and +0.00653 mm for the signed order effect on ice thickness. All three paired intervals excluded zero. Splitting each block eight ways changed the learned heat by up to 1.96 mm equivalent. The continuous solution stayed within 10⁻¹⁴ in double precision. This cell exposes all its physical drivers. It supplies no evidence that learning improves the known law. The reserved test groups remain ungenerated.
+
+### 4.3 Registration on a plane
+
+The [registration test](materials/README.md) observes an unchanged analytic plane from two perspectives. Evaluating the same recovered coordinates directly gave maximum channel drift below 5 × 10⁻¹⁵. Sampling the second 256 × 256 view bilinearly produced mean absolute discrepancies between 0.000267 and 0.000277. Changing the detail seed in that view increased discrepancies to 0.01965–0.04144. This negative control can detect a strong registration error. It does not test a changing mesh, reflections, occlusion or a temporal reconstruction algorithm.
+
+### 4.4 What can be recovered when wind shelter is unknown?
+
+We varied bank exposure over 17 equiprobable values for each of 96 training weather templates. A [preliminary inverse fit](shelter/README.md) matched the most recent or all three hourly coverage, thickness and frost triplets. All other drivers and the initial state were known. With wind, three observations identified one compatible exposure in 65.4% of cases versus 33.2% with one observation. Mean absolute future thickness error fell from .01907 to .00860 mm. Using the same neural material and true coverage mask, synthetic roughness error fell from .000695 to .000510.
+
+Under a still-air prefix all candidates were indistinguishable. In 53.1% of those histories the spread in future thickness exceeded .2 mm in at least one order. On this discrete grid, the simple fit reached the conditional median error bound for thickness to reported precision. This shows where history carries information. It leaves the case for learning open, especially given the small absolute differences and the stronger observations available here than in an ordinary RGB image.
+
+### 4.5 Does the network retain its advantage at comparable parameter count?
+
+We fitted a [24-knot table plus a quadratic](lookup/README.md) with 894 coefficients to the same synthetic material examples as the 915-parameter network. Under two-second state on ordinary nights, mean roughness error was .000051 for the table and .000734 for the network. Normal error was .03143° and .04847° respectively. Both event-order and heater-effect errors also favored the table under reference state in each split. This design exploits prior knowledge that the target has one dominant nonlinear ridge. The network’s success against the smaller quadratic gives no basis for a general claim of neural superiority.
+
+On longer nights with predicted state, differences between the two models in order and heater effects were unresolved. For all four metrics, the error change induced by switching from reference to streaming state in the network exceeded the difference between the two approximations at the same state. The comparison reuses inspected synthetic cases. Independent appearance, runtime and temporal evidence remain necessary.
+
+## 5. Evaluation still required
+
+The [proposed experiment](PROTOCOL.md) compares predictor and renderer independently, then together. The decisive outcome would be improved realism with correct physical contrasts, stable moving views and a measurable cost advantage over competitive alternatives. A negative result could show that an ordinary solver with neural shading is preferable, or that physical material control already accounts for the apparent gain.
+
+## 6. Reproduction and limitations
+
+The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.

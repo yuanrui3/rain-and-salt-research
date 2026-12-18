@@ -1,0 +1,35 @@
+# Testing history-conditioned neural materials in motion
+
+Prospective study · 18 December 2026. The [coupling](coupled/Plan.md), [matched material comparison](lookup/Plan.md) and [transition model](transition/Plan.md) are exploratory CPU experiments. Their design notes document the original decisions and are not independent preregistrations.
+
+## Paired histories and reference data
+
+Begin with the paired frost experiment for continuity. A second process should include actual contact, such as a print in sand or a tread on melting snow. Verify the simulation's time horizon, storage capacity and identity rules first. A trace removed by an eviction rule cannot be counted as weathering.
+
+| Pair | What changes | What should happen |
+|---|---|---|
+| Same weather and actions, changed time subdivision | Compute one update, then replay as 2, 4 and 8 pieces with no new observations. Preserve crossing events exactly. | State and material response should agree up to measured integration and render noise. |
+| Reordered forcing | Reverse wet and cold blocks. Match block content, total duration, final weather and camera. | Match the reference difference in magnitude, sign and location. Include histories with reversed signs or very small gaps. Report missing support if the model generating labels cannot supply them. |
+| Player intervention | Compare parked versus defrost, or wash before versus after contact. Hold weather and camera fixed for action comparisons. | Preserve the changing footprint of the effect. Limit corrections to the affected material. |
+| Washout | Continue both histories until the reference agrees after thaw or erosion. | The renderer must release obsolete detail. |
+| Repeated view | Replay an unchanged state with a locked camera, then orbit and return. Include a second light direction. | Keep material features stable in surface coordinates. Allow legitimate changes in reflection, lighting and occlusion. |
+
+Anchor paired labels to a converged physical replay, with an independent step-size check. Use registered high-detail physical material references with known lighting for supervised appearance, and independent real footage or photographs for realism judgments. Do not interpret agreement with the engine’s own shader as photorealism. A still cannot establish temporal stability.
+
+## Experiments
+
+1. **Dynamics.** Compare the current solver at fine and coarse resolution, the existing order-bit baseline, a recurrent sequential model and a learned update over variable intervals. Include unordered and last-weather baselines. Give each history-aware method the same forcing path. Test the effect of removing each loss on absolute state, consistency under subdivision and paired physical differences.
+2. **Appearance.** Cross the state source (fine solver, coarse solver, learned state) with the renderer (ordinary material, learned material). Add image-only enhancement at the same resolution, then disable state conditioning in the learned material. The fine-state comparison isolates the renderer. The coarse-state learned renderer is the strongest practical baseline for the full system.
+3. **Transfer.** Hold out complete source storm families, initial surface instances and camera paths. Keep every variant of a paired scene together. Compare unseen durations and trajectory shapes. Reserve a second material process for a separately reported transfer test. Distinguish retraining from zero-shot transfer. The existing 768 frost pairs remain exploratory.
+4. **Reference packet.** Save build and material hashes, initial state, timestamped weather and interventions, model parameters, actual update times, camera calibration, fixed exposure and lighting, surface identity, physical fields, footprint support, normal and roughness maps, depth, motion and clean RGB. Keep engine-only targets out of learned inputs. Keep variants of a given test on the same build. Reuse approved recordings only if the necessary signals were saved.
+
+## Endpoints and failure criteria
+
+- **Direction 2.** Estimate state error, error in signed intervention differences, error after a long skip versus subdivided replay, and frequency of stale or invented effects. Report effects near zero separately. Denote simulator uncertainty using fine versus finer steps.
+- **Direction 3a.** Measure surface registration, material changes outside support, reprojected temporal error on shared visible points, error of physical effect boundaries and blind preference for realism in randomized paired clips. Test unchanged geometry and contacts directly. Score view-dependent reflections separately from motion of attached detail. Report stale predictions before and after the authoritative support mask, since an external mask can hide a prediction error.
+- **Together.** At matched quality, measure frame-time median and p95, time to advance the unobserved interval, peak memory and storage per surface. Include the cost of obtaining a summary of intervening events. Evaluate uncertainty over independent weather and surface groups, keeping correlated frames together.
+- **Decision.** Freeze thresholds and run budgets using training-side noise, time and reference measurements before seeing held-out outcomes. A perceptual win with incorrect weather response, moving tracks or changed contact is a failure. If the coarse solver with learned rendering matches the full system at equal or lower cost, report that outcome and withdraw the claimed need for learned dynamics. If ordinary shading performs just as well, withdraw the neural enhancement claim.
+
+## Before allocating GPU time
+
+Confirm a licensed source of appearance supervision, stable material coordinates and masks, a reproducible path for matched captures and a split manifest. Keep simulator agreement and realism judgments separate.

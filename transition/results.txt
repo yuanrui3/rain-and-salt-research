@@ -1,0 +1,36 @@
+Training 512 nights, development 128 paired nights. Reference 10 s native replay.
+10s vs limit mean across endpoints heat/rime: [3.38362642e-04 5.31847222e-05]
+2s vs limit mean across endpoints heat/rime: [6.76874760e-05 1.05432778e-05]
+
+common: liquid 114/256, ice >.2 135/256, gaps positive >.2 11, negative <−.2 4, quiet 103
+method      heat MAE  rime MAE  thickness gap MAE  false ice   missed
+coarse     0.0364146 0.0229967 0.0111666             0         1
+step60     0.0006272 0.0003444 0.0001730             0         0
+limit      0.0001258 0.0000680 0.0000346             0         0
+learned    0.0510536 0.0134369 0.0177008             0         0
+Learned minus coarse, mean and 95% paired interval
+heat    +0.0146390 [+0.0038265, +0.0254804]
+rime    -0.0095598 [-0.0132972, -0.0058976]
+gap     +0.0065342 [+0.0006853, +0.0119892]
+
+washout: liquid 256/256, ice >.2 0/256, gaps positive >.2 0, negative <−.2 0, quiet 128
+method      heat MAE  rime MAE  thickness gap MAE  false ice   missed
+coarse     0.3994544 0.0000000 0.0000000             0         0
+step60     0.0061024 0.0000000 0.0000000             0         0
+limit      0.0012221 0.0000000 0.0000000             0         0
+learned    0.0537964 0.0000000 0.0000000             0         0
+
+Max absolute heat and rime drift across endpoints on subdivision:
+ 2 coarse    0.113126 0.214667
+ 2 step60    0 0
+ 2 limit     1.77636e-15 1.66533e-16
+ 2 learned   0.314962 0.232361
+ 4 coarse    0.18219 0.204104
+ 4 step60    0 0
+ 4 limit     2.66454e-15 2.22045e-16
+ 4 learned   0.926378 0.289726
+ 8 coarse    0.412137 0.225462
+ 8 step60    0 0
+ 8 limit     3.55271e-15 2.22045e-16
+ 8 learned   1.95976 0.611948
+PASS paired forcing, zero duration, state bounds, release, fixed 60 s and limit subdivision.

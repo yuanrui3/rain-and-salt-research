@@ -1,0 +1,22 @@
+Post hoc. Both 2 s and 10 s simulate exactly zero after idling.
+Each row is one branch. Count unique weather pairs separately. Threshold .20 is exploratory.
+
+test: 97 of 256 branches, 90 of 128 pairs.
+method     >.20 branches    >.20 pairs    max intensity    mean roughness error on all clear branches
+finer               0              0          0.000000         0.000000
+fine                0              0          0.000000         0.000000
+coarse              0              0          0.000000         0.000000
+unordered          85             81          0.800860         0.171662
+ordered            10             10          0.982371         0.029664
+stream              6              6          0.686391         0.019176
+  IDs and first event: [(540, 'cold'), (554, 'wet'), (601, 'cold'), (604, 'wet'), (609, 'wet'), (624, 'cold')]
+
+longer: 84 of 256 branches, 84 of 128 pairs.
+method     >.20 branches    >.20 pairs    max intensity    mean roughness error on all clear branches
+finer               0              0          0.000000         0.000000
+fine                0              0          0.000000         0.000000
+coarse              0              0          0.000000         0.000000
+unordered          72             72          0.896471         0.203545
+ordered            14             14          0.829768         0.041550
+stream              5              5          0.962900         0.020231
+  IDs and first event: [(678, 'cold'), (689, 'cold'), (707, 'cold'), (749, 'cold'), (762, 'cold')]

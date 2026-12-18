@@ -1,0 +1,51 @@
+Training templates only, 96 paired storm clusters, 17 hidden sites, two orders.
+
+calm prefix
+fraction unique, mean matching sites, fraction >.2 mm spread, min thickness MAE (mm)
+last       0.00000000 17.00000000 0.53125000 0.06495400
+history    0.00000000 17.00000000 0.53125000 0.06495400
+method     fetch MAE   thickness MAE   order gap MAE   thickness vs 2s (mm)
+nominal    0.26470588     0.06495400     0.01256285     0.06495421
+last       0.26470588     0.06495400     0.01256285     0.06495421
+history    0.26470588     0.06495400     0.01256285     0.06495421
+oracle     0.00000000     0.00000000     0.00000000     0.00003048
+History minus last paired MAE (mm) +0.00000000 [+0.00000000, +0.00000000]
+gate zero / partial / full 471 992 1801
+method      material       gated rough / normal degrees     all-ones rough / normal degrees
+nominal     procedural       0.00542517     0.12625971     0.00590295     0.13077140
+nominal     neural           0.00195556     0.02504551     0.00242178     0.02904932
+last        procedural       0.00542517     0.12625971     0.00590295     0.13077140
+last        neural           0.00195556     0.02504551     0.00242178     0.02904932
+history     procedural       0.00542517     0.12625971     0.00590295     0.13077140
+history     neural           0.00195556     0.02504551     0.00242178     0.02904932
+oracle      procedural       0.00446484     0.12412667     0.00456126     0.12688430
+oracle      neural           0.00021736     0.01399850     0.00022170     0.01435381
+
+wind prefix
+fraction unique, mean matching sites, fraction >.2 mm spread, min thickness MAE (mm)
+last       0.33210784 5.37009804 0.09742647 0.01907364
+history    0.65379902 2.98897059 0.04350490 0.00859639
+method     fetch MAE   thickness MAE   order gap MAE   thickness vs 2s (mm)
+nominal    0.26470588     0.07271036     0.01399234     0.07271156
+last       0.07774203     0.01907364     0.00602735     0.01909725
+history    0.03596048     0.00859639     0.00528888     0.00862660
+oracle     0.00000000     0.00000000     0.00000000     0.00003782
+History minus last paired MAE (mm) -0.01047725 [-0.01415752, -0.00714994]
+gate zero / partial / full 496 992 1776
+method      material       gated rough / normal degrees     all-ones rough / normal degrees
+nominal     procedural       0.00570049     0.12582602     0.00626562     0.13102393
+nominal     neural           0.00243527     0.02801211     0.00299039     0.03277314
+last        procedural       0.00462840     0.12289660     0.00484248     0.12614829
+last        neural           0.00069479     0.01658582     0.00084858     0.01809579
+history     procedural       0.00456791     0.12290324     0.00473688     0.12596131
+history     neural           0.00051040     0.01565429     0.00060670     0.01671778
+oracle      procedural       0.00440516     0.12249292     0.00450017     0.12520958
+oracle      neural           0.00021412     0.01381857     0.00021839     0.01416846
+10 percent yes
+.005 mm yes
+upper below zero yes
+beats nominal yes
+2s direction yes
+gated roughness yes
+Decision: eligible for development only
+PASS calm ambiguity, grouping, truth lookup, signed contrast and exact zero-mask release.

@@ -1,0 +1,37 @@
+# Data and provenance
+
+The public experiments use simulated weather, synthetic surface coordinates and numerical reference labels. They require no location records, private footage, engine installation or live weather service. They contain no observations of natural ice.
+
+## Paired windshield histories
+
+[pairs.jsonl](pairs.jsonl) and [finer.jsonl](finer.jsonl) contain matching histories, one JSON array per line. Each file has 1,536 rows. Each pair of consecutive rows shares an initial condition, two event blocks and a common ending. The first row places mild rain before freezing air. The second row swaps the first two blocks. Both branches then receive the same final weather.
+
+```text
+[pair_id, split, initial_glass_C, [event_1, event_2, ending], [reference, coarse]]
+event     = [seconds, air_C, relative_humidity_percent, wind_mph, cloud_fraction, rain_mm_per_hour]
+reference = [arrival, parked, idle]
+coarse    = [arrival, parked, idle]
+```
+
+The scalar observation ranges from 0 to 1. It drives the appearance of frost on simulated glass. It has no direct units of ice mass, transparency or driving visibility. At arrival the simulation branches into two 180-second intervals with identical weather. One stays parked and the other idles under automatic defrost.
+
+| Split | IDs | Pairs | Rain and cold duration per block |
+|---|---|---:|---|
+| train | 0–511 | 512 | 10–35 min |
+| test | 512–639 | 128 | 10–35 min |
+| longer | 640–767 | 128 | 36–55 min |
+
+Final weather lasts 2–12 minutes. The original pane heat-balance simulator used 10-second reference steps in the first file and 2-second steps in the second. Coarse labels use identical 60-second steps. Both files are frozen exports. This release starts from those exports and reproduces the fits and comparisons. The original windshield simulator is outside the package. Keep each pair together when estimating uncertainty. The evaluation splits have been examined repeatedly and remain exploratory.
+
+## Generated tasks
+
+- [Material](materials/ice.py) uses four waves with surface-specific phase offsets and a synthetic target that depends on frost. Training uses 16 surface phases and six intensities. Evaluation uses four other phases and four intermediate intensities. They share one analytic family.
+- [Pond](transition/rollout.py) generates 512 training and 128 development pairs using the [isolated cell equations](transition/cell.py). Heat is scaled in millimetres of ice equivalent. The appearance parameter called rime ranges from 0 to 1. This is a separate process from the windshield.
+- [Wind shelter](shelter/check.py) evaluates 96 synthetic weather templates across 17 possible fixed wind exposures. It assumes knowledge of all other inputs. It uses idealized 8-bit observations of coverage, thickness and frost. Each template is a cluster.
+- [Crossed comparison](coupled/README.md) uses the windshield intensity as a convenient scalar input to the analytic material. This deliberately tests error propagation in a controlled setting. It cannot predict physical pond appearance from a windshield reading.
+
+## Stored arrays and reproducibility
+
+The two NumPy archives contain only arrays. Load them with `allow_pickle=False`. [Predictions](dynamics/predictions.npz) include row identifiers, split membership, reference intensities and model outputs. [Fitted parameters](materials/calibration.npz) include the two polynomial controls and the network weights. The [runner](reproduce.py) removes the copies of both archives in a temporary directory, refits the models, compares arrays, and then evaluates the released snapshots.
+
+The reference reports preserve the original run. The public pond implementation uses NumPy in place of a compiled solver. The package compares numerical results with absolute tolerance 0.000002 and relative tolerance 0.00001. Individual experiment checks are often tighter. The file manifest controls the released inputs separately. Model fits can vary slightly across numerical libraries. No hardware performance claim follows from the wall time of this script.

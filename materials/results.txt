@@ -1,0 +1,38 @@
+Design.md a091e1e82dd29979699ddfa2d6097e1011cd322bf76790f37b3049d0e833c0df
+ice.py 923553ac305aad9e3f24b2118e3288e76fd106351f0cada5c91fd5e9ff9671e6
+train.py 241f40d16f46a2d4d5125d7659dd4f7a439e3994e3749ca46b8bdc2621c3146a
+check.py 5b6c976ce8817a670561011a4aef475b7ed3e376e966271e94faf0009ca94397
+calibration.npz 8d8f61b187925dbe3002023b2a145a3486b4f7dca03ad85a1529b6443a0271bb
+Four synthetic ice instances, 4096 UVs each, 4 frost states each.
+seed  method      normal_deg_MAE roughness_MAE delta_roughness_MAE
+100   base             1.7742763     0.0432493           0.0683685
+100   linear           0.4187373     0.0137963           0.0242264
+100   procedural       0.4152167     0.0125604           0.0241494
+100   frozen           0.2782721     0.0134613           0.0399170
+100   neural           0.0485884     0.0007088           0.0011945
+101   base             1.8165252     0.0426204           0.0668681
+101   linear           0.4252569     0.0136655           0.0234887
+101   procedural       0.4224380     0.0125881           0.0238678
+101   frozen           0.2855898     0.0137269           0.0407591
+101   neural           0.0483270     0.0007079           0.0012057
+102   base             1.7624344     0.0434169           0.0692702
+102   linear           0.4096224     0.0139865           0.0259159
+102   procedural       0.4060400     0.0122666           0.0236234
+102   frozen           0.2792156     0.0133259           0.0395448
+102   neural           0.0502818     0.0007076           0.0012078
+103   base             1.7773920     0.0432431           0.0716929
+103   linear           0.4104556     0.0157443           0.0296816
+103   procedural       0.4081384     0.0129194           0.0243099
+103   frozen           0.2807840     0.0141349           0.0417695
+103   neural           0.0499761     0.0007026           0.0011829
+all   base             1.7826570     0.0431324           0.0690500
+all   linear           0.4160180     0.0142981           0.0258281
+all   procedural       0.4129583     0.0125836           0.0239876
+all   frozen           0.2809653     0.0136622           0.0404976
+all   neural           0.0492933     0.0007067           0.0011977
+Zero mask leaks or melt remnants. No changes in retained mask area.
+seed  max_norm_err  common  max_reproj  max_return  bilinear_MAE  changed_ID_MAE
+100   2.220e-16    3445    4.219e-15   3.442e-15   0.0002693     0.0244710
+101   2.220e-16    3466    4.718e-15   3.331e-15   0.0002770     0.0196533
+102   2.220e-16    3478    4.718e-15   3.775e-15   0.0002725     0.0293597
+103   2.220e-16    3434    4.441e-15   3.608e-15   0.0002672     0.0414435

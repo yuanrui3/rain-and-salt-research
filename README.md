@@ -1,0 +1,54 @@
+# Rain & Salt Research
+
+**How much of yesterday’s weather does a surface need to remember?**
+
+Take two windshields through the same rain and cold. Reverse the order of those events. After six minutes of identical weather and three minutes of automatic defrost, how much frost should remain?
+
+![Two simulated histories with the same final weather. The fine replay gives 0.967 frost intensity for rain first and 0.000 for cold first. A model without event order predicts 0.286 for both.](weather-order.svg)
+
+This is the first evaluation pair, number 512, from the [synthetic windshield data](DATA.md). It illustrates what can go wrong when a predictor loses event order. All aggregate results below include both branches of every eligible pair.
+
+[Working paper](PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
+
+## What we found
+
+- **A material can preserve a state error.** The streaming predictor retained substantial frost in [11 of 181 clear histories](coupled/melt.txt), even though the material itself clears perfectly when given zero.
+- **A simple physical control was hard to beat.** In [128 development pairs](transition/README.md), a learned correction reduced rime error but increased errors in heat and the effect of swapping two weather events.
+- **Model size changed the conclusion.** A network beat a small quadratic approximation of surface detail. A [similarly sized fitted table](lookup/README.md) then beat the network on all four measures when given accurate state.
+
+These are exploratory results on synthetic data. They do not establish improved photorealism, real-time performance, or the accuracy of natural ice forecasts.
+
+## Reproduce on a CPU
+
+Use Python 3.12 with NumPy. The scripts need no game engine, GPU, remote service or additional datasets. Run from the repository root with assertions enabled.
+
+```sh
+git clone https://github.com/yuanrui3/rain-and-salt-research.git
+cd rain-and-salt-research
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python reproduce.py
+```
+
+The [runner](reproduce.py) verifies the manifest, refits both models in a temporary directory, checks the resulting arrays, and compares experiment outputs to the reference reports. It leaves the checkout unchanged. A successful run ends with `All CPU checks passed.` For a quick file integrity check, run `python reproduce.py --verify-only`.
+
+## Experiments
+
+| Question | Method and evidence | Run one experiment |
+|---|---|---|
+| What disappears if we discard event order? | [Paired weather histories](DATA.md) · [scores](metrics.txt) | `python fit.py pairs.jsonl` |
+| What changes with the integration step? | [Numerical sensitivity](numerics.txt) | `python refine.py pairs.jsonl finer.jsonl` |
+| Can a compact memory survive different time steps? | [Exponential memory and a shared learned readout](dynamics/README.md) | `python dynamics/stream.py` |
+| Does surface detail stay attached when a camera moves? | [Planar reprojection and mask checks](materials/README.md) | `python materials/check.py` |
+| How much appearance error comes from state? | [Crossed comparison](coupled/README.md) | `python coupled/run.py` |
+| When does predicted frost fail to clear? | [Post hoc thaw analysis](coupled/melt.txt) | `python coupled/melt.py` |
+| Is learning the thermal update worthwhile? | [Free rollout versus physical solvers](transition/README.md) | `python transition/rollout.py` |
+| Can prior observations identify wind exposure? | [Discrete inverse problem](shelter/README.md) | `python shelter/check.py` |
+| How does a table compare at similar size? | [Matched material control](lookup/README.md) | `python lookup/trial.py` |
+
+The single training commands in the subfolders can replace stored outputs. Use the top-level runner for a clean reproduction.
+
+## Scope
+
+This repository contains the public research package, including synthetic data exports, fitted arrays, code, reports and a working paper. The original windshield simulator, game project, assets and recordings are excluded. The [pond cell equations](transition/cell.py) run independently in NumPy. The study has no external validation on real ice or moving game footage.

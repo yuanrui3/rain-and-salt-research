@@ -1,0 +1,63 @@
+PASS same training quadratic, 894 vs 915 scalars, dense vs indexed, order, mask and melt.
+Columns: idle roughness MAE, idle angular MAE (degrees), order effect MAE, heater effect MAE
+
+test: 128 nights
+finer   procedural +0.01266003 +0.40226659 +0.01604163 +0.00921516
+finer   lookup     +0.00005079 +0.03143468 +0.00007024 +0.00004354
+finer   neural     +0.00073431 +0.04846789 +0.00091377 +0.00050569
+coarse  procedural +0.05499505 +0.60496352 +0.10009835 +0.05562356
+coarse  lookup     +0.04805015 +0.33954068 +0.09214086 +0.04904776
+coarse  neural     +0.04825313 +0.35006063 +0.09236877 +0.04925544
+stream  procedural +0.04186344 +0.53609767 +0.06822592 +0.04364505
+stream  lookup     +0.03452960 +0.24334959 +0.06219058 +0.04076977
+stream  neural     +0.03477280 +0.25613123 +0.06228781 +0.04080576
+Streaming minus 2s with neural +0.03403849 +0.20766333 +0.06137404 +0.04030006
+finer neural minus lookup
+  mean  +0.00068352 +0.01703321 +0.00084353 +0.00046216
+  2.5%  +0.00062360 +0.01536082 +0.00075462 +0.00041630
+ 97.5%  +0.00074350 +0.01872739 +0.00093190 +0.00050634
+  Renderer difference smaller than state change: [ True  True  True  True]
+  All four favor neural with intervals: False
+coarse neural minus lookup
+  mean  +0.00020299 +0.01051996 +0.00022790 +0.00020768
+  2.5%  +0.00015687 +0.00889214 +0.00015620 +0.00016368
+ 97.5%  +0.00025073 +0.01215366 +0.00030287 +0.00025219
+  Renderer difference smaller than state change: [ True  True  True  True]
+  All four favor neural with intervals: False
+stream neural minus lookup
+  mean  +0.00024319 +0.01278164 +0.00009723 +0.00003598
+  2.5%  +0.00018270 +0.01102596 +0.00003201 +0.00001012
+ 97.5%  +0.00030495 +0.01460113 +0.00016693 +0.00006264
+  Renderer difference smaller than state change: [ True  True  True  True]
+  All four favor neural with intervals: False
+
+longer: 128 nights
+finer   procedural +0.01450128 +0.46633088 +0.01745487 +0.00664435
+finer   lookup     +0.00005876 +0.03546880 +0.00007547 +0.00003040
+finer   neural     +0.00084429 +0.05644400 +0.00101465 +0.00037273
+coarse  procedural +0.04138726 +0.59685503 +0.07359923 +0.03633514
+coarse  lookup     +0.03027120 +0.22735200 +0.06017675 +0.03190228
+coarse  neural     +0.03070471 +0.24436859 +0.06065014 +0.03199679
+stream  procedural +0.04070459 +0.58139994 +0.06365720 +0.04105082
+stream  lookup     +0.03049970 +0.22086032 +0.05688700 +0.03919541
+stream  neural     +0.03085831 +0.23649801 +0.05690981 +0.03920084
+Streaming minus 2s with neural +0.03001402 +0.18005401 +0.05589517 +0.03882811
+finer neural minus lookup
+  mean  +0.00078553 +0.02097521 +0.00093918 +0.00034233
+  2.5%  +0.00073804 +0.01941397 +0.00085138 +0.00030063
+ 97.5%  +0.00083563 +0.02253942 +0.00102314 +0.00038406
+  Renderer difference smaller than state change: [ True  True  True  True]
+  All four favor neural with intervals: False
+coarse neural minus lookup
+  mean  +0.00043351 +0.01701660 +0.00047339 +0.00009452
+  2.5%  +0.00038968 +0.01562997 +0.00038260 +0.00005842
+ 97.5%  +0.00047789 +0.01841335 +0.00056724 +0.00013271
+  Renderer difference smaller than state change: [ True  True  True  True]
+  All four favor neural with intervals: False
+stream neural minus lookup
+  mean  +0.00035860 +0.01563769 +0.00002281 +0.00000543
+  2.5%  +0.00030749 +0.01387054 -0.00002711 -0.00001876
+ 97.5%  +0.00041289 +0.01738222 +0.00007436 +0.00003067
+  Renderer difference smaller than state change: [ True  True  True  True]
+  All four favor neural with intervals: False
+PASS unordered input, bounded output, unit normals, pair order, 12 published means x 4 measures.

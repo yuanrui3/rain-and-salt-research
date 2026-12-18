@@ -1,0 +1,114 @@
+"""Verify the public package, refit the models and compare reported outcomes."""
+import argparse
+import hashlib
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent
+NUMBER = re.compile(r"(?<![\w.])[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:e[-+]?\d+)?(?![\w.])", re.I)
+ENV = {**os.environ, "PYTHONUTF8": "1", "OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1",
+       "MKL_NUM_THREADS": "1", "VECLIB_MAXIMUM_THREADS": "1"}
+
+
+def check_files():
+    verified = []
+    for row in (ROOT / "SHA256SUMS").read_text(encoding="utf8").splitlines():
+        digest, name = row.split("  ", 1)
+        path = ROOT / name
+        if (path.is_symlink() or not path.resolve().is_relative_to(ROOT)
+                or Path(name).is_absolute() or ".." in Path(name).parts):
+            raise ValueError(f"Unexpected path {name}")
+        if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            raise ValueError(f"File differs from release: {name}")
+        verified.append(name)
+    if not verified or len(set(verified)) != len(verified):
+        raise ValueError("Empty or duplicate checksum entry")
+    print(f"PASS  {len(verified)} release files", flush=True)
+    return verified
+
+
+def compare_lines(actual, expected, name):
+    a, b = actual.splitlines(), expected.splitlines()
+    if name in ('metrics.txt', 'dynamics/results.txt'):
+        # Numeric library versions are informational.
+        for lines in (a,b):
+            lines[0] = re.sub(r'NumPy [^, ]+', 'NumPy VERSION', lines[0])
+    if name == 'materials/results.txt':
+        # The original training output includes per-file digests, checked separately.
+        a,b = a[5:],b[5:]
+    if len(a) != len(b):
+        raise ValueError(f'{name} line count changed')
+    for i, (got, wanted) in enumerate(zip(a,b),1):
+        if got == wanted:
+            continue
+        if NUMBER.sub('#', got).split() != NUMBER.sub('#', wanted).split():
+            raise ValueError(f'{name} row {i} changed: {got!r} vs {wanted!r}')
+        np.testing.assert_allclose(np.array(NUMBER.findall(got), float),
+                                   np.array(NUMBER.findall(wanted), float),
+                                   atol=2e-6, rtol=1e-5, err_msg=f'{name} row {i}')
+
+
+def execute(work, script, *args, report=None):
+    result = subprocess.run([sys.executable, '-B', script, *args], cwd=work,
+                            env=ENV, stdout=subprocess.PIPE, encoding='utf8', check=True)
+    if report:
+        compare_lines(result.stdout, (ROOT / report).read_text(encoding='utf8'), report)
+    print(f'PASS  {script}', flush=True)
+
+
+def compare_fit(work, name):
+    # Compare numeric arrays instead of ZIP bytes, then replay the pinned snapshots.
+    with np.load(work/name, allow_pickle=False) as fitted, np.load(ROOT/name, allow_pickle=False) as saved:
+        if set(fitted.files) != set(saved.files):
+            raise ValueError(f'Unexpected arrays in {name}')
+        for key in saved.files:
+            a,b = fitted[key], saved[key]
+            if b.dtype.kind == 'f':
+                np.testing.assert_allclose(a, b, atol=2e-6, rtol=1e-5, err_msg=f'{name} {key}')
+            else:
+                np.testing.assert_array_equal(a, b)
+    shutil.copyfile(ROOT/name, work/name)
+    print(f"PASS  refitted {name}", flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--verify-only', action='store_true', help='Check files without running any models')
+    options = parser.parse_args()
+    if sys.flags.optimize:
+        raise SystemExit("Run with assertions enabled")
+    names = check_files()
+    if options.verify_only:
+        return
+    with tempfile.TemporaryDirectory(prefix='rain-salt-') as d:
+        work = Path(d)
+        for name in names:
+            (work/name).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT/name, work/name)
+        execute(work, 'fit.py', 'pairs.jsonl', report='metrics.txt')
+        execute(work, 'refine.py', 'pairs.jsonl', 'finer.jsonl', report='numerics.txt')
+        (work/'dynamics/predictions.npz').unlink()
+        execute(work, 'dynamics/stream.py', report='dynamics/results.txt')
+        compare_fit(work, 'dynamics/predictions.npz')
+        (work/'materials/calibration.npz').unlink()
+        execute(work, 'materials/train.py')
+        compare_fit(work, 'materials/calibration.npz')
+        for script, report in [('materials/check.py', 'materials/results.txt'),
+                               ('coupled/run.py', 'coupled/results.txt'),
+                               ('coupled/melt.py', 'coupled/melt.txt'),
+                               ('transition/rollout.py', 'transition/results.txt'),
+                               ('shelter/check.py', 'shelter/results.txt'),
+                               ('lookup/trial.py', 'lookup/results.txt')]:
+            execute(work, script, report=report)
+        execute(work, 'shelter/verify.py')
+    print('All CPU checks passed.')
+
+
+if __name__ == '__main__':
+    main()

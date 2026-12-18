@@ -1,0 +1,35 @@
+Inputs 81cb5187de1ff1658de0683ca31a7da73449e5be6dcaff18e4cc572facc698fa NumPy 2.5.5
+Absolute errors in [0,1] visual intensity against a 10 s simulation.
+Columns in each triplet are arrival, three more minutes parked, three minutes idling.
+
+test 128 pairs
+Mean absolute order gap       0.2208   0.1392   0.6542
+Pairs with gap >0.2         [37 24 95]
+MAE floor without order       0.1104   0.0696   0.3271
+Model                   Absolute error             Order gap error           Change due to idling error
+training mean            0.1729   0.1156   0.4518   0.2208   0.1392   0.6542   0.4002
+one bit only             0.1528   0.1068   0.2327   0.2729   0.1778   0.3534   0.2429
+unordered MLP            0.1276   0.0857   0.3617   0.2208   0.1392   0.6542   0.3316
+order-aware MLP          0.0506   0.0403   0.0857   0.0839   0.0631   0.1576   0.1053
+60 s physics             0.0033   0.0019   0.0903   0.0065   0.0037   0.1775   0.0921
+Shortcut check for predicting larger intensity from wet-first order
+Counts for opposite sign (< -0.2)  [0 0 0]
+Idle MAE difference vs unordered MLP (positive favors ordered model)   0.2760   0.2382   0.3146
+Idle MAE difference vs one bit only (positive favors ordered model)   0.1470   0.1220   0.1729
+Idle MAE difference vs 60 s physics (positive favors ordered model)   0.0046  -0.0195   0.0279
+
+longer 128 pairs
+Mean absolute order gap       0.3178   0.1896   0.7281
+Pairs with gap >0.2         [51 35 99]
+MAE floor without order       0.1589   0.0948   0.3640
+Model                   Absolute error             Order gap error           Change due to idling error
+training mean            0.2159   0.1349   0.4656   0.3178   0.1896   0.7281   0.3852
+one bit only             0.1753   0.1163   0.2095   0.3226   0.2025   0.3558   0.2160
+unordered MLP            0.2039   0.1366   0.3783   0.3178   0.1896   0.7281   0.3006
+order-aware MLP          0.0940   0.0624   0.0716   0.1804   0.1167   0.1426   0.1043
+60 s physics             0.0040   0.0031   0.0582   0.0080   0.0061   0.1158   0.0612
+Shortcut check for predicting larger intensity from wet-first order
+Counts for opposite sign (< -0.2)  [0 0 0]
+Idle MAE difference vs unordered MLP (positive favors ordered model)   0.3067   0.2717   0.3401
+Idle MAE difference vs one bit only (positive favors ordered model)   0.1379   0.1078   0.1670
+Idle MAE difference vs 60 s physics (positive favors ordered model)  -0.0134  -0.0380   0.0105
