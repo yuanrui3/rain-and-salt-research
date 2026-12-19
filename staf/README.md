@@ -2,6 +2,8 @@
 
 **Columbia’s STAF release documents one view of the rock under six lights.** That makes it a candidate for testing whether a method can predict a missing light during a single drying run. It cannot test a camera orbit or tell us how the same surface would respond to a different weather history. This is a documentation review. No sample files were opened and no image performance was measured.
 
+The [geometric audit](Geometry.md) now tests all six lamp exclusions using the specification. It yields a conditional bound on directional span. No sample image entered that calculation.
+
 ## Calibration directory
 
 The [dome specification](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) lists multiple calibrations. Its ZIP directory contains 641 entries. We found 13 camera 7 file paths under 12 distinct calibration labels, including both a direct and a nested path under one label. No path contains the rock identifier tvBTF20. These counts cannot establish how many calibrations differ numerically or which applies to the rock. Resolve the mapping from independent documentation before estimating directions. Never choose a calibration by minimizing withheld image error.

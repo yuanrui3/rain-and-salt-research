@@ -259,7 +259,9 @@ The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF
 
 Our [documentation review](staf/README.md) proposes withholding one direction throughout the sequence and comparing predictions from the five other observations in each sweep. Calibration, registration and stability during each sweep remain unverified. This could test directional prediction during one drying run. The release alone cannot establish time-skip accuracy, intervention effects or stability under camera motion. We have evaluated no rock images.
 
-The [dome directory check](staf/README.md#calibration-directory) found 13 camera 7 paths across 12 calibration labels. No filename included the rock identifier tvBTF20. Camera number alone cannot establish the correct calibration. No calibration file or sample image was opened.
+The [dome directory check](staf/README.md#calibration-directory) found 13 camera 7 paths across 12 calibration labels. Neither the paths nor the guide established a unique calibration for the rock. We therefore checked a geometric condition that holds for every camera direction for which the half vectors are defined.
+
+For any five retained lamps let L collect their unit directions at one site. Each unit half vector is the normalized sum of a light direction and the common viewing direction. Multiplying each half vector by its original length and subtracting the mean removes the viewing direction. As those lengths never exceed two, half the smallest singular value of centered L [bounds the smallest singular value of the half-vector matrix from below](staf/Geometry.md). This bound was positive for every exclusion at the coordinate origin. Allowing displacement by 1% of the nearest retained lamp distance left a positive guarantee in only two of six folds. At 5% the bound was inconclusive for all six. These probes do not locate the surface or establish whether a tilt or roughness change is observable.
 
 ### 5.5 Where should the effect of a wheel track end?
 

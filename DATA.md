@@ -2,7 +2,7 @@
 
 The public experiments use simulated weather, synthetic surface coordinates and numerical reference labels. They require no location records, private footage, engine installation or live weather service. They contain no observations of natural ice.
 
-The [drying-rock review](staf/README.md) uses documentation, a ZIP directory count and the plain-text calibration guide. The optional source check requires the original dome specification. This repository includes no third-party rock data, calibration files or fits.
+The [drying-rock review](staf/README.md) uses documentation, a ZIP directory count and the plain-text calibration guide. The [geometry audit](staf/Geometry.md) computes aggregate bounds from six lamp records in the original dome specification. The standard tests use invented coordinates. This repository includes no third-party rock data, calibration files or fits.
 
 The [survey allocation check](surveys/README.md) uses aggregate counts derived from [Epple et al. (2026), Table 2](https://doi.org/10.5194/essd-18-1275-2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The optional source check reads a separately supplied workbook. The repository contains no original table, location list, imagery or point clouds. The runner requires exact integer counts.
 
