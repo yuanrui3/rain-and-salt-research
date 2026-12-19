@@ -315,6 +315,10 @@ The 4TU dataset listing for this study describes thermal videos. We could consul
 
 Such measurements could challenge the timing of a predicted freezing front. They cannot directly validate visible roughness, registered shading normals or an effect of reversing weather order. We [specified a time-input check](availability/Stopping.md) using invented records only.
 
+#### 5.1.4 A forecast without any thermal information
+
+In the [invented recording check](availability/Duration.md), all 549 causal prefixes were identical. A fixed guess missed by 15.25 seconds on average. The final timestamp, full padding mask and duration-normalized early timestamp each reduced that error to 1.33 seconds by revealing when recording stopped. This advantage came entirely from future information.
+
 ### 5.2 Can the instruments resolve the physical contrast?
 
 We propose [separate calibration of six measurement channels](calibration/Plan.md). We group repeats by storm family, surface and camera path. For each configuration we add an encoding allowance to the largest null residual among fitting groups. Independent development groups must keep every null within that bound and resolve known perturbations in the expected direction. We then select eligible points using reference evidence alone. The same points apply to every candidate. Missing predictions on eligible points remain failures.
