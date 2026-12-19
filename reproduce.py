@@ -150,6 +150,8 @@ def main():
         execute(work, 'drying/test_clocks.py')
         execute(work, 'staf/directory.py')
         execute(work, 'staf/light_check.py')
+        execute(work, 'staf/shared_site.py')
+        execute(work, 'staf/active.py')
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
         execute(work, 'highlights/study.py', report='highlights/results.txt')

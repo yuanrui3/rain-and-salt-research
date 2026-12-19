@@ -37,6 +37,16 @@ Each B entry is at most two, so σ_min(H) ≥ σ_min(Q L) / 2. This argument cov
 
 Moving the site by at most e r turns each incident ray by at most asin(e), by the tangent from the lamp to the ball. Each unit vector changes by at most the chord d = 2 sin(asin(e)/2). The spectral norm of the centered change is at most its uncentered Frobenius norm, bounded by √5 d. Subtract this from the smallest singular value of centered directions at the origin, floor at zero and divide by two.
 
+## A shared site gives a stronger guarantee
+
+The [follow-up bound](SharedSite.md) uses the same displacement for every lamp, so the directions cannot move independently. At 1% the original bound was positive for two folds. The new bound was higher for all six, ranging from 0.004053 to 0.007516. Both calculations agreed at the origin and returned zero for all folds at 5%. The [full comparison](shared.txt) retains all exclusions. Run `python staf/shared_site.py` for invented layouts and append `--source < README.zip` for the original lamp specification. The latter checks the earlier source report before comparing bounds.
+
+## Illumination can remove rows
+
+As a separate check after the geometry study, take the six invented directions in [active.py](active.py), divided by 25, and view along positive z. In every five-lamp subset the positions have full affine span and the half vectors span three dimensions. Now let the measured intensity be max(0, l · g), where g is the surface normal scaled by a positive unknown reflectance. Away from the clipping threshold the derivative with respect to g is either the lamp direction or zero.
+
+With the normal parallel to (−2, 10, 1), only lights 4 and 6 contribute. Removing either leaves one active row. Removing another leaves two. With the normal parallel to (1, 0, 1) all five retained rows contribute and the derivative has rank three. Both normals face the viewer. Run `python staf/active.py` for exact integer elimination. This example concerns a three-component diffuse response. A real material test also needs independently determined visibility and sensitivity relative to noise, with no exclusions based on withheld intensity.
+
 ## What remains uncertain
 
 A linear span check concerns geometry alone. The [tilt example](../relighting/README.md) motivates checking for an invisible component. Shadowing, unknown gain or a broad lobe can still erase an intensity difference. The guide flags normalization concerns. We have neither validated all five measurements per fold nor identified the rock calibration or evaluated its images. No claim about recoverable roughness, physical illumination accuracy or generalization follows.
