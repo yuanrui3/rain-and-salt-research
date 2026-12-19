@@ -82,7 +82,7 @@ A [retrospective breakdown](penalties/Concentration.md) found that 67 of 164 pai
 
 ![Relative drift changes at each stage. The continuous frost signal and both final material drifts fall after omitting pair 30. All three still rise with eight-bit frost.](penalties/stages.svg)
 
-A change in one history's code need not survive the subtraction of the other history. The [integer reconstruction protocol](penalties/Counts.md) asks what the existing summary tables alone can establish about these cancellations before coverage.
+The [integer reconstruction](penalties/Cancellation.md) isolates an important difference between the representations. In code units, pair 30 contributes about 0.277 to a net increase of 0.0915 in the sum of squared continuous input drifts. After rounding, its squared drift is one under both weights. The entire increase from 23 to 34 squared codes comes from the other pairs collectively. These totals precede coverage and cannot identify the contribution of that pair to final shading.
 
 ### 4.3 Registration on a plane
 

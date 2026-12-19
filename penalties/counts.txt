@@ -1,0 +1,11 @@
+small exhaustive summaries 300 invalid rejected 4
+continuous main full [5.572434608,5.572434640] without [5.155135058,5.155135088] abs30 [0.645987245,0.645987292]
+continuous both full [5.663911773,5.663911805] without [4.969740262,4.969740292] abs30 [0.833169539,0.833169577]
+continuous increase [0.091477134,0.091477197] pair30 share [3.026676735,3.026680103]
+byte main full [23.000000000,23.000000000] without [22.000000000,22.000000000] abs30 [1.000000000,1.000000000]
+main unrestricted changed 57 active 4 23 cancel 6 26 joint counts 79
+main unit changed 57 active 8 23 cancel 17 22 joint counts 6
+byte both full [34.000000000,34.000000000] without [33.000000000,33.000000000] abs30 [1.000000000,1.000000000]
+both unrestricted changed 67 active 4 34 cancel 0 31 joint counts 199
+both unit infeasible
+byte increase [11.000000000,11.000000000] pair30 share [0.000000000,0.000000000]
