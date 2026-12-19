@@ -44,7 +44,7 @@ The [retrospective audit](Inputs.md) recorded the arguments and returned states 
 
 The [checker](trace.py) independently reconstructed the reference cover gates and predicted frost codes. It verified all 5,904 method cells plus 328 reference branches at 16 sites each. Of 99,712 material samples, 43,472 had closed gates. These are repeated evaluations of 164 pairs. All ten deliberate faults were rejected, including a swap of the schedules that preserved the total duration. The original report reproduced within its release tolerance. Run `python -B penalties/trace.py` for the [results](trace.txt).
 
-This verifies inputs at the inspected boundaries. It leaves errors in the shared equations possible. The [follow-up design](Packing.md) asks whether rounding the frost signal affects the direction of the material result.
+This verifies inputs at the inspected boundaries. It leaves errors in the shared equations possible. The [precision comparison](Precision.md) found that the increase in material drift persisted with continuous frost. Byte rounding amplified the absolute increase about tenfold.
 
 ## Reproduce
 

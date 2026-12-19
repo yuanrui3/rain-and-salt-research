@@ -49,6 +49,8 @@ def compare_lines(actual, expected, name):
                        'sensitivity/results.txt', 'sensitivity/transfer.txt', 'sensitivity/omit.txt',
                        'motion/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
+    if name == 'penalties/packing.txt':
+        atol, rtol = 1e-14, 0.
     if name == 'cancellation/results.txt':
         atol, rtol = 1e-12, 0.
     a, b = actual.splitlines(), expected.splitlines()
@@ -132,6 +134,7 @@ def main():
         execute(work, 'penalties/study.py', report='penalties/weather.txt')
         execute(work, 'penalties/audit.py')
         execute(work, 'penalties/trace.py', report='penalties/trace.txt')
+        execute(work, 'penalties/packing.py', report='penalties/packing.txt')
         execute(work, 'shelter/verify.py')
         execute(work, 'exposure/study.py', '--check')
         execute(work, 'likelihood/check_noise.py', report='likelihood/results.txt')
