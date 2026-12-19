@@ -42,7 +42,7 @@ python reproduce.py
 
 The [runner](reproduce.py) verifies the manifest, refits both models in a temporary directory, checks the resulting arrays, and compares experiment outputs to the reference reports. It leaves the checkout unchanged. A successful run ends with `All CPU checks passed.` For a quick file integrity check, run `python reproduce.py --verify-only`.
 
-The [article checks](article/check.py) compare 22 main article table values, the roughness decomposition and selected phrases with released measurements, including joint drift counts, sign accuracy denominators, surface assignments and 12 lighting gains. The [fault tests](article/test_check.py) change 35 claims and ten input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
+The [article checks](article/check.py) compare 22 main article table values, the roughness decomposition and selected phrases with released measurements, including joint drift counts, sign accuracy denominators, surface assignments 12 lighting gains and the timing counterexample. The [fault tests](article/test_check.py) change 39 claims and 12 input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
 
 ## Experiments
 

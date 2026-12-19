@@ -53,6 +53,10 @@ def run():
         ('post hoc check', 'planned check', 'claim'),
         ('32 for each of four surface phases', '64 for each of two surface phases', 'claim'),
         ('exclude all four phases', 'include all four phases', 'claim'),
+        ('a flat surface brightened', 'a tilted surface brightened', 'claim'),
+        ('8 of 24 orders', '9 of 24 orders', 'claim'),
+        ('4 of 4 excluded readings', '3 of 4 excluded readings', 'claim'),
+        ('0 of 4 simultaneous targets', '4 of 4 simultaneous targets', 'claim'),
     ]
     for before, after, reason in changes:
         if paper.count(before) != 1:
@@ -61,7 +65,7 @@ def run():
 
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
-    for path, prefix, index, value, reason in [
+    faults = [
         ('penalties/results.txt', 'both', 4, '8', 'loss projections'),
         ('availability/assignment.txt', 'fold 2', 4, '31', 'night assignment'),
         ('availability/assignment.txt', 'coordinates 1', 3, '128', 'grid assignment'),
@@ -72,7 +76,10 @@ def run():
         ('chronology/results.txt', 'class 2 Combined negative', 5, '13', 'fixed reference'),
         ('sensitivity/transfer.txt', 'cell 10 outside Combined neural', 6, '0.9', 'omission baseline'),
         ('sensitivity/omit.txt', 'retained 10 outside Combined light', 5, '-0.1', 'common omitted'),
-    ]:
+        ('contact/timing.txt', 'single', 4, '9', 'single sweep'),
+        ('contact/missing.txt', 'asynchronous exact', 9, '1', 'exclusion counts'),
+    ]
+    for path, prefix, index, value, reason in faults:
         def modified(name):
             rows = original(name)
             if name == path:
@@ -82,7 +89,7 @@ def run():
         with patch.object(check, 'rows', modified):
             reject(paper, reason)
     check.check(paper)
-    print(f'PASS {len(changes)} altered claims, 10 altered records and the original article')
+    print(f'PASS {len(changes)} altered claims, {len(faults)} altered records and the original article')
 
 
 if __name__ == '__main__':

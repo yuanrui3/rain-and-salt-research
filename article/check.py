@@ -284,6 +284,19 @@ def assignment(action):
           'Each phase also selects its own set of sampling locations')
 
 
+def acquisition(section):
+    sweep = one(rows('contact/timing.txt'), 'single')
+    need(sweep == ['rejected', '16', 'tilted', '8', 'flat', '0', 'exact', '0'],
+         'single sweep')
+    total = sum(map(int, sweep[1:6:2]))
+    hit = one(rows('contact/missing.txt'), 'asynchronous', 'exact', 'predictions')
+    need(hit == '4 of 4, correct common-time predictions 0 of 4'.split(), 'exclusion counts')
+    claim(section, 'a flat surface brightened while four lights fired in sequence',
+          f'In {sweep[3]} of {total} orders, a tilted surface with constant diffuse gain',
+          f'reproduced {hit[0]} of {hit[2][:-1]} excluded readings exactly',
+          f'got {hit[-3]} of {hit[-1]} simultaneous targets right')
+
+
 def check(text):
     def section(start, end):
         need(text.count(start) == text.count(end) == 1, start)
@@ -295,6 +308,7 @@ def check(text):
     signs(abstract, action)
     lighting(action)
     assignment(action)
+    acquisition(section('## 4. Interpretation and limits', '## Reproducibility'))
 
 
 if __name__ == '__main__':
