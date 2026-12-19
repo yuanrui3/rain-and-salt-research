@@ -225,6 +225,14 @@ For a future field comparison, distinguish the initial contact area from the reg
 
 The [associated archive, version 1](https://zenodo.org/records/7308064) lists rainfall timing, soil moisture, runoff and sediment loss. Its file inventory identifies no paired elevation grids or registered material maps. The plots also have different initial surfaces. We treat this as evidence for the design of a control, with no field score or matched replay claim. We inspected the publication abstract and archive listing only.
 
+### 5.6 Can different survey dates test transfer to new sites?
+
+[Epple et al. (2026), §§2–5](https://doi.org/10.5194/essd-18-1275-2026) describe a promising reference for physical change under rain. Cameras repeatedly observed plots with ground control, and the processed surveys include point precision estimates and changes relative to an initial scan. Later observations share that reference. The second run after a break also inherits the earlier surface state.
+
+We [counted possible date splits](surveys/README.md) using the journal's [Table 2](https://essd.copernicus.org/articles/18/1275/2026/essd-18-1275-2026-t02.xlsx). Its 27 dates have 11 distinct printed coordinate pairs. Of 80,730 possible selections of five dates, only 34 keep every coordinate entirely on one side. This calculation describes a hypothetical split of table entries. It does not show which plots physically overlap.
+
+The table lists 21 dates in 2020 while §2.3 describes 13 simulations that year. We need a mapping from dates to runs before assigning groups. In 2021 three listed locations share one monitored slope. We would keep related plots, storms and reference scans together. These data could test surface displacement after a time gap. They cannot by themselves establish an effect of contact or supply optical roughness targets. We evaluated no field outcomes.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.

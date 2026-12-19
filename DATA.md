@@ -4,6 +4,8 @@ The public experiments use simulated weather, synthetic surface coordinates and 
 
 The [drying-rock review](staf/README.md) uses public documentation only. The proposed comparison does not contribute any measurements to the results. This repository includes no third-party rock data or fits.
 
+The [survey allocation check](surveys/README.md) uses aggregate counts derived from [Epple et al. (2026), Table 2](https://doi.org/10.5194/essd-18-1275-2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The optional source check reads a separately supplied workbook. The repository contains no original table, location list, imagery or point clouds. The runner requires exact integer counts.
+
 ## Paired windshield histories
 
 [pairs.jsonl](pairs.jsonl) and [finer.jsonl](finer.jsonl) contain matching histories, one JSON array per line. Each file has 1,536 rows. Each pair of consecutive rows shares an initial condition, two event blocks and a common ending. The first row places mild rain before freezing air. The second row swaps the first two blocks. Both branches then receive the same final weather.
