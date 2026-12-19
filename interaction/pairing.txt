@@ -1,0 +1,21 @@
+difference units 0.0001, means in reflectance units
+difference column mismatch 1 printed 30 computed 26
+difference column mismatch 12 printed 90 computed 95
+cores 12 assignments 64
+metric retained minimum maximum
+mean 707/120000 707/120000 707/120000
+mean_absolute 713/120000 713/120000 363/8000
+positive 10 6 10
+negative 1 1 6
+zero 1 0 1
+strict_pos 10 6 10
+strict_neg 1 1 6
+cores 10 assignments 32
+metric retained minimum maximum
+mean 19/5000 19/5000 19/5000
+mean_absolute 193/50000 193/50000 313/12500
+positive 8 5 8
+negative 1 1 5
+zero 1 0 1
+strict_pos 8 5 8
+strict_neg 1 1 5

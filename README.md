@@ -106,6 +106,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Does a clear plate still carry water? | [Two-cycle mass balance](interaction/Carryover.md) | `python interaction/carryover.py` |
 | Can scale drift change the measured interaction? | [Sequential weighing](interaction/Readout.md) | `python interaction/balance.py` |
 | Can derived density change which predictor wins? | [Weighting linked measurements](interaction/Weights.md) | `python interaction/derived.py` |
+| What survives losing specimen identity? | [Paired snow reflectance measurements and attribution](interaction/Cores.md) | `python interaction/pairing.py` |
 | Can a pixel depth error conceal an action? | [Subpixel contact test](ray/README.md) | `python ray/check_ray.py` |
 | Can the measurement separate state, material and image changes? | [Calibration controls](calibration/README.md) | `python calibration/test_calibrate.py` |
 | Can clipped highlights reveal a signed response? | [Saturation bounds](calibration/Signs.md) | `python calibration/clipping.py` |

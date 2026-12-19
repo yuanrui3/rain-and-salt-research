@@ -1,6 +1,8 @@
 # Data and provenance
 
-The public experiments use simulated weather, synthetic surface coordinates and numerical reference labels. They require no location records, private footage, engine installation or live weather service. They contain no observations of natural ice.
+The model comparisons use simulated weather, synthetic surface coordinates and numerical reference labels. They require no location records, private footage, engine installation or live weather service. No natural ice measurements enter the models or their accuracy scores.
+
+The separate [snow core audit](interaction/Cores.md) uses [12 pairs of measured reflectances](interaction/cores.csv) to check what changes when core identifiers are lost. The CSV adapts Table 1 of J.-C. Gallet, F. Domine and M. Dumont, [Measuring the specific surface area of wet snow using 1310 nm reflectance](https://doi.org/10.5194/tc-8-1139-2014), © Authors 2014, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). We retained numeric core suffixes, heating duration in minutes and both endpoint readings and their printed difference in units of 0.0001. The [protocol](interaction/Pairing.md) explains the reassignment and the distinction between printed and recomputed differences.
 
 The [drying-rock review](staf/README.md) uses documentation, a ZIP directory count and the plain-text calibration guide. The [geometry audit](staf/Geometry.md) computes aggregate bounds from six lamp records in the original dome specification. The standard tests use invented coordinates. This repository includes no third-party rock data, calibration files or fits.
 
