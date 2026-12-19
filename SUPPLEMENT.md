@@ -82,6 +82,8 @@ A [retrospective breakdown](penalties/Concentration.md) found that 67 of 164 pai
 
 ![Relative drift changes at each stage. The continuous frost signal and both final material drifts fall after omitting pair 30. All three still rise with eight-bit frost.](penalties/stages.svg)
 
+A change in one history's code need not survive the subtraction of the other history. The [integer reconstruction protocol](penalties/Counts.md) asks what the existing summary tables alone can establish about these cancellations before coverage.
+
 ### 4.3 Registration on a plane
 
 The [registration test](materials/README.md) observes an unchanged analytic plane from two perspectives. Evaluating the same recovered coordinates directly gave maximum channel drift below 5 × 10⁻¹⁵. Sampling the second 256 × 256 view bilinearly produced mean absolute discrepancies between 0.000267 and 0.000277. Changing the detail seed in that view increased discrepancies to 0.01965–0.04144. This negative control can detect a strong registration error. It does not test a changing mesh, reflections, occlusion or a temporal reconstruction algorithm.
