@@ -452,6 +452,14 @@ In a [constructed diffuse example](contact/Relief.md) changing one height decrea
 
 Under [four opposed calibration lights](contact/Opposed.md), all 625 invented observations in the widest slope box admitted a solution for each opposing pair separately. Requiring one normal and one diffuse gain across the four lights ruled out 274. A second method using polytope vertices agreed on all 1,875 checks across three boxes. This construction assumes calibrated lights and a steady surface. No evaluation view or light was screened.
 
+#### 5.5.5 Which measurement marks release?
+
+[Germer et al. (2026), Figs. 5–6](https://doi.org/10.1016/j.soilad.2026.100127) recorded pressure and vertical displacement below the wheel path. The two channels could take different times to settle after a pass. A return to baseline pressure at depth cannot by itself timestamp separation at the surface. Residual movement below the surface also cannot supply the visible track profile.
+
+[Poteko, Volk and Noack (2023), pp. 12–19](https://doi.org/10.15150/lt.2023.3285) measured the depression relative to a bar across the wheel path. Their second campaign also compared distances measured inside and beside the path by sensors behind the tractor. A drone surveyed relief after the runs. A high-to-low range over an area can include a raised rim or nearby clods. A bar, two moving sensors and an aerial height range can therefore respond differently to the same pass.
+
+For a real comparison, keep separate clocks for direct contact, local pressure recovery and the later profile. Record synchronized clearance at the patch and load evidence, then measure displacement relative to a registered pre-pass surface and an untraversed control. Keep displaced rims in the survey. Neither study supplies all these observations for our [release test](contact/Evidence.md). We [specified a check](contact/Track.md) of what a constant offset could reconcile in the published surface summaries.
+
 ### 5.6 Can different survey dates test transfer to new sites?
 
 [Epple et al. (2026), §§2–5](https://doi.org/10.5194/essd-18-1275-2026) describe a promising reference for physical change under rain. Cameras repeatedly observed plots with ground control, and the processed surveys include point precision estimates and changes relative to an initial scan. Later observations share that reference. The second run after a break also inherits the earlier surface state.
