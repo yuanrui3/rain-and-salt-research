@@ -112,6 +112,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Can clipped highlights reveal a signed response? | [Saturation bounds](calibration/Signs.md) | `python calibration/clipping.py` |
 | Do both views observe the same ice? | [Synthetic visibility controls](observability/README.md) | `python observability/test_validate.py` |
 | Does one camera pose support the comparison? | [Shared registration bounds](observability/Bounds.md) | `python observability/shared.py` |
+| Can switching site labels reverse a ranking? | [Arrival frost and material sensitivity](sensitivity/Sites.md) | `python sensitivity/identity.py` |
 | What could the predictor know at issue time? | [Evidence and timing checks](availability/README.md) | `python availability/test_evidence.py` |
 | Can an early timestamp disclose a future event? | [Recording duration](availability/Duration.md) | `python availability/stopping.py` |
 | Are nights and surface patterns held out together? | [Assignment trace](availability/Transfer.md) | `python availability/assignment.py` |

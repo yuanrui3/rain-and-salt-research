@@ -494,6 +494,8 @@ A [post hoc omission test](sensitivity/Lighting.md#does-one-light-change-the-ran
 
 We [fixed a test of reference identification errors](sensitivity/Identification.md) using the original 512 training nights. It permits exchanges between mutually closest probes. A single mapping applies to both forecasts and every action, lamp and night on a surface phase. The question is whether the apparent benefit of observing arrival frost and the smaller difference between materials withstand the same class of errors. The original IDs are known.
 
+Across the [80 eligible pairs](sensitivity/Sites.md), the forecast with an extra four-bit frost reading retained its advantage in all twelve comparisons under every permitted exchange. All eight material rankings with forecast states could reverse. A single pair exchange on one pattern, repeated over its 128 nights, could erase a strict preference in three of those eight comparisons. The experiment perturbs known labels and estimates no real error rate.
+
 ### 5.8 Which frame should stay still?
 
 A [synthetic turntable control](motion/README.md) illustrates why we need both registered drift and error against a reference. Over twenty 18° steps, 1,008 pairs of observations passed our geometry checks. Copying the camera-space normal from the first view to the second gave zero brightness change at tracked sites but 17.27° of mean drift in object coordinates. Removing detail gave zero object drift with 5.55° of mean endpoint error.
