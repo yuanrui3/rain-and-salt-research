@@ -490,6 +490,10 @@ The table had lower endpoint error than the network throughout. Given exact stat
 
 A [post hoc omission test](sensitivity/Lighting.md#does-one-light-change-the-ranking) showed how fragile that reversal was. With predicted states, removing the light at 18° from the surface normal and 90° azimuth reversed all four apparent neural wins outside the plane. In each of the eight forecast comparisons, omitting at least one of the four surface phases also reversed the ranking. The phases contain different sets of nights. With exact states the table retained its advantage under every single omission. This evidence supports keeping the table as a control and leaves a neural advantage unestablished.
 
+#### 5.7.3 How much does preserving site identity matter?
+
+We [fixed a test of reference identification errors](sensitivity/Identification.md) using the original 512 training nights. It permits exchanges between mutually closest probes. A single mapping applies to both forecasts and every action, lamp and night on a surface phase. The question is whether the apparent benefit of observing arrival frost and the smaller difference between materials withstand the same class of errors. The original IDs are known.
+
 ### 5.8 Which frame should stay still?
 
 A [synthetic turntable control](motion/README.md) illustrates why we need both registered drift and error against a reference. Over twenty 18° steps, 1,008 pairs of observations passed our geometry checks. Copying the camera-space normal from the first view to the second gave zero brightness change at tracked sites but 17.27° of mean drift in object coordinates. Removing detail gave zero object drift with 5.55° of mean endpoint error.
