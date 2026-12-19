@@ -1,0 +1,22 @@
+Constructed pairs only. Reference anchors 8 joint 1
+absent     shared       joint False thickness change -0.75
+clear      leakage      joint False thickness change +0.00
+clipped    shared       joint False thickness change -0.75
+hidden     unobservable joint False thickness change -0.75
+image      shared       joint False thickness change +0.00
+physical   shared       joint False thickness change -0.75
+shared     shared       joint True  thickness change -0.75
+washout    boundary     joint False thickness change -1.00
+Perfect reference. Joint errors (0.0, 0.0, 0.0, 0.0)
+Lost effect. Joint errors 0.750000 0.632456 0.250000 0.125000
+Reversed effect. Joint errors 1.500000 1.264911 0.500000 0.250000
+Clear endpoints 3 stale before and after mask (2, 0)
+Injected leak. Stale before and after mask (2, 1)
+Four incomplete candidates retained as failures. Eligible count stays one.
+Missing hidden state withholds state aggregate. Joint selection unchanged.
+washout no joint score
+missing depth no joint score
+no action effect no joint score
+Rejected unmatched packets 27
+start, clock, order, different forcing, subdivision, bad total, extra action, wrong slot, no action, wrong type, family, site, stale history, stage_mm, build, geometry, light, exposure_ev, time_s, stale state, stale mask, changed state within arm, shader, camera, moved point, missing ID, nonunit
+Candidate variants 10 selection unchanged

@@ -1,0 +1,11 @@
+PASS 221 anchors, 64 replays, ordered contact, clear and eviction
+seconds mean_signed_mm changed shared boundary clear roughness normal_distance
+8 0.04638009 41 149 0 72 0.03114263 0.00386857
+10 0.04638009 41 110 0 111 0.04020313 0.00550801
+14 0.00000000 0 0 0 221 NA NA
+16 0.00000000 0 0 0 221 NA NA
+fault wrong_raw stale_clear post_mask_leak over 442 endpoints
+order-blind 41 0 0
+shifted 36 8 0
+stale 220 220 0
+stale-predicted-mask 220 220 220

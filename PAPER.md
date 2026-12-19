@@ -93,11 +93,23 @@ We repeated the contrast at 64 fixed points per night using a common tangent fra
 
 A [synthetic metadata check](observability/README.md) held history, physical state, geometry, light and exposure fixed while varying either the shader or the camera. It recovered the shared point in all three positive fixtures, withheld scores for six pairs without shared visible support and rejected 23 invalid comparisons. One constructed pair contained five anchors per view but only one eligible positive correspondence. Missing depth at that point left no basis for scoring stability. These are interface checks. They establish neither the visibility of real ice detail nor the visual quality of the renderer.
 
-#### 4.7.1 Can a depth lookup obscure a contact?
+#### 4.7.1 Can an apparent match conceal a wrong action response?
+
+A [constructed intervention check](intervention/README.md) paired two branches that differed only in a final heater command. We required the same initial-state identifier, ordered forcing, time steps, camera and anchor positions. An independent reference list fixed the scoring locations before the candidate outputs were read. One of eight deliberately varied points supported a joint comparison. A perfect copy, a missing response and a reversed response produced the expected signed-effect errors. Four incomplete or invalid candidate outputs withheld the joint mean without changing eligibility.
+
+At the points that had cleared, we deliberately inserted two stale thickness predictions. Both disappeared after masking. The joint error remained zero, while the mean absolute error in the signed physical effect across all eight locations rose to 0.125 mm. This example checks that the evaluator exposes mistakes outside shared support. It estimates no failure rate for a learned model. The solver, material and camera still need an independently recorded intervention.
+
+#### 4.7.2 Can a depth lookup obscure a contact?
 
 On a [constructed plane](ray/README.md), substituting the nearest pixel depth for depth at the projected anchor falsely rejected all 48 unobstructed tilted poses at the synthetic tolerance. Interpolating reciprocal axial depth recovered all 48. But a narrow foreground strip fell between samples. Matching surrounding face IDs admitted all 16 hidden points in that scene. With independent knowledge of geometry we could abstain at every boundary, also excluding 80 visible points across two boundary scenes. The same four samples alone cannot certify visibility.
 
 We then compared one prescribed scrape to an untouched branch through thaw and later record removal. Direct event predicates agreed with all 48 branch replays using one, two, four or eight partitions. At nine seconds the two branches had distinct normal and roughness outputs. The nearest-depth control left just 16 of 64 clear views eligible to inspect that transition. Four deliberately premature evictions caused state errors that disappeared after masking. This test gives no evidence about actual renderer noise or realism. Its synthetic action is a binary change at one point.
+
+#### 4.7.3 Would matching coverage detect an action in the wrong order?
+
+We [constructed a spatial test](footprint/README.md) in which an elliptical stamp and a partial wash occurred in opposite orders. All 64 replays matched a separate scalar formula, including release before eviction. At eight seconds both orders supported film at the same 149 of 221 positions. Yet 41 positions differed by 0.25 mm. Over shared support the mean absolute roughness contrast was 0.03114 and the mean distance between unit normals was 0.00387. At ten seconds shared support fell to 110 points, changing the denominator of both measures.
+
+Keeping the ten-second state after full removal caused 220 raw errors across 442 branch endpoints. With the authoritative mask, none changed the final material. With the deliberately stale predicted mask, all 220 did. These are injected errors on an unobstructed synthetic plane. Equal coverage can hide a failure to retain order, and exact output after clearing can hide a failure to release state. No comparison with real footprints or perceived image quality follows.
 
 ## 5. Evaluation still required
 
