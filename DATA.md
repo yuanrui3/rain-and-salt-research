@@ -31,6 +31,8 @@ Final weather lasts 2–12 minutes. The original pane heat-balance simulator use
 
 ## Generated tasks
 
+The [turntable test](motion/README.md) uses invented object coordinates, rotations and lamps. The multiview reference discussion uses documentation only. No benchmark files or fitted estimates entered the calculation.
+
 The [lighting transfer](sensitivity/Lighting.md) reuses the 512 training pairs, 64 probes, earlier material calibration and twelve synthetic directions. Both numerical replays use their own targets. No new observed measurements were collected.
 
 The [noise sensitivity experiment](sensitivity/README.md) reuses a single synthetic view from the drying tests. It computes deterministic contrasts under declared noise scales. No observations or calibration records go into those scales.

@@ -74,6 +74,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | Does a held camera resolve tilt and width? | [Angular sensitivity and forecast tests](drying/README.md) | `python drying/test_screen.py` |
 | Is a full-rank signal strong enough? | [Noise and unknown brightness](sensitivity/README.md) | `python sensitivity/measure.py` and `python sensitivity/audit.py` |
 | Does the forecast gain reach the shaded surface? | [Defrost under twelve lights](sensitivity/Lighting.md) | `python sensitivity/transfer.py` |
+| Which frame should stay still? | [Shading on a rotating object](motion/README.md) | `python motion/turn.py` and `python motion/audit.py` |
 | Can a perfect interpolation identify a changing surface? | [Synthetic lighting and timing controls](highlights/README.md) | `python highlights/study.py` |
 | Can an unseen light miss a reversed material response? | [Directional lighting controls](relighting/README.md) | `python relighting/study.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |

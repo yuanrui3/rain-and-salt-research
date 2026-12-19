@@ -311,6 +311,12 @@ The table had lower endpoint error than the network throughout. Given exact stat
 
 A [post hoc omission test](sensitivity/Lighting.md#does-one-light-change-the-ranking) showed how fragile that reversal was. With predicted states, removing the light at 18° from the surface normal and 90° azimuth reversed all four apparent neural wins outside the plane. In each of the eight forecast comparisons, omitting at least one of the four surface phases also reversed the ranking. The phases contain different sets of nights. With exact states the table retained its advantage under every single omission. This evidence supports keeping the table as a control and leaves a neural advantage unestablished.
 
+### 5.8 Which frame should stay still?
+
+A [synthetic turntable control](motion/README.md) illustrates why we need both registered drift and error against a reference. Over twenty 18° steps, 1,008 pairs of observations passed our geometry checks. Copying the camera-space normal from the first view to the second gave zero brightness change at tracked sites but 17.27° of mean drift in object coordinates. Removing detail gave zero object drift with 5.55° of mean endpoint error.
+
+The [DiLiGenT-MV documentation](https://sites.google.com/site/photometricstereodata/mv) lists meshes, calibrated views and directional lighting. [Cao et al., §4](https://openaccess.thecvf.com/content/CVPR2024/papers/Cao_SuperNormal_Neural_Surface_Reconstruction_via_Multi-View_Normal_Integration_CVPR_2024_paper.pdf#page=5) describe a rotating object. A static multiview comparison would require transporting normals and light directions into a common object frame. It could test geometric correspondence across viewpoints. We have inspected no benchmark samples, and static poses cannot establish stability during continuous motion or a weather change.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.

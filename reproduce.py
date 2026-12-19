@@ -45,7 +45,8 @@ def compare_lines(actual, expected, name):
                        'observations/results.txt', 'relighting/results.txt',
                        'penalties/weather.txt', 'restart/results.txt', 'memory/results.txt',
                        'forecast/results.txt', 'forecast/signs.txt', 'chronology/results.txt',
-                       'sensitivity/results.txt', 'sensitivity/transfer.txt', 'sensitivity/omit.txt')
+                       'sensitivity/results.txt', 'sensitivity/transfer.txt', 'sensitivity/omit.txt',
+                       'motion/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     if name == 'cancellation/results.txt':
         atol, rtol = 1e-12, 0.
@@ -157,6 +158,9 @@ def main():
         execute(work, 'sensitivity/audit.py')
         execute(work, 'sensitivity/transfer.py', report='sensitivity/transfer.txt')
         execute(work, 'sensitivity/omit.py', report='sensitivity/omit.txt')
+        execute(work, 'motion/turn.py', report='motion/results.txt')
+        execute(work, 'motion/audit.py')
+        execute(work, 'motion/figure.py', report='motion/drift.svg')
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
         execute(work, 'highlights/study.py', report='highlights/results.txt')

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="410" viewBox="0 0 1100 410">
+<title>Where does the shading normal move?</title>
+<desc>Frozen has zero drift in camera coordinates and the most in object coordinates. Smooth has zero drift on the object but nonzero endpoint error.</desc>
+<rect width="1100" height="410" rx="12" fill="#f5f8f6"/>
+<g font-family="Arial, sans-serif" fill="#173b40">
+<text x="30" y="43" font-size="27" font-weight="bold">A normal fixed to the camera can drift on the surface</text>
+<text x="30" y="77" font-size="18" font-weight="normal">Synthetic turntable · 20 adjacent view pairs · 1,008 shared anchor observations · Common scale 0–18°</text>
+<text x="193" y="127" font-size="20" font-weight="bold">Camera-frame drift</text>
+<text x="491" y="127" font-size="20" font-weight="bold">Object-frame drift</text>
+<text x="789" y="127" font-size="20" font-weight="bold">Endpoint error</text>
+<text x="30" y="170" font-size="19" font-weight="bold">Attached</text>
+<rect x="193" y="150" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="193" y="150" width="178.416" height="24" rx="3" fill="#527894"/>
+<text x="390" y="169" font-size="18" font-weight="bold">17.27°</text>
+<rect x="491" y="150" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="491" y="150" width="0.000" height="24" rx="3" fill="#a64a27"/>
+<text x="688" y="169" font-size="18" font-weight="bold">0.00°</text>
+<rect x="789" y="150" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="789" y="150" width="0.000" height="24" rx="3" fill="#11736a"/>
+<text x="986" y="169" font-size="18" font-weight="bold">0.00°</text>
+<text x="30" y="218" font-size="19" font-weight="bold">Smooth</text>
+<rect x="193" y="198" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="193" y="198" width="178.646" height="24" rx="3" fill="#527894"/>
+<text x="390" y="217" font-size="18" font-weight="bold">17.29°</text>
+<rect x="491" y="198" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="491" y="198" width="0.000" height="24" rx="3" fill="#a64a27"/>
+<text x="688" y="217" font-size="18" font-weight="bold">0.00°</text>
+<rect x="789" y="198" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="789" y="198" width="57.302" height="24" rx="3" fill="#11736a"/>
+<text x="986" y="217" font-size="18" font-weight="bold">5.55°</text>
+<text x="30" y="266" font-size="19" font-weight="bold">Sliding</text>
+<rect x="193" y="246" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="193" y="246" width="169.219" height="24" rx="3" fill="#527894"/>
+<text x="390" y="265" font-size="18" font-weight="bold">16.38°</text>
+<rect x="491" y="246" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="491" y="246" width="76.031" height="24" rx="3" fill="#a64a27"/>
+<text x="688" y="265" font-size="18" font-weight="bold">7.36°</text>
+<rect x="789" y="246" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="789" y="246" width="74.502" height="24" rx="3" fill="#11736a"/>
+<text x="986" y="265" font-size="18" font-weight="bold">7.21°</text>
+<text x="30" y="314" font-size="19" font-weight="bold">Frozen</text>
+<rect x="193" y="294" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="193" y="294" width="0.000" height="24" rx="3" fill="#527894"/>
+<text x="390" y="313" font-size="18" font-weight="bold">0.00°</text>
+<rect x="491" y="294" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="491" y="294" width="178.416" height="24" rx="3" fill="#a64a27"/>
+<text x="688" y="313" font-size="18" font-weight="bold">17.27°</text>
+<rect x="789" y="294" width="186" height="24" rx="3" fill="#dfe8e6"/>
+<rect x="789" y="294" width="89.208" height="24" rx="3" fill="#11736a"/>
+<text x="986" y="313" font-size="18" font-weight="bold">8.63°</text>
+<text x="30" y="364" font-size="17" font-weight="normal">Drift compares two views of the same surface point. Endpoint error compares each view with its reference.</text>
+<text x="30" y="389" font-size="17" font-weight="normal">The frozen control copies the first shading normal of each pair. The smooth control removes its surface detail.</text>
+</g></svg>
