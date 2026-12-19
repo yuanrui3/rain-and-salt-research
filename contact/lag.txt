@@ -1,0 +1,14 @@
+16 ordered cases | ambiguous cases by endpoint
+policy calibration classes rate status6 loss
+exact no 10 12 6 12
+exact yes 16 0 0 0
+literal exact status6 loss 6 11
+rounded no 10 12 6 12
+rounded yes 16 0 0 0
+literal rounded status6 loss 6 11
+sparse no 10 12 6 12
+sparse yes 16 0 0 0
+erase readout at 6 | changed value status 12 8
+first exact conflict | a b x6 y6 loss
+0 3/4 0 945/64 bracket 3 4 8
+3/4 0 945/64 945/64 bracket 7 8 4

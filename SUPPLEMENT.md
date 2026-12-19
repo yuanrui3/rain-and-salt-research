@@ -472,6 +472,8 @@ The [OPARA truck tire records](https://doi.org/10.25532/OPARA-1028) describe a d
 
 Our [two-stage test](contact/Memory.md) separates a known release, a physical response and an instrument response. It asks which loss decisions remain ambiguous after a time skip and which an independent calibration could resolve.
 
+In the [synthetic comparison](contact/Recovery.md), 12 of 16 cases shared an exact record with another case that lost its physical effect at a different time. Six also disagreed on whether the effect remained at second 6. An independent one-sample instrument calibration resolved every pair on this grid. Erasing only instrument history flipped eight readout decisions without changing any physical state.
+
 ### 5.6 Can different survey dates test transfer to new sites?
 
 [Epple et al. (2026), §§2–5](https://doi.org/10.5194/essd-18-1275-2026) describe a promising reference for physical change under rain. Cameras repeatedly observed plots with ground control, and the processed surveys include point precision estimates and changes relative to an initial scan. Later observations share that reference. The second run after a break also inherits the earlier surface state.
