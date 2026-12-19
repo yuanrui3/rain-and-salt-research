@@ -289,6 +289,18 @@ A [synthetic check](highlights/README.md) illustrates two ambiguities in this di
 
 A transient confined to the unobserved interval left the fitting data unchanged. All three methods missed it and tied at 0.003906 mean absolute error. An unchanged surface also gave a tie, with zero error. A relative gain therefore needs the absolute errors and a separate check for lighting drift. Attribution to a player action requires matched histories, and surface interpretation requires independently constrained illumination and geometry. These are constructed examples. No camera measurements entered the comparison.
 
+#### 5.1.1 A highlight on lake ice can exceed the detector range
+
+[Leshkevich et al. (1990), instrumentation and site description](https://doi.org/10.3189/S0260305500008478) report a day on a northern Michigan lake with refrozen slush over clear ice. The surface looked matte after overnight frost. The observers noticed a thin film of water later in the morning. Their measurements include directional changes in reflected light as both illumination and the surface evolved.
+
+Three details affect how we could use such observations.
+
+* **Clipping.** The authors report saturation around the specular direction and rescale peaks for display in Fig. 2. A plotted peak cannot provide an uncensored radiance or a fitted roughness coefficient. They observed saturation even early in the day at a grazing view.
+* **Spatial support.** The reported footprint grows from about 0.95 m² at nadir to 83 m² at 75°. Each reported direction averages two repeats at each of three nearby positions. This is a patch measurement. It cannot track one frost feature from view to view.
+* **Time and light.** The instrument scanned in 11 seconds, and the diffuse fraction of incident light changed during the day. Matching solar elevation alone would still leave illumination and surface history entangled. [Field observations of snow albedo](https://doi.org/10.3189/S0022143000006456) also show morning and afternoon differences at similar solar elevations. Broadband snow albedo and a directional ice measurement are different observables.
+
+Use the lake study to motivate a measurement design. Record the same patch under controlled illumination at matched view angles and monitor the incident field. Use a calibrated short exposure alongside the main exposure, checking registration and stationarity first. Preserve saturation flags and any valid one-sided constraints. Keep clipped observations outside the existing point-error comparison. A [separate instrument check](calibration/Clipping.md) asks when a signed effect might still be resolved. We used the published methods and qualitative observations only. No plot values were digitized or used to fit the shader.
+
 ### 5.2 Can the instruments resolve the physical contrast?
 
 We propose [separate calibration of six measurement channels](calibration/Plan.md). We group repeats by storm family, surface and camera path. For each configuration we add an encoding allowance to the largest null residual among fitting groups. Independent development groups must keep every null within that bound and resolve known perturbations in the expected direction. We then select eligible points using reference evidence alone. The same points apply to every candidate. Missing predictions on eligible points remain failures.
