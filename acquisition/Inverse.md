@@ -1,0 +1,5 @@
+# Fixed follow-up on noise amplification
+
+Before scoring, keep every cyclic origin of the four normalized boxes (2×2, 2×3, 3×2, 3×3). Estimate a scalar signed drift image from these four measurement planes in equal units. Compare a local inverse and global least squares with no regularization. The local inverse combines 9 M33 − 6 M23 − 6 M32 + 4 M22 at a common origin, assigning the result two sites forward along both axes. Compute the global inverse from the conjugate responses divided by summed squared magnitude.
+
+Report worst Euclidean error gain from stacked measurement errors to reconstructed image and per-site standard deviation gain under independent equal-variance errors. Derive bounds for arbitrary periodic sizes of at least three sites per axis. Check predictions by independent dense SVD and explicit reconstruction matrices on square sides 6, 7, 12 and 13. Require absolute agreement within 1e−10 for gains and noiseless recovery of constants, impulses and highest-frequency cosines. Keep all failures. This tests scalar conditioning only. No material recovery, camera noise model, new weather runs or held-out data.

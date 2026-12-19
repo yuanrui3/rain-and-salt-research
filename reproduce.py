@@ -55,7 +55,7 @@ def compare_lines(actual, expected, name):
                        'sensitivity/results.txt', 'sensitivity/transfer.txt', 'sensitivity/omit.txt',
                        'motion/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
-    if name in ('acquisition/results.txt', 'acquisition/speed.txt'):
+    if name in ('acquisition/results.txt', 'acquisition/speed.txt', 'acquisition/spatial.txt'):
         atol, rtol = 1e-10, 0.
     if name == 'penalties/packing.txt':
         atol, rtol = 1e-14, 0.
@@ -185,6 +185,7 @@ def main():
         execute(work, 'acquisition/study.py', report='acquisition/results.txt')
         execute(work, 'acquisition/verify.py')
         execute(work, 'acquisition/speed.py', report='acquisition/speed.txt')
+        execute(work, 'acquisition/spatial.py', report='acquisition/spatial.txt')
         execute(work, 'restart/check.py', report='restart/results.txt')
         execute(work, 'restart/audit.py')
         execute(work, 'surveys/check.py', report='surveys/results.txt')

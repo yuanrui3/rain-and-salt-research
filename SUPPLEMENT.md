@@ -437,6 +437,10 @@ For a future static test, separate shape accuracy from prediction of images unde
 
 [Han et al. (2007)](https://www.cs.columbia.edu/~bosun/sig07.htm) describe filtering the normal distribution for nonlinear shading. A separate question is whether the resulting images retain enough spatial information to test attachment. We [specified a controlled comparison](acquisition/Spatial.md) that averages intensities after shading and varies the footprint independently of lighting.
 
+#### 5.8.2 A spatial blind spot
+
+A [controlled row swap](acquisition/Footprint.md) changed the signed neural history drift by .001882 RMS at native sampling. Both square footprints (2 × 2 and 3 × 3) missed it under all four lamps on the repeated tile. A 3 × 2 probe detected it under every lamp. All footprints detected the same swap on a nonrepeated grid. This motivates a separate [noise amplification check](acquisition/Inverse.md) before interpreting scalar full rank.
+
 ### 5.9 Does dry soil return to the same appearance?
 
 [McGuirk, Cairns and Evans (2024), Figs. 3–5](https://doi.org/10.1177/27551857241266855) report higher dry reflectance in the second measurement round than in the first for all nine soil samples. Both rounds began at nominally zero moisture. The average change from the second to the third round was statistically unresolved. The samples underwent mixing, wetting to saturation and oven drying. These observations challenge a model that maps soil identity and current moisture alone to a unique spectrum under that protocol. They do not isolate rainfall, establish a monotonic response to repeated cycles or track the same surface grains.
