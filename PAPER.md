@@ -217,6 +217,14 @@ The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF
 
 Our [documentation review](staf/README.md) proposes withholding one direction throughout the sequence and comparing predictions from the five other observations in each sweep. Calibration, registration and stability during each sweep remain unverified. This could test directional prediction during one drying run. The release alone cannot establish time-skip accuracy, intervention effects or stability under camera motion. We have evaluated no rock images.
 
+### 5.5 Where should the effect of a wheel track end?
+
+The fixed stamp in §4.7 has no lateral transport. A real tread can change how water reaches nearby soil. [Jeřábek et al.](https://doi.org/10.1016/j.jhydrol.2022.128322) compared tilled plots with downslope tracks, cross-slope tracks and no tracks. They measured surface elevation at 1 cm spacing before and after simulated rain. Downslope tracks drained adjacent ground. A test that counted every physical change outside the initial imprint as a leak would penalize this mechanism.
+
+For a future field comparison, distinguish the initial contact area from the region reached by subsequent flow. Define the latter from independent observations before scoring predictions. Check whether shading escapes the current physical support separately. Centimetre-scale terrain variation and optical roughness describe different measurements. Neither a height map nor a runoff curve alone supplies a reference for the shading response.
+
+The [associated archive, version 1](https://zenodo.org/records/7308064) lists rainfall timing, soil moisture, runoff and sediment loss. Its file inventory identifies no paired elevation grids or registered material maps. The plots also have different initial surfaces. We treat this as evidence for the design of a control, with no field score or matched replay claim. We inspected the publication abstract and archive listing only.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.
