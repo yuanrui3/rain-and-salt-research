@@ -31,6 +31,8 @@ Final weather lasts 2–12 minutes. The original pane heat-balance simulator use
 
 ## Generated tasks
 
+The [contact evidence cases](contact/Evidence.md) are invented four-branch records with integer micrometre measurements, one-second sampling and prescribed capacity events. The packet generator and the evidence checks share no engine input.
+
 The [turntable test](motion/README.md) uses invented object coordinates, rotations and lamps. The multiview reference discussion uses documentation only. No benchmark files or fitted estimates entered the calculation.
 
 The [lighting transfer](sensitivity/Lighting.md) reuses the 512 training pairs, 64 probes, earlier material calibration and twelve synthetic directions. Both numerical replays use their own targets. No new observed measurements were collected.

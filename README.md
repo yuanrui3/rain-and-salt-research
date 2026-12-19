@@ -79,6 +79,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | Can an unseen light miss a reversed material response? | [Directional lighting controls](relighting/README.md) | `python relighting/study.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |
+| Did the object lift, the trace expire or the effect disappear? | [Contact evidence checks](contact/Evidence.md) | `python contact/test_witness.py` |
 | Can a save preserve the wrong state? | [Early eviction and restart](restart/README.md) | `python restart/check.py` and `python restart/audit.py` |
 | Can scoring miss stale predictions? | [Constructed heater pair](intervention/README.md) | `python intervention/test_pair.py` |
 | Can a pixel depth error conceal an action? | [Subpixel contact test](ray/README.md) | `python ray/check_ray.py` |

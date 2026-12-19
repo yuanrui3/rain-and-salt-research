@@ -1,0 +1,141 @@
+PASS reverse scan 4088
+case end storage effect hit_errors miss_errors contrast_errors
+sample case time hit_um miss_um contrast_um status magnitude_changed
+case ordinary 12 observed bracket/8/9/3 0 0 0
+sample ordinary 6 0 0 0 same-status False
+sample ordinary 7 0 0 0 same-status False
+sample ordinary 8 0 0 0 same-status False
+sample ordinary 9 0 0 0 same-status False
+sample ordinary 10 0 0 0 same-status False
+sample ordinary 11 0 0 0 same-status False
+sample ordinary 12 0 0 0 same-status False
+case early 12 observed bracket/8/9/3 3 0 3
+sample early 6 -80 0 -80 lost True
+sample early 7 -80 0 -80 lost True
+sample early 8 -80 0 -80 lost True
+sample early 9 0 0 0 same-status False
+sample early 10 0 0 0 same-status False
+sample early 11 0 0 0 same-status False
+sample early 12 0 0 0 same-status False
+case delayed 12 observed bracket/8/9/3 2 0 2
+sample delayed 6 0 0 0 same-status False
+sample delayed 7 0 0 0 same-status False
+sample delayed 8 0 0 0 same-status False
+sample delayed 9 80 0 80 stale True
+sample delayed 10 80 0 80 stale True
+sample delayed 11 0 0 0 same-status False
+sample delayed 12 0 0 0 same-status False
+case offset 12 observed bracket/8/9/3 7 7 0
+sample offset 6 40 40 0 same-status False
+sample offset 7 40 40 0 same-status False
+sample offset 8 40 40 0 same-status False
+sample offset 9 40 40 0 same-status False
+sample offset 10 40 40 0 same-status False
+sample offset 11 40 40 0 same-status False
+sample offset 12 40 40 0 same-status False
+case reverse 12 observed bracket/8/9/3 3 0 3
+sample reverse 6 -160 0 -160 reversed False
+sample reverse 7 -160 0 -160 reversed False
+sample reverse 8 -160 0 -160 reversed False
+sample reverse 9 0 0 0 same-status False
+sample reverse 10 0 0 0 same-status False
+sample reverse 11 0 0 0 same-status False
+sample reverse 12 0 0 0 same-status False
+case half 12 observed bracket/8/9/3 3 0 3
+sample half 6 -40 0 -40 same-status True
+sample half 7 -40 0 -40 same-status True
+sample half 8 -40 0 -40 same-status True
+sample half 9 0 0 0 same-status False
+sample half 10 0 0 0 same-status False
+sample half 11 0 0 0 same-status False
+sample half 12 0 0 0 same-status False
+case none 12 observed never 0 0 0
+sample none 6 0 0 0 same-status False
+sample none 7 0 0 0 same-status False
+sample none 8 0 0 0 same-status False
+sample none 9 0 0 0 same-status False
+sample none 10 0 0 0 same-status False
+sample none 11 0 0 0 same-status False
+sample none 12 0 0 0 same-status False
+case return 12 observed bracket/9/10/2 0 0 0
+sample return 6 0 0 0 same-status False
+sample return 7 0 0 0 same-status False
+sample return 8 0 0 0 same-status False
+sample return 9 0 0 0 same-status False
+sample return 10 0 0 0 same-status False
+sample return 11 0 0 0 same-status False
+sample return 12 0 0 0 same-status False
+case late-return 12 observed censored/12 0 0 0
+sample late-return 6 0 0 0 same-status False
+sample late-return 7 0 0 0 same-status False
+sample late-return 8 0 0 0 same-status False
+sample late-return 9 0 0 0 same-status False
+sample late-return 10 0 0 0 same-status False
+sample late-return 11 0 0 0 same-status False
+sample late-return 12 0 0 0 same-status False
+case short 10 observed censored/10 0 0 0
+sample short 6 0 0 0 same-status False
+sample short 7 0 0 0 same-status False
+sample short 8 0 0 0 same-status False
+sample short 9 0 0 0 same-status False
+sample short 10 0 0 0 same-status False
+case minimum 11 observed bracket/8/9/2 0 0 0
+sample minimum 6 0 0 0 same-status False
+sample minimum 7 0 0 0 same-status False
+sample minimum 8 0 0 0 same-status False
+sample minimum 9 0 0 0 same-status False
+sample minimum 10 0 0 0 same-status False
+sample minimum 11 0 0 0 same-status False
+case partial 5 incomplete censored/5 0 0 0
+case release-only 4 incomplete censored/4 0 0 0
+case threshold 12 observed bracket/3/4/8 0 0 0
+sample threshold 6 0 0 0 same-status False
+sample threshold 7 0 0 0 same-status False
+sample threshold 8 0 0 0 same-status False
+sample threshold 9 0 0 0 same-status False
+sample threshold 10 0 0 0 same-status False
+sample threshold 11 0 0 0 same-status False
+sample threshold 12 0 0 0 same-status False
+case delta-limit 12 observed bracket/8/9/3 7 0 7
+sample delta-limit 6 10 0 10 same-status False
+sample delta-limit 7 10 0 10 same-status False
+sample delta-limit 8 10 0 10 same-status False
+sample delta-limit 9 10 0 10 same-status False
+sample delta-limit 10 10 0 10 same-status False
+sample delta-limit 11 10 0 10 same-status False
+sample delta-limit 12 10 0 10 same-status False
+reject 0 2 contact collision
+reject 2 2 contact collision
+reject 0 2 pressure hit evidence
+reject 1 3 gap hit evidence
+reject 1 3 gap hit evidence
+reject 2 4 gap clearance evidence
+reject 0 4 pressure clearance evidence
+reject 1 3 pressure witness mismatch
+reject 2 5 time clock
+reject 1 4 time clock
+reject 0 5 time integer field
+reject 1 7 level integer field
+reject 1 7 pressure pressure
+reject 0 6 trace flag
+reject 0 9 trace retention
+reject 2 3 trace retention
+reject 1 6 occupancy occupancy
+reject 1 6 reason eviction reason
+reject 0 6 reason eviction reason
+reject 3 1 unit unit
+reject 0 0 level initial field
+reject 1 5 level pre-eviction difference
+reject 1 6 level fields
+reject 0 -1 capacity capacity
+reject 1 -1 policy branch identity
+reject 2 -1 rows unmatched window
+reject 1 5 surface unmatched identity
+reject 1 5 site unmatched identity
+reject 1 5 object unmatched identity
+reject 1 5 event unmatched identity
+reject 1 5 build unmatched identity
+reject 1 5 forcing unmatched identity
+reject 1 5 other_actions unmatched identity
+reject both hits at 1 baseline
+PASS 15 valid and 34 rejected

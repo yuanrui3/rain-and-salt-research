@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('surveys/results.txt', 'drying/results.txt', 'memory/separation.txt'):
+    if name in ('surveys/results.txt', 'drying/results.txt', 'memory/separation.txt', 'contact/witness.txt'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
         return
@@ -145,6 +145,7 @@ def main():
         execute(work, 'footprint/replay.py', report='footprint/results.txt')
         execute(work, 'contact/compare.py', report='contact/results.txt')
         execute(work, 'contact/figure.py', report='contact/support.svg')
+        execute(work, 'contact/test_witness.py', report='contact/witness.txt')
         execute(work, 'restart/check.py', report='restart/results.txt')
         execute(work, 'restart/audit.py')
         execute(work, 'surveys/check.py', report='surveys/results.txt')
