@@ -319,6 +319,49 @@ def lighting(results):
           'under four off-plane lights disappeared when one light was removed in a post hoc check')
 
 
+def site_identity(action):
+    shifts = rows('sensitivity/identity.txt')
+    original = rows('sensitivity/transfer.txt')
+    pairs = [int(one(shifts, 'phase', str(i))[0]) for i in range(4)]
+    need(all(0 < n <= 32 for n in pairs) and sum(pairs) == 80, 'exchange geometry')
+    need(sum(r[0] in ('2', '10') for r in shifts) == 24, 'exchange rows')
+    eps = D('1e-10')
+    gains = reversals = single = 0
+    comparisons = [('material', arm, (arm, 'neural'), (arm, 'table'))
+                   for arm in ('Replay', 'WeatherFlag', 'Combined')]
+    comparisons += [('forecast', mode, ('Combined', mode), ('WeatherFlag', mode))
+                    for mode in ('analytic', 'table', 'neural')]
+    for step, light in product(('2', '10'), ('plane', 'outside')):
+        for kind, name, a, b in comparisons:
+            record = one(shifts, step, light, kind, name)
+            need(len(record) == 7, 'exchange columns')
+            base, lo, hi, nightly_lo, nightly_hi = map(D, record[:5])
+            first, second = [D(one(original, 'cell', step, light, *key)[1]) for key in (a, b)]
+            need(abs(first-second-base) <= D('1.01e-10') and abs(base) > eps,
+                 'exchange baseline')
+            need(nightly_lo <= lo <= base <= hi <= nightly_hi, 'exchange containment')
+            stable = lo > eps or hi < -eps
+            flag, count = record[5:]
+            need(flag == str(stable), 'exchange stability')
+            need(count == '-' if stable else count.isdecimal() and 1 <= int(count) <= sum(pairs),
+                 'exchange count')
+            if kind == 'forecast':
+                need(hi < -eps, 'exchange forecast')
+                gains += 1
+            elif name != 'Replay':
+                need(lo < -eps and hi > eps, 'exchange reversal')
+                reversals += 1
+                single += count == '1'
+            else:
+                need(stable == (light == 'outside'), 'exchange replay')
+    claim(action, 'exchanged entire reference traces between mutually nearest probes',
+          'both forecasts and all 128 nights using that surface pattern',
+          f'Across all {gains} comparisons, the extra frost reading still lowered shaded interaction error',
+          f'Each of the {reversals} material rankings with forecast states could reverse',
+          f'In {single} of those comparisons, one pair exchange could erase a strict preference',
+          'The original labels are known.')
+
+
 def assignment(action):
     data = rows('availability/assignment.txt')
     need(one(data, 'calibration', 'matching_rows') == ['24576', 'seeds', '16', 'overlap', '0'],
@@ -412,6 +455,7 @@ def check(text):
     signs(abstract, action)
     lighting(action)
     assignment(action)
+    site_identity(action)
     acquisition(section('## 4. Interpretation and limits', '## Reproducibility'))
     windshield(abstract, section('## 4. Interpretation and limits', '## Reproducibility'))
 
