@@ -8,7 +8,7 @@ Take two windshields through the same rain and cold. Reverse the order of those 
 
 This is the first evaluation pair, number 512, from the [synthetic windshield data](DATA.md). It illustrates what can go wrong when a predictor loses event order. All aggregate results below include both branches of every eligible pair.
 
-[Working paper](PAPER.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
+[Working paper](PAPER.md) · [Supplementary evidence](SUPPLEMENT.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
 
 ## What we found
 
@@ -16,7 +16,7 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 ![Five-bit codes on simulated training nights. Adaptive thresholds merged many fewer pairs than uniform bins, yet action errors were close. Saving the order reduced error to 0.1156.](forecast/forecast.svg)
 
-The [decision table](PAPER.md#411-which-decisions-does-the-evidence-support) separates what the synthetic tests resolve from questions that need real observations or performance measurements.
+The [decision table](SUPPLEMENT.md#411-which-decisions-does-the-evidence-support) separates what the synthetic tests resolve from questions that need real observations or performance measurements.
 
 - **Steadier thickness did not guarantee steadier shading.** In [164 training pairs](penalties/README.md), increasing the penalty on timing sensitivity reduced drift in the thickness response but increased it for roughness and shading normals. The physical solver estimated the thickness response more accurately than all six learned corrections.
 - **A material can preserve a state error.** The streaming predictor retained substantial frost in [11 of 181 clear histories](coupled/melt.txt), even though the material itself clears perfectly when given zero.
