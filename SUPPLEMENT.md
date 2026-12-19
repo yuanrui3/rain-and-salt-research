@@ -464,6 +464,14 @@ For a real comparison, keep separate clocks for direct contact, local pressure r
 
 The [track depth audit](contact/Depths.md) found that the method closest to the manual measurements on individual settings differed from the method closest on changes between settings. Even after allowing for printed precision, the best constant offset left at least 10.5 mm worst discrepancy for each method. These are descriptive comparisons of published summaries.
 
+#### 5.5.6 Does the sensor remember the contact?
+
+A pressure image can supply an area measurement distinct from the applied force. [Castillo Aguilar and colleagues](https://doi.org/10.3390/s17040707) counted filtered pixels exceeding the brightest unloaded reference and weighted them by local pixel area (§4.1). At fixed 1,000 N vertical load the footprint varied with tire inflation and camber. But in one unloading test the optical interface took about 13 seconds to return to its baseline grey level (Fig. 10). A slow signal alone cannot establish slow terrain recovery.
+
+The [OPARA truck tire records](https://doi.org/10.25532/OPARA-1028) describe a different, capacitive instrument on a flat rig. Neither the optical delay nor a detection threshold can be assigned to it from the reported pressure range. Before estimating active area we need valid cell areas, zero and missing codes, calibration limits and repeated load identifiers. Static maps alone cannot locate release in time.
+
+Our [two-stage test](contact/Memory.md) separates a known release, a physical response and an instrument response. It asks which loss decisions remain ambiguous after a time skip and which an independent calibration could resolve.
+
 ### 5.6 Can different survey dates test transfer to new sites?
 
 [Epple et al. (2026), §§2–5](https://doi.org/10.5194/essd-18-1275-2026) describe a promising reference for physical change under rain. Cameras repeatedly observed plots with ground control, and the processed surveys include point precision estimates and changes relative to an initial scan. Later observations share that reference. The second run after a break also inherits the earlier surface state.
