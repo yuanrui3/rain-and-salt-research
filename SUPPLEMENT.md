@@ -460,6 +460,10 @@ Under [four opposed calibration lights](contact/Opposed.md), all 625 invented ob
 
 For a real comparison, keep separate clocks for direct contact, local pressure recovery and the later profile. Record synchronized clearance at the patch and load evidence, then measure displacement relative to a registered pre-pass surface and an untraversed control. Keep displaced rims in the survey. Neither study supplies all these observations for our [release test](contact/Evidence.md). We [specified a check](contact/Track.md) of what a constant offset could reconcile in the published surface summaries.
 
+[Raper et al. (1995), Fig. 1 and Eq. 1](https://www.ars.usda.gov/ARSUserFiles/60100500/csr/ResearchPubs/raper/raper_95c.pdf) sampled pressure at seven locations on a rolling tire at roughly two-degree intervals. They inferred contact length from the loaded arc and measured the rut profile after the run. A sensor attached to a lug moves relative to the ground. To recover release at a particular soil patch would also require its location relative to that patch over time.
+
+The [track depth audit](contact/Depths.md) found that the method closest to the manual measurements on individual settings differed from the method closest on changes between settings. Even after allowing for printed precision, the best constant offset left at least 10.5 mm worst discrepancy for each method. These are descriptive comparisons of published summaries.
+
 ### 5.6 Can different survey dates test transfer to new sites?
 
 [Epple et al. (2026), §§2–5](https://doi.org/10.5194/essd-18-1275-2026) describe a promising reference for physical change under rain. Cameras repeatedly observed plots with ground control, and the processed surveys include point precision estimates and changes relative to an initial scan. Later observations share that reference. The second run after a break also inherits the earlier surface state.

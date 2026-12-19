@@ -40,6 +40,7 @@ def compare_lines(actual, expected, name):
                 'interaction/pairing.txt',
                 'observability/shared.txt',
                 'contact/offset.txt', 'contact/slopes.txt', 'contact/paired.txt',
+                'contact/track.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -195,6 +196,7 @@ def main():
         execute(work, 'contact/test_offset.py', report='contact/offset.txt')
         execute(work, 'contact/test_slopes.py', report='contact/slopes.txt')
         execute(work, 'contact/test_paired.py', report='contact/paired.txt')
+        execute(work, 'contact/track.py', report='contact/track.txt')
         execute(work, 'contact/test_timing.py', report='contact/timing.txt')
         execute(work, 'contact/test_missing.py', report='contact/missing.txt')
         execute(work, 'acquisition/study.py', report='acquisition/results.txt')
