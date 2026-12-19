@@ -111,11 +111,21 @@ We [constructed a spatial test](footprint/README.md) in which an elliptical stam
 
 Keeping the ten-second state after full removal caused 220 raw errors across 442 branch endpoints. With the authoritative mask, none changed the final material. With the deliberately stale predicted mask, all 220 did. These are injected errors on an unobstructed synthetic plane. Equal coverage can hide a failure to retain order, and exact output after clearing can hide a failure to release state. No comparison with real footprints or perceived image quality follows.
 
+#### 4.7.4 Can a mean reverse direction without a local increase?
+
+We [decomposed the change](support/README.md) on the same synthetic footprint after seeing the earlier means. Between eight and ten seconds, absolute roughness contrast rose by 0.009061 when averaged over film shared by both orders at each time. Removing the 39 departing points from the early sample contributed +0.011041. Within the remaining 110 locations the mean fell by 0.001981, with 41 decreases and no increases. No points entered. The normal vector distance behaved differently, rising at 22 retained points and falling at 19. We therefore report changing membership separately from comparisons at common locations. After release we withhold comparisons requiring shared film.
+
 ## 5. Evaluation still required
 
 The [proposed experiment](PROTOCOL.md) compares predictor and renderer independently, then together. The decisive outcome would be improved realism with correct physical contrasts, stable moving views and a measurable cost advantage over competitive alternatives. A negative result could show that an ordinary solver with neural shading is preferable, or that physical material control already accounts for the apparent gain.
 
-### 5.1 Can the instruments resolve the physical contrast?
+### 5.1 Separate elapsed time from physical history
+
+The [UCL flash dataset](https://doi.org/10.5522/04/27284520.v1) offers a potential independent check on the appearance of melting ice. Our [directory audit](flash/README.md) identified 100 prepared JPEGs in one ice sequence. Only archive metadata has been inspected. File numbering alone gives no time calibration. The [proposed image diagnostic](flash/README.md) reserves a contiguous interior window with buffers and compares elapsed-time interpolation with a static per-pixel mean and the nearest available observation. It requires stable references and checks for camera movement, exposure drift and clipping before evaluating images. A single evolving view cannot isolate changes in geometry, transmission and reflectance, or establish that a model responds correctly to altered weather or player actions.
+
+We [tested timing and directory checks](flash/README.md) with constructed inputs, including nonmonotonic timestamps, missing fields and duplicate file contents. A clock conflict suspends interpolation in physical time. If time is missing, a separate rank-based analysis requires independent evidence of ordering. File numbers alone cannot supply a reliable time interval. Recorded exposure and flash settings also require verification against stable regions of the image before we can attribute brightness changes to material evolution.
+
+### 5.2 Can the instruments resolve the physical contrast?
 
 We propose [separate calibration of six measurement channels](calibration/Plan.md). We group repeats by storm family, surface and camera path. For each configuration we add an encoding allowance to the largest null residual among fitting groups. Independent development groups must keep every null within that bound and resolve known perturbations in the expected direction. We then select eligible points using reference evidence alone. The same points apply to every candidate. Missing predictions on eligible points remain failures.
 

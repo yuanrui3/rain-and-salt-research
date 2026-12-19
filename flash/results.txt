@@ -1,0 +1,2 @@
+test_catalog 3 offline checks passed
+test_camera 6 offline checks passed

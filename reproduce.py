@@ -115,6 +115,8 @@ def main():
         execute(work, 'ray/check_ray.py', report='ray/results.txt')
         execute(work, 'intervention/test_pair.py', report='intervention/results.txt')
         execute(work, 'footprint/replay.py', report='footprint/results.txt')
+        execute(work, 'support/compare.py', report='support/results.txt')
+        execute(work, 'flash/offline.py', report='flash/results.txt')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
     print('All CPU checks passed.')
 

@@ -1,0 +1,12 @@
+10.5522/04/27284520.v1 CC BY 4.0 SVBRDF_dynamic_flash_textures.zip 49943397 12839626224 cb861dff8f3aa96d125f80f806fc57ee
+10.5522/04/27284667.v1 CC BY 4.0 ice_melting.zip 49944405 12172449443 03dbc1ad422304010bf59e3d70efa112
+Archive entries 4243 directory SHA256 9b7dfc413c7f1a6814251534660b5533feb3534a14d2b43828e0bb71f09b6871
+ZIP metadata bytes 535556
+Two parsers agree on all 4243 records and the pinned directory digest
+Metadata interval 12839090668 through 12839626223 inclusive
+Unique ice JPEGs 100 deflate only, no encrypted entries
+Compressed 616221635 extracted 616328088
+Contiguous in archive True
+Index-derived storage span 4653649275 5269881109 inclusive, bytes 616231835
+Name suffix bounds 4399 5478 adjacent gap counts [(10, 55), (12, 43), (13, 1)]
+No image member was requested, decoded or measured.

@@ -1,0 +1,11 @@
+8 seconds signed mm all 0.046380090 shared 149
+10 seconds signed mm all 0.046380090 shared 110
+14 seconds signed mm all 0.000000000 shared 0
+16 seconds signed mm all 0.000000000 shared 0
+common exit entry 110 39 0
+channel early late total remove-exits within add-entries min-change max-change up down flat
+mm 0.068791946 0.093181818 0.024389872 0.024389872 0.000000000 0.000000000 0.000000000 0.000000000 0 0 110
+roughness 0.031142628 0.040203132 0.009060505 0.011041477 -0.001980972 0.000000000 -0.013169301 0.000000000 0 41 69
+normal 0.003868568 0.005508009 0.001639441 0.001371583 0.000267858 0.000000000 -0.004483560 0.007961752 22 19 69
+10 to 14 and 14 to 16 unavailable. Signed all-site state retained.
+PASS strata, reversal, original means, missing, disjoint and empty controls
