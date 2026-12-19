@@ -325,6 +325,10 @@ None of these descriptions established a full observation sequence with independ
 
 Even if registration were perfect, each light can observe a different instant. We [specified a timing test](contact/Timing.md) to check whether a change in brightness during acquisition can mimic a tilted normal.
 
+#### 5.4.2 Would a timing error look like a normal change?
+
+In the [timing check](contact/Sweep.md) the sample stayed flat while its brightness rose linearly. Eight of 24 single-sweep orders passed the four-light diffuse consistency check with a spurious tilt. Interpolating two readings per light to one time recovered all target values for every second order. Under equal bounds on temporal curvature the repeated order uniquely minimized the worst error bound. These synthetic controls require actual exposure timing and do not establish stability during any archived sweep.
+
 ### 5.5 Where should the effect of a wheel track end?
 
 The fixed stamp in §4.7 has no lateral transport. A real tread can change how water reaches nearby soil. [Jeřábek et al.](https://doi.org/10.1016/j.jhydrol.2022.128322) compared tilled plots with downslope tracks, cross-slope tracks and no tracks. They measured surface elevation at 1 cm spacing before and after simulated rain. Downslope tracks drained adjacent ground. A test that counted every physical change outside the initial imprint as a leak would penalize this mechanism.

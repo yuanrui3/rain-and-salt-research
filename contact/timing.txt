@@ -1,0 +1,15 @@
+single rejected 16 tilted 8 flat 0 exact 0
+average rejected 20 tilted 3 flat 1 exact 1
+interpolated rejected 0 tilted 0 flat 24 exact 24
+first accepted (0, 2, 3, 1) (25, 31, 27, 29) slopes 1/7 1/21
+width 0 worst min 15/2 ties 1 max 49/2 ties 6
+width 0 total min 22 ties 1 max 42 ties 1
+repeat worst 15/2 total 22
+reverse worst 49/2 total 42
+orders with both minima 1
+width 2 worst min 23/3 ties 1 max 74/3 ties 6
+width 2 total min 68/3 ties 1 max 128/3 ties 1
+repeat worst 23/3 total 68/3
+reverse worst 74/3 total 128/3
+orders with both minima 1
+invalid rejected 12
