@@ -441,6 +441,10 @@ For a future static test, separate shape accuracy from prediction of images unde
 
 A [controlled row swap](acquisition/Footprint.md) changed the signed neural history drift by .001882 RMS at native sampling. Both square footprints (2 × 2 and 3 × 3) missed it under all four lamps on the repeated tile. A 3 × 2 probe detected it under every lamp. All footprints detected the same swap on a nonrepeated grid. This motivates a separate [noise amplification check](acquisition/Inverse.md) before interpreting scalar full rank.
 
+#### 5.8.3 Full rank still amplifies noise
+
+For the [four measured footprints](acquisition/Noise.md) at every cyclic origin on a 12 × 12 grid, exact local reconstruction multiplied the standard deviation of independent measurement noise by 13. Least squares reduced that factor to 3.28. Its worst Euclidean gain was 9. Both recovered noiseless scalar images. These gains require separate measurements. Refiltering a single blurred frame cannot recover a missing mode.
+
 ### 5.9 Does dry soil return to the same appearance?
 
 [McGuirk, Cairns and Evans (2024), Figs. 3–5](https://doi.org/10.1177/27551857241266855) report higher dry reflectance in the second measurement round than in the first for all nine soil samples. Both rounds began at nominally zero moisture. The average change from the second to the third round was statistically unresolved. The samples underwent mixing, wetting to saturation and oven drying. These observations challenge a model that maps soil identity and current moisture alone to a unique spectrum under that protocol. They do not isolate rainfall, establish a monotonic response to repeated cycles or track the same surface grains.

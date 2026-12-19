@@ -95,6 +95,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Could timing alone mimic tilt? | [Sweep order and shutter duration](contact/Sweep.md) | `python contact/test_timing.py` |
 | Do solver timing and lamp order interact? | [Crossed acquisition study](acquisition/README.md) | `python acquisition/study.py` |
 | Can light changes expose a misplaced texture? | [Spatial averaging](acquisition/Footprint.md) | `python acquisition/spatial.py` |
+| How much noise does recovery amplify? | [Four-footprint inversion](acquisition/Noise.md) | `python acquisition/inverse.py` |
 | When does extrapolation add timing error? | [Byte thresholds](acquisition/Threshold.md) | `python acquisition/speed.py` |
 | Can a wrong normal predict every excluded light? | [Timing confound](contact/Withheld.md) | `python contact/test_missing.py` |
 | Can a save preserve the wrong state? | [Early eviction and restart](restart/README.md) | `python restart/check.py` and `python restart/audit.py` |
