@@ -1,4 +1,4 @@
-# Rounding amplified the drift increase
+# Rounding amplified the pooled drift increase
 
 **The direction survived without rounding. The size depended on the material input.** We changed only the precision of the predicted frost entering the frozen neural material. The 164 training pairs, estimated states, reference cover gates, detail seed and registered sites stayed fixed. This is a follow-up to a known result. The [comparison rules](Packing.md) preceded the unrounded calculation.
 

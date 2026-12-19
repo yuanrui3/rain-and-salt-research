@@ -127,6 +127,47 @@ def timing(abstract, methods, results):
 
 
     stages(abstract, results, unique[0][0])
+    contribution(results, n, unique[0][0])
+
+
+def contribution(results, n, omitted):
+    """Independently reconstruct the omitted energy before coverage."""
+    stage = rows('penalties/stages.txt')
+    report = rows('penalties/counts.txt')
+    full, removed = {}, {}
+
+    def contains(token, value):
+        lower, upper = map(D, token[1:-1].split(','))
+        need(token[0] == '[' and token[-1] == ']' and lower <= value <= upper
+             and upper-lower < D('1e-6'), 'contribution bounds')
+
+    for kind in ('continuous', 'byte'):
+        for j, arm in enumerate(('main', 'both')):
+            values = []
+            for key, size in [('all', n), ('omit'+omitted, n-1)]:
+                rms = D(one(stage, 'rms', key, kind+'_input')[j])
+                energy = D(size)*(255*rms)**2
+                if kind == 'byte':
+                    need(abs(energy-round(energy)) < D('1e-7'), 'integer energy')
+                    energy = D(round(energy))
+                values.append(energy)
+            total, rest = values
+            need(total >= rest, 'nonnegative pair energy')
+            item = one(report, kind, arm)
+            need(item[::2] == ['full', 'without', 'abs'+omitted], 'pair identity')
+            for token, value in zip(item[1::2], (total, rest, (total-rest).sqrt())):
+                contains(token, value)
+            full[kind, arm], removed[kind, arm] = total, total-rest
+    a, b = [removed['continuous', arm] for arm in ('main', 'both')]
+    net = full['continuous', 'both']-full['continuous', 'main']
+    need(b-a > net > 0 and removed['byte', 'both'] == removed['byte', 'main'] == 1,
+         'omitted contribution')
+    claim(results, 'Before applying the coverage mask, we [reconstructed its contribution]',
+          f'magnitude of pair {omitted}’s drift rose from {a.sqrt():.3f} to {b.sqrt():.3f} codes',
+          f'squared drift increased by {b-a:.3f}, more than the net increase of {net:.4f}',
+          'After rounding, its magnitude was one code at both weights.',
+          f"The entire rise from {full['byte', 'main']} to {full['byte', 'both']} squared codes "
+          f'came from the other {n-1} pairs collectively.')
 
 
 def stages(abstract, results, omitted):

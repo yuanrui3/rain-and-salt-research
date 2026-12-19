@@ -67,6 +67,8 @@ The higher weight reduced thickness drift relative to both weighting controls. I
 
 **Where did the drift increase start?** The [material inputs](penalties/Path.md) already carried it. Although thickness drift fell, rime drift rose by 0.30%. With all pairs included, drift in the frost signal rose by 0.82% before rounding and 21.58% after rounding. Omitting pair 30 reversed the continuous change at the input to the network. Both shading measures followed the direction of the frost input in all four comparisons. This limits what we can attribute to the neural material.
 
+**Did the same pair drive both increases?** No. Before applying the coverage mask, we [reconstructed its contribution](penalties/Cancellation.md) from the full and reduced sums of squared input drift. We express frost in code units by multiplying it by 255. With continuous frost, the magnitude of pair 30’s drift rose from 0.646 to 0.833 codes. Its squared drift increased by 0.277, more than the net increase of 0.0915 because the other pairs partly offset it. After rounding, its magnitude was one code at both weights. The entire rise from 23 to 34 squared codes came from the other 163 pairs collectively. These totals do not determine the sign of the pair’s drift or its contribution after shading.
+
 ### 3.2 Earlier readings primarily reduced a shared error
 
 In a [separate development comparison](development/README.md), a physical estimator inferred local wind exposure in 96 new synthetic storms at 16 new sites. It compared either the last reading or three hourly readings with a bank of 4,096 candidates. Each reading contained quantized coverage, thickness and frost. We replayed the same two future weather blocks in both orders, followed by a common ending, for each estimate.

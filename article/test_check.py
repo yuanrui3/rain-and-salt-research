@@ -57,6 +57,13 @@ def run():
         ('8 of 24 orders', '9 of 24 orders', 'claim'),
         ('4 of 4 excluded readings', '3 of 4 excluded readings', 'claim'),
         ('0 of 4 simultaneous targets', '4 of 4 simultaneous targets', 'claim'),
+        ('Before applying the coverage mask', 'After applying the coverage mask', 'claim'),
+        ('0.646 to 0.833 codes', '0.833 to 0.646 codes', 'claim'),
+        ('increased by 0.277', 'increased by 0.278', 'claim'),
+        ('net increase of 0.0915', 'net increase of 0.915', 'claim'),
+        ('one code at both weights', 'zero at both weights', 'claim'),
+        ('23 to 34 squared codes', '22 to 33 squared codes', 'claim'),
+        ('other 163 pairs collectively', 'other 163 pairs individually', 'claim'),
     ]
     for before, after, reason in changes:
         if paper.count(before) != 1:
@@ -78,6 +85,9 @@ def run():
         ('sensitivity/omit.txt', 'retained 10 outside Combined light', 5, '-0.1', 'common omitted'),
         ('contact/timing.txt', 'single', 4, '9', 'single sweep'),
         ('contact/missing.txt', 'asynchronous exact', 9, '1', 'exclusion counts'),
+        ('penalties/counts.txt', 'byte main', 3, '[22,22]', 'contribution bounds'),
+        ('penalties/counts.txt', 'continuous both', 7, '[0.833,0.833]', 'contribution bounds'),
+        ('penalties/counts.txt', 'byte both', 6, 'abs31', 'pair identity'),
     ]
     for path, prefix, index, value, reason in faults:
         def modified(name):
