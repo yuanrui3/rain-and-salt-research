@@ -37,7 +37,8 @@ def compare_lines(actual, expected, name):
     # The reference replay measures changes smaller than the general fit tolerance.
     precise = name in ('inverse-cost/results.txt', 'integration/results.txt',
                        'development/results.txt', 'highlights/results.txt',
-                       'contact/results.txt', 'subdivision/results.txt')
+                       'contact/results.txt', 'subdivision/results.txt',
+                       'observations/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -114,6 +115,8 @@ def main():
         execute(work, 'scope/check.py', report='scope/results.txt')
         execute(work, 'subdivision/compare.py', report='subdivision/results.txt')
         execute(work, 'subdivision/verify.py')
+        execute(work, 'observations/study.py', report='observations/results.txt')
+        execute(work, 'observations/verify.py')
         execute(work, 'shelter/verify.py')
         execute(work, 'exposure/study.py', '--check')
         execute(work, 'likelihood/check_noise.py', report='likelihood/results.txt')
