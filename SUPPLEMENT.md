@@ -361,6 +361,12 @@ For a future test, record near-surface water independently of the target spectru
 
 This is a proposed state sufficiency test. The published experiment changed the water delivery method, used a single viewing and lighting geometry and did not reverse an identical sequence of weather events. It supplies evidence for path dependence of patch reflectance at matched bulk moisture, leaving registered shading detail and the effect of weather order unresolved.
 
+#### 5.9.2 Does a moisture series identify both paths?
+
+[Hick et al. (2026), methods and Fig. A2](https://doi.org/10.1111/ejss.70319) describe a dry scan, water addition to a high moisture level, equilibration, and then scans during staged drying. They repeated the procedure with extra water for some soils. Three contact-probe readings at different locations were averaged for each moisture level. This design supports a comparison of moisture response across soils. The procedure alone does not establish an ascending sequence at the same intermediate levels as the descending sequence.
+
+We checked the documentation and column names in the [versioned release](https://doi.org/10.5281/zenodo.19462976). The [spectral table](https://github.com/DeniseHck/soil-moisture-reflectance-spectroscopy/blob/v.1.3/Data/sample_spectra.csv#L1) identifies sample, moisture, wavelength and reflectance. The [attributes](https://github.com/DeniseHck/soil-moisture-reflectance-spectroscopy/blob/v.1.3/Data/samples_attributes.csv#L1) and [sample lookup](https://github.com/DeniseHck/soil-moisture-reflectance-spectroscopy/blob/v.1.3/Data/samples_LUCASID_lookuptable.csv#L1) add soil properties and location identifiers. Those headers do not establish branch, cycle, observation time or an independent near-surface water reading. Sorting moisture levels cannot recover that information. We therefore exclude these tables from the paired path test. We did not inspect measurement rows or score a model.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.

@@ -18,6 +18,10 @@ Anchor paired labels to a converged physical replay, with an independent step-si
 
 Before comparing views, require [fixed-state metadata](observability/README.md), [independent channel controls](calibration/Plan.md) and consistent [depth sampling](ray/README.md). Record how geometry certifies visibility at the continuous anchor. A matching set of pixel-centre IDs alone is insufficient. If visibility cannot be verified, retain the physical comparison and report the missing visual evidence.
 
+## What information does each prediction use?
+
+Declare a [forecast, forced replay or endpoint rendering](availability/Plan.md) before comparing errors. A known weather path can test dynamics without testing the ability to forecast that path. A final coverage mask can isolate the appearance calculation while supplying part of the state a forecast would need to predict. Trace derived inputs back to their observations and release times. Compare methods with the same information.
+
 ## Experiments
 
 1. **Dynamics.** Compare the current solver at fine and coarse resolution, the existing order-bit baseline, a recurrent sequential model and a learned update over variable intervals. Include unordered and last-weather baselines. Give each history-aware method the same forcing path. Test the effect of removing each loss on absolute state, consistency under subdivision and paired physical differences.
