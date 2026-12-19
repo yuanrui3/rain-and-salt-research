@@ -8,6 +8,10 @@ The [dome specification](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_do
 
 Run `python staf/directory.py` for the synthetic check. For the optional research check use the Dome Specification archive under [Columbia’s terms](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) with `python staf/directory.py --source < README.zip`. The [checker](directory.py) verifies the original digest and reads filenames without opening or extracting any member.
 
+## Calibration guide
+
+The plain-text guide inside the [dome specification](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) describes the acquisition layout. We found no explicit association of the rock with a calibration. Section II warns that some lamps have inconsistent reference normalization because the sample and reference boards differ in size. We have not established which of the released lights are affected. The [geometric test](Plan.md) avoids selecting a camera and cannot validate the normalization.
+
 ## How to verify the design
 
 1. Find the drying rock in Columbia’s [sample catalogue](https://www.cs.columbia.edu/CAVE/databases/staf/download.php). Its identifier is `tvBTF20`, with a 360 × 360 grid at 11 times. [Gu et al., Figure 2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=3) give a mean spacing of two minutes. Use recorded times for any temporal analysis. The mean cannot establish uniform spacing.
