@@ -101,6 +101,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Can a save preserve the wrong state? | [Early eviction and restart](restart/README.md) | `python restart/check.py` and `python restart/audit.py` |
 | Can scoring miss stale predictions? | [Constructed heater pair](intervention/README.md) | `python intervention/test_pair.py` |
 | Does a clear plate still carry water? | [Two-cycle mass balance](interaction/Carryover.md) | `python interaction/carryover.py` |
+| Can scale drift change the measured interaction? | [Sequential weighing](interaction/Readout.md) | `python interaction/balance.py` |
 | Can a pixel depth error conceal an action? | [Subpixel contact test](ray/README.md) | `python ray/check_ray.py` |
 | Can the measurement separate state, material and image changes? | [Calibration controls](calibration/README.md) | `python calibration/test_calibrate.py` |
 | Do both views observe the same ice? | [Synthetic visibility controls](observability/README.md) | `python observability/test_validate.py` |

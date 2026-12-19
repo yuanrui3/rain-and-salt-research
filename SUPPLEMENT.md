@@ -299,6 +299,10 @@ Within each branch we check geometry against axial depth and projected location.
 
 In [two flat brass examples](interaction/Carryover.md), the second frost mass exceeded the first by 19% and 23%. The undrained fractions of the first mass were 17% and 22%, respectively. A conditional mass balance leaves only 2% and 1% under an assumption of no additional exchange during melting. Neither difference identifies a change in deposition. A separate post-melt weighing would allow a test of both retained mass and subsequent net addition.
 
+#### 5.2.2 Does measurement order bias the interaction?
+
+Under a [constructed sequential weighing protocol](interaction/Readout.md), none of 14,424 orders through three passes both matched the specimens’ mean read times and cancelled common additive quadratic drift in the weather-by-action contrast. A four-pass order met both conditions. Allowing one specimen to change during the readout reversed the net interaction in a negative control. The design therefore requires independent evidence of stability during each readout.
+
 ### 5.3 Can an unseen light expose a reversed history response?
 
 We [constructed two pairs](relighting/README.md) at a fixed site with known illumination. The first pair has opposite shading tilts. The second has two highlight widths chosen to agree at the original light elevation. Exchanging the branches incurred zero image error under both initial lights. Changing only elevation revealed the width error and missed the tilt error. Changing only azimuth revealed the tilt error and missed the width error. Changing both gave absolute errors of 0.529052 and 0.252000 in the signed tilt and width intensity contrasts, respectively. These are unitless values from an artificial response function.
