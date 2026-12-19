@@ -187,6 +187,8 @@ def main():
         execute(work, 'chronology/weights.py', report='chronology/weights.txt')
         execute(work, 'cancellation/measure.py', report='cancellation/results.txt')
         execute(work, 'cancellation/figure.py', report='cancellation/normal.svg')
+        execute(work, 'article/check.py')
+        execute(work, 'article/test_check.py')
     print('All CPU checks passed.')
 
 

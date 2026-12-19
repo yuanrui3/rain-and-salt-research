@@ -1,0 +1,216 @@
+"""Check named article claims against published rows. No model or network calls."""
+from decimal import Decimal as D
+from itertools import product
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def need(ok, label):
+    if not ok:
+        raise ValueError(label)
+
+
+def rows(path):
+    return [line.split() for line in (ROOT/path).read_text(encoding='utf8').splitlines()]
+
+
+def one(records, *key):
+    found = [r[len(key):] for r in records if tuple(r[:len(key)]) == key]
+    need(len(found) == 1, f'row {key}')
+    return found[0]
+
+
+def claim(text, *statements):
+    for phrase in statements:
+        need(text.count(phrase) == 1, f'claim {phrase!r}')
+
+
+def table(text, expected):
+    actual = [tuple(c.strip() for c in line.strip('|').split('|'))
+              for line in text.splitlines() if line.startswith('| ')]
+    need(actual == expected, f'table starting with {expected[0][0]}')
+
+
+def timing(abstract, methods, results):
+    report = rows('penalties/weather.txt')
+    info = one(report, 'pairs')
+    n = sum(map(int, info[2:6]))
+    need(n == int(info[0]) and info[1] == 'folds', 'fold sizes')
+    pool = int(one(rows('transition/results.txt'), 'Training')[0])
+    claim(abstract, f'On {n} previously inspected synthetic storm pairs')
+    objectives = rows('penalties/results.txt')
+    weights = [tuple(map(D, one(objectives, name)[:4])) for name in ('main', 'both')]
+    need(weights == [(1, 5, 5, 1), (1, 5, 5, 9)], 'loss projections')
+    trace = rows('penalties/trace.txt')
+    branches = int(one(trace, 'pairs', str(n), 'branches')[0])
+    samples = one(trace, 'method', 'cells')
+    sites, remainder = divmod(int(samples[-1]), int(samples[0])+branches)
+    need(branches == n*2 and remainder == 0 and sites == 16, 'registered sites')
+    claim(methods, f'used {n} eligible pairs from {pool} previously examined synthetic pond pairs',
+          f'checked {info[-1]} physical endpoints', f'{sites} fixed coordinates per branch',
+          'weights (1, 5, 5, 1) with (1, 5, 5, 9)',
+          'response(s) = y(wet first, s) − y(dry first, s)',
+          'drift = response(late) − response(early)')
+    arms = ('main', 'both', 'scaled', 'coarse')
+    fits = arms[:3] + ('endpoint', 'history', 'schedule')
+    errors = {m: list(map(D, one(report, 'errors', m, 'average'))) for m in (*fits, 'coarse')}
+    drift = {(m, k): D(one(report, 'modes', m, k)[-1])
+             for m, k in product(arms, ('ice', 'rough', 'normal'))}
+
+    header = ('Measure', 'Lower weight', 'Higher weight', 'Scaled control', 'Uncorrected solver')
+    expected = [header]
+    for label, k in [('Thickness response drift (mm)', 'ice'),
+                     ('Thickness response MAE (mm)', None),
+                     ('Roughness response drift', 'rough'), ('Normal response drift', 'normal')]:
+        values = [errors[m][3] if k is None else drift[m, k] for m in arms]
+        expected.append((label, *(f'{v:.8f}' if v else '0' for v in values)))
+    table(results, expected)
+    need(all(errors['coarse'][3] < errors[m][3] for m in fits), 'six corrections')
+    need(all(errors['main'][i] < errors['both'][i] < errors['scaled'][i] for i in (3, 8)),
+         'both thickness references')
+    for m in ('main', 'scaled'):
+        need(drift['both', 'ice'] < drift[m, 'ice'], 'thickness drift')
+        need(errors['both'][5] < errors[m][5] and
+             all(errors['both'][j] > errors[m][j] for j in (4, 6, 7)), 'material errors')
+    need(one(report, 'interaction', 'rule') == ['fail', 'coarse', 'rule', 'fail'], 'decision')
+    claim(results, 'reduced thickness drift relative to both weighting controls',
+          'rose slightly against the lower weight and fell slightly against the scaled control',
+          'Roughness response error decreased, while normal response error and both material endpoint errors increased',
+          'failed the [joint decision rule]', 'lower thickness response error than all six fits')
+
+    packed = rows('penalties/packing.txt')
+    gain = 100*(1-drift['both', 'ice']/drift['main', 'ice'])
+    changes = []
+    for k in ('rough', 'normal'):
+        low, high = [list(map(D, one(packed, m, k)[:2])) for m in ('main', 'both')]
+        for m, data in zip(('main', 'both'), (low, high)):
+            need(abs(data[0]-drift[m, k]) <= D('1.01e-9'), 'original packed drift')
+        need(all(b > a > 0 for a, b in zip(low, high)), 'drift increase')
+        changes.append([100*(b/a-1) for a, b in zip(low, high)] +
+                       [(high[0]-low[0])/(high[1]-low[1])])
+    (r, u, a), (s, v, b) = changes
+    claim(abstract, f'reduced drift in the predicted thickness contrast by {gain:.1f}%',
+          f'rose by {r:.1f}% and {s:.1f}% with eight-bit frost and by {u:.1f}% and {v:.1f}% with continuous frost',
+          'more accurately than all six learned corrections')
+    claim(results, f'increased roughness drift by {r:.2f}% and normal drift by {s:.2f}%',
+          f'increases persisted at {u:.2f}% and {v:.2f}%',
+          f'absolute differences between weights were {a:.2f} and {b:.2f} times as large')
+
+
+def history(results):
+    report = rows('development/results.txt')
+    sample = one(report, '96', 'storm', 'clusters,')
+    need(sample[:2] == ['16', 'sites,'], 'development sites')
+    claim(results, '96 new synthetic storms at 16 new sites', 'bank of 4,096 candidates',
+          'Both advantages persisted under a two-second reference',
+          'Both disappeared when the observation period had no wind')
+    expected = [('Windy case, continuous reference', 'Last reading', 'Three readings', 'Reduction')]
+    for wind, ref in product(('Wind', 'Calm'), (['Continuous'], ['Two', 'seconds'])):
+        block = report[report.index([wind])+1:]
+        start = block.index(ref) + 2
+        single, history_fit = [list(map(D, one(block[start:start+6], arm, '4096')[:2]))
+                       for arm in ('last', 'history')]
+        if wind == 'Calm':
+            need(single == history_fit, 'calm ties')
+            continue
+        gains = [x-y for x, y in zip(single, history_fit)]
+        need(min(gains) > 0, 'windy improvement')
+        share = 100*(1-gains[1]/(2*gains[0]))
+        claim(results, f'{share:.2f}% of the endpoint improvement was in the shared magnitude')
+        if ref == ['Continuous']:
+            labels = ('Endpoint thickness MAE (mm)', 'MAE of the signed order effect (mm)')
+            for label, x, y in zip(labels, single, history_fit):
+                expected.append((label, f'{x:.9f}', f'{y:.9f}', f'{100*(1-y/x):.2f}%'))
+            lo, hi = map(D, one(report, 'History', 'minus', 'last', 'paired', '95%', 'interval'))
+            claim(results, f'history-minus-last endpoint difference was −{gains[0]:.6f} mm',
+                  f'95% paired percentile interval was −{-lo:.6f} to −{-hi:.6f} mm',
+                  'This interval applies only to endpoint error.')
+    table(results, expected)
+
+
+def signs(abstract, results):
+    report = rows('chronology/results.txt')
+    for step in ('2', '10'):
+        scores = []
+        for arm in ('WeatherFlag', 'Combined'):
+            groups = [list(map(int, one(report, 'class', step, arm, label)[:3]))
+                      for label in ('positive', 'negative', 'unresolved')]
+            p, n, u = map(sum, groups)
+            need((p, n, u) == (486, 22, 4), 'fixed reference groups')
+            values = list(map(D, one(report, 'overall', step, arm)))
+            pos, neg = groups[0][0], groups[1][1]
+            bal = (D(pos)/p + D(neg)/n)/2
+            need(abs(values[-1]-bal) <= D('1e-10'), 'balanced accuracy')
+            scores.append((pos+neg, 100*bal, values[2], neg, groups))
+        (c0, b0, a0, _, old), (c1, b1, a1, hits, new) = scores
+        need(c0-c1 == 7 and b0 < b1 and a0 > a1, 'sign trade-off')
+        if step == '2':
+            total = p+n+u
+            need(sum(g[0] for g in old) == total and new[0][2] == 4, 'predicted signs')
+            claim(abstract, f'seven fewer correct signs among {p+n} resolved nights')
+            claim(results, f'[{total} synthetic windshield nights]',
+                  'subtracted frost after 180 seconds parked from frost after 180 seconds idling',
+                  'subtracted the cold-first response from the rain-first response',
+                  'a positive interaction on every night under two-second replay',
+                  f'cut mean absolute interaction error from {a0:.4f} to {a1:.4f}',
+                  f'recovered {hits} of {n} negative signs but lost {p-new[0][0]} of {p} positive signs',
+                  'including four predictions of zero', f'On the {p+n} nights with a resolved sign',
+                  f'fell from {c0}/{p+n} to {c1}/{p+n}',
+                  f'raised balanced accuracy from {b0:.2f}% to {b1:.2f}%',
+                  'ten-second comparison also lost seven correct signs overall',
+                  f'All {total} nights contributed to the error estimates')
+
+
+def lighting(results):
+    data = rows('sensitivity/transfer.txt')
+    omissions = rows('sensitivity/omit.txt')
+    values, reductions, reversals = {}, [], []
+    fits = ('WeatherFlag', 'Combined')
+    materials = ('analytic', 'table', 'neural')
+    need(sum(r[:1] == ['cell'] for r in data[1:]) == 36, '36 lighting rows')
+    for step, group in product(('2', '10'), ('plane', 'outside')):
+        for arm in ('Replay', *fits):
+            key = step, group, arm
+            for material in materials:
+                row = one(data, 'cell', *key, material)
+                values[arm, material] = tuple(map(D, row[:2]))
+            endpoint, interaction = [net-tab for net, tab in zip(
+                values[arm, 'neural'], values[arm, 'table'])]
+            need(endpoint > 0, 'table endpoint advantage')
+            cell = one(omissions, 'cell', *key)
+            need(sum(map(int, cell[2:5])) == 512, 'lighting sample size')
+            need(abs(interaction-D(cell[0])) <= D('1.01e-10'), 'omission baseline')
+            if group == 'outside' and arm in fits:
+                retained = list(map(D, one(omissions, 'retained', *key, 'light')))
+                need(len(retained) == 4 and interaction < 0, 'off-plane ranking')
+                reversals.append({i for i, x in enumerate(retained) if x > 0})
+            else:
+                need(interaction > 0, 'other rankings')
+        for material in materials:
+            a, b = (values[arm, material][1] for arm in fits)
+            need(a > b > 0, 'shaded decrease')
+            reductions.append(100*(1-b/a))
+    need(len(reductions) == 12 and len(reversals) == 4 and len(set.intersection(*reversals)) == 1,
+         'common omitted light')
+    claim(results, f'reduced shaded interaction error by {min(reductions):.1f}–{max(reductions):.1f}%',
+          'across three materials, two light groups and two replay steps',
+          'beat the network on endpoint error throughout',
+          'under four off-plane lights disappeared when one light was removed in a post hoc check')
+
+
+def check(text):
+    def section(start, end):
+        need(text.count(start) == text.count(end) == 1, start)
+        return text.split(start)[1].split(end)[0]
+    abstract = section('## Abstract', '## 1. ')
+    timing(abstract, section('## 2. ', '## 3. '), section('### 3.1 ', '### 3.2 '))
+    history(section('### 3.2 ', '### 3.3 '))
+    action = section('### 3.3 ', '## 4. ')
+    signs(abstract, action)
+    lighting(action)
+
+
+if __name__ == '__main__':
+    check((ROOT/'PAPER.md').read_text(encoding='utf8'))
+    print('PASS article tables, schedule effects, history, sign counts and lighting comparisons')

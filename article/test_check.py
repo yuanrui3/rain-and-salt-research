@@ -1,0 +1,72 @@
+"""Corrupt one claim at a time in memory and require a specific rejection."""
+from unittest.mock import patch
+
+import check
+
+
+def reject(text, reason):
+    try:
+        check.check(text)
+    except ValueError as e:
+        if str(e).startswith(reason):
+            return
+        raise
+    raise AssertionError('Accepted a faulty claim or report')
+
+
+def run():
+    paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
+    check.check(paper)
+    changes = [
+        ('Lower weight | Higher weight', 'Higher weight | Lower weight', 'table'),
+        ('0.00127917', '0.00127918', 'table'),
+        ('Roughness response drift', 'Normal response drift', 'table'),
+        ('11.95%', '11.94%', 'table'),
+        ('Last reading | Three readings', 'Three readings | Last reading', 'table'),
+        ('164 previously inspected', '165 previously inspected', 'claim'),
+        ('16 fixed coordinates', '64 fixed coordinates', 'claim'),
+        ('y(wet first, s) − y(dry first, s)', 'y(dry first, s) − y(wet first, s)', 'claim'),
+        ('16.55%', '16.54%', 'claim'),
+        ('10.54 and 9.97', '9.97 and 10.54', 'claim'),
+        ('rose slightly against', 'fell slightly against', 'claim'),
+        ('99.02%', '99.20%', 'claim'),
+        ('−0.005493', '+0.005493', 'claim'),
+        ('applies only to endpoint error', 'covers both outcomes', 'claim'),
+        ('512 synthetic windshield nights', '1024 synthetic windshield nights', 'claim'),
+        ('cold-first response from the rain-first', 'rain-first response from the cold-first', 'claim'),
+        ('180 seconds parked', '60 seconds parked', 'claim'),
+        ('14 of 22', '14 of 21', 'claim'),
+        ('479/508', '479/512', 'claim'),
+        ('79.66%', '79.76%', 'claim'),
+        ('31.3–34.4%', '31.3–34.5%', 'claim'),
+        ('two replay steps', 'one replay step', 'claim'),
+        ('off-plane lights', 'in-plane lights', 'claim'),
+        ('post hoc check', 'planned check', 'claim'),
+    ]
+    for before, after, reason in changes:
+        if paper.count(before) != 1:
+            raise AssertionError(f'Update the test for {before!r}')
+        reject(paper.replace(before, after), reason)
+
+    # Ensure agreement is checked with the records, not just the other prose.
+    original = check.rows
+    for path, prefix, index, value, reason in [
+        ('penalties/results.txt', 'both', 4, '8', 'loss projections'),
+        ('chronology/results.txt', 'class 2 Combined negative', 5, '13', 'fixed reference'),
+        ('sensitivity/transfer.txt', 'cell 10 outside Combined neural', 6, '0.9', 'omission baseline'),
+        ('sensitivity/omit.txt', 'retained 10 outside Combined light', 5, '-0.1', 'common omitted'),
+    ]:
+        def modified(name):
+            rows = original(name)
+            if name == path:
+                row, = [r for r in rows if r[:len(prefix.split())] == prefix.split()]
+                row[index] = value
+            return rows
+        with patch.object(check, 'rows', modified):
+            reject(paper, reason)
+    check.check(paper)
+    print(f'PASS {len(changes)} altered claims, 4 altered records and the original article')
+
+
+if __name__ == '__main__':
+    run()
