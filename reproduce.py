@@ -46,6 +46,8 @@ def compare_lines(actual, expected, name):
                        'penalties/weather.txt', 'restart/results.txt', 'memory/results.txt',
                        'forecast/results.txt', 'forecast/signs.txt', 'chronology/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
+    if name == 'cancellation/results.txt':
+        atol, rtol = 1e-12, 0.
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
         # Numeric library versions are informational.
@@ -160,6 +162,8 @@ def main():
         execute(work, 'forecast/signs.py', report='forecast/signs.txt')
         execute(work, 'forecast/figure.py', report='forecast/forecast.svg')
         execute(work, 'chronology/study_controls.py', report='chronology/results.txt')
+        execute(work, 'cancellation/measure.py', report='cancellation/results.txt')
+        execute(work, 'cancellation/figure.py', report='cancellation/normal.svg')
     print('All CPU checks passed.')
 
 

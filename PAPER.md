@@ -147,6 +147,14 @@ In [matched input controls](chronology/README.md), a predictor given weather and
 
 Reversing just the order flag at evaluation raised the two-second error to 1.3768. This tests dependence on an input that can conflict with the observed frost. The controls reuse the original training nights and do not identify the physical effect of reversing the weather.
 
+#### 4.6.6 Can a shading error offset a forecast error?
+
+We [held each forecast fixed](cancellation/README.md) and compared three materials against analytic shading at the replayed states. At each registered location let S denote the signed interaction error from forecasting the states with the analytic material. Let R denote the change in interaction when substituting a fitted material at those forecast states. The change in squared error is ‖R‖² + 2 S · R. A negative cross term can offset the residual.
+
+The cross term averaged below zero for the normal vectors in all eight combinations of two forecasts, two fitted materials and two replay steps. In six it outweighed the squared residual. Yet mean Euclidean distance increased in all eight. For example, without an arrival reading at two seconds, the network reduced mean squared distance by 0.393% while increasing mean distance by 0.386%. In that comparison, 293 of 512 nights had larger squared error.
+
+All eight roughness cross terms were positive on average. The table and network kept the same rank by squared residual and total squared error within every comparison. These small shifts on synthetic training nights illustrate why an aggregate rendering score cannot establish that the underlying state improved.
+
 ### 4.7 Which observations are eligible?
 
 A [synthetic metadata check](observability/README.md) held history, physical state, geometry, light and exposure fixed while varying either the shader or the camera. It recovered the shared point in all three positive fixtures, withheld scores for six pairs without shared visible support and rejected 23 invalid comparisons. One constructed pair contained five anchors per view but only one eligible positive correspondence. Missing depth at that point left no basis for scoring stability. These are interface checks. They establish neither the visibility of real ice detail nor the visual quality of the renderer.

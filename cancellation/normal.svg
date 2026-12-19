@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="546" viewBox="0 0 1080 546">
+<title>Changes in error of the shading normal interaction on 512 simulated nights</title>
+<desc>Six of eight squared errors decrease, but all eight mean distances increase.</desc>
+<rect width="1080" height="546" fill="#f5f8f6" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#173b40">
+<text x="30" y="40" text-anchor="start" font-size="26" font-weight="bold">Mean squared error can fall while mean distance grows</text>
+<text x="30" y="72" text-anchor="start" font-size="18" font-weight="normal">Shading normals relative to analytic shading with the same forecast · 512 synthetic nights</text>
+<text x="30" y="119" text-anchor="start" font-size="18" font-weight="bold">Replay</text>
+<text x="130" y="119" text-anchor="start" font-size="18" font-weight="bold">Arrival frost</text>
+<text x="282" y="119" text-anchor="start" font-size="18" font-weight="bold">Material</text>
+<text x="404" y="119" text-anchor="start" font-size="18" font-weight="bold">Mean squared distance</text>
+<text x="739" y="119" text-anchor="start" font-size="18" font-weight="bold">Mean distance</text>
+<path d="M540 137v310" stroke="#768e91" stroke-width="1.5"/>
+<path d="M803 137v310" stroke="#768e91" stroke-width="1.5"/>
+<text x="30" y="160" text-anchor="start" font-size="19" font-weight="bold">2 s</text>
+<text x="130" y="160" text-anchor="start" font-size="18" font-weight="normal">Omitted</text>
+<text x="282" y="160" text-anchor="start" font-size="18" font-weight="normal">Table</text>
+<rect x="509.35" y="146" width="30.65" height="16" fill="#13746a"/>
+<text x="696" y="160" text-anchor="end" font-size="17" font-weight="bold">-0.104%</text>
+<rect x="803.00" y="146" width="18.04" height="16" fill="#b3511d"/>
+<text x="1046" y="160" text-anchor="end" font-size="17" font-weight="bold">+0.188%</text>
+<text x="282" y="197" text-anchor="start" font-size="18" font-weight="normal">Neural</text>
+<rect x="424.59" y="183" width="115.41" height="16" fill="#13746a"/>
+<text x="696" y="197" text-anchor="end" font-size="17" font-weight="bold">-0.393%</text>
+<rect x="803.00" y="183" width="37.08" height="16" fill="#b3511d"/>
+<text x="1046" y="197" text-anchor="end" font-size="17" font-weight="bold">+0.386%</text>
+<text x="130" y="242" text-anchor="start" font-size="18" font-weight="normal">Four bits</text>
+<text x="282" y="242" text-anchor="start" font-size="18" font-weight="normal">Table</text>
+<rect x="503.06" y="228" width="36.94" height="16" fill="#13746a"/>
+<text x="696" y="242" text-anchor="end" font-size="17" font-weight="bold">-0.126%</text>
+<rect x="803.00" y="228" width="51.81" height="16" fill="#b3511d"/>
+<text x="1046" y="242" text-anchor="end" font-size="17" font-weight="bold">+0.540%</text>
+<text x="282" y="279" text-anchor="start" font-size="18" font-weight="normal">Neural</text>
+<rect x="540.00" y="265" width="17.71" height="16" fill="#b3511d"/>
+<text x="696" y="279" text-anchor="end" font-size="17" font-weight="bold">+0.060%</text>
+<rect x="803.00" y="265" width="138.94" height="16" fill="#b3511d"/>
+<text x="1046" y="279" text-anchor="end" font-size="17" font-weight="bold">+1.447%</text>
+<text x="30" y="324" text-anchor="start" font-size="19" font-weight="bold">10 s</text>
+<text x="130" y="324" text-anchor="start" font-size="18" font-weight="normal">Omitted</text>
+<text x="282" y="324" text-anchor="start" font-size="18" font-weight="normal">Table</text>
+<rect x="501.92" y="310" width="38.08" height="16" fill="#13746a"/>
+<text x="696" y="324" text-anchor="end" font-size="17" font-weight="bold">-0.130%</text>
+<rect x="803.00" y="310" width="16.93" height="16" fill="#b3511d"/>
+<text x="1046" y="324" text-anchor="end" font-size="17" font-weight="bold">+0.176%</text>
+<text x="282" y="361" text-anchor="start" font-size="18" font-weight="normal">Neural</text>
+<rect x="418.23" y="347" width="121.77" height="16" fill="#13746a"/>
+<text x="696" y="361" text-anchor="end" font-size="17" font-weight="bold">-0.414%</text>
+<rect x="803.00" y="347" width="36.07" height="16" fill="#b3511d"/>
+<text x="1046" y="361" text-anchor="end" font-size="17" font-weight="bold">+0.376%</text>
+<text x="130" y="406" text-anchor="start" font-size="18" font-weight="normal">Four bits</text>
+<text x="282" y="406" text-anchor="start" font-size="18" font-weight="normal">Table</text>
+<rect x="493.34" y="392" width="46.66" height="16" fill="#13746a"/>
+<text x="696" y="406" text-anchor="end" font-size="17" font-weight="bold">-0.159%</text>
+<rect x="803.00" y="392" width="43.19" height="16" fill="#b3511d"/>
+<text x="1046" y="406" text-anchor="end" font-size="17" font-weight="bold">+0.450%</text>
+<text x="282" y="443" text-anchor="start" font-size="18" font-weight="normal">Neural</text>
+<rect x="540.00" y="429" width="1.63" height="16" fill="#b3511d"/>
+<text x="696" y="443" text-anchor="end" font-size="17" font-weight="bold">+0.006%</text>
+<rect x="803.00" y="429" width="124.27" height="16" fill="#b3511d"/>
+<text x="1046" y="443" text-anchor="end" font-size="17" font-weight="bold">+1.294%</text>
+<text x="30" y="485" text-anchor="start" font-size="17" font-weight="normal">Left of zero means lower error. Each panel uses its own scale. Both forecasts include weather and order.</text>
+<text x="30" y="515" text-anchor="start" font-size="17" font-weight="normal">Distances compare changes in action response under opposite weather histories at fixed surface points.</text>
+</g></svg>

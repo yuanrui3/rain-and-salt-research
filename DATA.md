@@ -31,6 +31,8 @@ Final weather lasts 2–12 minutes. The original pane heat-balance simulator use
 
 ## Generated tasks
 
+The [cancellation check](cancellation/README.md) reuses the WeatherFlag and Combined forecasts on the training pairs. Analytic, table and neural materials receive the same predicted states. The figure and both replay summaries derive from the signed interactions in the [report](cancellation/results.txt).
+
 The [input controls](chronology/README.md) use the same forecast folds, exports, direction groups and registered material samples. Reversing the order flag during prediction leaves the observed state and all targets fixed. No additional weather trajectories were generated.
 
 The [forecast comparison](forecast/README.md) uses only the 512 paired training nights in the two windshield exports. Folds exclude both orders and actions of each forecast pair. The fitted cuts from the earlier separation check are never inputs. The figure derives from the two-second scores.
