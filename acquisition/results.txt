@@ -1,0 +1,17 @@
+rime one -0.066813764830 four -0.071814907505 continuous -0.073112610013 drift -0.005001142676
+reference roughness 0.001885190613 normal 0.000269853359
+simultaneous drift 0.001312936203 one-error 0.001689575796 four-error 0.000376663085
+continuous reverse-minus-forward 0.000511427789
+forward drift 0.001317627880 error 0.000051340489 opposite 0 tied-either 0
+reverse drift 0.001311829106 error 0.000051250451 opposite 0 tied-either 0
+oneF-fourR drift 0.001355660042 error 0.000431798895 opposite 0 tied-either 0
+oneR-fourF drift 0.001409595770 error 0.000431911704 opposite 0 tied-either 0
+cross-mean drift 0.001313731066 error 0.000001060039 opposite 0 tied-either 0
+neural roughness 0.001886809613 normal 0.000268902857
+simultaneous drift 0.001311484280 one-error 0.001687767057 four-error 0.000376306043
+continuous reverse-minus-forward 0.000510093808
+forward drift 0.001316033722 error 0.000051288575 opposite 0 tied-either 0
+reverse drift 0.001310519983 error 0.000051202048 opposite 0 tied-either 0
+oneF-fourR drift 0.001355375292 error 0.000430527492 opposite 0 tied-either 0
+oneR-fourF drift 0.001406383184 error 0.000430635233 opposite 0 tied-either 0
+cross-mean drift 0.001312279977 error 0.000001062439 opposite 0 tied-either 0

@@ -333,6 +333,10 @@ In the [timing check](contact/Sweep.md) the sample stayed flat while its brightn
 
 [Withholding each light](contact/Withheld.md) in the false-tilt example gave four exact predictions of the corresponding asynchronous measurements. All four missed the common-time target. This failure survives strict separation of prediction inputs and measured targets. An independent timing check remains necessary even when an excluded-light score is perfect.
 
+#### 5.4.4 What if the solver and the lights both change order?
+
+In a [crossed timing study](acquisition/README.md), two constructed weather histories were followed by the same 40-minute block. We changed the update schedule and the order of the lights independently. For the neural material, reversing only the lights under continuous evolution changed the measured weather response by 0.000510 RMS. With simultaneous observations the one-to-four-step solver change gave 0.001311 RMS drift. Assigning opposite light orders to the two schedules distorted this drift by about 0.000431 RMS. Averaging signed results across both assignments reduced the distortion to 0.00000106. Neither assignment reversed a sign. The comparison uses a training phase and continuous frost. It cannot quantify the effect on real ice.
+
 ### 5.5 Where should the effect of a wheel track end?
 
 The fixed stamp in §4.7 has no lateral transport. A real tread can change how water reaches nearby soil. [Jeřábek et al.](https://doi.org/10.1016/j.jhydrol.2022.128322) compared tilled plots with downslope tracks, cross-slope tracks and no tracks. They measured surface elevation at 1 cm spacing before and after simulated rain. Downslope tracks drained adjacent ground. A test that counted every physical change outside the initial imprint as a leak would penalize this mechanism.
