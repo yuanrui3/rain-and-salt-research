@@ -10,6 +10,8 @@ The [drying surface check](drying/README.md) uses invented geometry and clocks i
 
 ## Paired windshield histories
 
+The separate [meltwater calculation](interaction/Carryover.md) uses four published ratios from the two flat brass controls in [Rahman (2013), Table 4.2](https://www.ideals.illinois.edu/items/45554/bitstreams/134940/data.pdf). It tests a conditional mass balance. No source files, imagery or experimental traces are distributed. No model uses these numbers for fitting or evaluation.
+
 [pairs.jsonl](pairs.jsonl) and [finer.jsonl](finer.jsonl) contain matching histories, one JSON array per line. Each file has 1,536 rows. Each pair of consecutive rows shares an initial condition, two event blocks and a common ending. The first row places mild rain before freezing air. The second row swaps the first two blocks. Both branches then receive the same final weather.
 
 ```text
