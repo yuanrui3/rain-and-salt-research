@@ -336,6 +336,23 @@ def assignment(action):
 
 
 def acquisition(section):
+    codes = rows('penalties/codes.txt')
+    n, _, adjacent = one(codes, 'all')
+    need(int(n) == (2*218**3+218)//3 and int(adjacent) == 2*217**2, 'code count')
+    values = []
+    for channel in ('roughness', 'normal'):
+        need(all(D(v) == 0 for v in one(codes, 'base', 'drift', channel)), 'base drift')
+        base = D(one(codes, 'base', 'error', channel)[0])
+        neural = D(one(codes, 'neural', 'error', channel)[0])
+        need(base == D(one(codes, 'reference', 'drift', channel)[0]) and
+             0 < neural < base and D(one(codes, 'neural', 'drift', channel)[0]) > 0,
+             'conditional errors')
+        values.append((base, neural))
+    r, v = values
+    claim(section, f'{int(n):,} ordered quadruples with unchanged input contrast',
+          'the base produced zero drift', f'were {r[0]:.6f} and {v[0]:.6f}',
+          f'smaller errors of {r[1]:.6f} and {v[1]:.6f}',
+          'Here the target follows the supplied inputs')
     sweep = one(rows('contact/timing.txt'), 'single')
     need(sweep == ['rejected', '16', 'tilted', '8', 'flat', '0', 'exact', '0'],
          'single sweep')

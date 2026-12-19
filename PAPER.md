@@ -106,6 +106,8 @@ The [assignment rules](availability/Transfer.md) separate two kinds of exclusion
 
 ## 4. Interpretation and limits
 
+The reference matters when measuring drift. In a [separate check](penalties/Conditional.md), we gave each material and the analytic target the same four frost codes. Across 6,906,894 ordered quadruples with unchanged input contrast, the base produced zero drift but missed the target’s changing response. Its RMS errors in roughness and normal drift were 0.009881 and 0.003876. The neural material changed more and had smaller errors of 0.000372 and 0.000539. Here the target follows the supplied inputs. In the storm comparison the reference for each history is fixed, so faithfully rendering a spurious state change still counts against the full system.
+
 The most consequential distinction is between preserving the level of a quantity and preserving its response to a changed history. A smaller endpoint error can be useful even when most of it cancels in the contrast. A more stable contrast can coexist with a less accurate estimate of that contrast. Passing the state through a nonlinear material and a discrete interface adds another source of sensitivity.
 
 The three comparisons answer different questions. They use different synthetic groups and do not form an end-to-end test. A [separate recurrent correction](transition/README.md) improved rime but increased weather-order error on 128 development pairs. We retain the physical solver and the fitted material as controls. No result here establishes a learned advantage in a game, transfer to natural ice or a perceptible difference in motion.

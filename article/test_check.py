@@ -18,6 +18,10 @@ def run():
     paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
     check.check(paper)
     changes = [
+        ('6,906,894 ordered', '6,906,895 ordered', 'claim'),
+        ('were 0.009881 and', 'were 0.009882 and', 'claim'),
+        ('smaller errors of 0.000372', 'smaller errors of 0.000371', 'claim'),
+        ('Here the target follows', 'Here the target ignores', 'claim'),
         ('2,774 quadruples', '2,775 quadruples', 'claim'),
         ('1,876 had nonzero', '1,875 had nonzero', 'claim'),
         ('erased none', 'erased one', 'claim'),
@@ -77,6 +81,9 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('penalties/codes.txt', 'all', 3, '0', 'code count'),
+        ('penalties/codes.txt', 'base drift roughness', 3, '1', 'base drift'),
+        ('penalties/codes.txt', 'neural error normal', 3, '1', 'conditional errors'),
         ('penalties/grid.txt', 'total', 3, '1', 'finite grid checks'),
         ('penalties/grid.txt', 'created', 3, '1', 'finite grid erasures'),
         ('penalties/results.txt', 'both', 4, '8', 'loss projections'),

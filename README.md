@@ -42,7 +42,7 @@ python reproduce.py
 
 The [runner](reproduce.py) verifies the manifest, refits both models in a temporary directory, checks the resulting arrays, and compares experiment outputs to the reference reports. It leaves the checkout unchanged. A successful run ends with `All CPU checks passed.` For a quick file integrity check, run `python reproduce.py --verify-only`.
 
-The [article checks](article/check.py) compare 22 main article table values, the roughness decomposition and selected claims with released measurements. They cover the equal-shift grid, joint drift counts, pair 30’s contribution before coverage, sign accuracy denominators, surface assignments, 12 lighting gains and the timing counterexample. The [fault tests](article/test_check.py) change 50 claims and 17 input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
+The [article checks](article/check.py) compare 22 main article table values, the roughness decomposition and selected claims with released measurements. They cover the equal-shift and material grids, joint drift counts, pair 30’s contribution before coverage, sign accuracy denominators, surface assignments, 12 lighting gains and the timing counterexample. The [fault tests](article/test_check.py) change 54 claims and 20 input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
 
 ## Experiments
 
@@ -55,6 +55,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Does stabilizing thickness also stabilize shading? | [Six matched losses](penalties/README.md) | `python penalties/study.py` |
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
 | Can equal state shifts change the material contrast? | [Finite grid](penalties/Equal.md) | `python penalties/grid.py` and `python penalties/verify_grid.py` |
+| Can the most stable material miss the target response? | [Fixed input contrasts](penalties/Conditional.md) | `python penalties/codes.py` |
 | How many changed codes must cancel? | [Integer bounds](penalties/Cancellation.md) | `python penalties/counts.py` |
 | Does threshold position affect the comparison? | [Shared rounding](penalties/Shared.md) | `python penalties/test_threshold.py` |
 | Does the mean survive shading? | [Material interpolation](penalties/Interpolation.md) | `python penalties/nonlinear.py` |

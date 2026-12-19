@@ -57,7 +57,7 @@ def compare_lines(actual, expected, name):
                        'motion/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     if name in ('acquisition/results.txt', 'acquisition/speed.txt', 'acquisition/spatial.txt',
-                'acquisition/inverse.txt'):
+                'acquisition/inverse.txt', 'penalties/codes.txt'):
         atol, rtol = 1e-10, 0.
     if name == 'penalties/packing.txt':
         atol, rtol = 1e-14, 0.
@@ -159,6 +159,7 @@ def main():
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
         execute(work, 'penalties/verify_grid.py')
+        execute(work, 'penalties/codes.py', report='penalties/codes.txt')
         execute(work, 'penalties/test_threshold.py', report='penalties/test_threshold.txt')
         execute(work, 'penalties/nonlinear.py', report='penalties/nonlinear.txt')
         execute(work, 'penalties/stage_figure.py', report='penalties/stages.svg')
