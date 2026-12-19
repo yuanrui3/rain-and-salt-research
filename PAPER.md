@@ -309,6 +309,8 @@ We applied the [fixed lighting calculation](sensitivity/Lighting.md) to the 512 
 
 The table had lower endpoint error than the network throughout. Given exact states, it also had lower interaction error. With predicted states, the network had slightly lower interaction error under the four lights outside the viewing plane, by 0.0000023–0.0000123. The table retained lower interaction error under the eight lights in the plane. The two groups also differ in elevation and size. This small reversal is specific to the synthetic response metric. No independent photographs or perceptual judgments entered the comparison.
 
+A [post hoc omission test](sensitivity/Lighting.md#does-one-light-change-the-ranking) showed how fragile that reversal was. With predicted states, removing the light at 18° from the surface normal and 90° azimuth reversed all four apparent neural wins outside the plane. In each of the eight forecast comparisons, omitting at least one of the four surface phases also reversed the ranking. The phases contain different sets of nights. With exact states the table retained its advantage under every single omission. This evidence supports keeping the table as a control and leaves a neural advantage unestablished.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.
