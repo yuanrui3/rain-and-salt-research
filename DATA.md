@@ -31,6 +31,8 @@ Final weather lasts 2–12 minutes. The original pane heat-balance simulator use
 
 ## Generated tasks
 
+The [lighting transfer](sensitivity/Lighting.md) reuses the 512 training pairs, 64 probes, earlier material calibration and twelve synthetic directions. Both numerical replays use their own targets. No new observed measurements were collected.
+
 The [noise sensitivity experiment](sensitivity/README.md) reuses a single synthetic view from the drying tests. It computes deterministic contrasts under declared noise scales. No observations or calibration records go into those scales.
 
 The [cancellation check](cancellation/README.md) reuses the WeatherFlag and Combined forecasts on the training pairs. Analytic, table and neural materials receive the same predicted states. The figure and both replay summaries derive from the signed interactions in the [report](cancellation/results.txt).

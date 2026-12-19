@@ -1,0 +1,60 @@
+cell step group arm material endpoint interaction clipped_light clipped_half
+zero 2 plane 0.1877492968
+zero 2 outside 0.1771122557
+cell 2 plane Replay analytic 0.0000000000 0.0000000000 0 0
+cell 2 outside Replay analytic 0.0000000000 0.0000000000 0 0
+cell 2 plane Replay table 0.0003680609 0.0004078062 0 0
+cell 2 outside Replay table 0.0003805313 0.0004111558 0 0
+cell 2 plane Replay neural 0.0006051494 0.0006305142 0 0
+cell 2 outside Replay neural 0.0007287103 0.0007387888 0 0
+cell 2 plane WeatherFlag analytic 0.0246511786 0.0820315880 0 0
+cell 2 outside WeatherFlag analytic 0.0239277643 0.0776033553 0 0
+cell 2 plane WeatherFlag table 0.0247656705 0.0820333973 0 0
+cell 2 outside WeatherFlag table 0.0240432500 0.0776047269 0 0
+cell 2 plane WeatherFlag neural 0.0248412163 0.0820377997 0 0
+cell 2 outside WeatherFlag neural 0.0241382068 0.0775935475 0 0
+cell 2 plane Combined analytic 0.0178088084 0.0559630248 0 0
+cell 2 outside Combined analytic 0.0167074221 0.0509055248 0 0
+cell 2 plane Combined table 0.0179285337 0.0559708654 0 0
+cell 2 outside Combined table 0.0168272026 0.0509163318 0 0
+cell 2 plane Combined neural 0.0180053170 0.0559824089 0 0
+cell 2 outside Combined neural 0.0169280591 0.0509116148 0 0
+zero 10 plane 0.1910631014
+zero 10 outside 0.1800620649
+cell 10 plane Replay analytic 0.0000000000 0.0000000000 0 0
+cell 10 outside Replay analytic 0.0000000000 0.0000000000 0 0
+cell 10 plane Replay table 0.0003641781 0.0004106082 0 0
+cell 10 outside Replay table 0.0003767865 0.0004151787 0 0
+cell 10 plane Replay neural 0.0005985680 0.0006354701 0 0
+cell 10 outside Replay neural 0.0007210570 0.0007460170 0 0
+cell 10 plane WeatherFlag analytic 0.0251763829 0.0841489943 0 0
+cell 10 outside WeatherFlag analytic 0.0244130262 0.0796186387 0 0
+cell 10 plane WeatherFlag table 0.0252880802 0.0841507224 0 0
+cell 10 outside WeatherFlag table 0.0245258329 0.0796202022 0 0
+cell 10 plane WeatherFlag neural 0.0253617492 0.0841553818 0 0
+cell 10 outside WeatherFlag neural 0.0246178776 0.0796078710 0 0
+cell 10 plane Combined analytic 0.0183480603 0.0577748775 0 0
+cell 10 outside Combined analytic 0.0172034139 0.0527338811 0 0
+cell 10 plane Combined table 0.0184649739 0.0577807549 0 0
+cell 10 outside Combined table 0.0173206427 0.0527436454 0 0
+cell 10 plane Combined neural 0.0185401541 0.0577949156 0 0
+cell 10 outside Combined neural 0.0174191454 0.0527413853 0 0
+gain plane analytic True
+gain plane table True
+gain plane neural True
+lower 2 plane Replay table changed False
+lower 2 plane WeatherFlag table changed False
+lower 2 plane Combined table changed False
+lower 10 plane Replay table changed False
+lower 10 plane WeatherFlag table changed False
+lower 10 plane Combined table changed False
+gain outside analytic True
+gain outside table True
+gain outside neural True
+lower 2 outside Replay table changed False
+lower 2 outside WeatherFlag neural changed True
+lower 2 outside Combined neural changed True
+lower 10 outside Replay table changed False
+lower 10 outside WeatherFlag neural changed True
+lower 10 outside Combined neural changed True
+PASS half angles, signed contrasts, identical orders, previous scores and zero control
