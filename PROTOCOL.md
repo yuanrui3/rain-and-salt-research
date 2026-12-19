@@ -22,6 +22,8 @@ Before comparing views, require [fixed-state metadata](observability/README.md),
 
 Declare a [forecast, forced replay or endpoint rendering](availability/Plan.md) before comparing errors. A known weather path can test dynamics without testing the ability to forecast that path. A final coverage mask can isolate the appearance calculation while supplying part of the state a forecast would need to predict. Trace derived inputs back to their observations and release times. Compare methods with the same information.
 
+The [input checker](availability/README.md) distinguishes a coverage prediction computed from available inputs from a final mask supplied by the evaluator. It follows declared dependencies only. The [runtime test design](availability/Boundary.md) separately checks whether labels can affect their own excluded predictions.
+
 ## Experiments
 
 1. **Dynamics.** Compare the current solver at fine and coarse resolution, the existing order-bit baseline, a recurrent sequential model and a learned update over variable intervals. Include unordered and last-weather baselines. Give each history-aware method the same forcing path. Test the effect of removing each loss on absolute state, consistency under subdivision and paired physical differences.

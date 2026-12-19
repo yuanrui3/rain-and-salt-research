@@ -1,0 +1,13 @@
+grid 350 forecast=31 replay=7 endpoint=1 forbidden=131 invalid=180
+graphs 29295 forecast=567 replay=1512 endpoint=5040 forbidden=22176
+added_final_dependency 86490 weaker 0
+example computed_mask forecast defrost,forecast,initial
+example weather_summary replay defrost,forecast,initial,realized
+example measured_mask endpoint defrost,forecast,initial,measured_cover
+example proxy forbidden defrost,forecast,initial,score_image
+example midway forbidden defrost,forecast,initial,midway
+example delayed forbidden defrost,delayed,forecast,initial
+example revision forbidden defrost,forecast,initial,revision
+structural_rejections 14
+group_collisions 24 malformed_splits 4
+PASS metadata only

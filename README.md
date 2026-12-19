@@ -91,6 +91,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Can a pixel depth error conceal an action? | [Subpixel contact test](ray/README.md) | `python ray/check_ray.py` |
 | Can the measurement separate state, material and image changes? | [Calibration controls](calibration/README.md) | `python calibration/test_calibrate.py` |
 | Do both views observe the same ice? | [Synthetic visibility controls](observability/README.md) | `python observability/test_validate.py` |
+| What could the predictor know at issue time? | [Evidence and timing checks](availability/README.md) | `python availability/test_evidence.py` |
 | How does a table compare at similar size? | [Matched material control](lookup/README.md) | `python lookup/trial.py` |
 
 The single training commands in the subfolders can replace stored outputs. Use the top-level runner for a clean reproduction.
