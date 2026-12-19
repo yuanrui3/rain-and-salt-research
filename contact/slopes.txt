@@ -1,0 +1,7 @@
+cone agreement 5850 singleton ranges 2510 corners miss maximum 840
+height boxes 81 endpoint containment, shift, units, wider tilt PASS
+tilt 0 change -0.39087902 -0.39087902 decrease
+tilt 1/4 change -0.71607157 0.00000000 includes zero
+radius 1 secant 0 centre derivative 1
+radius 1/2 secant 3/4 centre derivative 1
+missing withheld, malformed rejected 11
