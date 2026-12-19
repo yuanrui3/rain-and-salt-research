@@ -1,0 +1,4 @@
+design positive negative zero unresolved finite lost
+main 244 244 9 799 81 94
+both 495 495 25 281 625 258
+naive reversed 60 spurious 48 missed 162 correct 1026

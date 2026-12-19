@@ -108,6 +108,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Can derived density change which predictor wins? | [Weighting linked measurements](interaction/Weights.md) | `python interaction/derived.py` |
 | Can a pixel depth error conceal an action? | [Subpixel contact test](ray/README.md) | `python ray/check_ray.py` |
 | Can the measurement separate state, material and image changes? | [Calibration controls](calibration/README.md) | `python calibration/test_calibrate.py` |
+| Can clipped highlights reveal a signed response? | [Saturation bounds](calibration/Signs.md) | `python calibration/clipping.py` |
 | Do both views observe the same ice? | [Synthetic visibility controls](observability/README.md) | `python observability/test_validate.py` |
 | What could the predictor know at issue time? | [Evidence and timing checks](availability/README.md) | `python availability/test_evidence.py` |
 | Are nights and surface patterns held out together? | [Assignment trace](availability/Transfer.md) | `python availability/assignment.py` |

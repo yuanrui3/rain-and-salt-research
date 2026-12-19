@@ -301,6 +301,10 @@ Three details affect how we could use such observations.
 
 Use the lake study to motivate a measurement design. Record the same patch under controlled illumination at matched view angles and monitor the incident field. Use a calibrated short exposure alongside the main exposure, checking registration and stationarity first. Preserve saturation flags and any valid one-sided constraints. Keep clipped observations outside the existing point-error comparison. A [separate instrument check](calibration/Clipping.md) asks when a signed effect might still be resolved. We used the published methods and qualitative observations only. No plot values were digitized or used to fit the shader.
 
+#### 5.1.2 Does a clipped reading always lose the direction of change?
+
+A [separate ideal sensor check](calibration/Signs.md) identified 488 strict interaction signs in 1,296 constructed tuples with one exposure. Adding a compatible half exposure raised this to 990. Treating the original saturated values as exact instead reversed 60 signs at fixed panel values. The distinction matters for directional highlights. A one-sided constraint can sometimes settle which action response is larger while leaving its magnitude unbounded.
+
 ### 5.2 Can the instruments resolve the physical contrast?
 
 We propose [separate calibration of six measurement channels](calibration/Plan.md). We group repeats by storm family, surface and camera path. For each configuration we add an encoding allowance to the largest null residual among fitting groups. Independent development groups must keep every null within that bound and resolve known perturbations in the expected direction. We then select eligible points using reference evidence alone. The same points apply to every candidate. Missing predictions on eligible points remain failures.
