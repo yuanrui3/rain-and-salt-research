@@ -1,0 +1,57 @@
+lookup statistic channel all_rms all_max one_rms one_max
+lookup drift roughness 0.009870406977 0.034569216678 0.000268768119 0.000606499452
+lookup drift normal 0.003796242639 0.012586916860 0.000101615454 0.000194333344
+lookup error roughness 0.000070175550 0.000203549265 0.000004795447 0.000014014933
+lookup error normal 0.000594691612 0.001956424674 0.000027248205 0.000075675245
+roughness all fidelity lookup
+base S E 0.000000000000000e+00 9.762480832651404e-05
+base minimum 0.00000000000000 0.49362578813596 left base+frozen right base+frozen+neural
+base within_tol 0.00000000000000 0.49362578818790 left base+frozen right base+frozen+neural
+frozen S E 0.000000000000000e+00 9.762480832651404e-05
+frozen minimum 0.00000000000000 0.49362578813596 left base+frozen right base+frozen+neural
+frozen within_tol 0.00000000000000 0.49362578818790 left base+frozen right base+frozen+neural
+neural S E 9.503199891996959e-05 1.385045078208091e-07
+neural minimum 0.49362578813596 0.94712878930678 left base+frozen+neural right neural+lookup
+neural within_tol 0.49362578808402 0.94712879326480 left base+frozen+neural right neural+lookup
+lookup S E 9.742493389083090e-05 4.924607760760048e-09
+lookup minimum 0.94712878930678 1.00000000000000 left neural+lookup right lookup
+lookup within_tol 0.94712878534875 1.00000000000000 left neural+lookup right lookup
+roughness one fidelity lookup
+base S E 0.000000000000000e+00 7.206794119014399e-08
+base minimum 0.00000000000000 0.49407738603962 left base+frozen right base+frozen+neural
+base within_tol 0.00000000000000 0.49407745635681 left base+frozen right base+frozen+neural
+frozen S E 0.000000000000000e+00 7.206794119014399e-08
+frozen minimum 0.00000000000000 0.49407738603962 left base+frozen right base+frozen+neural
+frozen within_tol 0.00000000000000 0.49407745635681 left base+frozen right base+frozen+neural
+neural S E 7.026409497629515e-08 1.193039879610578e-10
+neural minimum 0.49407738603962 0.95344113474433 left base+frozen+neural right neural+lookup
+neural within_tol 0.49407731572243 0.95344596913195 left base+frozen+neural right neural+lookup
+lookup S E 7.223630161487147e-08 2.299630855048930e-11
+lookup minimum 0.95344113474433 1.00000000000000 left neural+lookup right lookup
+lookup within_tol 0.95343630035672 1.00000000000000 left neural+lookup right lookup
+normal all fidelity neural
+base S E 0.000000000000000e+00 1.502422529244640e-05
+base minimum 0.00000000000000 0.39856447441980 left base right base+frozen
+base within_tol 0.00000000000000 0.39856453032674 left base right base+frozen
+frozen S E 7.129069948551373e-08 1.491664731682159e-05
+frozen minimum 0.39856447441980 0.48656461240231 left base+frozen right frozen+neural
+frozen within_tol 0.39856441851286 0.48656461275337 left base+frozen right frozen+neural
+neural S E 1.393149713593827e-05 2.910040158246965e-07
+neural minimum 0.48656461240231 1.00000000000000 left frozen+neural right neural
+neural within_tol 0.48656461205126 1.00000000000000 left frozen+neural right neural
+lookup S E 1.441145817744276e-05 3.536581128943228e-07
+lookup minimum empty
+lookup within_tol empty
+normal one fidelity neural
+base S E 0.000000000000000e+00 1.095367791772695e-08
+base minimum 0.00000000000000 0.39067255615212 left base right base+frozen
+base within_tol 0.00000000000000 0.39074767456328 left base right base+frozen
+frozen S E 5.200756380524415e-11 1.087256232510297e-08
+frozen minimum 0.39067255615212 0.48856877508520 left base+frozen right frozen+neural
+frozen within_tol 0.39059743774096 0.48856925519312 left base+frozen right frozen+neural
+neural S E 1.022823560978771e-08 2.201403121291235e-10
+neural minimum 0.48856877508520 1.00000000000000 left frozen+neural right neural
+neural within_tol 0.48856829497727 1.00000000000000 left frozen+neural right neural
+lookup S E 1.032570050138354e-08 7.424646946172202e-10
+lookup minimum empty
+lookup within_tol empty

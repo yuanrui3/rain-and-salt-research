@@ -18,6 +18,10 @@ def run():
     paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
     check.check(paper)
     changes = [
+        ('roughness drift error was smaller', 'roughness drift error was larger', 'claim'),
+        ('normal drift error was larger', 'normal drift error was smaller', 'claim'),
+        ('0.000595 versus', '0.000596 versus', 'claim'),
+        ('Both rankings held', 'Rankings reversed', 'claim'),
         ('6,906,894 ordered', '6,906,895 ordered', 'claim'),
         ('were 0.009881 and', 'were 0.009882 and', 'claim'),
         ('smaller errors of 0.000372', 'smaller errors of 0.000371', 'claim'),
@@ -81,6 +85,10 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('penalties/table.txt', 'lookup error roughness', 3, '1', 'lookup ranking'),
+        ('penalties/table.txt', 'lookup error normal', 5, '0', 'lookup ranking'),
+        ('penalties/table.txt', 'roughness one fidelity', 3, 'neural', 'lookup ranking'),
+        ('penalties/table.txt', 'normal all fidelity', 3, 'lookup', 'lookup ranking'),
         ('penalties/codes.txt', 'all', 3, '0', 'code count'),
         ('penalties/codes.txt', 'base drift roughness', 3, '1', 'base drift'),
         ('penalties/codes.txt', 'neural error normal', 3, '1', 'conditional errors'),

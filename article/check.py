@@ -353,6 +353,18 @@ def acquisition(section):
           'the base produced zero drift', f'were {r[0]:.6f} and {v[0]:.6f}',
           f'smaller errors of {r[1]:.6f} and {v[1]:.6f}',
           'Here the target follows the supplied inputs')
+    fitted = rows('penalties/table.txt')
+    for channel, direction, best in (('roughness', 'smaller', 'lookup'),
+                                     ('normal', 'larger', 'neural')):
+        table_err = list(map(D, one(fitted, 'lookup', 'error', channel)))
+        network = list(map(D, one(codes, 'neural', 'error', channel)))
+        for i, shifts in ((0, 'all'), (2, 'one')):
+            gap = table_err[i]**2 - network[i]**2
+            need((gap < -D('1e-14') if best == 'lookup' else gap > D('1e-14'))
+                 and one(fitted, channel, shifts, 'fidelity') == [best], 'lookup ranking')
+        claim(section, f'{channel} drift error was {direction}',
+              f'({table_err[0]:.6f} versus {network[0]:.6f} RMS)')
+    claim(section, 'Both rankings held for shifts of one code')
     sweep = one(rows('contact/timing.txt'), 'single')
     need(sweep == ['rejected', '16', 'tilted', '8', 'flat', '0', 'exact', '0'],
          'single sweep')
