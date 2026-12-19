@@ -14,6 +14,7 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 - **A material can preserve a state error.** The streaming predictor retained substantial frost in [11 of 181 clear histories](coupled/melt.txt), even though the material itself clears perfectly when given zero.
 - **A simple physical control was hard to beat.** In [128 development pairs](transition/README.md), a learned correction reduced rime error but increased errors in heat and the effect of swapping two weather events.
+- **Weather changed the response to defrost.** In [512 training nights](interaction/README.md), reversing rain and cold changed the effect of idling with defrost. The direction varied across nights. On the same synthetic plane, coarsening the physical replay changed the material errors more than switching between the network and the fitted table.
 - **Model size changed the conclusion.** A network beat a small quadratic approximation of surface detail. A [similarly sized fitted table](lookup/README.md) then beat the network on all four measures when given accurate state.
 
 These are exploratory results on synthetic data. They do not establish improved photorealism, real-time performance, or the accuracy of natural ice forecasts.
@@ -46,6 +47,8 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | Is learning the thermal update worthwhile? | [Free rollout versus physical solvers](transition/README.md) | `python transition/rollout.py` |
 | Can prior observations identify wind exposure? | [Discrete inverse problem](shelter/README.md) | `python shelter/check.py` |
 | Does the benefit survive measurement noise and intermediate sites? | [Exposure sensitivity](exposure/REPORT.md) | `python exposure/study.py --check` |
+| How does weather order change the effect of defrost? | [Interaction across four matched outcomes](interaction/README.md) | `python interaction/contrast.py` |
+| Do both views observe the same ice? | [Synthetic visibility controls](observability/README.md) | `python observability/test_validate.py` |
 | How does a table compare at similar size? | [Matched material control](lookup/README.md) | `python lookup/trial.py` |
 
 The single training commands in the subfolders can replace stored outputs. Use the top-level runner for a clean reproduction.

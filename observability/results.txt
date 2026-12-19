@@ -1,0 +1,32 @@
+locked swap usable 1
+stage invalid changed stage_mm
+history invalid changed history
+clock invalid changed time_s
+exposure invalid changed exposure_ev
+automatic exposure invalid unlocked exposure
+mask invalid changed mask
+state invalid changed state
+light invalid changed light
+build invalid changed build
+geometry invalid changed geometry
+surface invalid changed surface
+variant invalid wrong shader for comparison
+calibration invalid different calibration
+camera invalid pixel mismatch
+position invalid changed anchor xyz_m
+support invalid changed anchor film
+physical state invalid changed anchor rime
+incomplete invalid 'sample'
+nonfinite invalid nonfinite or invalid scalar
+invalid rotation invalid reflected camera
+duplicated anchor invalid duplicate anchor
+bad pixel invalid pixel mismatch
+occluded unobservable 0
+depth_mismatch unobservable 0
+other_surface unobservable 0
+missing_sample unobservable 0
+no shared positive unobservable 0
+disjoint unobservable 0
+lateral usable 1
+quarter turn usable 1
+stationary motion invalid wrong camera for comparison

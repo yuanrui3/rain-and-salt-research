@@ -1,0 +1,17 @@
+512 training nights. Idle minus parked under wet-first minus cold-first.
+Reference scalar positive, negative, unresolved: 486 22 4
+Scalar MAE zero interaction, 10 s, 60 s: 0.65502590 0.03067060 0.19299444
+Interaction errors: roughness MAE, mean normal vector distance
+zero interaction 0.29766620 0.03457094
+2 reference 0.00000000 0.00000000
+2 neural 0.00091818 0.00110569
+2 lookup 0.00007425 0.00075707
+10 reference 0.01375491 0.00162127
+10 neural 0.01414725 0.00238438
+10 lookup 0.01376482 0.00210452
+60 reference 0.08778667 0.01026985
+60 neural 0.08790732 0.01075230
+60 lookup 0.08778909 0.01057036
+2 neural minus 2 lookup mean 0.00084393 0.00034862 lower 0.00080544 0.00032808 upper 0.00088087 0.00036913
+60 neural minus 2 neural mean 0.08698914 0.00964661 lower 0.07750387 0.00852260 upper 0.09661116 0.01077557
+PASS paired inputs, signed controls, scalar reference, unit normals and mask checks
