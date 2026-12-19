@@ -1,0 +1,15 @@
+scene rule visible hidden false-reject false-visible abstain-visible abstain-hidden
+clear nearest 64 0 48 0 0 0
+clear same-id 64 0 0 0 0 0
+clear certified 64 0 0 0 0 0
+full nearest 0 64 0 0 0 0
+full same-id 0 64 0 0 0 0
+full certified 0 64 0 0 0 0
+edge nearest 32 32 24 0 0 0
+edge same-id 32 32 0 0 32 32
+edge certified 32 32 0 0 32 32
+strip nearest 48 16 36 4 0 0
+strip same-id 48 16 0 16 0 0
+strip certified 48 16 0 0 48 16
+action checks, early eviction errors, post-mask leaks: 48 4 0
+9 s visible boundary contrasts of 64, nearest, same-id, certified: 16 64 64

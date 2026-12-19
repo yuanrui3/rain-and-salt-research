@@ -93,9 +93,21 @@ We repeated the contrast at 64 fixed points per night using a common tangent fra
 
 A [synthetic metadata check](observability/README.md) held history, physical state, geometry, light and exposure fixed while varying either the shader or the camera. It recovered the shared point in all three positive fixtures, withheld scores for six pairs without shared visible support and rejected 23 invalid comparisons. One constructed pair contained five anchors per view but only one eligible positive correspondence. Missing depth at that point left no basis for scoring stability. These are interface checks. They establish neither the visibility of real ice detail nor the visual quality of the renderer.
 
+#### 4.7.1 Can a depth lookup obscure a contact?
+
+On a [constructed plane](ray/README.md), substituting the nearest pixel depth for depth at the projected anchor falsely rejected all 48 unobstructed tilted poses at the synthetic tolerance. Interpolating reciprocal axial depth recovered all 48. But a narrow foreground strip fell between samples. Matching surrounding face IDs admitted all 16 hidden points in that scene. With independent knowledge of geometry we could abstain at every boundary, also excluding 80 visible points across two boundary scenes. The same four samples alone cannot certify visibility.
+
+We then compared one prescribed scrape to an untouched branch through thaw and later record removal. Direct event predicates agreed with all 48 branch replays using one, two, four or eight partitions. At nine seconds the two branches had distinct normal and roughness outputs. The nearest-depth control left just 16 of 64 clear views eligible to inspect that transition. Four deliberately premature evictions caused state errors that disappeared after masking. This test gives no evidence about actual renderer noise or realism. Its synthetic action is a binary change at one point.
+
 ## 5. Evaluation still required
 
 The [proposed experiment](PROTOCOL.md) compares predictor and renderer independently, then together. The decisive outcome would be improved realism with correct physical contrasts, stable moving views and a measurable cost advantage over competitive alternatives. A negative result could show that an ordinary solver with neural shading is preferable, or that physical material control already accounts for the apparent gain.
+
+### 5.1 Can the instruments resolve the physical contrast?
+
+We propose [separate calibration of six measurement channels](calibration/Plan.md). We group repeats by storm family, surface and camera path. For each configuration we add an encoding allowance to the largest null residual among fitting groups. Independent development groups must keep every null within that bound and resolve known perturbations in the expected direction. We then select eligible points using reference evidence alone. The same points apply to every candidate. Missing predictions on eligible points remain failures.
+
+Within each branch we check geometry against axial depth and projected location. Across matched branches we track the signed physical contrast, normal angle, roughness change and image contrast separately. A point can show a physical response without a detectable image change. Disappearing ice belongs in a coverage comparison. A point that is clear in both branches can still expose a stale prediction before masking. The [offline controls](calibration/README.md) exercise these distinctions on invented values only. Real measurement bounds and visual significance remain unknown.
 
 ## 6. Reproduction and limitations
 

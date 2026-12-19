@@ -16,6 +16,8 @@ Begin with the paired frost experiment for continuity. A second process should i
 
 Anchor paired labels to a converged physical replay, with an independent step-size check. Use registered high-detail physical material references with known lighting for supervised appearance, and independent real footage or photographs for realism judgments. Do not interpret agreement with the engine’s own shader as photorealism. A still cannot establish temporal stability.
 
+Before comparing views, require [fixed-state metadata](observability/README.md), [independent channel controls](calibration/Plan.md) and consistent [depth sampling](ray/README.md). Record how geometry certifies visibility at the continuous anchor. A matching set of pixel-centre IDs alone is insufficient. If visibility cannot be verified, retain the physical comparison and report the missing visual evidence.
+
 ## Experiments
 
 1. **Dynamics.** Compare the current solver at fine and coarse resolution, the existing order-bit baseline, a recurrent sequential model and a learned update over variable intervals. Include unordered and last-weather baselines. Give each history-aware method the same forcing path. Test the effect of removing each loss on absolute state, consistency under subdivision and paired physical differences.

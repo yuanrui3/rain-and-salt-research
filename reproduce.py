@@ -111,6 +111,8 @@ def main():
         execute(work, 'likelihood/check_noise.py', report='likelihood/results.txt')
         execute(work, 'exposure/verify.py')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
+        execute(work, 'calibration/test_calibrate.py', report='calibration/results.txt')
+        execute(work, 'ray/check_ray.py', report='ray/results.txt')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
     print('All CPU checks passed.')
 

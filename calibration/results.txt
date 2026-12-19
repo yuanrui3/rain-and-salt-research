@@ -1,0 +1,18 @@
+Synthetic calibration only. Six channels verified. Reversed group order agrees.
+Inputs at the geometric bounds pass. A signal at its bound is unresolved.
+Isolated channel failures 34 boundary and missing probes 18
+Reference fixture      state          material route   image          joint
+observable             resolved       shared           resolved       True
+below image bound      resolved       shared           below bound    False
+state only             resolved       shared           below bound    False
+image only             below bound    shared           resolved       False
+negative action        resolved       shared           resolved       True
+absent signal          resolved       shared           unavailable    False
+clipped                resolved       shared           unavailable    False
+occlusion              resolved       unobservable     unavailable    False
+other surface          resolved       unobservable     unavailable    False
+wet to clear           resolved       boundary         resolved       False
+clear to wet           resolved       boundary         resolved       False
+both clear             resolved       leakage          resolved       False
+Rejected invalid inputs 29
+No actual depth tolerance, visibility, action effect or appearance ranking inferred.
