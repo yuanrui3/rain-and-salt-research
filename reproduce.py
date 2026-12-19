@@ -39,7 +39,7 @@ def compare_lines(actual, expected, name):
                 'contact/offset.txt', 'contact/slopes.txt', 'contact/paired.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt',
                 'availability/assignment.txt', 'availability/assignment.svg', 'availability/crossing.txt',
-                'availability/variance.txt', 'penalties/counts.txt',
+                'availability/variance.txt', 'penalties/counts.txt', 'penalties/test_threshold.txt',
                 'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
                 'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt'):
         if actual.splitlines() != expected.splitlines():
@@ -153,6 +153,7 @@ def main():
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
+        execute(work, 'penalties/test_threshold.py', report='penalties/test_threshold.txt')
         execute(work, 'penalties/stage_figure.py', report='penalties/stages.svg')
         execute(work, 'shelter/verify.py')
         execute(work, 'exposure/study.py', '--check')

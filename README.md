@@ -55,6 +55,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Does stabilizing thickness also stabilize shading? | [Six matched losses](penalties/README.md) | `python penalties/study.py` |
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
 | How many changed codes must cancel? | [Integer bounds](penalties/Cancellation.md) | `python penalties/counts.py` |
+| Does threshold position affect the comparison? | [Shared rounding](penalties/Shared.md) | `python penalties/test_threshold.py` |
 | Did thickness and shading drift change together? | [Pair counts and sensitivity to omissions](penalties/Concentration.md) | `python penalties/influence.py` |
 | Where did the drift increase start? | [From rime to shaded ice](penalties/Path.md) | `python penalties/stages.py` |
 | Does surface detail stay attached when a camera moves? | [Planar reprojection and mask checks](materials/README.md) | `python materials/check.py` |

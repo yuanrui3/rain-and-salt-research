@@ -84,6 +84,8 @@ A [retrospective breakdown](penalties/Concentration.md) found that 67 of 164 pai
 
 The [integer reconstruction](penalties/Cancellation.md) isolates an important difference between the representations. In code units, pair 30 contributes about 0.277 to a net increase of 0.0915 in the sum of squared continuous input drifts. After rounding, its squared drift is one under both weights. The entire increase from 23 to 34 squared codes comes from the other pairs collectively. These totals precede coverage and cannot identify the contribution of that pair to final shading.
 
+An [exact shared-threshold check](penalties/Shared.md) shows why independent rounding errors are an unreliable model of the contrast. A common offset preserved its mean before shading. The variance could be larger or smaller than with independent offsets. The ordering of two invented records reversed over one quarter of the offset range. We have no corresponding frequency estimate for the storm comparison.
+
 ### 4.3 Registration on a plane
 
 The [registration test](materials/README.md) observes an unchanged analytic plane from two perspectives. Evaluating the same recovered coordinates directly gave maximum channel drift below 5 × 10⁻¹⁵. Sampling the second 256 × 256 view bilinearly produced mean absolute discrepancies between 0.000267 and 0.000277. Changing the detail seed in that view increased discrepancies to 0.01965–0.04144. This negative control can detect a strong registration error. It does not test a changing mesh, reflections, occlusion or a temporal reconstruction algorithm.
