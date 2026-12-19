@@ -63,6 +63,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | Can a smaller search preserve both physical and material accuracy? | [Six error margins](inverse-cost/README.md) | `python inverse-cost/verify.py` |
 | Does the history benefit depend on the integration step? | [Two-second reference](integration/README.md) | `python integration/replay.py` |
 | What happens with new storms and sites? | [Wind exposure development comparison](development/README.md) | `python development/study.py` |
+| Why was the gain smaller for weather order? | [Shared errors and paired uncertainty](development/Shared.md) | `python development/interpretation.py` |
 | Does the noise model affect the inferred state? | [Clipped observations](likelihood/README.md) | `python likelihood/check_noise.py` |
 | How does weather order change the effect of defrost? | [Interaction across four matched outcomes](interaction/README.md) | `python interaction/contrast.py` |
 | How much action information does a frost reading lose? | [Snapshot error bounds](memory/README.md) | `python memory/bound.py` and `python memory/audit.py` |

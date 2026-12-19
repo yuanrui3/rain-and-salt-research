@@ -35,7 +35,8 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
-                'contact/witness.txt', 'penalties/trace.txt'):
+                'contact/witness.txt', 'penalties/trace.txt',
+                'development/interpretation.txt', 'development/shared.svg'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
         return
@@ -143,6 +144,8 @@ def main():
         execute(work, 'inverse-cost/verify.py')
         execute(work, 'integration/replay.py', report='integration/results.txt')
         execute(work, 'development/study.py', report='development/results.txt')
+        execute(work, 'development/interpretation.py', report='development/interpretation.txt')
+        execute(work, 'development/figure.py', report='development/shared.svg')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
         execute(work, 'calibration/test_calibrate.py', report='calibration/results.txt')
         execute(work, 'ray/check_ray.py', report='ray/results.txt')

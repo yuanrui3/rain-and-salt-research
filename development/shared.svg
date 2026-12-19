@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="456" viewBox="0 0 1060 456">
+<title>Ice thickness error with one or three readings</title>
+<desc>Most of the decrease is in the same-direction error shared by the two weather orders. The contribution from half the weather-order error falls only slightly.</desc>
+<rect x="0" y="0" width="1060" height="456" fill="#f6f9f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="48" font-size="29" font-weight="700" text-anchor="start" fill="#132f36">Where did the reduction in thickness error come from?</text>
+<text x="36" y="81" font-size="19" font-weight="400" text-anchor="start" fill="#45626a">96 simulated storms with wind  ·  4,096 exposure candidates  ·  continuous reference</text>
+<rect x="36" y="108" width="16" height="16" fill="#146d68"/>
+<text x="62" y="122" font-size="18" font-weight="400" text-anchor="start" fill="#132f36">Shared error magnitude</text>
+<rect x="324" y="108" width="16" height="16" fill="#c76b27"/>
+<text x="350" y="122" font-size="18" font-weight="400" text-anchor="start" fill="#132f36">Half the error in the effect of weather order</text>
+<text x="1020" y="122" font-size="18" font-weight="700" text-anchor="end" fill="#132f36">Total MAE (µm)</text>
+<rect x="207" y="154" width="1" height="140" fill="#cddad8"/>
+<text x="207" y="319" font-size="16" font-weight="400" text-anchor="middle" fill="#45626a">0</text>
+<rect x="375" y="154" width="1" height="140" fill="#cddad8"/>
+<text x="375" y="319" font-size="16" font-weight="400" text-anchor="middle" fill="#45626a">4</text>
+<rect x="543" y="154" width="1" height="140" fill="#cddad8"/>
+<text x="543" y="319" font-size="16" font-weight="400" text-anchor="middle" fill="#45626a">8</text>
+<rect x="711" y="154" width="1" height="140" fill="#cddad8"/>
+<text x="711" y="319" font-size="16" font-weight="400" text-anchor="middle" fill="#45626a">12</text>
+<rect x="879" y="154" width="1" height="140" fill="#cddad8"/>
+<text x="879" y="319" font-size="16" font-weight="400" text-anchor="middle" fill="#45626a">16</text>
+<text x="36" y="195" font-size="19" font-weight="700" text-anchor="start" fill="#132f36">One reading</text>
+<rect x="207" y="167" width="627.0906390000" height="42" fill="#146d68"/>
+<rect x="834.0906390000" y="167" width="36.6228870000" height="42" fill="#c76b27"/>
+<text x="219" y="195" font-size="19" font-weight="700" text-anchor="start" fill="#ffffff">14.931</text>
+<text x="879.713526000" y="195" font-size="17" font-weight="700" text-anchor="start" fill="#833f17">0.872</text>
+<text x="1020" y="195" font-size="21" font-weight="700" text-anchor="end" fill="#132f36">15.803</text>
+<text x="36" y="266" font-size="19" font-weight="700" text-anchor="start" fill="#132f36">Three readings</text>
+<rect x="207" y="238" width="184.3106790000" height="42" fill="#146d68"/>
+<rect x="391.3106790000" y="238" width="32.2479570000" height="42" fill="#c76b27"/>
+<text x="219" y="266" font-size="19" font-weight="700" text-anchor="start" fill="#ffffff">4.388</text>
+<text x="432.558636000" y="266" font-size="17" font-weight="700" text-anchor="start" fill="#833f17">0.768</text>
+<text x="1020" y="266" font-size="21" font-weight="700" text-anchor="end" fill="#132f36">5.156</text>
+<rect x="36" y="343" width="984" height="1" fill="#bdceca"/>
+<text x="36" y="382" font-size="21" font-weight="700" text-anchor="start" fill="#132f36">Shared error fell by 10.542 µm. Half the effect error fell by 0.104 µm.</text>
+<text x="36" y="420" font-size="17" font-weight="400" text-anchor="start" fill="#45626a">Each bar averages matched sites and storms. Components and totals are rounded independently.</text>
+</g></svg>

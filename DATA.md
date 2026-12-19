@@ -66,6 +66,8 @@ The [96 input records](development/storms.jsonl) are complete synthetic storms f
 
 The 16 development exposures are the midpoints of 16 equal bins on [0, 1]. The fit searches separate banks of 128 and 4,096 midpoints. No true site belongs to either bank or to the earlier training sites. The [reader](development/generator.py) loads the recorded values directly. The [scorer](development/score.py) validates the original input digest over array shapes and little-endian float64 values before scoring. This fixture contains no target labels or fitted estimates.
 
+The [interpretation audit](development/Shared.md) uses only the rounded [development report](development/results.txt). Its two pairing examples are constructed residuals. No additional weather sequences or stored storm scores enter that calculation.
+
 ## Stored arrays and reproducibility
 
 The two NumPy archives contain only arrays. Load them with `allow_pickle=False`. [Predictions](dynamics/predictions.npz) include row identifiers, split membership, reference intensities and model outputs. [Fitted parameters](materials/calibration.npz) include the two polynomial controls and the network weights. The [runner](reproduce.py) removes the copies of both archives in a temporary directory, refits the models, compares arrays, and then evaluates the released snapshots.

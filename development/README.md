@@ -6,7 +6,7 @@
 
 ## The history comparison
 
-The [interpretation audit](Interpretation.md) separates endpoint error from error in the signed effect of weather order. It uses the published summary rows and no new storm data.
+The [interpretation audit](Shared.md) shows that about 99% of the decrease in endpoint error came from the part that cancels when subtracting the two orders. It also explains why the endpoint interval cannot quantify uncertainty in the weather-order result.
 
 Each observation provided three 8-bit channels of ice cover, thickness and frost. A physical parameter search inferred a hidden local exposure, then replayed both orders of the wet and dry weather blocks. The suffix forcing was the same between the windy and calm observation conditions. The table below uses the 4,096-candidate search for both history lengths. Both scoring references use the same initial states and observations. All intervals resample complete storms.
 
