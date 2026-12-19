@@ -233,6 +233,16 @@ We [counted possible date splits](surveys/README.md) using the journal's [Table 
 
 The table lists 21 dates in 2020 while §2.3 describes 13 simulations that year. We need a mapping from dates to runs before assigning groups. In 2021 three listed locations share one monitored slope. We would keep related plots, storms and reference scans together. These data could test surface displacement after a time gap. They cannot by themselves establish an effect of contact or supply optical roughness targets. We evaluated no field outcomes.
 
+### 5.7 A directional test on a drying surface
+
+Columbia's time-varying BRDF collection offers a complementary test of reflectance. The [sample list](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php) describes drying clay and cement, each with 30 scans spaced five minutes apart. The [instrument](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/doc.php) uses four cameras and three successive light sweeps totalling 36 seconds. A scan occupies 12% of that nominal interval. We cannot assume constant moisture during a scan.
+
+The [measurement format](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/format.php) describes radiance averaged over a patch. This removes the spatial signal required to verify attached detail. A narrower question remains. Can a time-dependent material predict a direction excluded from fitting? Use clay to develop the procedure and reserve cement as a separate replication with refitting. Neither would count as an independent repetition on the same material.
+
+Before looking at sample radiance, verify timestamps, directional coverage and the camera-specific calibration from the separate reflectance standard. Reserve one entire camera across all times. Exclude published sample fits that may have used its measurements. Compare with a time-independent fit and a model that changes diffuse colour alone. Check whether a change in highlight width is distinguishable from a change in amplitude under the recorded directions. If the directions are coplanar, the reflection ambiguity in §5.3 can survive a camera holdout. Without a bound on within-scan drift, report predictive discrepancies only.
+
+We reviewed documentation only. The [research-use terms](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php) restrict redistribution and commercial use. No measurements enter this release.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.
