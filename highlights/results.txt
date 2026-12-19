@@ -1,0 +1,37 @@
+static  valid 8000/8000  clipped 0  threshold 0.500000000
+method     patch MAE    p95 error          IoU  empty    panel MAE
+mean     0.000000000  0.000000000           NA     20  0.000000000
+nearest  0.000000000  0.000000000           NA     20  0.000000000
+linear   0.000000000  0.000000000           NA     20  0.000000000
+Linear minus best control +0.000000000  panel drift 0.000000000
+surface  valid 8000/8000  clipped 0  threshold 0.500757599
+method     patch MAE    p95 error          IoU  empty    panel MAE
+mean     0.009655952  0.004398823  1.000000000      0  0.000000000
+nearest  0.008773613  0.003996868  1.000000000      0  0.000000000
+linear   0.000000000  0.000000000  1.000000000      0  0.000000000
+Linear minus best control -0.008773613  panel drift 0.000000000
+local  valid 8000/8000  clipped 0  threshold 0.500757599
+method     patch MAE    p95 error          IoU  empty    panel MAE
+mean     0.009655952  0.004398823  1.000000000      0  0.000000000
+nearest  0.008773613  0.003996868  1.000000000      0  0.000000000
+linear   0.000000000  0.000000000  1.000000000      0  0.000000000
+Linear minus best control -0.008773613  panel drift 0.000000000
+global  valid 8000/8000  clipped 0  threshold 0.505596924
+method     patch MAE    p95 error          IoU  empty    panel MAE
+mean     0.018239021  0.031757355  1.000000000      0  0.008583069
+nearest  0.016572380  0.028855438  1.000000000      0  0.007798767
+linear   0.000000000  0.000000000  1.000000000      0  0.000000000
+Linear minus best control -0.016572380  panel drift 0.019325256
+transient  valid 8000/8000  clipped 0  threshold 0.500000000
+method     patch MAE    p95 error          IoU  empty    panel MAE
+mean     0.003906250  0.053125000  0.000000000     10  0.000000000
+nearest  0.003906250  0.053125000  0.000000000     10  0.000000000
+linear   0.003906250  0.053125000  0.000000000     10  0.000000000
+Linear minus best control +0.000000000  panel drift 0.000000000
+rank  valid 8000/8000  clipped 0  threshold 0.500757599
+method     patch MAE    p95 error          IoU  empty    panel MAE
+mean     0.009655952  0.004398823  1.000000000      0  0.000000000
+nearest  0.009012222  0.004105568  1.000000000      0  0.000000000
+linear   0.001776695  0.000809383  1.000000000      0  0.000000000
+Linear minus best control -0.007235527  panel drift 0.000000000
+PASS scalar references, bright sets, tie rule, excluded data and paired controls

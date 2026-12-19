@@ -36,7 +36,7 @@ def check_files():
 def compare_lines(actual, expected, name):
     # The reference replay measures changes smaller than the general fit tolerance.
     precise = name in ('inverse-cost/results.txt', 'integration/results.txt',
-                       'development/results.txt')
+                       'development/results.txt', 'highlights/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -125,6 +125,7 @@ def main():
         execute(work, 'footprint/replay.py', report='footprint/results.txt')
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
+        execute(work, 'highlights/study.py', report='highlights/results.txt')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
     print('All CPU checks passed.')
 
