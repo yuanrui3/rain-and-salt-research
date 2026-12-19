@@ -1,0 +1,4 @@
+full joint 351 singleton among joint 229 extra rejections 274 pair failures 0
+flat joint 111 singleton among joint 109 extra rejections 114 pair failures 400
+restricted joint 184 singleton among joint 143 extra rejections 216 pair failures 225
+PASS 1875 vertex comparisons, witness, axis swap, scaling, malformed 10

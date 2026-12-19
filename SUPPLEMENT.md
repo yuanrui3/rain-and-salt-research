@@ -343,6 +343,10 @@ We propose a [geometric control](contact/Slopes.md) for these comparisons. Befor
 
 In a [constructed diffuse example](contact/Relief.md) changing one height decreased brightness by 0.390879 at constant gain. Independent slope uncertainty allowed a change anywhere from −0.716072 to zero. Two exact methods agreed in 5,850 checks. Testing only the extreme pairs of slopes would have understated the maximum in 840. These are checks of a geometric control at a declared spacing. They cannot determine microscopic roughness or a learned correction.
 
+#### 5.5.4 Could individually plausible measurements be inconsistent together?
+
+Under [four opposed calibration lights](contact/Opposed.md), all 625 invented observations in the widest slope box admitted a solution for each opposing pair separately. Requiring one normal and one diffuse gain across the four lights ruled out 274. A second method using polytope vertices agreed on all 1,875 checks across three boxes. This construction assumes calibrated lights and a steady surface. No evaluation view or light was screened.
+
 ### 5.6 Can different survey dates test transfer to new sites?
 
 [Epple et al. (2026), §§2–5](https://doi.org/10.5194/essd-18-1275-2026) describe a promising reference for physical change under rain. Cameras repeatedly observed plots with ground control, and the processed surveys include point precision estimates and changes relative to an initial scan. Later observations share that reference. The second run after a break also inherits the earlier surface state.
