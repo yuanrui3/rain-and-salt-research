@@ -15,8 +15,8 @@ MODEL = load_model()
 UV = (np.indices((4, 4)).reshape(2, -1).T + .5) / 4
 
 
-def weather():
-    rng = np.random.default_rng(41901)
+def weather(seed=41901):
+    rng = np.random.default_rng(seed)
     def u(lo, hi):
         return rng.uniform(lo, hi, N)
     h = u(-.5, 1.5)

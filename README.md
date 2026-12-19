@@ -47,6 +47,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | Is learning the thermal update worthwhile? | [Free rollout versus physical solvers](transition/README.md) | `python transition/rollout.py` |
 | Can prior observations identify wind exposure? | [Discrete inverse problem](shelter/README.md) | `python shelter/check.py` |
 | Does the benefit survive measurement noise and intermediate sites? | [Exposure sensitivity](exposure/REPORT.md) | `python exposure/study.py --check` |
+| Does the noise model affect the inferred state? | [Clipped observations](likelihood/README.md) | `python likelihood/check_noise.py` |
 | How does weather order change the effect of defrost? | [Interaction across four matched outcomes](interaction/README.md) | `python interaction/contrast.py` |
 | Do both views observe the same ice? | [Synthetic visibility controls](observability/README.md) | `python observability/test_validate.py` |
 | How does a table compare at similar size? | [Matched material control](lookup/README.md) | `python lookup/trial.py` |

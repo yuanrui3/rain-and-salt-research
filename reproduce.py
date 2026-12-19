@@ -108,6 +108,7 @@ def main():
             execute(work, script, report=report)
         execute(work, 'shelter/verify.py')
         execute(work, 'exposure/study.py', '--check')
+        execute(work, 'likelihood/check_noise.py', report='likelihood/results.txt')
         execute(work, 'exposure/verify.py')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
