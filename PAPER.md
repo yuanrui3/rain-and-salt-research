@@ -145,6 +145,12 @@ We [held the wash time fixed](contact/README.md) and compared a stamp with its o
 
 At 12 seconds the fitted table had lower roughness and normal response errors than the network against the analytic material. On the 56 sites with unequal support, roughness errors were 0.000019 and 0.000264 respectively. The network given the unstamped state in both branches had roughness response error 0.116410 on those sites. We therefore report unequal support separately even when there is no shared film. This example uses a prescribed deposit on a fixed plane. It does not validate contact physics or visual realism.
 
+#### 4.7.6 Can a successful restart conceal premature loss?
+
+We [advanced record eviction](restart/README.md) from 16 to 10 seconds while keeping the removal schedule fixed. In one run eviction removed only the record. In another we deliberately rebuilt the field without the deposit at eviction. All 624 restarted branch comparisons agreed with uninterrupted execution under their own policy, including the faulty one.
+
+At 12 seconds neither early-eviction run retained a record. Only the first retained the thickness difference at 56 sites. Relative to ordinary retention, reconstruction without the stamp lost 0.071267 mm of mean absolute response across the plane. The roughness and normal response errors were 0.029496 and 0.004114 using the same frozen network. All three errors vanished at 14 seconds. This fixture shows why a restart check needs an independent comparison across storage conditions before removal. It supplies no measured collision or engine failure rate.
+
 ### 4.8 Does a cheaper state estimate preserve material accuracy?
 
 Reducing the exposure grid from 4,096 to 128 candidates cut the isolated query from 12,297 to 393 physical event steps including replay. On the [same training storms](inverse-cost/README.md), the increase in thickness error averaged 0.000180 mm (paired 95% interval 0.000100 to 0.000274). The upper endpoints for the mean roughness penalty were 0.0000546 for the network and 0.0000568 for the table. Both exceeded the engineering allowance of 0.00005. We therefore retain the denser baseline. The synthetic tolerances were set with knowledge of prior training results. No inference about visual detectability or real-time speed follows.

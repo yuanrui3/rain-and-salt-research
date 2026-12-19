@@ -39,7 +39,7 @@ def compare_lines(actual, expected, name):
                        'development/results.txt', 'highlights/results.txt',
                        'contact/results.txt', 'subdivision/results.txt',
                        'observations/results.txt', 'relighting/results.txt',
-                       'penalties/weather.txt')
+                       'penalties/weather.txt', 'restart/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -136,6 +136,8 @@ def main():
         execute(work, 'footprint/replay.py', report='footprint/results.txt')
         execute(work, 'contact/compare.py', report='contact/results.txt')
         execute(work, 'contact/figure.py', report='contact/support.svg')
+        execute(work, 'restart/check.py', report='restart/results.txt')
+        execute(work, 'restart/audit.py')
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
         execute(work, 'highlights/study.py', report='highlights/results.txt')
