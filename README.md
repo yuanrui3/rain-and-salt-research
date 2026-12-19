@@ -43,7 +43,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | What changes with the integration step? | [Numerical sensitivity](numerics.txt) | `python refine.py pairs.jsonl finer.jsonl` |
 | Can a compact memory survive different time steps? | [Exponential memory and a shared learned readout](dynamics/README.md) | `python dynamics/stream.py` |
 | Do the two training penalties overlap? | [Exact loss decomposition](scope/README.md) | `python scope/check.py` |
-| Can we change the interaction weight alone? | [Objective checks and proposed comparison](penalties/README.md) | `python penalties/verify.py` |
+| Does stabilizing thickness also stabilize shading? | [Six matched losses](penalties/README.md) | `python penalties/study.py` |
 | Does surface detail stay attached when a camera moves? | [Planar reprojection and mask checks](materials/README.md) | `python materials/check.py` |
 | How much appearance error comes from state? | [Crossed comparison](coupled/README.md) | `python coupled/run.py` |
 | When does predicted frost fail to clear? | [Post hoc thaw analysis](coupled/melt.txt) | `python coupled/melt.py` |
