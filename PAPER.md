@@ -297,6 +297,12 @@ We [tested the design with invented directions](drying/README.md). We varied the
 
 The [proposed allocation](drying/Plan.md) separates prediction of the same state from a new direction and prediction of a later state with no intervening observations. Only the latter removes all cameras from the forecast interval. A camera holdout alone still lets a model observe the surface at the target time.
 
+#### 5.7.1 How much signal remains after brightness compensation?
+
+The [noise sensitivity check](sensitivity/README.md) used five synthetic lighting layouts, three highlight exponents and two noise levels. We divided each signed response difference by its assumed noise standard deviation and removed changes explainable by diffuse and highlight amplitude. We measured the weakest remaining response to a unit contrast, scaling log exponent by 0.1 and each tilt coordinate by 0.01.
+
+Of 30 cases, 18 lost at least one shape direction. Seven of the twelve full-rank cases had a weakest signal below one noise unit. At exponent 16 with all twelve lights and single-reading noise of 0.010, allowing brightness to vary reduced the minimum from 1.247 to 0.669. A finite contrast along each full-rank weakest direction preserved the local threshold decision. The threshold illustrates instrument sensitivity and does not establish detectability in photographs or by players.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.
