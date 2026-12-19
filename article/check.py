@@ -101,6 +101,7 @@ def timing(abstract, methods, results):
                        [(high[0]-low[0])/(high[1]-low[1])])
     (r, u, a), (s, v, b) = changes
     claim(abstract, f'reduced drift in the predicted thickness contrast by {gain:.1f}%',
+          'Its error against a common reference rose slightly.',
           f'rose by {r:.1f}% and {s:.1f}% with eight-bit frost and by {u:.1f}% and {v:.1f}% with continuous frost',
           'more accurately than all six learned corrections')
     claim(results, f'increased roughness drift by {r:.2f}% and normal drift by {s:.2f}%',
@@ -335,6 +336,29 @@ def assignment(action):
           'Each phase also selects its own set of sampling locations')
 
 
+def windshield(abstract, section):
+    data = rows('lookup/results.txt')
+    starts = [i for i, row in enumerate(data) if row and row[0] in ('test:', 'longer:')]
+    need([data[i] for i in starts] == [['test:', '128', 'nights'], ['longer:', '128', 'nights']],
+         'windshield groups')
+    for begin, end in zip(starts, starts[1:]+[len(data)]):
+        group = data[begin:end]
+        scores = [r for r in group if len(r) == 6 and r[0] == 'finer']
+        fitted = one(scores, 'finer', 'lookup')
+        network = one(scores, 'finer', 'neural')
+        need(all(0 <= D(t) < D(n) for t, n in zip(fitted, network)), 'reference comparisons')
+    # The final group is the longer-night test. Columns 3 and 4 are
+    # order and action response errors, after the two endpoint errors.
+    i = group.index(['stream', 'neural', 'minus', 'lookup'])
+    lo, hi = group[i+2:i+4]
+    need(lo[0] == '2.5%' and hi[0] == '97.5%' and
+         all(D(lo[k]) < 0 < D(hi[k]) for k in (3, 4)), 'streaming response intervals')
+    claim(section, 'reference states in two groups of 128 nights each',
+          'the table had smaller errors on all four measures',
+          'the intervals for the two response differences included zero')
+    claim(abstract, 'a fitted table better reproduced roughness changes and a network better reproduced normal vector changes')
+
+
 def acquisition(section):
     codes = rows('penalties/codes.txt')
     n, _, adjacent = one(codes, 'all')
@@ -389,6 +413,7 @@ def check(text):
     lighting(action)
     assignment(action)
     acquisition(section('## 4. Interpretation and limits', '## Reproducibility'))
+    windshield(abstract, section('## 4. Interpretation and limits', '## Reproducibility'))
 
 
 if __name__ == '__main__':

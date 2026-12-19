@@ -23,7 +23,7 @@ The [decision table](SUPPLEMENT.md#411-which-decisions-does-the-evidence-support
 - **A simple physical control was hard to beat.** In [128 development pairs](transition/README.md), a learned correction reduced rime error but increased errors in heat and the effect of swapping two weather events.
 - **Prior readings helped when the wind blew.** In [96 new synthetic storms](development/README.md), three observations reduced a physical estimator’s thickness error by 67.37% relative to one. In calm air the estimates tied. Both roughness intervals crossed the cost allowance on training storms and fell below it on development storms.
 - **Weather changed the response to defrost.** In [512 training nights](interaction/README.md), reversing rain and cold changed the effect of idling with defrost. The direction varied across nights. On the same synthetic plane, coarsening the physical replay changed the material errors more than switching between the network and the fitted table.
-- **Model size changed the conclusion.** A network beat a small quadratic approximation of surface detail. A [similarly sized fitted table](lookup/README.md) then beat the network on all four measures when given accurate state.
+- **The material ranking depended on the test.** With reference states, a [fitted table](lookup/README.md) beat the network on four windshield measures, including endpoint normal angle. Given the same [grid of frost inputs](penalties/Choice.md), the network better reproduced changes in normal vectors and the table better reproduced roughness changes. The grid and the windshield histories use different inputs and metrics.
 
 These are exploratory results on synthetic data. They do not establish improved photorealism, real-time performance, or the accuracy of natural ice forecasts.
 
@@ -42,7 +42,7 @@ python reproduce.py
 
 The [runner](reproduce.py) verifies the manifest, refits both models in a temporary directory, checks the resulting arrays, and compares experiment outputs to the reference reports. It leaves the checkout unchanged. A successful run ends with `All CPU checks passed.` For a quick file integrity check, run `python reproduce.py --verify-only`.
 
-The [article checks](article/check.py) compare 22 main article table values, the roughness decomposition and selected claims with released measurements. They cover the equal-shift and material grids, the lookup comparison, joint drift counts, pair 30’s contribution before coverage, sign accuracy denominators, surface assignments, 12 lighting gains and the timing counterexample. The [fault tests](article/test_check.py) change 58 claims and 24 input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
+The [article checks](article/check.py) compare 22 main article table values, the roughness decomposition and selected claims with released measurements. They cover the equal-shift and material grids, the windshield and code comparisons, joint drift counts, pair 30’s contribution before coverage, sign accuracy denominators, surface assignments, 12 lighting gains and the timing counterexample. The [fault tests](article/test_check.py) change 63 claims and 28 input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
 
 ## Experiments
 

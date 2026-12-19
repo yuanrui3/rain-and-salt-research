@@ -18,6 +18,11 @@ def run():
     paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
     check.check(paper)
     changes = [
+        ('Its error against a common reference rose', 'Its error against a common reference fell', 'claim'),
+        ('a network better reproduced normal vector changes', 'a table better reproduced normal vector changes', 'claim'),
+        ('two groups of 128 nights each', 'two groups of 64 nights each', 'claim'),
+        ('smaller errors on all four measures', 'larger errors on all four measures', 'claim'),
+        ('two response differences included zero', 'two response differences excluded zero', 'claim'),
         ('roughness drift error was smaller', 'roughness drift error was larger', 'claim'),
         ('normal drift error was larger', 'normal drift error was smaller', 'claim'),
         ('0.000595 versus', '0.000596 versus', 'claim'),
@@ -85,6 +90,10 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('lookup/results.txt', 'longer:', 1, '129', 'windshield groups'),
+        ('lookup/results.txt', 'finer lookup +0.00005079', 3, '1', 'reference comparisons'),
+        ('lookup/results.txt', 'finer neural +0.00084429', 4, '0', 'reference comparisons'),
+        ('lookup/results.txt', '2.5% +0.00030749', 3, '0.00001', 'streaming response intervals'),
         ('penalties/table.txt', 'lookup error roughness', 3, '1', 'lookup ranking'),
         ('penalties/table.txt', 'lookup error normal', 5, '0', 'lookup ranking'),
         ('penalties/table.txt', 'roughness one fidelity', 3, 'neural', 'lookup ranking'),
