@@ -36,6 +36,19 @@ Both five-bit alternatives passed all six conditions against uniform coding at b
 
 The four fitting samples required 22, 24, 24 and 25 cuts to distinguish the pairs they contained. Filling the remaining slots by bisecting wide bins led to a shared 248-byte table at five bits or 2,040 bytes at eight bits per fitted encoder. Uniform coding and the order flag require no table. All fitted methods use the same number of predictors and coefficients. We did not measure memory allocation, frame time, visual quality or actual game storage.
 
+## Does the model just predict the common sign?
+
+In a [post hoc check](Signs.md) we scored the sign of the interaction, giving positive and negative groups equal weight. A zero prediction counted as a miss. A constant positive answer would score 50%.
+
+| Input | Correct positive out of 486 | Correct negative out of 22 | Balanced score |
+|---|---:|---:|---:|
+| 5 uniform bits | 187 | 16 | 55.6% |
+| 5 adaptive bits | 364 | 17 | 76.1% |
+| 4 uniform bits and order | 465 | 14 | 79.7% |
+| Exact reading and order | 466 | 15 | 82.0% |
+
+The order bit helped most on the common sign. It missed eight of the 22 negative cases. Its absolute interaction error on the four unresolved nights was 0.3722, compared with 0.0934 for uniform and 0.1250 for adaptive. These four stayed in the primary errors. The ten-second repetition gave the order-aware code a balanced score of 79.8%. Run `python -B forecast/signs.py` for the [complete class breakdown](signs.txt), including roughness and normals.
+
 ## Verification
 
 From the repository root run `python -B forecast/study.py`, `python -B forecast/audit.py` and `python -B forecast/figure.py`. The first rebuilds the predictions and checks an augmented least-squares solution. The second reads the training prefix independently, rebuilds each quadratic design, solves with a centered singular value decomposition and checks all 20 aggregate rows. It shares the scalar encoder’s alternate cut construction and the material evaluator. The third regenerates the figure from the archived report. The top-level runner compares the live report and figure with the released files.

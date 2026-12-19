@@ -135,6 +135,8 @@ Under a five-bit budget for the arrival code, adaptive bin boundaries reduced in
 
 Both alternatives passed the [planned comparisons](forecast/README.md) against uniform bins at two and ten seconds. The adaptive code required 248 additional bytes per fitted threshold table. The order bit exploits the two possible histories in this generator. These data show a benefit from explicit chronology for this predictor. They establish neither a minimum state size for arbitrary histories nor transfer to new weather families.
 
+A [post hoc direction check](forecast/Signs.md) exposed a limitation. Giving the two resolved signs equal weight, the five-bit order-aware predictor scored 79.7% correct against 50% for always predicting positive. It identified 465 of 486 positive interactions but only 14 of 22 negative ones. Adaptive bins identified 17 of the 22 negatives. On the four unresolved nights the order-aware model had a larger mean absolute interaction error than either five-bit alternative. These are descriptive counts from the same nights.
+
 ### 4.7 Which observations are eligible?
 
 A [synthetic metadata check](observability/README.md) held history, physical state, geometry, light and exposure fixed while varying either the shader or the camera. It recovered the shared point in all three positive fixtures, withheld scores for six pairs without shared visible support and rejected 23 invalid comparisons. One constructed pair contained five anchors per view but only one eligible positive correspondence. Missing depth at that point left no basis for scoring stability. These are interface checks. They establish neither the visibility of real ice detail nor the visual quality of the renderer.
