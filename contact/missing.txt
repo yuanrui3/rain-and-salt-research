@@ -1,0 +1,6 @@
+full feasible 456 infeasible 44 singleton 88 max width 11/2
+flat feasible 164 infeasible 336 singleton 156 max width 2
+restricted feasible 268 infeasible 232 singleton 112 max width 5
+fourth interval compatibility checks 7500
+asynchronous exact predictions 4 of 4, correct common-time predictions 0 of 4
+malformed rejected 10

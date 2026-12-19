@@ -90,6 +90,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Could relief alone change the light response? | [Slope uncertainty](contact/Relief.md) | `python contact/test_slopes.py` |
 | Do different light pairs agree? | [One normal and one diffuse gain](contact/Opposed.md) | `python contact/test_paired.py` |
 | Could timing alone mimic tilt? | [Sweep order and shutter duration](contact/Sweep.md) | `python contact/test_timing.py` |
+| Can a wrong normal predict every excluded light? | [Timing confound](contact/Withheld.md) | `python contact/test_missing.py` |
 | Can a save preserve the wrong state? | [Early eviction and restart](restart/README.md) | `python restart/check.py` and `python restart/audit.py` |
 | Can scoring miss stale predictions? | [Constructed heater pair](intervention/README.md) | `python intervention/test_pair.py` |
 | Can a pixel depth error conceal an action? | [Subpixel contact test](ray/README.md) | `python ray/check_ray.py` |
