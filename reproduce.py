@@ -43,7 +43,8 @@ def compare_lines(actual, expected, name):
                        'development/results.txt', 'highlights/results.txt',
                        'contact/results.txt', 'subdivision/results.txt',
                        'observations/results.txt', 'relighting/results.txt',
-                       'penalties/weather.txt', 'restart/results.txt', 'memory/results.txt')
+                       'penalties/weather.txt', 'restart/results.txt', 'memory/results.txt',
+                       'forecast/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -154,6 +155,9 @@ def main():
         execute(work, 'memory/bound.py', report='memory/results.txt')
         execute(work, 'memory/audit.py')
         execute(work, 'memory/separate.py', report='memory/separation.txt')
+        execute(work, 'forecast/study.py', report='forecast/results.txt')
+        execute(work, 'forecast/audit.py')
+        execute(work, 'forecast/figure.py', report='forecast/forecast.svg')
     print('All CPU checks passed.')
 
 

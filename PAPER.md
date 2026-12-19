@@ -125,7 +125,15 @@ In the two-second simulation 121 pairs had the same code, including 116 in the h
 
 We then [solved for the smallest monotone threshold encoding](memory/Separation.md) that separates both orders within each inspected pair. A threshold t separates two readings l < h if l < t ≤ h. A single set of 28 thresholds separated all 512 pairs at both integration steps. We found 28 mutually disjoint intervals among these requirements, proving that fewer thresholds cannot suffice. This gives 29 output levels, which take five bits per reading plus a shared threshold table.
 
-The apparent need for more than eight bits therefore depends on uniform spacing. The five-bit construction uses the complete set of paired training inputs. It can assign different codes to the two orders without teaching a predictor which action response goes with each code. Whether a code learned on other storms helps a forecast remains untested.
+The apparent need for more than eight bits therefore depends on uniform spacing. The five-bit construction uses the complete set of paired training inputs. It can assign different codes to the two orders without teaching a predictor which action response goes with each code. The next test addresses that gap within the training sample.
+
+#### 4.6.4 Does better separation lead to better action forecasts?
+
+We [fixed the comparison](forecast/Plan.md) before scoring four folds of the same 512 training nights. Both orders and actions from a night stayed together. Every fitted model received the same unordered weather information and starting temperature. Each forecast used the other 384 nights to fit its own thresholds, input scaling and quadratic ridge regression as applicable. We predicted the two outcomes 180 seconds after arrival without observing the intervening state.
+
+Under a five-bit budget for the arrival code, adaptive bin boundaries reduced indistinguishable pairs from 252 to 30 relative to uniform bins. Mean absolute error in the action response fell only 3.9%, from 0.302487 to 0.290693. Allocating one bit to weather order and four to uniform frost bins reduced the error to 0.115585, a 61.8% reduction from uniform. The order-aware code reduced roughness response error from 0.140258 to 0.052866 and normal response error from 0.015969 to 0.006195. All predictions used the same neural material.
+
+Both alternatives passed the [planned comparisons](forecast/README.md) against uniform bins at two and ten seconds. The adaptive code required 248 additional bytes per fitted threshold table. The order bit exploits the two possible histories in this generator. These data show a benefit from explicit chronology for this predictor. They establish neither a minimum state size for arbitrary histories nor transfer to new weather families.
 
 ### 4.7 Which observations are eligible?
 

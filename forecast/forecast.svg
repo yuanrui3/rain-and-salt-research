@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="356" viewBox="0 0 1080 356">
+<title>Five-bit frost forecasts on 512 synthetic training nights</title>
+<rect width="1080" height="356" fill="#f5f8f6" rx="14"/>
+<g font-family="Arial, sans-serif" fill="#16373b">
+<text x="32" y="42" font-size="28" font-weight="bold">Which five bits should the forecast keep?</text>
+<text x="32" y="74" font-size="18" font-weight="normal">512 synthetic nights · Each pair was excluded from its own fit · Two-second simulation</text>
+<text x="32" y="124" font-size="19" font-weight="bold">Stored information</text>
+<text x="325" y="124" font-size="19" font-weight="bold">Pairs with identical codes</text>
+<text x="698" y="124" font-size="19" font-weight="bold">Defrost response error</text>
+<text x="32" y="168" font-size="19" font-weight="normal">5 uniform frost bits</text>
+<rect x="325" y="148" width="264" height="26" fill="#e1e9e6" rx="3"/>
+<rect x="325" y="148" width="221.760" height="26" fill="#50758b" rx="3"/>
+<text x="600" y="168" font-size="18" font-weight="bold">252</text>
+<rect x="698" y="148" width="264" height="26" fill="#e1e9e6" rx="3"/>
+<rect x="698" y="148" width="228.161" height="26" fill="#50758b" rx="3"/>
+<text x="973" y="168" font-size="18" font-weight="bold">0.3025</text>
+<text x="32" y="220" font-size="19" font-weight="normal">5 adaptive frost bits</text>
+<rect x="325" y="200" width="264" height="26" fill="#e1e9e6" rx="3"/>
+<rect x="325" y="200" width="26.400" height="26" fill="#bd641f" rx="3"/>
+<text x="600" y="220" font-size="18" font-weight="bold">30</text>
+<rect x="698" y="200" width="264" height="26" fill="#e1e9e6" rx="3"/>
+<rect x="698" y="200" width="219.265" height="26" fill="#bd641f" rx="3"/>
+<text x="973" y="220" font-size="18" font-weight="bold">0.2907</text>
+<text x="32" y="272" font-size="19" font-weight="normal">4 frost bits + 1 order bit</text>
+<rect x="325" y="252" width="264" height="26" fill="#e1e9e6" rx="3"/>
+<rect x="325" y="252" width="0.000" height="26" fill="#117468" rx="3"/>
+<text x="600" y="272" font-size="18" font-weight="bold">0</text>
+<rect x="698" y="252" width="264" height="26" fill="#e1e9e6" rx="3"/>
+<rect x="698" y="252" width="87.184" height="26" fill="#117468" rx="3"/>
+<text x="973" y="272" font-size="18" font-weight="bold">0.1156</text>
+<text x="32" y="327" font-size="17" font-weight="normal">Lower is better. Left scale 0–300 pairs. Right scale 0–0.35 mean absolute error in the frost response.</text>
+</g></svg>

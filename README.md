@@ -12,7 +12,9 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 ## What we found
 
-**How a frost reading is stored matters.** On [121 of 512 simulated nights](memory/README.md), reversing the weather gave the same uniformly spaced eight-bit code but a different response to defrost. A five-bit code tailored to these pairs separated them all. Whether that helps predict a new night remains open.
+**One bit for weather order helped more than finer frost bins.** In a [five-bit comparison](forecast/README.md), saving which event happened first reduced error in the predicted response to idling with defrost by 61.8% relative to uniform bins. Adaptive bins reduced it by 3.9%. We excluded each night from its own fit within the 512 simulated training pairs.
+
+![Five-bit codes on simulated training nights. Adaptive thresholds merged many fewer pairs than uniform bins, yet action errors were close. Saving the order reduced error to 0.1156.](forecast/forecast.svg)
 
 The [decision table](PAPER.md#411-which-decisions-does-the-evidence-support) separates what the synthetic tests resolve from questions that need real observations or performance measurements.
 
@@ -63,6 +65,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | Does the noise model affect the inferred state? | [Clipped observations](likelihood/README.md) | `python likelihood/check_noise.py` |
 | How does weather order change the effect of defrost? | [Interaction across four matched outcomes](interaction/README.md) | `python interaction/contrast.py` |
 | How much action information does a frost reading lose? | [Snapshot error bounds](memory/README.md) | `python memory/bound.py` and `python memory/audit.py` |
+| How well do the codes predict action responses? | [Fold-excluded forecasts](forecast/README.md) | `python forecast/study.py` and `python forecast/audit.py` |
 | Can a changing comparison set reverse the trend? | [Fixed anchor analysis](support/README.md) | `python support/compare.py` |
 | What is known about an independent melt sequence? | [Source and timing audit](flash/README.md) | `python flash/offline.py` |
 | Do different survey dates imply different sites? | [Rainfall survey metadata](surveys/README.md) | `python surveys/check.py` |
