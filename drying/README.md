@@ -1,6 +1,6 @@
 # A new camera can miss a change in the material
 
-**In one constructed layout the fourth camera distinguished highlight width but missed a reversal of surface tilt. In another it saw the tilt reversal but could not separate width from brightness.** We tested the measurement design with invented directions. We have no result for the real rig.
+**In one constructed layout the fourth camera distinguished highlight width but missed a reversal of surface tilt. In another it saw the tilt reversal but could not separate width from brightness.** We tested the measurement design with invented directions. A separate metadata check disqualified the clay sequence under our fixed rules.
 
 [Plan](Plan.md) · [Geometry and allocation code](screen.py) · [Tests](test_screen.py) · [Output](results.txt)
 
@@ -26,6 +26,14 @@ The four-camera layout with varied lighting gives 32 eligible fitting queries an
 * **Future prediction** uses 480 fitting queries in scans 1–15. It withholds every later measurement, scoring only the 180 later camera 4 queries. Twelve camera 4 readings at scan 15 are reserved solely for scoring changes. They cannot initialize a predictor.
 
 The allocation routine requires width sensitivity and a declaration that within-scan changes are bounded. It declines to allocate a width test when that evidence is missing. This declaration is simulated in the tests. A positive rank check supplies no timing, measurement noise or physical calibration evidence. The plan uses patch averages, which cannot test a pattern moving across a surface.
+
+## Clay metadata
+
+After fixing the [screen](Plan.md), we inspected the clock and geometry in Columbia’s clay sample 26. The interval between the first and last scan timestamps was 8,709 seconds. Twenty gaps lasted 300 seconds and nine lasted 301. The four cameras shared one exposure schedule. The directory contained all 120 expected measurement files.
+
+**Stop before fitting.** The upper-hemisphere requirement failed. Of the distinct light vectors, 52 had nonpositive z. The 30 scans also had different ordered light lists, with 330–333 entries per camera file. We independently recounted the times, list lengths and direction failures. The checker neither flipped axes nor removed inconvenient rays. We made no rank or reflectance claim on these observations. A new design would need verified axis conventions, angular matching across scans and independent evidence of within-scan stability. Cement remains unopened.
+
+The [optional checker](clocks.py) accepts the original clay ZIP on standard input, verifies its digest, skips intensity values and ignores fitted parameters. Under the [provider’s research terms](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php), a researcher with that file can run `python -B drying/clocks.py < sample26.zip` and compare with the [aggregate report](metadata.txt). The public runner uses invented records only, including a midnight crossing and malformed inputs. The initial parser assumed a two-digit year from the header. The records use four digits. We corrected that parser before checking the fixed criteria.
 
 ## Reproduce
 

@@ -1,0 +1,8 @@
+scans 30 elapsed seconds 8709
+spacing seconds and counts [(300, 20), (301, 9)]
+files 120 exposure schedules 1
+light counts [330, 331, 332, 333]
+distinct views and sweeps 4 30
+views nonpositive z 0 above length tolerance 0
+lights nonpositive z 52 above length tolerance 0
+geometry rejected invalid direction
