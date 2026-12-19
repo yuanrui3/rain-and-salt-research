@@ -121,6 +121,12 @@ If the two orders give the same code, the predictor must give them a common acti
 
 In the two-second simulation 121 pairs had the same code, including 116 in the highest bin. The same pairs collided at ten seconds. For all 121 the scalar response gap exceeded its change between simulations. Over all 512 pairs the two-second lower bounds were 0.032056 for dimensionless frost, 0.015660 for roughness and 0.001685 for normal change. At 12 bits the frost bound fell to 0.000953. Exact exported readings separated all pairs. These bounds concern one encoding and previously inspected histories. They establish neither a sufficient state for future storms nor an advantage for learning.
 
+#### 4.6.3 Would a different encoding remove those collisions?
+
+We then [solved for the smallest monotone threshold encoding](memory/Separation.md) that separates both orders within each inspected pair. A threshold t separates two readings l < h if l < t ≤ h. A single set of 28 thresholds separated all 512 pairs at both integration steps. We found 28 mutually disjoint intervals among these requirements, proving that fewer thresholds cannot suffice. This gives 29 output levels, which take five bits per reading plus a shared threshold table.
+
+The apparent need for more than eight bits therefore depends on uniform spacing. The five-bit construction uses the complete set of paired training inputs. It can assign different codes to the two orders without teaching a predictor which action response goes with each code. Whether a code learned on other storms helps a forecast remains untested.
+
 ### 4.7 Which observations are eligible?
 
 A [synthetic metadata check](observability/README.md) held history, physical state, geometry, light and exposure fixed while varying either the shader or the camera. It recovered the shared point in all three positive fixtures, withheld scores for six pairs without shared visible support and rejected 23 invalid comparisons. One constructed pair contained five anchors per view but only one eligible positive correspondence. Missing depth at that point left no basis for scoring stability. These are interface checks. They establish neither the visibility of real ice detail nor the visual quality of the renderer.

@@ -43,6 +43,20 @@ Within the 121 eight-bit collisions alone the bounds are 0.135642, 0.066265 and 
 
 The collision sets shrink as the binary partition gets finer. Supplying the actual order bit removes every within-pair collision by construction. The exact exported values also distinguish every pair here. Neither observation shows that a fine scalar is sufficient for a new storm. In particular, the test cannot separate the value of retaining the order from the value of saving more precise physical state. It uses a hypothetical encoding, one simulator and an invented surface. It gives no evidence that a game stores the wrong values, that players see these errors or that a neural model is required.
 
+## Does this mean eight bits are insufficient?
+
+**No such conclusion follows.** In a [post hoc check](Separation.md), we allowed the bin widths to depend on all the training arrival pairs. We found the minimum number of thresholds needed to tell the two members of every pair apart. The same thresholds must work across all nights in each row.
+
+| Arrival inputs | Constraints | Minimum thresholds | Levels | Bits per reading |
+|---|---:|---:|---:|---:|
+| Two-second replay | 512 | 27 | 28 | 5 |
+| Ten-second replay | 512 | 27 | 28 | 5 |
+| Both replays combined | 1,024 | 28 | 29 | 5 |
+
+The combined row imposes both sets of within-pair constraints. It does not require the same history to get the same code in the two replays. The [calculation](separate.py) checks a separating set and a matching lower bound using disjoint intervals. Run `python -B memory/separate.py` to reproduce the [counts](separation.txt).
+
+Five bits suffice for these particular separations plus the shared threshold table. The table uses all paired arrival readings and could distinguish two very close values. Its sensitivity to measurement noise, applicability to other nights and effect on actual prediction remain unknown. The uniform-code bounds above are unchanged.
+
 ## Verification
 
 From the package root run `python -B memory/bound.py` and `python -B memory/audit.py` with NumPy and assertions enabled. The first reads only the training prefix of the exports, tests bin boundaries and verifies the midpoint calculation. The second checks the published report using decimal inputs and 262,144 scalar surface evaluations. The zero-bit bound is half the [previous zero-interaction error](../interaction/results.txt). The two quantities differ because one averages error over the two action responses while the other scores their difference.

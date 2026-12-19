@@ -1,0 +1,9 @@
+# Does the collision count follow from the number of bits alone?
+
+The [uniform-bin result](README.md) motivated this post hoc check. Fix the following before solving. Use arrival values only, with all the same training pairs at both integration steps. Do not read evaluation groups or optimize a predictor. Report the two-second and ten-second calculations separately, and one set of shared thresholds for their union. Keep the original uniform result unchanged.
+
+Consider any monotone scalar encoder with shared thresholds. A pair of distinct values lo < hi is separated precisely when a threshold falls in (lo, hi], using the number of thresholds less than or equal to the reading as its code. Exact ties are impossible to separate and must be reported separately. For every other pair require separation, regardless of its action contrast.
+
+Process intervals by increasing upper endpoint. If the last threshold is absent or at or below the next lower endpoint, add this interval's upper endpoint as a threshold. Each triggering interval is disjoint from earlier triggering intervals, so no threshold can cover two of them. Those intervals certify a lower bound. Check that the constructed threshold set covers every interval and attains the bound. Verify the maximum number of disjoint intervals independently by dynamic programming and test tiny touching, nested and repeated examples by exhaustive enumeration.
+
+Report the minimum number of levels (thresholds plus one), fixed bits per state rounded up and whether 256 levels suffice. The thresholds are selected with full knowledge of these paired inputs and require shared storage. This is a finite-sample existence check. It does not predict future responses, distinguish unrelated nights, establish stability to noise or recommend an encoding. Do not evaluate these thresholds on any new groups.

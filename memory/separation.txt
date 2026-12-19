@@ -1,0 +1,4 @@
+step pairs ties thresholds levels fixed_bits all_separated_by_256_levels
+2s 512 0 27 28 5 True
+10s 512 0 27 28 5 True
+union 1024 0 28 29 5 True

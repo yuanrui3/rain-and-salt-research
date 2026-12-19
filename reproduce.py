@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('surveys/results.txt', 'drying/results.txt'):
+    if name in ('surveys/results.txt', 'drying/results.txt', 'memory/separation.txt'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
         return
@@ -153,6 +153,7 @@ def main():
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
         execute(work, 'memory/bound.py', report='memory/results.txt')
         execute(work, 'memory/audit.py')
+        execute(work, 'memory/separate.py', report='memory/separation.txt')
     print('All CPU checks passed.')
 
 

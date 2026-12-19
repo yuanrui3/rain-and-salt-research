@@ -12,7 +12,7 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 ## What we found
 
-**A single frost reading can hide different responses to defrost.** In [121 of 512 simulated nights](memory/README.md), the two weather orders gave the same eight-bit arrival code but different responses. The result depends strongly on how much precision is retained.
+**How a frost reading is stored matters.** On [121 of 512 simulated nights](memory/README.md), reversing the weather gave the same uniformly spaced eight-bit code but a different response to defrost. A five-bit code tailored to these pairs separated them all. Whether that helps predict a new night remains open.
 
 The [decision table](PAPER.md#411-which-decisions-does-the-evidence-support) separates what the synthetic tests resolve from questions that need real observations or performance measurements.
 
