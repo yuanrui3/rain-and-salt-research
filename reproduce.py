@@ -111,6 +111,7 @@ def main():
                                ('shelter/check.py', 'shelter/results.txt'),
                                ('lookup/trial.py', 'lookup/results.txt')]:
             execute(work, script, report=report)
+        execute(work, 'scope/check.py', report='scope/results.txt')
         execute(work, 'shelter/verify.py')
         execute(work, 'exposure/study.py', '--check')
         execute(work, 'likelihood/check_noise.py', report='likelihood/results.txt')

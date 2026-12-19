@@ -1,0 +1,7 @@
+Quartets checked 162 weighted objectives 648
+mode endpoint history schedule total_with_unit_weights
+B 1 0 0 1
+H 1 4 0 5
+S 1 0 4 5
+I 1 4 4 9
+Schedule-dependent target with perfect prediction 0 0 1

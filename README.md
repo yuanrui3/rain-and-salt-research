@@ -8,7 +8,7 @@ Take two windshields through the same rain and cold. Reverse the order of those 
 
 This is the first evaluation pair, number 512, from the [synthetic windshield data](DATA.md). It illustrates what can go wrong when a predictor loses event order. All aggregate results below include both branches of every eligible pair.
 
-[Working paper](PAPER.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
+[Working paper](PAPER.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
 
 ## What we found
 
@@ -42,6 +42,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | What disappears if we discard event order? | [Paired weather histories](DATA.md) · [scores](metrics.txt) | `python fit.py pairs.jsonl` |
 | What changes with the integration step? | [Numerical sensitivity](numerics.txt) | `python refine.py pairs.jsonl finer.jsonl` |
 | Can a compact memory survive different time steps? | [Exponential memory and a shared learned readout](dynamics/README.md) | `python dynamics/stream.py` |
+| Do the two training penalties overlap? | [Exact loss decomposition](scope/README.md) | `python scope/check.py` |
 | Does surface detail stay attached when a camera moves? | [Planar reprojection and mask checks](materials/README.md) | `python materials/check.py` |
 | How much appearance error comes from state? | [Crossed comparison](coupled/README.md) | `python coupled/run.py` |
 | When does predicted frost fail to clear? | [Post hoc thaw analysis](coupled/melt.txt) | `python coupled/melt.py` |
