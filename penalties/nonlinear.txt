@@ -1,0 +1,8 @@
+reference roughness bias count 6198 max 8.9702038418e-07 pooled 3.6279305578e-07
+spread shared 9.0284727636e-04 independent 1.2112961395e-03 lower tie higher 4840 777 944
+reference normal bias count 6198 max 2.8849032273e-07 pooled 1.1655433721e-07
+spread shared 1.3869784125e-04 independent 1.8608228424e-04 lower tie higher 4840 777 944
+neural roughness bias count 6198 max 9.0490201916e-07 pooled 3.6599241306e-07
+spread shared 9.0309822207e-04 independent 1.2116328082e-03 lower tie higher 4840 777 944
+neural normal bias count 6198 max 2.8583258231e-07 pooled 1.1560900954e-07
+spread shared 1.3695984465e-04 independent 1.8375051856e-04 lower tie higher 4840 777 944

@@ -59,6 +59,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name == 'penalties/packing.txt':
         atol, rtol = 1e-14, 0.
+    if name == 'penalties/nonlinear.txt':
+        atol, rtol = 1e-12, 0.
     if name == 'penalties/influence.txt':
         atol, rtol = 1e-14, 1e-9
     if name == 'penalties/stages.txt':
@@ -154,6 +156,7 @@ def main():
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/test_threshold.py', report='penalties/test_threshold.txt')
+        execute(work, 'penalties/nonlinear.py', report='penalties/nonlinear.txt')
         execute(work, 'penalties/stage_figure.py', report='penalties/stages.svg')
         execute(work, 'shelter/verify.py')
         execute(work, 'exposure/study.py', '--check')
