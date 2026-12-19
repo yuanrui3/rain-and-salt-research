@@ -329,6 +329,16 @@ For a future capture, survey the surface before contact and after release. Keep 
 
 We specify a [separate observation rule](contact/Gaps.md) for incomplete surveys. The original synchronized contact test retains its complete-record requirement.
 
+#### 5.5.2 Can a rut survey also calibrate a shading normal?
+
+[Ferenčík et al. (2022), §§2.3–2.8](https://doi.org/10.3390/f13070976) surveyed three plots before and after selected passes of wheeled machinery. Each plot had its own machine and five markers. A total station measured the marker coordinates after pass 40. The authors used those markers for alignment. Registration error on the fitted markers alone cannot independently bound their motion between visits. A manual rod survey on the UAT plot gives a useful second measurement of volume change, but cannot validate every local slope. The HSM reconstruction failed at pass 35. That pass is missing. Pass number also cannot substitute for elapsed time since release. The data statement offers access on request. We used only the publication.
+
+Snow offers a complementary example. [Fassnacht, Herrero and Sanow (2026), §3.1 and Table 1](https://doi.org/10.3390/glacies3010004) compared groomer tracks and the snow between them. Board profiles across these two conditions differ in orientation as well as placement. To separate the effects we would need both directions in each condition at matched locations. The [Fassnacht and Herrero PANGAEA inventory](https://doi.pangaea.de/10.1594/PANGAEA.989349?format=html) lists one coloured XYZ swath at 09:56 UTC on 19 April 2024. The four piste board photographs span 10:40–10:48. The index establishes neither simultaneous observations nor a before-and-after sequence of the same tracked patch.
+
+The XYZ row reports 26 mm native resolution. The [archive description](https://doi.pangaea.de/10.1594/PANGAEA.989349) describes about 15 mm, while the article describes interpolation onto a 10 mm grid. Grid spacing cannot settle the native sampling question. A future comparison needs the actual sample positions and spatial support, separate registration checkpoints, and calibrated illumination. Neither an RGB triplet nor the aerodynamic roughness used for sublimation supplies an optical roughness label. We inspected the inventory and methods only.
+
+We propose a [geometric control](contact/Slopes.md) for these comparisons. Before attributing brightness change to a material, ask how much change a fixed diffuse surface could exhibit solely from uncertain, measured slopes. Use the same physical spacing at both visits. Keep the engine surface fixed when scoring the learned shading correction.
+
 ### 5.6 Can different survey dates test transfer to new sites?
 
 [Epple et al. (2026), §§2–5](https://doi.org/10.5194/essd-18-1275-2026) describe a promising reference for physical change under rain. Cameras repeatedly observed plots with ground control, and the processed surveys include point precision estimates and changes relative to an initial scan. Later observations share that reference. The second run after a break also inherits the earlier surface state.
