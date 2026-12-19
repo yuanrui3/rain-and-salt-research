@@ -76,6 +76,8 @@ A [retrospective input audit](penalties/README.md#did-the-compared-runs-receive-
 
 A [follow-up](penalties/Precision.md) removed rounding of predicted frost while leaving the reference coverage, neural material and physical predictions unchanged. The higher weight still increased roughness and normal drift, by 3.12% and 3.34% respectively. With eight-bit frost the absolute increases were 10.54 and 9.97 times as large. The direction survived this change in precision.
 
+A [retrospective breakdown](penalties/Concentration.md) found that 67 of 164 pairs had less thickness drift with the higher interaction weight. Within this subset, 47 pairs tied on both byte-based shading measures. With continuous frost, the five largest absolute contributions accounted for 63.0% of the total absolute change in squared roughness drift and 65.6% for normals. Omitting the same pair reversed both continuous increases. Removing its entire fold reversed the normal increase alone. These are score sensitivities on fixed predictions, with overlapping training data across folds.
+
 ### 4.3 Registration on a plane
 
 The [registration test](materials/README.md) observes an unchanged analytic plane from two perspectives. Evaluating the same recovered coordinates directly gave maximum channel drift below 5 × 10⁻¹⁵. Sampling the second 256 × 256 view bilinearly produced mean absolute discrepancies between 0.000267 and 0.000277. Changing the detail seed in that view increased discrepancies to 0.01965–0.04144. This negative control can detect a strong registration error. It does not test a changing mesh, reflections, occlusion or a temporal reconstruction algorithm.

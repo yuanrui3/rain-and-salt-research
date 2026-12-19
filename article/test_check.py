@@ -28,6 +28,11 @@ def run():
         ('y(wet first, s) − y(dry first, s)', 'y(dry first, s) − y(wet first, s)', 'claim'),
         ('16.55%', '16.54%', 'claim'),
         ('10.54 and 9.97', '9.97 and 10.54', 'claim'),
+        ('12 of 164 pairs', '13 of 164 pairs', 'claim'),
+        ('26 of 164', '26 of 67', 'claim'),
+        ('the same single pair', 'two different pairs', 'claim'),
+        ('47 tied on both', '46 tied on both', 'claim'),
+        ('fell in 28 pairs', 'fell in 26 pairs', 'claim'),
         ('rose slightly against', 'fell slightly against', 'claim'),
         ('99.02%', '99.20%', 'claim'),
         ('−0.005493', '+0.005493', 'claim'),
@@ -52,6 +57,8 @@ def run():
     original = check.rows
     for path, prefix, index, value, reason in [
         ('penalties/results.txt', 'both', 4, '8', 'loss projections'),
+        ('penalties/influence.txt', 'joint byte L T T', 5, '46', 'joint coverage'),
+        ('penalties/exclusions.txt', 'changed direction omitting continuous_normal', 6, '31', 'same omitted pair'),
         ('chronology/results.txt', 'class 2 Combined negative', 5, '13', 'fixed reference'),
         ('sensitivity/transfer.txt', 'cell 10 outside Combined neural', 6, '0.9', 'omission baseline'),
         ('sensitivity/omit.txt', 'retained 10 outside Combined light', 5, '-0.1', 'common omitted'),
@@ -65,7 +72,7 @@ def run():
         with patch.object(check, 'rows', modified):
             reject(paper, reason)
     check.check(paper)
-    print(f'PASS {len(changes)} altered claims, 4 altered records and the original article')
+    print(f'PASS {len(changes)} altered claims, 6 altered records and the original article')
 
 
 if __name__ == '__main__':

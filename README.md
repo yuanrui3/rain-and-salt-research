@@ -42,7 +42,7 @@ python reproduce.py
 
 The [runner](reproduce.py) verifies the manifest, refits both models in a temporary directory, checks the resulting arrays, and compares experiment outputs to the reference reports. It leaves the checkout unchanged. A successful run ends with `All CPU checks passed.` For a quick file integrity check, run `python reproduce.py --verify-only`.
 
-The [article checks](article/check.py) compare 22 table values and selected phrases with released measurements, including the sign accuracy denominators and 12 lighting gains. The [fault tests](article/test_check.py) change 24 claims and four input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
+The [article checks](article/check.py) compare 22 table values and selected phrases with released measurements, including joint drift counts, sign accuracy denominators and 12 lighting gains. The [fault tests](article/test_check.py) change 29 claims and six input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
 
 ## Experiments
 
@@ -54,6 +54,7 @@ The [article checks](article/check.py) compare 22 table values and selected phra
 | Do the two training penalties overlap? | [Exact loss decomposition](scope/README.md) | `python scope/check.py` |
 | Does stabilizing thickness also stabilize shading? | [Six matched losses](penalties/README.md) | `python penalties/study.py` |
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
+| Did thickness and shading drift change together? | [Pair counts and sensitivity to omissions](penalties/Concentration.md) | `python penalties/influence.py` |
 | Does surface detail stay attached when a camera moves? | [Planar reprojection and mask checks](materials/README.md) | `python materials/check.py` |
 | How much appearance error comes from state? | [Crossed comparison](coupled/README.md) | `python coupled/run.py` |
 | When does predicted frost fail to clear? | [Post hoc thaw analysis](coupled/melt.txt) | `python coupled/melt.py` |

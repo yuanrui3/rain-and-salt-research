@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="424" viewBox="0 0 1060 424">
+<title>Which material responses changed together?</title>
+<desc>Of 164 weather pairs, 67 had lower thickness drift. Both material drifts rose in 12 with eight-bit frost and 26 with continuous frost. Each bar counts pairs.</desc>
+<rect width="1060" height="424" fill="#f6f9f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="47" font-size="29" font-weight="700" fill="#132f36">When thickness drift fell, what happened to shading?</text>
+<text x="36" y="81" font-size="19" font-weight="400" fill="#45626a">67 of 164 pairs had lower thickness drift. Each column counts those same 67 pairs.</text>
+<text x="36" y="136" font-size="19" font-weight="700" fill="#132f36">Roughness and normal drift</text>
+<text x="36" y="184" font-size="19" font-weight="400" fill="#132f36">Both rose</text>
+<text x="36" y="233" font-size="19" font-weight="400" fill="#132f36">Both fell</text>
+<text x="36" y="282" font-size="19" font-weight="400" fill="#132f36">Both tied</text>
+<text x="36" y="331" font-size="19" font-weight="400" fill="#132f36">Different outcomes</text>
+<text x="350" y="136" font-size="20" font-weight="700" fill="#146d68">Eight-bit frost</text>
+<rect x="350" y="165" width="268" height="24" fill="#dfe8e6"/>
+<rect x="350" y="165" width="48" height="24" fill="#146d68"/>
+<text x="629" y="184" font-size="20" font-weight="700" fill="#146d68">12</text>
+<rect x="350" y="214" width="268" height="24" fill="#dfe8e6"/>
+<rect x="350" y="214" width="28" height="24" fill="#146d68"/>
+<text x="629" y="233" font-size="20" font-weight="700" fill="#146d68">7</text>
+<rect x="350" y="263" width="268" height="24" fill="#dfe8e6"/>
+<rect x="350" y="263" width="188" height="24" fill="#146d68"/>
+<text x="629" y="282" font-size="20" font-weight="700" fill="#146d68">47</text>
+<rect x="350" y="312" width="268" height="24" fill="#dfe8e6"/>
+<rect x="350" y="312" width="4" height="24" fill="#146d68"/>
+<text x="629" y="331" font-size="20" font-weight="700" fill="#146d68">1</text>
+<text x="705" y="136" font-size="20" font-weight="700" fill="#85461c">Continuous frost</text>
+<rect x="705" y="165" width="268" height="24" fill="#dfe8e6"/>
+<rect x="705" y="165" width="104" height="24" fill="#85461c"/>
+<text x="984" y="184" font-size="20" font-weight="700" fill="#85461c">26</text>
+<rect x="705" y="214" width="268" height="24" fill="#dfe8e6"/>
+<rect x="705" y="214" width="112" height="24" fill="#85461c"/>
+<text x="984" y="233" font-size="20" font-weight="700" fill="#85461c">28</text>
+<rect x="705" y="263" width="268" height="24" fill="#dfe8e6"/>
+<rect x="705" y="263" width="32" height="24" fill="#85461c"/>
+<text x="984" y="282" font-size="20" font-weight="700" fill="#85461c">8</text>
+<rect x="705" y="312" width="268" height="24" fill="#dfe8e6"/>
+<rect x="705" y="312" width="20" height="24" fill="#85461c"/>
+<text x="984" y="331" font-size="20" font-weight="700" fill="#85461c">5</text>
+<text x="36" y="391" font-size="18" font-weight="400" fill="#45626a">Higher versus lower interaction weight   ·   16 surface sites per pair   ·   Tie tolerance of 10⁻⁹</text>
+</g></svg>

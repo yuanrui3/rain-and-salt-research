@@ -1,0 +1,128 @@
+score channel group pairs main_RMS both_RMS delta sign
+omit_pair channel lower tie higher min_delta max_delta
+lost channel pair_omissions fold_omissions
+mass channel positive_sum negative_sum largest_share top_five_share
+pairs channel lower tie higher
+score ice all 164 1.27916668545e-03 1.17837516368e-03 -1.00791521772e-04 L
+score ice fold0 45 1.12008656122e-03 1.01283086433e-03 -1.07255696894e-04 L
+score ice omit0 119 1.33439039491e-03 1.23520817875e-03 -9.91822161526e-05 L
+score ice fold1 42 1.88457119210e-03 1.72168323228e-03 -1.62887959815e-04 L
+score ice omit1 122 9.88376275768e-04 9.19858524087e-04 -6.85177516810e-05 L
+score ice fold2 39 4.72499853850e-04 4.77048925030e-04 4.54907117938e-06 H
+score ice omit2 125 1.44122410954e-03 1.32317710055e-03 -1.18047008990e-04 L
+score ice fold3 38 1.19226212184e-03 1.12614160022e-03 -6.61205216197e-05 L
+score ice omit3 126 1.30423995489e-03 1.19367961850e-03 -1.10560336393e-04 L
+omit_pair ice 164 0 0 -1.10481572343e-04 -9.16688028617e-05
+lost ice 0 0
+mass ice 3.03598017090e-06 -4.36586789490e-05 1.12245756843e-01 4.61065859962e-01
+pairs ice 67 53 44
+score byte_rough all 164 6.60494142871e-04 7.69804211515e-04 1.09310068644e-04 H
+score byte_rough fold0 45 4.85112245246e-04 6.09275295773e-04 1.24163050527e-04 H
+score byte_rough omit0 119 7.15702552071e-04 8.22383401228e-04 1.06680849157e-04 H
+score byte_rough fold1 42 6.93102066670e-04 7.33143475763e-04 4.00414090930e-05 H
+score byte_rough omit1 122 6.48889417890e-04 7.82027550732e-04 1.33138132842e-04 H
+score byte_rough fold2 39 6.99364025212e-04 6.20793903094e-04 -7.85701221180e-05 L
+score byte_rough omit2 125 6.47889623582e-04 8.10709024064e-04 1.62819400482e-04 H
+score byte_rough fold3 38 7.55744588028e-04 1.06222742493e-03 3.06482836900e-04 H
+score byte_rough omit3 126 6.28942906064e-04 6.56528436386e-04 2.75855303214e-05 H
+omit_pair byte_rough 0 0 164 9.45454250619e-05 1.26692547451e-04
+lost byte_rough 0 0
+mass byte_rough 4.93059798465e-05 -2.36652339934e-05 5.15865551511e-02 2.48032825623e-01
+pairs byte_rough 10 136 18
+score byte_normal all 164 1.01932377428e-04 1.20337671226e-04 1.84052937977e-05 H
+score byte_normal fold0 45 7.38572116141e-05 9.51761002642e-05 2.13188886501e-05 H
+score byte_normal omit0 119 1.10709113224e-04 1.28575824873e-04 1.78667116490e-05 H
+score byte_normal fold1 42 1.01213791608e-04 1.14538584740e-04 1.33247931312e-05 H
+score byte_normal omit1 122 1.02178590098e-04 1.22270452997e-04 2.00918628986e-05 H
+score byte_normal fold2 39 1.10663907780e-04 1.02825633403e-04 -7.83827437649e-06 L
+score byte_normal omit2 125 9.90507284276e-05 1.25301496065e-04 2.62507676375e-05 H
+score byte_normal fold3 38 1.20378042206e-04 1.62539419607e-04 4.21613774008e-05 H
+score byte_normal omit3 126 9.56739334159e-05 1.04311234836e-04 8.63730141965e-06 H
+omit_pair byte_normal 0 0 164 1.63541765777e-05 2.09543851982e-05
+lost byte_normal 0 0
+mass byte_normal 1.20200172319e-06 -5.31086653338e-07 4.74333654847e-02 2.35236077134e-01
+pairs byte_normal 8 136 20
+score continuous_rough all 164 3.32406147904e-04 3.42774907576e-04 1.03687596720e-05 H
+score continuous_rough fold0 45 1.48668060925e-04 1.41575377344e-04 -7.09268358086e-06 L
+score continuous_rough omit0 119 3.79366923775e-04 3.92868775268e-04 1.35018514930e-05 H
+score continuous_rough fold1 42 4.08280105591e-04 4.21257754602e-04 1.29776490115e-05 H
+score continuous_rough omit1 122 3.01905150951e-04 3.11209703259e-04 9.30455230769e-06 H
+score continuous_rough fold2 39 3.13721001201e-04 3.05621081784e-04 -8.09991941761e-06 L
+score continuous_rough omit2 125 3.38024580618e-04 3.53568719563e-04 1.55441389446e-05 H
+score continuous_rough fold3 38 4.06748577729e-04 4.37431302016e-04 3.06827242873e-05 H
+score continuous_rough omit3 126 3.06466077340e-04 3.08580557770e-04 2.11448043091e-06 H
+omit_pair continuous_rough 1 0 163 -2.62926364165e-06 1.79872563142e-05
+lost continuous_rough 1 0
+mass continuous_rough 2.98696233844e-06 -1.83883276214e-06 2.93439948301e-01 6.29789216630e-01
+pairs continuous_rough 48 67 49
+score continuous_normal all 164 5.52546419902e-05 5.71005863477e-05 1.84594435744e-06 H
+score continuous_normal fold0 45 2.37267700254e-05 2.25592859347e-05 -1.16748409071e-06 L
+score continuous_normal omit0 119 6.32037649772e-05 6.55818661822e-05 2.37810120492e-06 H
+score continuous_normal fold1 42 6.81212110385e-05 6.94634003089e-05 1.34218927044e-06 H
+score continuous_normal omit1 122 5.00658092456e-05 5.21710093465e-05 2.10520010097e-06 H
+score continuous_normal fold2 39 5.26822117929e-05 5.11625743335e-05 -1.51963745942e-06 L
+score continuous_normal omit2 125 5.60330740577e-05 5.88307042392e-05 2.79763018148e-06 H
+score continuous_normal fold3 38 6.73226747427e-05 7.38193243690e-05 6.49664962633e-06 H
+score continuous_normal omit3 126 5.10582735371e-05 5.09937049440e-05 -6.45685930473e-08 L
+omit_pair continuous_normal 1 0 163 -3.71532080562e-07 3.00859400109e-06
+lost continuous_normal 1 1
+mass continuous_normal 8.03614644831e-08 -4.63476185193e-08 3.18048628739e-01 6.55839515882e-01
+pairs continuous_normal 46 69 49
+joint precision ice rough normal count
+joint byte L L L 7
+joint byte L L T 0
+joint byte L L H 1
+joint byte L T L 0
+joint byte L T T 47
+joint byte L T H 0
+joint byte L H L 0
+joint byte L H T 0
+joint byte L H H 12
+joint byte T L L 0
+joint byte T L T 0
+joint byte T L H 0
+joint byte T T L 0
+joint byte T T T 53
+joint byte T T H 0
+joint byte T H L 0
+joint byte T H T 0
+joint byte T H H 0
+joint byte H L L 1
+joint byte H L T 0
+joint byte H L H 1
+joint byte H T L 0
+joint byte H T T 36
+joint byte H T H 0
+joint byte H H L 0
+joint byte H H T 0
+joint byte H H H 6
+pattern byte 12 of 164
+joint continuous L L L 28
+joint continuous L L T 1
+joint continuous L L H 2
+joint continuous L T L 0
+joint continuous L T T 8
+joint continuous L T H 0
+joint continuous L H L 1
+joint continuous L H T 1
+joint continuous L H H 26
+joint continuous T L L 0
+joint continuous T L T 0
+joint continuous T L H 0
+joint continuous T T L 0
+joint continuous T T T 53
+joint continuous T T H 0
+joint continuous T H L 0
+joint continuous T H T 0
+joint continuous T H H 0
+joint continuous H L L 15
+joint continuous H L T 0
+joint continuous H L H 2
+joint continuous H T L 0
+joint continuous H T T 6
+joint continuous H T H 0
+joint continuous H H L 2
+joint continuous H H T 0
+joint continuous H H H 19
+pattern continuous 26 of 164
+PASS folds, energies, published RMS, exclusions, signed sums and joint counts

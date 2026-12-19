@@ -98,6 +98,34 @@ def timing(abstract, methods, results):
           f'absolute differences between weights were {a:.2f} and {b:.2f} times as large')
 
 
+    pairs = rows('penalties/influence.txt')
+    joint = {}
+    for tag in ('byte', 'continuous'):
+        cells = {key: int(one(pairs, 'joint', tag, *key)[0])
+                 for key in product('LTH', repeat=3)}
+        need(sum(cells.values()) == n and min(cells.values()) >= 0, 'joint coverage')
+        joint[tag] = {k+l: cells['L', k, l] for k, l in product('LTH', repeat=2)}
+    eligible = int(one(pairs, 'pairs', 'ice')[0])
+    need(all(sum(d.values()) == eligible for d in joint.values()), 'paired denominator')
+    for name in ('ice', 'byte_rough', 'byte_normal'):
+        need(one(pairs, 'lost', name) == ['0', '0'], 'byte exclusion')
+    audit = rows('penalties/exclusions.txt')
+    unique = []
+    for name in ('continuous_rough', 'continuous_normal'):
+        need(one(pairs, 'lost', name)[0] == '1', 'continuous exclusion')
+        need(one(pairs, 'omit_pair', name)[:3] == ['1', '0', str(n-1)], 'reversal')
+        unique.append(one(audit, 'changed', 'direction', 'omitting', name, 'zero-based', 'pair'))
+    need(unique[0] == unique[1] and 0 <= int(unique[0][0]) < n, 'same omitted pair')
+    p, q = joint['byte'], joint['continuous']
+    claim(abstract, f"The eight-bit pattern occurred in just {p['HH']} pairs.",
+          'Removing one pair from scoring reversed both continuous increases.')
+    claim(results, f"in {p['HH']} of {n} pairs with eight-bit frost and {q['HH']} of {n} with continuous frost",
+          'pooled directions survived every single-pair and whole-fold omission',
+          'omitting the same single pair from scoring reversed both material increases',
+          f"Of the {eligible} pairs with lower thickness drift, {p['TT']} tied on both material drifts",
+          f"both material drifts fell in {q['LL']} pairs and rose in {q['HH']}")
+
+
 def history(results):
     report = rows('development/results.txt')
     sample = one(report, '96', 'storm', 'clusters,')

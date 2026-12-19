@@ -46,6 +46,8 @@ The [checker](trace.py) independently reconstructed the reference cover gates an
 
 This verifies inputs at the inspected boundaries. It leaves errors in the shared equations possible. The [precision comparison](Precision.md) found that the increase in material drift persisted with continuous frost. Byte rounding amplified the absolute increase about tenfold.
 
+The [pairwise audit](Concentration.md) found the pooled pattern in 12 of 164 pairs with eight-bit frost and 26 with continuous frost. A single pair determined the direction of both continuous material changes. All pairs remain in the scores.
+
 ## Reproduce
 
 From the repository root run `python -B penalties/verify.py`, `python -B penalties/study.py` and `python -B penalties/audit.py`. The [objective checks](results.txt) preceded the weather comparison. The [two solvers](verify.py) implement the same [ridge objective](objective.py) using transformed rows and direct cell differences. A consistent relabeling preserves the fit. Swapping just the late labels in the constructed history example changes its cost from 20 to 4.
