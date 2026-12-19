@@ -12,7 +12,7 @@ Begin with the paired frost experiment for continuity. A second process should i
 | Reordered forcing | Reverse wet and cold blocks. Match block content, total duration, final weather and camera. | Match the reference difference in magnitude, sign and location. Include histories with reversed signs or very small gaps. Report missing support if the model generating labels cannot supply them. |
 | Player intervention | Compare parked versus defrost, or wash before versus after contact. Hold weather and camera fixed for action comparisons. | Preserve the changing footprint of the effect. Limit corrections to the affected material. |
 | Washout | Continue both histories until the reference agrees after thaw or erosion. | The renderer must release obsolete detail. |
-| Repeated view | Replay an unchanged state with a locked camera, then orbit and return. Include a second light direction. | Keep material features stable in surface coordinates. Allow legitimate changes in reflection, lighting and occlusion. |
+| Repeated view | Replay an unchanged state with a locked camera, then orbit and return. Reserve light directions that pass [independent tilt and roughness checks](relighting/Plan.md). | Keep material features stable in surface coordinates. Allow legitimate changes in reflection, lighting and occlusion. |
 
 Anchor paired labels to a converged physical replay, with an independent step-size check. Use registered high-detail physical material references with known lighting for supervised appearance, and independent real footage or photographs for realism judgments. Do not interpret agreement with the engine’s own shader as photorealism. A still cannot establish temporal stability.
 

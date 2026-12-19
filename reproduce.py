@@ -38,7 +38,7 @@ def compare_lines(actual, expected, name):
     precise = name in ('inverse-cost/results.txt', 'integration/results.txt',
                        'development/results.txt', 'highlights/results.txt',
                        'contact/results.txt', 'subdivision/results.txt',
-                       'observations/results.txt')
+                       'observations/results.txt', 'relighting/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -135,6 +135,8 @@ def main():
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
         execute(work, 'highlights/study.py', report='highlights/results.txt')
+        execute(work, 'relighting/study.py', report='relighting/results.txt')
+        execute(work, 'relighting/verify.py')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
     print('All CPU checks passed.')
 

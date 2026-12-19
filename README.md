@@ -59,6 +59,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | Can a changing comparison set reverse the trend? | [Fixed anchor analysis](support/README.md) | `python support/compare.py` |
 | What is known about an independent melt sequence? | [Source and timing audit](flash/README.md) | `python flash/offline.py` |
 | Can a perfect interpolation identify a changing surface? | [Synthetic lighting and timing controls](highlights/README.md) | `python highlights/study.py` |
+| Can an unseen light miss a reversed material response? | [Directional lighting controls](relighting/README.md) | `python relighting/study.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |
 | Can scoring miss stale predictions? | [Constructed heater pair](intervention/README.md) | `python intervention/test_pair.py` |
