@@ -31,6 +31,8 @@ Final weather lasts 2–12 minutes. The original pane heat-balance simulator use
 
 ## Generated tasks
 
+The [input controls](chronology/README.md) use the same forecast folds, exports, direction groups and registered material samples. Reversing the order flag during prediction leaves the observed state and all targets fixed. No additional weather trajectories were generated.
+
 The [forecast comparison](forecast/README.md) uses only the 512 paired training nights in the two windshield exports. Folds exclude both orders and actions of each forecast pair. The fitted cuts from the earlier separation check are never inputs. The figure derives from the two-second scores.
 
 The [arrival-code diagnostic](memory/Plan.md) uses only the 512 training pairs in each windshield export. It constructs binary bins for the arrival scalar and measures how much the later action response can differ within a paired bin. No new storms, learned weights or test data enter this calculation.

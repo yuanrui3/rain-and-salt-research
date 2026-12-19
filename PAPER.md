@@ -137,6 +137,12 @@ Both alternatives passed the [planned comparisons](forecast/README.md) against u
 
 A [post hoc direction check](forecast/Signs.md) exposed a limitation. Giving the two resolved signs equal weight, the five-bit order-aware predictor scored 79.7% correct against 50% for always predicting positive. It identified 465 of 486 positive interactions but only 14 of 22 negative ones. Adaptive bins identified 17 of the 22 negatives. On the four unresolved nights the order-aware model had a larger mean absolute interaction error than either five-bit alternative. These are descriptive counts from the same nights.
 
+#### 4.6.5 Does the forecast rely on weather order alone?
+
+In [matched input controls](chronology/README.md), a predictor given weather and order without the arrival reading predicted a positive interaction on all 512 nights at two seconds. Adding the four-bit reading reduced mean absolute interaction error from 0.3014 to 0.1906 and recovered 14 of 22 negative signs. Eight negative cases remained wrong. At ten seconds the same comparison reduced error from 0.3089 to 0.1987. Both registered material interaction errors fell at both steps.
+
+Reversing just the order flag at evaluation raised the two-second error to 1.3768. This tests dependence on an input that can conflict with the observed frost. The controls reuse the original training nights and do not identify the physical effect of reversing the weather.
+
 ### 4.7 Which observations are eligible?
 
 A [synthetic metadata check](observability/README.md) held history, physical state, geometry, light and exposure fixed while varying either the shader or the camera. It recovered the shared point in all three positive fixtures, withheld scores for six pairs without shared visible support and rejected 23 invalid comparisons. One constructed pair contained five anchors per view but only one eligible positive correspondence. Missing depth at that point left no basis for scoring stability. These are interface checks. They establish neither the visibility of real ice detail nor the visual quality of the renderer.
