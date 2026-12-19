@@ -35,7 +35,8 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     # The reference replay measures changes smaller than the general fit tolerance.
-    precise = name in ('inverse-cost/results.txt', 'integration/results.txt')
+    precise = name in ('inverse-cost/results.txt', 'integration/results.txt',
+                       'development/results.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -116,6 +117,7 @@ def main():
         execute(work, 'inverse-cost/compare.py', report='inverse-cost/results.txt')
         execute(work, 'inverse-cost/verify.py')
         execute(work, 'integration/replay.py', report='integration/results.txt')
+        execute(work, 'development/study.py', report='development/results.txt')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
         execute(work, 'calibration/test_calibrate.py', report='calibration/results.txt')
         execute(work, 'ray/check_ray.py', report='ray/results.txt')

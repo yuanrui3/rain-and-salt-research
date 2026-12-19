@@ -1,10 +1,10 @@
 # Learning Persistent Environmental Dynamics for Physically Consistent Neural Rendering
 
-Rain & Salt Research · exploratory working paper · 18 December 2026
+Rain & Salt Research · exploratory working paper · 19 December 2026
 
 ## Abstract
 
-Interactive environments can advance hours between observations of a surface. A renderer that sees only the final weather cannot tell whether rain fell before or after a freeze. We ask whether learned changes in surface state and appearance preserve the effect of weather order while remaining insensitive to when images are requested. We separate three possible errors by testing state evolution, surface registration and local shading independently and together. In an exploratory coupling test, a learned material approximated a synthetic target yet carried a large erroneous frost signal through 11 of 181 clear histories. In a second experiment a learned update improved rime prediction over coarse pond physics but increased heat and order errors. A direct solution of the local equations was a stronger control. These findings motivate an evaluation of what each learned component adds to physical simulation. They leave open the effects on realism, frame time and perception in motion.
+Interactive environments can advance hours between observations of a surface. A renderer that sees only the final weather cannot tell whether rain fell before or after a freeze. We ask whether learned changes in surface state and appearance preserve the effect of weather order while remaining insensitive to when images are requested. We separate three possible errors by testing state evolution, surface registration and local shading independently and together. In an exploratory coupling test, a learned material approximated a synthetic target yet carried a large erroneous frost signal through 11 of 181 clear histories. In a second experiment a learned update improved rime prediction over coarse pond physics but increased heat and order errors. A direct solution of the local equations was a stronger control. In 96 additional synthetic storms, using three hourly readings instead of one reduced a physical estimator’s mean ice thickness error by 67.37% during windy observation periods. The two estimators tied during calm periods. These findings motivate an evaluation of what each learned component adds to physical simulation. They leave open the effects on realism, frame time and perception in motion.
 
 ## 1. Research question
 
@@ -124,6 +124,16 @@ Reducing the exposure grid from 4,096 to 128 candidates cut the isolated query f
 We [changed the reference calculation](integration/README.md) while holding pre-skip observations and predictions fixed. With the same 96 training storms and 4,096 candidate exposures, three readings reduced mean thickness error by 0.009638 mm relative to one reading under the continuous reference and by 0.009637 mm under two-second replay. The improvement relative to fixed exposure also persisted. In still air the two observation histories gave identical estimates under both references.
 
 Under wind, six of 3,072 endpoints changed their packed frost byte. None switched between active and inactive support. The dense history fit's neural roughness error shifted from 0.00053535 to 0.00053614, and the corresponding table error from 0.00035208 to 0.00035365. Both materials received the same reference coverage within each comparison. These checks address numerical sensitivity within the same model. They leave the effects of misspecified physics, noisy forcing and motion in real images unresolved.
+
+### 4.10 Do the history and cost results extend to new storms and sites?
+
+We fixed the [comparison rules](development/README.md) internally before generating 96 new development storms in the same weather family. The 16 new sites were disjoint from the training sites and both search grids. The preflight reproduced all 144 training means. Two serial development runs agreed on every storm-level score digest. We resampled whole storms with both orders, wind conditions, sites and surface locations kept together.
+
+In wind, using three readings in the dense physical fit reduced thickness MAE from 0.015803 to 0.005156 mm, a 67.37% reduction. The paired history-minus-last estimate was −0.010647 mm (95% interval −0.018010 to −0.005493). The fixed-exposure control scored 0.076756 mm. The gains persisted with the two-second reference. In still air, both histories gave the same thickness error of 0.069540 mm. Wind made the unknown shelter parameter observable in at least some histories.
+
+With true coverage, three readings reduced neural roughness error from 0.000695 to 0.000363 and mean normal error from 0.01601° to 0.01381°. The table scored 0.000195 and 0.00854° under the same history. Both material errors are relative to the constructed analytic target. This experiment provides evidence that earlier observations can help a physical estimator. It provides no measured advantage for a learned estimator.
+
+The 128-candidate history fit passed [all six development margins](development/README.md). Relative to 4,096 candidates it increased thickness error by 0.000248 mm and signed order-effect error by 0.000049 mm. The upper endpoints for the roughness penalties were 0.0000307 and 0.0000318 for the network and table, respectively, below the 0.00005 allowance. Both [training roughness intervals](inverse-cost/README.md) crossed this allowance. We keep the cheaper fit as a candidate and the dense fit as a reference. These engineered thresholds establish neither perceptual equivalence nor a measured speedup.
 
 ## 5. Evaluation still required
 

@@ -14,6 +14,7 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 - **A material can preserve a state error.** The streaming predictor retained substantial frost in [11 of 181 clear histories](coupled/melt.txt), even though the material itself clears perfectly when given zero.
 - **A simple physical control was hard to beat.** In [128 development pairs](transition/README.md), a learned correction reduced rime error but increased errors in heat and the effect of swapping two weather events.
+- **Prior readings helped when the wind blew.** In [96 new synthetic storms](development/README.md), three observations reduced a physical estimator’s thickness error by 67.37% relative to one. In calm air the estimates tied. Both roughness intervals crossed the cost allowance on training storms and fell below it on development storms.
 - **Weather changed the response to defrost.** In [512 training nights](interaction/README.md), reversing rain and cold changed the effect of idling with defrost. The direction varied across nights. On the same synthetic plane, coarsening the physical replay changed the material errors more than switching between the network and the fitted table.
 - **Model size changed the conclusion.** A network beat a small quadratic approximation of surface detail. A [similarly sized fitted table](lookup/README.md) then beat the network on all four measures when given accurate state.
 
@@ -49,6 +50,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | Does the benefit survive measurement noise and intermediate sites? | [Exposure sensitivity](exposure/REPORT.md) | `python exposure/study.py --check` |
 | Can a smaller search preserve both physical and material accuracy? | [Six error margins](inverse-cost/README.md) | `python inverse-cost/verify.py` |
 | Does the history benefit depend on the integration step? | [Two-second reference](integration/README.md) | `python integration/replay.py` |
+| What happens with new storms and sites? | [Wind exposure development comparison](development/README.md) | `python development/study.py` |
 | Does the noise model affect the inferred state? | [Clipped observations](likelihood/README.md) | `python likelihood/check_noise.py` |
 | How does weather order change the effect of defrost? | [Interaction across four matched outcomes](interaction/README.md) | `python interaction/contrast.py` |
 | Can a changing comparison set reverse the trend? | [Fixed anchor analysis](support/README.md) | `python support/compare.py` |

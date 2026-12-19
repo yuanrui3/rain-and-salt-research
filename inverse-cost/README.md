@@ -1,4 +1,4 @@
-# The cheaper physical fit missed both roughness targets
+# Both roughness intervals cross the engineering allowance
 
 [CPU comparison](compare.py) · [Numeric results](results.txt) · [Independent checks](verify.py)
 

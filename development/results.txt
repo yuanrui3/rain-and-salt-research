@@ -1,0 +1,84 @@
+PASS strict cost margins and all criteria for history including both replay signs
+PASS 96 training storms, initial states, all six ordered blocks and 16 sites
+PASS disjoint site families by reduced denominators, invalid modes rejected
+PASS 144 archived mean errors and 18 archived paired estimates and limits
+PASS 32 scalar paths, 192 storm score pairs, 16 registered surface checks
+PASS storm weights and percentile draws, dense history passes on training
+PASS both training roughness margins remain unresolved, other four pass
+PASS training-only RNG allowlist. Development inputs blocked during preflight.
+Two serial reports and per-storm digests agree.
+Development
+96 storm clusters, 16 sites, two orders. Thickness in mm. Angles in degrees.
+Inputs SHA256 3d5b2294f83f3a2f2a1e117fb87cc8a34fb9721a257e42bee45df123cf9385be
+K, standalone steps, shared steps per site, bytes last / all, UV queries per material
+128 393 33 384 1152 32
+4096 12297 777 12288 36864 32
+PASS same training quadratic, 894 vs 915 scalars, dense vs indexed, order, mask and melt.
+Calm
+Independent physical and material checks passed
+Continuous
+method             thickness        order    net rough    net angle  table rough  table angle
+fixed            0.069540388  0.008684368  0.002603331  0.029402396  0.002477753  0.025048973
+last 128         0.069540388  0.008680243  0.002602297  0.029385189  0.002476610  0.025051970
+history 128      0.069540388  0.008680243  0.002602297  0.029385189  0.002476610  0.025051970
+last 4096        0.069540388  0.008684239  0.002603331  0.029402396  0.002477753  0.025048973
+history 4096     0.069540388  0.008684239  0.002603331  0.029402396  0.002477753  0.025048973
+known            0.000000000  0.000000000  0.000207232  0.013732810  0.000013078  0.008015231
+Thickness gain vs last, fixed +0.000000000 +0.000000000
+Two seconds
+method             thickness        order    net rough    net angle  table rough  table angle
+fixed            0.069539161  0.008685034  0.002603615  0.029398276  0.002478117  0.025049559
+last 128         0.069539161  0.008680909  0.002602582  0.029381070  0.002476974  0.025052556
+history 128      0.069539161  0.008680909  0.002602582  0.029381070  0.002476974  0.025052556
+last 4096        0.069539161  0.008684904  0.002603615  0.029398276  0.002478117  0.025049559
+history 4096     0.069539161  0.008684904  0.002603615  0.029398276  0.002478117  0.025049559
+known            0.000030808  0.000005005  0.000208695  0.013733909  0.000014673  0.008024249
+Thickness gain vs last, fixed +0.000000000 +0.000000000
+Stepped minus continuous MAE, thickness and signed order contrast
+fixed           -0.000001227 +0.000000665
+last 128        -0.000001227 +0.000000665
+history 128     -0.000001227 +0.000000665
+last 4096       -0.000001227 +0.000000665
+history 4096    -0.000001227 +0.000000665
+known           +0.000030808 +0.000005005
+Changed reference cover, frost, active support out of 3072 14 3 0
+Wind
+Independent physical and material checks passed
+Continuous
+method             thickness        order    net rough    net angle  table rough  table angle
+fixed            0.076756023  0.011287904  0.003288575  0.033879542  0.003183796  0.029830627
+last 128         0.015956181  0.001784294  0.000702187  0.016034725  0.000542780  0.010929826
+history 128      0.005403764  0.001584656  0.000374228  0.013843801  0.000206430  0.008613729
+last 4096        0.015802703  0.001743947  0.000695353  0.016012248  0.000535445  0.010884760
+history 4096     0.005156158  0.001535617  0.000363461  0.013813445  0.000195065  0.008540391
+known            0.000000000  0.000000000  0.000195776  0.013018399  0.000012385  0.007580894
+Thickness gain vs last, fixed +0.010646545 +0.071599865
+Two seconds
+method             thickness        order    net rough    net angle  table rough  table angle
+fixed            0.076756116  0.011288603  0.003289724  0.033889130  0.003184814  0.029838336
+last 128         0.015959796  0.001784876  0.000702903  0.016039208  0.000543731  0.010932651
+history 128      0.005410330  0.001585849  0.000374963  0.013848456  0.000207380  0.008616765
+last 4096        0.015804754  0.001743927  0.000696082  0.016016833  0.000536409  0.010887690
+history 4096     0.005159724  0.001536050  0.000364196  0.013818100  0.000196015  0.008543427
+known            0.000039110  0.000006560  0.000199423  0.013029592  0.000016841  0.007591858
+Thickness gain vs last, fixed +0.010645030 +0.071596391
+Stepped minus continuous MAE, thickness and signed order contrast
+fixed           +0.000000092 +0.000000699
+last 128        +0.000003615 +0.000000582
+history 128     +0.000006566 +0.000001193
+last 4096       +0.000002051 -0.000000020
+history 4096    +0.000003566 +0.000000434
+known           +0.000039110 +0.000006560
+Changed reference cover, frost, active support out of 3072 18 9 0
+History minus last paired 95% interval -0.018009630 -0.005492892
+Fractional improvement and neural roughness gain 0.673716687 +0.000331893
+Dense history criteria passed True
+128 minus 4096, continuous labels, full windy history
+endpoint         difference      lower        upper        margin      pass
+thickness    +0.000247606 +0.000160593 +0.000341151 0.001000000    True
+order        +0.000049040 +0.000030387 +0.000071183 0.001000000    True
+net rough    +0.000010767 -0.000006065 +0.000030702 0.000050000    True
+net angle    +0.000030356 -0.000090909 +0.000168421 0.005000000    True
+table rough  +0.000011365 -0.000006112 +0.000031794 0.000050000    True
+table angle  +0.000073338 -0.000051212 +0.000223933 0.005000000    True
+All six margins passed True
