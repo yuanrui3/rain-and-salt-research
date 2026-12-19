@@ -74,6 +74,8 @@ We [cross-fitted six terminal corrections](penalties/README.md) on the same 164 
 
 Thickness response MAE rose by 0.00000128 mm relative to the lower weight and fell by 0.00000035 mm relative to the uniformly scaled control. Both directions persisted with the two-second reference. Against both controls, roughness response error fell while normal response error and both material endpoint errors rose. The higher weight failed the planned joint criterion. Even the uncorrected coarse solver had lower thickness response error than all six fits. These small synthetic differences give no measure of perceptual impact.
 
+A [retrospective input audit](penalties/README.md#did-the-compared-runs-receive-matching-inputs) verified that moving the intermediate update preserved the realized weather and each branch's starting state. All nine methods passed their own frost signal and the correct shared reference coverage to the same 16 material sites. These checks rule out mismatches at the inspected interfaces. They do not test the physical equations or the choice to round frost to a byte.
+
 ### 4.3 Registration on a plane
 
 The [registration test](materials/README.md) observes an unchanged analytic plane from two perspectives. Evaluating the same recovered coordinates directly gave maximum channel drift below 5 × 10⁻¹⁵. Sampling the second 256 × 256 view bilinearly produced mean absolute discrepancies between 0.000267 and 0.000277. Changing the detail seed in that view increased discrepancies to 0.01965–0.04144. This negative control can detect a strong registration error. It does not test a changing mesh, reflections, occlusion or a temporal reconstruction algorithm.

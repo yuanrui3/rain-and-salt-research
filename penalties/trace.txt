@@ -1,0 +1,15 @@
+PASS released report and physical calls 21
+pairs 164 branches 328 schedule cells 656
+method cells 5904 material samples including reference 99712
+closed samples including reference 43472
+reject weather
+reject duration
+reject restart
+reject handoff
+reject features
+reject control
+reject cover gate
+reject frost code
+reject surface coordinates
+reject reference start
+PASS original trace rechecked

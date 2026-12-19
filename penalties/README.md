@@ -38,6 +38,14 @@ The frost byte changed between schedules on 67 of 328 branches for both and 57 f
 
 The uncorrected coarse solver had lower thickness response error than all six fits. The 60-second and continuous controls had lower errors still. The planned comparison offers no evidence for preferring the learned correction here. It cannot establish visibility in a rendered image, the effect of a player action or transfer to new storms.
 
+## Did the compared runs receive matching inputs?
+
+The [retrospective audit](Inputs.md) recorded the arguments and returned states at all 21 batched physical calls. Both schedules started from each branch's own prefix endpoint, handed the intermediate state to the second call and received the same weather for the same total duration. The measured feature ordering and physical control rows agreed with these calls.
+
+The [checker](trace.py) independently reconstructed the reference cover gates and predicted frost codes. It verified all 5,904 method cells plus 328 reference branches at 16 sites each. Of 99,712 material samples, 43,472 had closed gates. These are repeated evaluations of 164 pairs. All ten deliberate faults were rejected, including a swap of the schedules that preserved the total duration. The original report reproduced within its release tolerance. Run `python -B penalties/trace.py` for the [results](trace.txt).
+
+This verifies inputs at the inspected boundaries. It leaves errors in the shared equations possible. The [follow-up design](Packing.md) asks whether rounding the frost signal affects the direction of the material result.
+
 ## Reproduce
 
 From the repository root run `python -B penalties/verify.py`, `python -B penalties/study.py` and `python -B penalties/audit.py`. The [objective checks](results.txt) preceded the weather comparison. The [two solvers](verify.py) implement the same [ridge objective](objective.py) using transformed rows and direct cell differences. A consistent relabeling preserves the fit. Swapping just the late labels in the constructed history example changes its cost from 20 to 4.

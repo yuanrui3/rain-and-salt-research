@@ -34,7 +34,8 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('surveys/results.txt', 'drying/results.txt', 'memory/separation.txt', 'contact/witness.txt'):
+    if name in ('surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
+                'contact/witness.txt', 'penalties/trace.txt'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
         return
@@ -130,6 +131,7 @@ def main():
         execute(work, 'observations/verify.py')
         execute(work, 'penalties/study.py', report='penalties/weather.txt')
         execute(work, 'penalties/audit.py')
+        execute(work, 'penalties/trace.py', report='penalties/trace.txt')
         execute(work, 'shelter/verify.py')
         execute(work, 'exposure/study.py', '--check')
         execute(work, 'likelihood/check_noise.py', report='likelihood/results.txt')
