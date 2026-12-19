@@ -117,13 +117,53 @@ def timing(abstract, methods, results):
         unique.append(one(audit, 'changed', 'direction', 'omitting', name, 'zero-based', 'pair'))
     need(unique[0] == unique[1] and 0 <= int(unique[0][0]) < n, 'same omitted pair')
     p, q = joint['byte'], joint['continuous']
-    claim(abstract, f"The eight-bit pattern occurred in just {p['HH']} pairs.",
+    claim(abstract, f"Only {p['HH']} pairs showed all three changes together with eight-bit frost.",
           'Removing one pair from scoring reversed both continuous increases.')
     claim(results, f"in {p['HH']} of {n} pairs with eight-bit frost and {q['HH']} of {n} with continuous frost",
           'pooled directions survived every single-pair and whole-fold omission',
           'omitting the same single pair from scoring reversed both material increases',
           f"Of the {eligible} pairs with lower thickness drift, {p['TT']} tied on both material drifts",
           f"both material drifts fell in {q['LL']} pairs and rose in {q['HH']}")
+
+
+    stages(abstract, results, unique[0][0])
+
+
+def stages(abstract, results, omitted):
+    data = rows('penalties/stages.txt')
+    supplement = (ROOT/'SUPPLEMENT.md').read_text(encoding='utf8')
+    document = (ROOT/'penalties/Path.md').read_text(encoding='utf8')
+    expected = [('Pairs', 'Frost', 'Base', 'Learned', 'Twice the product', 'Total')]
+    shares = []
+
+    def change(subset, field):
+        low, high, delta, sign = one(data, 'rms', subset, field)
+        d = D(high)-D(low)
+        need(abs(D(delta)-d) <= D('2e-14') and D(low) > 0, 'stage arithmetic')
+        need(abs(d) > D('1e-9') and sign == ('H' if d > 0 else 'L'), 'stage direction')
+        return 100*d/D(low)
+
+    for subset in ('all', 'omit'+omitted):
+        need(change(subset, 'ice') < 0 < change(subset, 'rime'), 'input directions')
+        for tag, label in [('continuous', 'Continuous'), ('byte', 'Eight bits')]:
+            upward = subset == 'all' or tag == 'byte'
+            for field in ('input', 'gated', 'base', 'rough', 'pre', 'normal'):
+                need((change(subset, tag+'_'+field) > 0) == upward, 'material direction')
+            terms = list(map(D, one(data, 'ms', subset, tag, 'difference')))
+            need(len(terms) == 4 and abs(sum(terms[:3])-terms[3]) < D('1e-14'), 'signed terms')
+            if subset == 'all':
+                shares.append(100*terms[0]/terms[3])
+            numbers = [f'{v*D("1e9"):+.3f}'.replace('-', '−') for v in terms]
+            expected.append(('All 164' if subset == 'all' else 'Excluding '+omitted, label, *numbers))
+    table(document, expected)
+    claim(supplement, f'{shares[0]:.2f}% of the rise in mean squared roughness drift with continuous frost '
+          f'and {shares[1]:.2f}% with eight-bit frost')
+    claim(abstract, 'Drift had already increased in the frost input to the shader on the full set.')
+    claim(results, f"rime drift rose by {change('all', 'rime'):.2f}%",
+          f"rose by {change('all', 'continuous_input'):.2f}% before rounding and "
+          f"{change('all', 'byte_input'):.2f}% after rounding",
+          f'Omitting pair {omitted} reversed the continuous change at the input to the network',
+          'Both shading measures followed the direction of the frost input in all four comparisons')
 
 
 def history(results):

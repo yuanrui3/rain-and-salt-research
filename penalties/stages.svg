@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="596" viewBox="0 0 1160 596">
+<title>Change in schedule drift at each material stage</title>
+<desc>Higher versus lower interaction weight. The frost signal already shows the sign of both final changes for each precision and each subset.</desc>
+<rect x="0" y="0" width="1160" height="596" fill="#f6f9f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="43" fill="#183039" font-size="29" font-weight="700" text-anchor="start">The frost signal already shows the change in direction</text>
+<text x="32" y="75" fill="#45626a" font-size="19" font-weight="400" text-anchor="start">Percent change in RMS drift with higher interaction weight. Each bar starts at zero.</text>
+<rect x="20" y="155" width="1120" height="38" fill="#ffffff"/>
+<text x="32" y="180" fill="#183039" font-size="18" font-weight="400" text-anchor="start">Thickness</text>
+<rect x="20" y="195" width="1120" height="38" fill="#f0f4f3"/>
+<text x="32" y="220" fill="#183039" font-size="18" font-weight="400" text-anchor="start">Rime fraction</text>
+<rect x="20" y="235" width="1120" height="38" fill="#e3eeea"/>
+<text x="32" y="260" fill="#183039" font-size="18" font-weight="700" text-anchor="start">Frost signal</text>
+<rect x="20" y="275" width="1120" height="38" fill="#f0f4f3"/>
+<text x="32" y="300" fill="#183039" font-size="18" font-weight="400" text-anchor="start">After coverage</text>
+<rect x="20" y="315" width="1120" height="38" fill="#ffffff"/>
+<text x="32" y="340" fill="#183039" font-size="18" font-weight="400" text-anchor="start">Base roughness</text>
+<rect x="20" y="355" width="1120" height="38" fill="#f0f4f3"/>
+<text x="32" y="380" fill="#183039" font-size="18" font-weight="400" text-anchor="start">Learned term</text>
+<rect x="20" y="395" width="1120" height="38" fill="#ffffff"/>
+<text x="32" y="420" fill="#183039" font-size="18" font-weight="700" text-anchor="start">Full roughness</text>
+<rect x="20" y="435" width="1120" height="38" fill="#f0f4f3"/>
+<text x="32" y="460" fill="#183039" font-size="18" font-weight="400" text-anchor="start">Before normalization</text>
+<rect x="20" y="475" width="1120" height="38" fill="#ffffff"/>
+<text x="32" y="500" fill="#183039" font-size="18" font-weight="700" text-anchor="start">Unit normal</text>
+<text x="450" y="110" fill="#183039" font-size="21" font-weight="700" text-anchor="middle">Continuous frost</text>
+<text x="338" y="141" fill="#183039" font-size="17" font-weight="600" text-anchor="middle">All 164 pairs</text>
+<rect x="248.48" y="167" width="31.52" height="12" fill="#146d68"/>
+<rect x="279" y="159" width="1" height="27" fill="#708686"/>
+<text x="446" y="180" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−7.88%</text>
+<rect x="280" y="207" width="1.19" height="12" fill="#93481b"/>
+<rect x="279" y="199" width="1" height="27" fill="#708686"/>
+<text x="446" y="220" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+0.30%</text>
+<rect x="280" y="247" width="3.27" height="12" fill="#93481b"/>
+<rect x="279" y="239" width="1" height="27" fill="#708686"/>
+<text x="446" y="260" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+0.82%</text>
+<rect x="280" y="287" width="11.76" height="12" fill="#93481b"/>
+<rect x="279" y="279" width="1" height="27" fill="#708686"/>
+<text x="446" y="300" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+2.94%</text>
+<rect x="280" y="327" width="11.76" height="12" fill="#93481b"/>
+<rect x="279" y="319" width="1" height="27" fill="#708686"/>
+<text x="446" y="340" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+2.94%</text>
+<rect x="280" y="367" width="16.24" height="12" fill="#93481b"/>
+<rect x="279" y="359" width="1" height="27" fill="#708686"/>
+<text x="446" y="380" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+4.06%</text>
+<rect x="280" y="407" width="12.48" height="12" fill="#93481b"/>
+<rect x="279" y="399" width="1" height="27" fill="#708686"/>
+<text x="446" y="420" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+3.12%</text>
+<rect x="280" y="447" width="13.36" height="12" fill="#93481b"/>
+<rect x="279" y="439" width="1" height="27" fill="#708686"/>
+<text x="446" y="460" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+3.34%</text>
+<rect x="280" y="487" width="13.36" height="12" fill="#93481b"/>
+<rect x="279" y="479" width="1" height="27" fill="#708686"/>
+<text x="446" y="500" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+3.34%</text>
+<text x="563" y="141" fill="#183039" font-size="17" font-weight="600" text-anchor="middle">Without pair 30</text>
+<rect x="473.65" y="167" width="31.35" height="12" fill="#146d68"/>
+<rect x="504" y="159" width="1" height="27" fill="#708686"/>
+<text x="671" y="180" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−7.84%</text>
+<rect x="505" y="207" width="1.17" height="12" fill="#93481b"/>
+<rect x="504" y="199" width="1" height="27" fill="#708686"/>
+<text x="671" y="220" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+0.29%</text>
+<rect x="497.74" y="247" width="7.26" height="12" fill="#146d68"/>
+<rect x="504" y="239" width="1" height="27" fill="#708686"/>
+<text x="671" y="260" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−1.81%</text>
+<rect x="500.13" y="287" width="4.87" height="12" fill="#146d68"/>
+<rect x="504" y="279" width="1" height="27" fill="#708686"/>
+<text x="671" y="300" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−1.22%</text>
+<rect x="500.13" y="327" width="4.87" height="12" fill="#146d68"/>
+<rect x="504" y="319" width="1" height="27" fill="#708686"/>
+<text x="671" y="340" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−1.22%</text>
+<rect x="505" y="367" width="3.88" height="12" fill="#93481b"/>
+<rect x="504" y="359" width="1" height="27" fill="#708686"/>
+<text x="671" y="380" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+0.97%</text>
+<rect x="501.65" y="407" width="3.35" height="12" fill="#146d68"/>
+<rect x="504" y="399" width="1" height="27" fill="#708686"/>
+<text x="671" y="420" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−0.84%</text>
+<rect x="502.14" y="447" width="2.86" height="12" fill="#146d68"/>
+<rect x="504" y="439" width="1" height="27" fill="#708686"/>
+<text x="671" y="460" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−0.71%</text>
+<rect x="502.15" y="487" width="2.85" height="12" fill="#146d68"/>
+<rect x="504" y="479" width="1" height="27" fill="#708686"/>
+<text x="671" y="500" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−0.71%</text>
+<text x="900" y="110" fill="#183039" font-size="21" font-weight="700" text-anchor="middle">Eight-bit frost</text>
+<text x="788" y="141" fill="#183039" font-size="17" font-weight="600" text-anchor="middle">All 164 pairs</text>
+<rect x="698.48" y="167" width="31.52" height="12" fill="#146d68"/>
+<rect x="729" y="159" width="1" height="27" fill="#708686"/>
+<text x="896" y="180" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−7.88%</text>
+<rect x="730" y="207" width="1.19" height="12" fill="#93481b"/>
+<rect x="729" y="199" width="1" height="27" fill="#708686"/>
+<text x="896" y="220" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+0.30%</text>
+<rect x="730" y="247" width="86.34" height="12" fill="#93481b"/>
+<rect x="729" y="239" width="1" height="27" fill="#708686"/>
+<text x="896" y="260" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+21.58%</text>
+<rect x="730" y="287" width="68.44" height="12" fill="#93481b"/>
+<rect x="729" y="279" width="1" height="27" fill="#708686"/>
+<text x="896" y="300" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+17.11%</text>
+<rect x="730" y="327" width="68.44" height="12" fill="#93481b"/>
+<rect x="729" y="319" width="1" height="27" fill="#708686"/>
+<text x="896" y="340" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+17.11%</text>
+<rect x="730" y="367" width="60.84" height="12" fill="#93481b"/>
+<rect x="729" y="359" width="1" height="27" fill="#708686"/>
+<text x="896" y="380" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+15.21%</text>
+<rect x="730" y="407" width="66.20" height="12" fill="#93481b"/>
+<rect x="729" y="399" width="1" height="27" fill="#708686"/>
+<text x="896" y="420" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+16.55%</text>
+<rect x="730" y="447" width="72.22" height="12" fill="#93481b"/>
+<rect x="729" y="439" width="1" height="27" fill="#708686"/>
+<text x="896" y="460" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+18.05%</text>
+<rect x="730" y="487" width="72.23" height="12" fill="#93481b"/>
+<rect x="729" y="479" width="1" height="27" fill="#708686"/>
+<text x="896" y="500" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+18.06%</text>
+<text x="1013" y="141" fill="#183039" font-size="17" font-weight="600" text-anchor="middle">Without pair 30</text>
+<rect x="923.65" y="167" width="31.35" height="12" fill="#146d68"/>
+<rect x="954" y="159" width="1" height="27" fill="#708686"/>
+<text x="1121" y="180" fill="#146d68" font-size="16" font-weight="600" text-anchor="end">−7.84%</text>
+<rect x="955" y="207" width="1.17" height="12" fill="#93481b"/>
+<rect x="954" y="199" width="1" height="27" fill="#708686"/>
+<text x="1121" y="220" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+0.29%</text>
+<rect x="955" y="247" width="89.90" height="12" fill="#93481b"/>
+<rect x="954" y="239" width="1" height="27" fill="#708686"/>
+<text x="1121" y="260" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+22.47%</text>
+<rect x="955" y="287" width="74.17" height="12" fill="#93481b"/>
+<rect x="954" y="279" width="1" height="27" fill="#708686"/>
+<text x="1121" y="300" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+18.54%</text>
+<rect x="955" y="327" width="74.17" height="12" fill="#93481b"/>
+<rect x="954" y="319" width="1" height="27" fill="#708686"/>
+<text x="1121" y="340" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+18.54%</text>
+<rect x="955" y="367" width="64.95" height="12" fill="#93481b"/>
+<rect x="954" y="359" width="1" height="27" fill="#708686"/>
+<text x="1121" y="380" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+16.24%</text>
+<rect x="955" y="407" width="71.28" height="12" fill="#93481b"/>
+<rect x="954" y="399" width="1" height="27" fill="#708686"/>
+<text x="1121" y="420" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+17.82%</text>
+<rect x="955" y="447" width="78.85" height="12" fill="#93481b"/>
+<rect x="954" y="439" width="1" height="27" fill="#708686"/>
+<text x="1121" y="460" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+19.71%</text>
+<rect x="955" y="487" width="78.87" height="12" fill="#93481b"/>
+<rect x="954" y="479" width="1" height="27" fill="#708686"/>
+<text x="1121" y="500" fill="#93481b" font-size="16" font-weight="600" text-anchor="end">+19.72%</text>
+<text x="32" y="547" fill="#45626a" font-size="18" font-weight="400" text-anchor="start">Thickness and rime are shared inputs. The two representations diverge at the frost signal.</text>
+<text x="32" y="575" fill="#45626a" font-size="18" font-weight="400" text-anchor="start">Omitting pair 30 changes scoring only. The primary result includes all pairs.</text>
+</g></svg>

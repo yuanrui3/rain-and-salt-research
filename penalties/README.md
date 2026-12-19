@@ -48,6 +48,8 @@ This verifies inputs at the inspected boundaries. It leaves errors in the shared
 
 The [pairwise audit](Concentration.md) found the pooled pattern in 12 of 164 pairs with eight-bit frost and 26 with continuous frost. A single pair determined the direction of both continuous material changes. All pairs remain in the scores.
 
+The [stage analysis](Path.md) traces the change to the frost signal before neural evaluation. Even the base roughness term alone followed the full roughness direction in each comparison.
+
 ## Reproduce
 
 From the repository root run `python -B penalties/verify.py`, `python -B penalties/study.py` and `python -B penalties/audit.py`. The [objective checks](results.txt) preceded the weather comparison. The [two solvers](verify.py) implement the same [ridge objective](objective.py) using transformed rows and direct cell differences. A consistent relabeling preserves the fit. Swapping just the late labels in the constructed history example changes its cost from 20 to 4.

@@ -36,7 +36,7 @@ def check_files():
 def compare_lines(actual, expected, name):
     if name in ('surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
                 'contact/witness.txt', 'penalties/trace.txt',
-                'penalties/exclusions.txt', 'penalties/paired.svg',
+                'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
                 'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
@@ -55,6 +55,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name == 'penalties/influence.txt':
         atol, rtol = 1e-14, 1e-9
+    if name == 'penalties/stages.txt':
+        atol, rtol = 1e-15, 1e-9
     if name == 'cancellation/results.txt':
         atol, rtol = 1e-12, 0.
     a, b = actual.splitlines(), expected.splitlines()
@@ -142,6 +144,9 @@ def main():
         execute(work, 'penalties/influence.py', report='penalties/influence.txt')
         execute(work, 'penalties/verify_influence.py', report='penalties/exclusions.txt')
         execute(work, 'penalties/paired_figure.py', report='penalties/paired.svg')
+        execute(work, 'penalties/stages.py', report='penalties/stages.txt')
+        execute(work, 'penalties/verify_stages.py')
+        execute(work, 'penalties/stage_figure.py', report='penalties/stages.svg')
         execute(work, 'shelter/verify.py')
         execute(work, 'exposure/study.py', '--check')
         execute(work, 'likelihood/check_noise.py', report='likelihood/results.txt')
