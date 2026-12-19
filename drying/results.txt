@@ -1,0 +1,13 @@
+plane fit 20 ranks 234 234 234 opposite_tilts_differ False
+plane held 8 ranks 234 234 234 opposite_tilts_differ False
+excluded per scan 1
+spread fit 32 ranks 235 235 235 opposite_tilts_differ True
+spread held 12 ranks 235 235 235 opposite_tilts_differ True
+excluded per scan 1
+ring fit 33 ranks 235 235 235 opposite_tilts_differ True
+ring held 12 ranks 113 113 113 opposite_tilts_differ True
+excluded per scan 0
+view fit 960 score 360 reference only 0
+forecast fit 480 score 180 reference only 12
+rejected 25 invalid inputs
+PASS clock, calibration, angular exclusions and central differences

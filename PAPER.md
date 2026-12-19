@@ -243,6 +243,10 @@ Before looking at sample radiance, verify timestamps, directional coverage and t
 
 We reviewed documentation only. The [research-use terms](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php) restrict redistribution and commercial use. No measurements enter this release.
 
+We [tested the design with invented directions](drying/README.md). We varied the angles available to a held camera and checked the local sensitivity of an analytic reflection model to diffuse brightness, highlight amplitude, width and two tilt components. A planar arrangement resolved width but missed a change in the sign of transverse tilt. A circular arrangement at constant elevation around a downward-looking camera exposed that reversal while making width indistinguishable from changes in amplitude. In both cases a camera was withheld. The directions available to that camera determined which errors the test could expose.
+
+The [proposed allocation](drying/Plan.md) separates prediction of the same state from a new direction and prediction of a later state with no intervening observations. Only the latter removes all cameras from the forecast interval. A camera holdout alone still lets a model observe the surface at the target time.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.

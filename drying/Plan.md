@@ -1,0 +1,25 @@
+# Can a held camera distinguish material change from a change in brightness?
+
+## Scope before measurements
+
+Use [Columbia TVBRDF documentation](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/format.php) only to specify an offline check. The [sample list and terms](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php) describe 30 scans each for drying clay and cement. Keep clay (26) for development. Keep cement (27) unopened until a separate replication with refitting has been approved and frozen. No real radiance, fitted parameters or archive files enter the current tests. These are constructed measurements of the proposed instrument's sensitivity.
+
+## Gate before a fit
+
+1. Use a canonical metadata record, without sample radiance. Require four cameras, each present exactly once per scan, scan IDs 1 through 30, common finite scan times in seconds, and three ordered positive exposures per record. Validate and convert clock units independently. Require an exposure schedule fixed across scans per camera for this design. Keep camera 4 separate across all times. Never use sample-based fits or camera 4 radiance to estimate calibration, choose models, initialize, normalize or stop training.
+2. Require a separate reflectance standard, positive finite B, G and R divisors for each camera, and an explicit timing bound. Validate division with invented values only. The [instrument](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/doc.php) uses three sweeps totalling 36 s. Treat each scan as an interval. Reject overlapping scans or reversed time. Without evidence that changes during a sweep are below independently calibrated uncertainty, allow a geometric audit only. Scan spacing cannot establish stationarity.
+3. Require near-unit light and view vectors pointing above the sample, with a stable view per camera and identical light schedule on repeated scans for this check. Use the verified sample frame, with positive z up. Compare directions by Euclidean chord after normalization, tolerance 0.00001. This numerical tolerance is for rounded synthetic inputs, not instrument accuracy. Reject duplicate light rows within one camera and coincident camera views. Remove any training direction pair also present in camera 4, directly or after exchanging light and view. Apply the same exclusion at every time. This guards against a repeated angular query. Reciprocity of reflectance does not imply equal radiance under different incidence.
+4. Compare the geometry available for fitting and testing separately. For a diagnostic lobe at unit incident intensity use
+
+       n = normalize((x, y, 1))
+       h = normalize(L + V)
+       I = (n · L) [d + a (n · h)^p]
+
+   Evaluate the five derivative columns in order d, a, log(p), x, y at d = 0.3, a = 0.5, p = 4, 16 and 64, x = y = 0. The columns for d and a describe diffuse and highlight amplitude. Local width sensitivity requires rank 2 for these columns and rank 3 after adding log(p). Both tilts require total rank 5 as well. Use a singular value threshold of 1e-8 times the largest singular value of the full matrix, shared by all column subsets. Require each test to pass separately on both sides at every exponent. Retain the rank reports on failure. Passing this screen shows local sensitivity in an invented model only. It supplies neither a roughness conversion nor a noise threshold.
+5. Check the analytic derivatives against independent central differences at steps of 1e-6 with maximum absolute discrepancy below 1e-7. Use coplanar, noncoplanar and constant half-angle designs. Exchange opposite transverse tilts as a finite test. Include malformed inputs and a deliberately repeated reciprocal direction. Verify the exclusion lists independently. No fitting or threshold adjustment after outcomes.
+
+## Later temporal evaluation
+
+A valid measurement would still require independent timing, angular and radiometric validation, including uncertainty on the width effect after allowing both amplitudes to vary. Report no width conclusion if sensitivity is below noise. Freeze the actual measurement protocol before accessing radiance. Compare a static fit, varying diffuse colour only, varying both amplitudes, and then varying width. Holding out a camera while using simultaneous training views tests directional prediction. It cannot show persistence over a time skip.
+
+For a separate forecast test, use only scans 1–15 for fitting and forecast 16–30 without further observations from any camera. Include a last-observation persistence baseline on the fitted parameters and an elapsed-time baseline. Measure signed changes relative to scan 15 in camera 4 for scoring only, alongside absolute errors. No camera 4 values may feed prediction. Compare identical physical horizons with one advance and multiple advances. Keep an entire sequence together for inference. A single drying path cannot identify a weather-order or player-action effect. Patch averages cannot verify spatially attached normals. Do not use the measurements in a game or redistribute them.

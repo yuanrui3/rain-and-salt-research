@@ -34,9 +34,9 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name == 'surveys/results.txt':
+    if name in ('surveys/results.txt', 'drying/results.txt'):
         if actual.splitlines() != expected.splitlines():
-            raise ValueError('survey allocation counts changed')
+            raise ValueError(f'{name} exact report changed')
         return
     # The reference replay measures changes smaller than the general fit tolerance.
     precise = name in ('inverse-cost/results.txt', 'integration/results.txt',
@@ -143,6 +143,7 @@ def main():
         execute(work, 'restart/check.py', report='restart/results.txt')
         execute(work, 'restart/audit.py')
         execute(work, 'surveys/check.py', report='surveys/results.txt')
+        execute(work, 'drying/test_screen.py', report='drying/results.txt')
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
         execute(work, 'highlights/study.py', report='highlights/results.txt')

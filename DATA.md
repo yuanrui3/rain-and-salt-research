@@ -6,6 +6,8 @@ The [drying-rock review](staf/README.md) uses public documentation only. The pro
 
 The [survey allocation check](surveys/README.md) uses aggregate counts derived from [Epple et al. (2026), Table 2](https://doi.org/10.5194/essd-18-1275-2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The optional source check reads a separately supplied workbook. The repository contains no original table, location list, imagery or point clouds. The runner requires exact integer counts.
 
+The [drying surface check](drying/README.md) uses constructed light and camera directions, clock records and calibration controls only. No sample radiance, fitted parameters or real acquisition files are used. The full runner checks the rank and allocation report exactly.
+
 ## Paired windshield histories
 
 [pairs.jsonl](pairs.jsonl) and [finer.jsonl](finer.jsonl) contain matching histories, one JSON array per line. Each file has 1,536 rows. Each pair of consecutive rows shares an initial condition, two event blocks and a common ending. The first row places mild rain before freezing air. The second row swaps the first two blocks. Both branches then receive the same final weather.
