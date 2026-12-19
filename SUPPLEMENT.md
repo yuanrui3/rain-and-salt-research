@@ -153,6 +153,8 @@ In [matched input controls](chronology/README.md), a predictor given weather and
 
 Reversing just the order flag at evaluation raised the two-second error to 1.3768. This tests dependence on an input that can conflict with the observed frost. The controls reuse the original training nights and do not identify the physical effect of reversing the weather.
 
+The [post hoc weighting check](chronology/Accuracy.md) found that adding the reading reduced the number of correct signs by seven at each step. At two seconds the negative group needed more than 6.36% of the weight for the reading to help sign accuracy, compared with its observed share of 4.33% among resolved nights. Balanced accuracy gives it 50%. On the four unresolved nights normal interaction error rose slightly at two seconds.
+
 #### 4.6.6 Can a shading error offset a forecast error?
 
 We [held each forecast fixed](cancellation/README.md) and compared three materials against analytic shading at the replayed states. At each registered location let S denote the signed interaction error from forecasting the states with the analytic material. Let R denote the change in interaction when substituting a fitted material at those forecast states. The change in squared error is ‖R‖² + 2 S · R. A negative cross term can offset the residual.

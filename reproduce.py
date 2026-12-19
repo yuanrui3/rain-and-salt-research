@@ -36,7 +36,7 @@ def check_files():
 def compare_lines(actual, expected, name):
     if name in ('surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
                 'contact/witness.txt', 'penalties/trace.txt',
-                'development/interpretation.txt', 'development/shared.svg'):
+                'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
         return
@@ -184,6 +184,7 @@ def main():
         execute(work, 'forecast/signs.py', report='forecast/signs.txt')
         execute(work, 'forecast/figure.py', report='forecast/forecast.svg')
         execute(work, 'chronology/study_controls.py', report='chronology/results.txt')
+        execute(work, 'chronology/weights.py', report='chronology/weights.txt')
         execute(work, 'cancellation/measure.py', report='cancellation/results.txt')
         execute(work, 'cancellation/figure.py', report='cancellation/normal.svg')
     print('All CPU checks passed.')
