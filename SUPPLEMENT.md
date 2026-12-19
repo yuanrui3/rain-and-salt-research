@@ -309,6 +309,18 @@ For a future field comparison, distinguish the initial contact area from the reg
 
 The [associated archive, version 1](https://zenodo.org/records/7308064) lists rainfall timing, soil moisture, runoff and sediment loss. Its file inventory identifies no paired elevation grids or registered material maps. The plots also have different initial surfaces. We treat this as evidence for the design of a control, with no field score or matched replay claim. We inspected the publication abstract and archive listing only.
 
+#### 5.5.1 A footprint can lose its rim before its hollow fills
+
+[Strehlau et al. (2026), §§3–5 and Figs. 4–9](https://doi.org/10.1016/j.qsa.2026.100317) followed human footprints in the Conwy estuary. At the main site they used ground control and repeated photography to align elevation models and orthomosaics. Initial observations followed individual tidal cycles. Later visits covered two cycles at a time. At a second site they used fixed pegs and phone photogrammetry.
+
+In the cohesive mud, some raised rims eroded during the first cycle while the depressions persisted for several more. Some prints remained recognizable after six or seven cycles. The authors also report earlier losses where a thin mud layer eroded. We would measure rim relief, hollow depth and outline recognition separately. Applying one lifetime to loose beach sand would overlook the sediment differences. A count of high tides does not measure how long a given site was submerged. The duration illustration in Fig. 2 uses Liverpool tide data. It cannot establish a water-level series at each Conwy imprint.
+
+The [published analysis repository](https://github.com/ahrc-footprints/Conwy-taphonomy-paper/tree/3cb0d3644258315afc9e17469f6e1e233394281e) contains polygon processing scripts. Its listed files do not include the repeated elevation models. Resampling each outline to 50 points cannot establish that a point follows the same grain as the surface changes. In the [paper](https://eprints.bournemouth.ac.uk/41821/1/Strehlau_et_al_2026_taphonomy_footprints_estuaries.pdf#page=5), walking establishes actual contact. The reported observations do not supply our paired miss branch, independent pressure and separation records, per-site uncertainty or registered shading targets. We use this study to specify what a comparison would need. We have no field error estimate.
+
+For a future capture, survey the surface before contact and after release. Keep an unmarked control outside the affected flow path. Measure local water level against registered elevation and record changes in sediment or obstructed visibility. Preserve planned visits in the record even when the surface cannot be measured. A missing scan, flooded view or failed registration cannot demonstrate a vanished physical effect.
+
+We specify a [separate observation rule](contact/Gaps.md) for incomplete surveys. The original synchronized contact test retains its complete-record requirement.
+
 ### 5.6 Can different survey dates test transfer to new sites?
 
 [Epple et al. (2026), §§2–5](https://doi.org/10.5194/essd-18-1275-2026) describe a promising reference for physical change under rain. Cameras repeatedly observed plots with ground control, and the processed surveys include point precision estimates and changes relative to an initial scan. Later observations share that reference. The second run after a break also inherits the earlier surface state.
