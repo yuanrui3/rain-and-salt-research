@@ -6,6 +6,8 @@ Our proposed experiment asks a narrower question. Can a model recover the effect
 
 ## Selected primary work and implications
 
+The [surface memory comparison](Flow.md) examines physical storage, stochastic aging and learned appearance. The [input audit design](../penalties/Inputs.md) applies the resulting matching requirements to the published deterministic schedules.
+
 This is a targeted comparison of methods, including preprints. It cannot establish priority or the absence of a closer result.
 
 | Precedent | What it already covers | Consequence for our test |
