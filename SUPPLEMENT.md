@@ -303,6 +303,21 @@ In [two flat brass examples](interaction/Carryover.md), the second frost mass ex
 
 Under a [constructed sequential weighing protocol](interaction/Readout.md), none of 14,424 orders through three passes both matched the specimens’ mean read times and cancelled common additive quadratic drift in the weather-by-action contrast. A four-pass order met both conditions. Allowing one specimen to change during the readout reversed the net interaction in a negative control. The design therefore requires independent evidence of stability during each readout.
 
+#### 5.2.3 Which frost measurements share a source?
+
+A check on density can reuse the same thickness error it is supposed to catch. The acquisition methods below differ in what they can establish about a particular patch.
+
+| Source | Measurement | Limit on a paired comparison |
+|---|---|---|
+| [Rahman (2013), pp. 73–74](https://www.ideals.illinois.edu/items/45554/bitstreams/134940/data.pdf) | Side images every 15–30 minutes and corresponding mass readings. Mean thickness enters the volume used for density. | Mass adds information to the profile. Calculated density is a transformation of these measurements. A side profile can also miss early spatial variation. |
+| [Niroomand, Fauchoux and Simonson, §2 and Eq. 6](https://doi.org/10.1115/1.4040989) | A plate for thickness and four others for mass at successive half-hour times. Profile roughness uses the thickness trace. Density divides mass per area by thickness. | The measurements can characterize a treatment under repeatable conditions. They cannot establish the local mass history of the imaged plate without a transfer assumption. Geometric roughness and optical lobe width also require distinct calibrations. |
+| [Inaba, Otake and Nozu (1992), §2](https://doi.org/10.18926/15425) | A scale, micrometer and photographs, with continuous reflected heat flux during defrost. To separate water from ice, part of the melting layer was scraped off and centrifuged. | The sampled material cannot subsequently supply an undisturbed trajectory. A heat flux reading integrates light and does not give a registered normal map. |
+| [Matsumoto, Uechi and Nagasawa (2018)](https://doi.org/10.1299/jtst.2018jtst0014) | X-ray microtomography of frost on a 6 mm diameter surface using 600 projections in 45 seconds. | A scan has temporal support. A test on a changing patch needs a bound on motion or growth over the scan before comparison to an instantaneous prediction. |
+
+Keep a record of the specimen, spatial support, time interval and source readings behind each target. Where sampling destroys a patch, allocate separate specimens for later times and report treatment effects instead of claiming to track that patch. For a registered shading test, reserve independent directional images and keep the specimen out of training. None of these methods by itself validates the effect of reversing weather history on an attached normal. This audit uses published methods only.
+
+We [specified an arithmetic control](interaction/Derived.md) for how scoring density together with its inputs changes the weight assigned to different errors.
+
 ### 5.3 Can an unseen light expose a reversed history response?
 
 We [constructed two pairs](relighting/README.md) at a fixed site with known illumination. The first pair has opposite shading tilts. The second has two highlight widths chosen to agree at the original light elevation. Exchanging the branches incurred zero image error under both initial lights. Changing only elevation revealed the width error and missed the tilt error. Changing only azimuth revealed the tilt error and missed the width error. Changing both gave absolute errors of 0.529052 and 0.252000 in the signed tilt and width intensity contrasts, respectively. These are unitless values from an artificial response function.
