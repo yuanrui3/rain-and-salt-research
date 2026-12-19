@@ -59,4 +59,6 @@ Five bits suffice for these particular separations plus the shared threshold tab
 
 ## Verification
 
+The [forecast comparison](../forecast/Plan.md) specifies how to fit thresholds without access to each excluded pair and how to test the resulting action predictions.
+
 From the package root run `python -B memory/bound.py` and `python -B memory/audit.py` with NumPy and assertions enabled. The first reads only the training prefix of the exports, tests bin boundaries and verifies the midpoint calculation. The second checks the published report using decimal inputs and 262,144 scalar surface evaluations. The zero-bit bound is half the [previous zero-interaction error](../interaction/results.txt). The two quantities differ because one averages error over the two action responses while the other scores their difference.
