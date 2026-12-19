@@ -1,0 +1,13 @@
+case | infeasible pose indices (zero-based) | paired | separate | union
+Anchor | - | [-1, -1] A | [-1, -1] A | [-1, -1] A
+Contested sample | - | [2/3, 2/3] B | [2/3, 2/3] B | [2/3, 2/3] B
+No complete match | 0 | unavailable | unavailable | unavailable
+Independent bounds | - | [-1, -1] A | [-5, 3] reversal | [-1, -1] A
+Tied | - | [0, 0] tie | [0, 0] tie | [0, 0] tie
+Endpoint check | - | [-1, 0] possible tie | [-2, 1] reversal | [-1, 0] possible tie
+Reversal | - | [-4, 4] reversal | [-4, 4] reversal | [-4, 4] reversal
+Coupled pose | - | [-2/5, -2/5] A | [-2/5, -2/5] A | [-18/5, 14/5] reversal
+Disconnected | - | [-18/5, 14/5] reversal | [-18/5, 14/5] reversal | [-18/5, 14/5] reversal
+Incompatible poses | 0,1 | unavailable | unavailable | [-2, 2] reversal
+One viable pose | 0 | [2, 2] B | [2, 2] B | [2, 2] B
+All optimizer, witness, feasibility, containment and transformation checks passed.

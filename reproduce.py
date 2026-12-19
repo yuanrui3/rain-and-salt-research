@@ -38,6 +38,7 @@ def compare_lines(actual, expected, name):
                 'availability/boundary.txt', 'contact/witness.txt', 'contact/gaps.txt',
                 'interaction/carryover.txt', 'interaction/balance.txt', 'interaction/derived.txt',
                 'interaction/pairing.txt',
+                'observability/shared.txt',
                 'contact/offset.txt', 'contact/slopes.txt', 'contact/paired.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
@@ -179,6 +180,7 @@ def main():
         execute(work, 'development/interpretation.py', report='development/interpretation.txt')
         execute(work, 'development/figure.py', report='development/shared.svg')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
+        execute(work, 'observability/shared.py', report='observability/shared.txt')
         execute(work, 'calibration/test_calibrate.py', report='calibration/results.txt')
         execute(work, 'calibration/clipping.py', report='calibration/clipping.txt')
         execute(work, 'availability/stopping.py', report='availability/stopping.txt')

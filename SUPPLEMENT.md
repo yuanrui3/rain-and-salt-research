@@ -362,6 +362,8 @@ The [core reassignment audit](interaction/Cores.md) recovered a mean change of 0
 
 For a patch with uncertain registration, optimizing alignment separately for each forecast can compare errors against different observations. The [paired assessment plan](observability/Shared.md) bounds the difference in local errors over common assignments. It also tests a second ambiguity. Two individually plausible matches can imply incompatible camera poses. The [fixed-state checks](observability/README.md) still apply within each history.
 
+In the [eleven fixed cases](observability/Bounds.md) both relaxations could erase a strict ordering. In one two-site case both errors rose by four under reassignment. The paired difference stayed at −1 while the separate bounds extended to +3. In another case pooling edges permitted a complete comparison even though neither pose did. The observed failures concern assumptions about correspondence. They establish no failure rate for a real camera.
+
 ### 5.3 Can an unseen light expose a reversed history response?
 
 We [constructed two pairs](relighting/README.md) at a fixed site with known illumination. The first pair has opposite shading tilts. The second has two highlight widths chosen to agree at the original light elevation. Exchanging the branches incurred zero image error under both initial lights. Changing only elevation revealed the width error and missed the tilt error. Changing only azimuth revealed the tilt error and missed the width error. Changing both gave absolute errors of 0.529052 and 0.252000 in the signed tilt and width intensity contrasts, respectively. These are unitless values from an artificial response function.
