@@ -31,6 +31,8 @@ Final weather lasts 2–12 minutes. The original pane heat-balance simulator use
 
 ## Generated tasks
 
+The [arrival-code diagnostic](memory/Plan.md) uses only the 512 training pairs in each windshield export. It constructs binary bins for the arrival scalar and measures how much the later action response can differ within a paired bin. No new storms, learned weights or test data enter this calculation.
+
 - [Material](materials/ice.py) uses four waves with surface-specific phase offsets and a synthetic target that depends on frost. Training uses 16 surface phases and six intensities. Evaluation uses four other phases and four intermediate intensities. They share one analytic family.
 - [Pond](transition/rollout.py) generates 512 training and 128 development pairs using the [isolated cell equations](transition/cell.py). Heat is scaled in millimetres of ice equivalent. The appearance parameter called rime ranges from 0 to 1. This is a separate process from the windshield.
 - [Loss checks](penalties/verify.py) use a four-cell basis and deterministic matrices with a duplicated feature. The [weather comparison](penalties/Plan.md) separately cross-fits six terminal corrections on the 164 preview pairs, without drawing new histories.

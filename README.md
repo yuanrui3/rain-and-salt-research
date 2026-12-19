@@ -12,6 +12,8 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 ## What we found
 
+**A single frost reading can hide different responses to defrost.** In [121 of 512 simulated nights](memory/README.md), the two weather orders gave the same eight-bit arrival code but different responses. The result depends strongly on how much precision is retained.
+
 The [decision table](PAPER.md#411-which-decisions-does-the-evidence-support) separates what the synthetic tests resolve from questions that need real observations or performance measurements.
 
 - **Steadier thickness did not guarantee steadier shading.** In [164 training pairs](penalties/README.md), increasing the penalty on timing sensitivity reduced drift in the thickness response but increased it for roughness and shading normals. The physical solver estimated the thickness response more accurately than all six learned corrections.
@@ -60,6 +62,7 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 | What happens with new storms and sites? | [Wind exposure development comparison](development/README.md) | `python development/study.py` |
 | Does the noise model affect the inferred state? | [Clipped observations](likelihood/README.md) | `python likelihood/check_noise.py` |
 | How does weather order change the effect of defrost? | [Interaction across four matched outcomes](interaction/README.md) | `python interaction/contrast.py` |
+| How much action information does a frost reading lose? | [Snapshot error bounds](memory/README.md) | `python memory/bound.py` and `python memory/audit.py` |
 | Can a changing comparison set reverse the trend? | [Fixed anchor analysis](support/README.md) | `python support/compare.py` |
 | What is known about an independent melt sequence? | [Source and timing audit](flash/README.md) | `python flash/offline.py` |
 | Do different survey dates imply different sites? | [Rainfall survey metadata](surveys/README.md) | `python surveys/check.py` |
