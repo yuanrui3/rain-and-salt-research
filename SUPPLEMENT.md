@@ -370,6 +370,10 @@ We [constructed two pairs](relighting/README.md) at a fixed site with known illu
 
 The [proposed test](relighting/Plan.md) therefore requires the lighting arrangement to resolve known changes in each claimed channel on independent calibration samples. At shared visible sites we compare signed contrasts and absolute branch errors under lights excluded from fitting. Reference state isolates the material comparison. Repeating with predicted state measures how physical errors propagate. Even a successful light challenge leaves uniqueness of the underlying material unresolved.
 
+#### 5.3.1 Does matching the display processing protect the material ranking?
+
+A renderer can retain earlier illumination even at a perfectly registered site. [Schied et al.](https://doi.org/10.1145/3233301) estimate temporal changes to reject such history. Our [fixed-view comparison](display/Plan.md) asks whether applying the same temporal blend to all three streams preserves the ranking of two material errors. One candidate flattens the shading normals. The other changes the highlight width. We also test the stronger case where both individual frames favor the same candidate.
+
 ### 5.4 A candidate for a fixed-view lighting test
 
 The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) provides a different kind of evidence from the flash sequence. The [drying rock](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) has 11 reported times under six lights at one view. [Gu et al., §4.2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=4) used all lighting and viewing directions to estimate specular parameters. Those fits could leak information about an excluded light. The [format notes](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_format.html) also identify the rock as lacking a temporal factorization for specular strength and roughness.
