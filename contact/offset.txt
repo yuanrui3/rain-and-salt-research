@@ -1,0 +1,5 @@
+offset (-1, 1) records 9330 strict 5336 ties 3994
+offset (0, 0) records 9330 strict 0 ties 9330
+opposite shifts exclude never, retain both loss brackets
+PASS singleton boundary, asymmetric reflection, fixed shift, missing visits
+malformed records rejected 9
