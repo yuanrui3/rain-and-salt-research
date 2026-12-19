@@ -1,0 +1,25 @@
+one AB target 22 earlier later none 47.931648
+one BA target 36 earlier later -64.895853 none
+four AB target 23 earlier later -61.799793 none
+four BA target 39 earlier later none 58.400741
+offset scale 1.0 byte changes 4 of 16
+offset scale 0.5 byte changes 1 of 16
+offset scale 0.25 byte changes 0 of 16
+offset scale 0.125 byte changes 0 of 16
+material representation offset-scale forward mean extrapolated comparison
+reference continuous 1.0 5.13404886402e-05 1.06003892049e-06 na na
+reference continuous 0.5 2.56521940782e-05 2.65026842367e-07 4.27132708212e-11 improves
+reference continuous 0.25 1.28224295334e-05 6.62577799612e-08 2.66957079703e-12 improves
+reference continuous 0.125 6.41040394595e-06 1.65645118448e-08 1.66865560393e-13 improves
+reference byte 1.0 0.000498258501065 0.000499061730976 na na
+reference byte 0.5 5.70351860308e-05 4.47880010008e-05 0.000107972381841 worsens
+reference byte 0.25 0 0 1.49293336669e-05 worsens
+reference byte 0.125 0 0 0 tie
+neural continuous 1.0 5.12885746238e-05 1.06243933769e-06 na na
+neural continuous 0.5 2.56266065259e-05 2.65626728526e-07 4.22290323652e-11 improves
+neural continuous 0.25 1.28097370169e-05 6.64077378588e-08 2.63928156592e-12 improves
+neural continuous 0.125 6.40408409567e-06 1.66020004323e-08 1.64933081134e-13 improves
+neural byte 1.0 0.000495822886763 0.000496579386177 na na
+neural byte 0.5 5.69049645289e-05 4.43827400095e-05 0.000107647967332 worsens
+neural byte 0.25 0 0 1.47942466698e-05 worsens
+neural byte 0.125 0 0 0 tie
