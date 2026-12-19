@@ -1,8 +1,10 @@
-# Does the frost reading add information beyond the order flag?
+# Does the frost reading improve forecasts when order is known?
 
 Yes for this predictor. On the two-second replay, weather and order alone predicted a positive interaction on every night. Adding a four-bit arrival reading cut mean absolute interaction error by 36.8% and recovered 14 of the 22 negative signs. Eight still went the wrong way.
 
 ## Comparison
+
+The five-bit budget excludes the initial temperature and three six-field weather blocks. With this shared input the order flag recovers the entire exported weather sequence. We checked exact reconstruction for all 1,024 training branches in each export. The benefit of supplying a frost reading is measured for a particular regression. It does not establish that the reading contains information unavailable to a replay of the original simulator.
 
 We [fixed these controls](Plan.md) after the earlier forecast and direction check. Each of the 512 synthetic training nights supplied two histories with the same weather events in different orders. Four folds kept both histories and actions together. We fitted each regression on 384 nights and predicted the other 128. No new nights entered the analysis.
 

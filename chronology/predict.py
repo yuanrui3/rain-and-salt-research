@@ -1,4 +1,5 @@
 """Input ablation with matched exclusions and independently solved controls."""
+import json
 from pathlib import Path
 import sys
 import numpy as np
@@ -56,6 +57,14 @@ def forecast(step, y):
     levels, flags = model.encode(arrival, 'ordered', 5, None)
     source = 'finer.jsonl' if step == 2 else 'pairs.jsonl'
     canonical, z, endpoints, order = audit.read(HERE.parent/source)
+    # Decode the forcing from WeatherFlag alone. Never read beyond the training prefix.
+    with (HERE.parent/source).open() as stream:
+        for x, sign in zip(canonical, order, strict=True):
+            _, split, temp, blocks, _ = json.loads(next(stream))
+            assert split == 'train' and temp == x[0] and sign in (-1, 1)
+            wet, cold, end = x[1:].reshape(3, 6).tolist()
+            recovered = [wet, cold, end] if sign == 1 else [cold, wet, end]
+            assert recovered == blocks
     np.testing.assert_array_equal(y.reshape(-1,2), endpoints)
     predictions = {}
     for mode in MODES:
