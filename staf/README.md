@@ -2,6 +2,12 @@
 
 **Columbia’s STAF release documents one view of the rock under six lights.** That makes it a candidate for testing whether a method can predict a missing light during a single drying run. It cannot test a camera orbit or tell us how the same surface would respond to a different weather history. This is a documentation review. No sample files were opened and no image performance was measured.
 
+## Calibration directory
+
+The [dome specification](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) lists multiple calibrations. Its ZIP directory contains 641 entries. We found 13 camera 7 file paths under 12 distinct calibration labels, including both a direct and a nested path under one label. No path contains the rock identifier tvBTF20. These counts cannot establish how many calibrations differ numerically or which applies to the rock. Resolve the mapping from independent documentation before estimating directions. Never choose a calibration by minimizing withheld image error.
+
+Run `python staf/directory.py` for the synthetic check. For the optional research check use the Dome Specification archive under [Columbia’s terms](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) with `python staf/directory.py --source < README.zip`. The [checker](directory.py) verifies the original digest and reads filenames without opening or extracting any member.
+
 ## How to verify the design
 
 1. Find the drying rock in Columbia’s [sample catalogue](https://www.cs.columbia.edu/CAVE/databases/staf/download.php). Its identifier is `tvBTF20`, with a 360 × 360 grid at 11 times. [Gu et al., Figure 2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=3) give a mean spacing of two minutes. Use recorded times for any temporal analysis. The mean cannot establish uniform spacing.

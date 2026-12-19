@@ -148,6 +148,7 @@ def main():
         execute(work, 'surveys/check.py', report='surveys/results.txt')
         execute(work, 'drying/test_screen.py', report='drying/results.txt')
         execute(work, 'drying/test_clocks.py')
+        execute(work, 'staf/directory.py')
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
         execute(work, 'highlights/study.py', report='highlights/results.txt')

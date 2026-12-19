@@ -259,6 +259,8 @@ The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF
 
 Our [documentation review](staf/README.md) proposes withholding one direction throughout the sequence and comparing predictions from the five other observations in each sweep. Calibration, registration and stability during each sweep remain unverified. This could test directional prediction during one drying run. The release alone cannot establish time-skip accuracy, intervention effects or stability under camera motion. We have evaluated no rock images.
 
+The [dome directory check](staf/README.md#calibration-directory) found 13 camera 7 paths across 12 calibration labels. No filename included the rock identifier tvBTF20. Camera number alone cannot establish the correct calibration. No calibration file or sample image was opened.
+
 ### 5.5 Where should the effect of a wheel track end?
 
 The fixed stamp in §4.7 has no lateral transport. A real tread can change how water reaches nearby soil. [Jeřábek et al.](https://doi.org/10.1016/j.jhydrol.2022.128322) compared tilled plots with downslope tracks, cross-slope tracks and no tracks. They measured surface elevation at 1 cm spacing before and after simulated rain. Downslope tracks drained adjacent ground. A test that counted every physical change outside the initial imprint as a leak would penalize this mechanism.
