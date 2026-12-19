@@ -12,6 +12,9 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 ## What we found
 
+The [decision table](PAPER.md#411-which-decisions-does-the-evidence-support) separates what the synthetic tests resolve from questions that need real observations or performance measurements.
+
+- **Steadier thickness did not guarantee steadier shading.** In [164 training pairs](penalties/README.md), increasing the penalty on timing sensitivity reduced drift in the thickness response but increased it for roughness and shading normals. The physical solver estimated the thickness response more accurately than all six learned corrections.
 - **A material can preserve a state error.** The streaming predictor retained substantial frost in [11 of 181 clear histories](coupled/melt.txt), even though the material itself clears perfectly when given zero.
 - **A simple physical control was hard to beat.** In [128 development pairs](transition/README.md), a learned correction reduced rime error but increased errors in heat and the effect of swapping two weather events.
 - **Prior readings helped when the wind blew.** In [96 new synthetic storms](development/README.md), three observations reduced a physical estimator’s thickness error by 67.37% relative to one. In calm air the estimates tied. Both roughness intervals crossed the cost allowance on training storms and fell below it on development storms.
