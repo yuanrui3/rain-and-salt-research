@@ -113,6 +113,7 @@ def main():
                                ('lookup/trial.py', 'lookup/results.txt')]:
             execute(work, script, report=report)
         execute(work, 'scope/check.py', report='scope/results.txt')
+        execute(work, 'penalties/verify.py', report='penalties/results.txt')
         execute(work, 'subdivision/compare.py', report='subdivision/results.txt')
         execute(work, 'subdivision/verify.py')
         execute(work, 'observations/study.py', report='observations/results.txt')

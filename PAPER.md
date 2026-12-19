@@ -32,6 +32,8 @@ For consecutive subsequences A and B, compare F(z, A followed by B) with F(F(z, 
 
 For a [matched four-cell comparison](scope/README.md), cross two histories with two schedules. With equal weights and a common reference per history, the squared history and schedule penalties both emphasize the error in how the history response changes across schedules. Giving each penalty unit weight alongside mean squared endpoint error weights this interaction nine times as heavily as common bias. We will separate those components before attributing any gain to the training objective. This is an algebraic property of the proposed losses. The experiments below do not test that training claim.
 
+We [specified a comparison](penalties/Plan.md) that raises the interaction weight from one to nine while leaving the other three weights unchanged. A separate control scales the whole data term to match the sum of weights relative to the fixed ridge penalty. We verified the [two implementations](penalties/README.md) on deterministic matrices. The planned correction acts once after two physical steps. This isolates the loss in a convex fit and limits the question to preserving a history difference already present at the start of the common block.
+
 ## 4. Existing evidence
 
 In the [exploratory frost experiment](DATA.md), the ordered and unordered regressors had held-out mean absolute errors of 0.0857 and 0.3617 in a unitless frost intensity after idling. A coarse physical solver achieved 0.0903. The [paired interval](metrics.txt) for the solver’s error minus the ordered regressor’s error spanned −0.0195 to +0.0279. In the longer-event set the coarse solver had lower mean error. All large ordinary-test contrasts favored rain first, leaving a shortcut.
