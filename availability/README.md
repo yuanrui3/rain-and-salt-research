@@ -26,6 +26,14 @@ The second test starts with one source of each evidence class. Each of three suc
 
 Separate tests reject 24 conflicts across training, development and test partitions, checking history, tray, event family and camera path independently. Four malformed split records and 14 malformed graph or task cases also fail. See [exact output](results.txt).
 
+## Checking the defrost predictor
+
+The [runtime check](boundary.py) used an invented input file in a temporary directory and the original [predictor](../chronology/predict.py). We reconstructed all 100 calls to the fitted model across the original run and four replacements. Each replacement set both action labels to zero for both weather orders of the 128 nights in one excluded fold.
+
+For the fit excluding those nights, all five calls retained identical training features, training labels and query features. Predictions on those nights remained within 10⁻¹⁰ in all six outputs, including the swapped flag control. Each output changed on another fold, where the altered labels entered training. The checker detected both deliberately corrupted inputs. Run `python -B availability/boundary.py` for the [report](boundary.txt).
+
+The reader opens records that also contain scoring labels. The [test](Boundary.md) checks whether the returned predictions depend on those labels. It makes no claim about access permissions. It covers the two-second input adapter only. The invented arrays exercise the interface and have no physical interpretation.
+
 ## Use and limits
 
 Use `classify(records, roots, origin, target)` to obtain the least demanding task and the names of all contributing sources. Use `enforce` to reject an insufficient information budget. Record the returned minimum task even if more evidence was allowed. Use `check_transfer` on the entire transfer manifest, with a common history identifier for paired variants. It checks separation of supplied groups. It does not certify that every branch exists or that distinct identifiers describe independent sources.

@@ -35,7 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('availability/results.txt', 'surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
-                'contact/witness.txt', 'penalties/trace.txt',
+                'availability/boundary.txt', 'contact/witness.txt', 'penalties/trace.txt',
                 'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
                 'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt'):
         if actual.splitlines() != expected.splitlines():
@@ -197,6 +197,7 @@ def main():
         execute(work, 'chronology/study_controls.py', report='chronology/results.txt')
         execute(work, 'chronology/weights.py', report='chronology/weights.txt')
         execute(work, 'availability/test_evidence.py', report='availability/results.txt')
+        execute(work, 'availability/boundary.py', report='availability/boundary.txt')
         execute(work, 'cancellation/measure.py', report='cancellation/results.txt')
         execute(work, 'cancellation/figure.py', report='cancellation/normal.svg')
         execute(work, 'article/check.py')

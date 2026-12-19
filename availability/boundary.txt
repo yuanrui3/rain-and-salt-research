@@ -1,0 +1,5 @@
+fold 0 unchanged_calls 5 changed_training_targets 15 stable_outputs 6 responsive_elsewhere 6
+fold 1 unchanged_calls 5 changed_training_targets 15 stable_outputs 6 responsive_elsewhere 6
+fold 2 unchanged_calls 5 changed_training_targets 15 stable_outputs 6 responsive_elsewhere 6
+fold 3 unchanged_calls 5 changed_training_targets 15 stable_outputs 6 responsive_elsewhere 6
+PASS 100 reconstructed calls, 24 excluded comparisons and two rejected corruptions

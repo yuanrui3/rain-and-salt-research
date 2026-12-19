@@ -169,6 +169,10 @@ The cross term averaged below zero for the normal vectors in all eight combinati
 
 All eight roughness cross terms were positive on average. The table and network kept the same rank by squared residual and total squared error within every comparison. These small shifts on synthetic training nights illustrate why an aggregate rendering score cannot establish that the underlying state improved.
 
+#### 4.6.7 Can an excluded label affect its own prediction?
+
+In a separate [runtime check](availability/README.md#checking-the-defrost-predictor) we exercised the defrost predictor on invented inputs. For each fold, we replaced the post-arrival labels of all 128 excluded nights with zeros. Predictions on those nights agreed with the originals within 10⁻¹⁰ in all 24 fold and output comparisons. Each output changed on at least one other night per replacement. This tests label isolation for one input adapter and perturbation. It does not establish that future weather is predictable or supply evidence of accuracy on new nights.
+
 ### 4.7 Which observations are eligible?
 
 A [synthetic metadata check](observability/README.md) held history, physical state, geometry, light and exposure fixed while varying either the shader or the camera. It recovered the shared point in all three positive fixtures, withheld scores for six pairs without shared visible support and rejected 23 invalid comparisons. One constructed pair contained five anchors per view but only one eligible positive correspondence. Missing depth at that point left no basis for scoring stability. These are interface checks. They establish neither the visibility of real ice detail nor the visual quality of the renderer.
