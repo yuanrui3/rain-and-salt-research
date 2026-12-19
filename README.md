@@ -72,4 +72,6 @@ The single training commands in the subfolders can replace stored outputs. Use t
 
 ## Scope
 
+For a possible independent lighting test, see [what Columbia’s drying-rock release can establish](staf/README.md). This is a source review only.
+
 This repository contains the public research package, including synthetic data exports, fitted arrays, code, reports and a working paper. The original windshield simulator, game project, assets and recordings are excluded. The [pond cell equations](transition/cell.py) run independently in NumPy. The study has no external validation on real ice or moving game footage.

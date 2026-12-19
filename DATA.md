@@ -2,6 +2,8 @@
 
 The public experiments use simulated weather, synthetic surface coordinates and numerical reference labels. They require no location records, private footage, engine installation or live weather service. They contain no observations of natural ice.
 
+The [drying-rock review](staf/README.md) uses public documentation only. The proposed comparison does not contribute any measurements to the results. This repository includes no third-party rock data or fits.
+
 ## Paired windshield histories
 
 [pairs.jsonl](pairs.jsonl) and [finer.jsonl](finer.jsonl) contain matching histories, one JSON array per line. Each file has 1,536 rows. Each pair of consecutive rows shares an initial condition, two event blocks and a common ending. The first row places mild rain before freezing air. The second row swaps the first two blocks. Both branches then receive the same final weather.

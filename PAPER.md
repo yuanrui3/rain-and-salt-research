@@ -183,6 +183,12 @@ We [constructed two pairs](relighting/README.md) at a fixed site with known illu
 
 The [proposed test](relighting/Plan.md) therefore requires the lighting arrangement to resolve known changes in each claimed channel on independent calibration samples. At shared visible sites we compare signed contrasts and absolute branch errors under lights excluded from fitting. Reference state isolates the material comparison. Repeating with predicted state measures how physical errors propagate. Even a successful light challenge leaves uniqueness of the underlying material unresolved.
 
+### 5.4 A candidate for a fixed-view lighting test
+
+The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) provides a different kind of evidence from the flash sequence. The [drying rock](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) has 11 reported times under six lights at one view. [Gu et al., §4.2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=4) used all lighting and viewing directions to estimate specular parameters. Those fits could leak information about an excluded light. The [format notes](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_format.html) also identify the rock as lacking a temporal factorization for specular strength and roughness.
+
+Our [documentation review](staf/README.md) proposes withholding one direction throughout the sequence and comparing predictions from the five other observations in each sweep. Calibration, registration and stability during each sweep remain unverified. This could test directional prediction during one drying run. The release alone cannot establish time-skip accuracy, intervention effects or stability under camera motion. We have evaluated no rock images.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.
