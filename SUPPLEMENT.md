@@ -309,6 +309,22 @@ For any five retained lamps let L collect their unit directions at one site. Eac
 
 In a [follow-up derivation](staf/SharedSite.md), we constrained the five rays to originate at the same displaced site. At 1% the resulting lower bounds were positive in all six folds, with a minimum of 0.00405. At 5% every bound remained inconclusive. A [separate constructed example](staf/Geometry.md#illumination-can-remove-rows) shows that full geometric span can still leave only one or two active lighting directions after cosine clipping. These results concern geometry and measurement design. They supply no rock appearance score.
 
+#### 5.4.1 Which acquisitions follow one surface?
+
+[Siatou et al. (2023), Figs. 3–4 and acquisition methods](https://doi.org/10.2352/issn.2168-3204.2023.20.1.8) positioned steel test plates under a repeatable lighting arrangement. Their camera stayed fixed during each series and they used multiple exposures for the specular surface. The four corrosion levels come from plates removed at different times. Similar placement and a central crop do not turn those levels into the trajectory of one registered point. A split by level could conflate the specimen with the duration of corrosion.
+
+Three entries in the [CHANGE catalogue](https://change-itn.eu/dissemination/data-sets/) separate other parts of the problem. We checked the Zenodo descriptions and top-level file inventories only.
+
+| Record | Documented use | What remains unverified for this paper |
+|---|---|---|
+| [Saha, 7573625](https://doi.org/10.5281/zenodo.7573625) | Ceramic geometry before and after chemical cleaning | A calibrated directional image sequence and independent registration error for the treated patch |
+| [Lewis, 7585220](https://doi.org/10.5281/zenodo.7585220) | Simulated coin with and without added markings, with lighting information, colour, depth and normals | A possible pipeline check. Rendered maps share their generating model and cannot independently validate physical change |
+| [Luxman et al., 7315762](https://doi.org/10.5281/zenodo.7315762) | Dense metal captures for choosing lights and partial views for stitching | Repeated measurements of one tracked patch across a known change |
+
+None of these descriptions established a full observation sequence with independent gain calibration, per-exposure timing and registration checks for both histories. This is an eligibility decision at the catalogue level. It leaves the contents of the archives open. A direction-only calibration check would need fewer inputs than an intervention test.
+
+Even if registration were perfect, each light can observe a different instant. We [specified a timing test](contact/Timing.md) to check whether a change in brightness during acquisition can mimic a tilted normal.
+
 ### 5.5 Where should the effect of a wheel track end?
 
 The fixed stamp in §4.7 has no lateral transport. A real tread can change how water reaches nearby soil. [Jeřábek et al.](https://doi.org/10.1016/j.jhydrol.2022.128322) compared tilled plots with downslope tracks, cross-slope tracks and no tracks. They measured surface elevation at 1 cm spacing before and after simulated rain. Downslope tracks drained adjacent ground. A test that counted every physical change outside the initial imprint as a leak would penalize this mechanism.
