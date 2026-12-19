@@ -1,0 +1,10 @@
+weight N W tie reversed currents_with_both
+0 9 72 0 0 0
+1/4 24 57 0 15 5
+1/2 35 46 0 30 9
+3/4 24 57 0 25 9
+first w current prior raw_N raw_W filtered_N filtered_W
+1/4 3/5X 4/5X 10806/390625 27454464/1220703125 48627/1562500 1772928/48828125
+continuous cases same_raw_winner 46 30
+first same-winner current prior onset 5/13Y+ 5/13Y- 14933749/46978750
+infimum current prior 2104762/39869023 3/5X 4/5Y+

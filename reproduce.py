@@ -42,6 +42,7 @@ def compare_lines(actual, expected, name):
                 'contact/offset.txt', 'contact/slopes.txt', 'contact/paired.txt',
                 'contact/track.txt',
                 'contact/lag.txt',
+                'display/results.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -233,6 +234,8 @@ def main():
         execute(work, 'highlights/study.py', report='highlights/results.txt')
         execute(work, 'relighting/study.py', report='relighting/results.txt')
         execute(work, 'relighting/verify.py')
+        execute(work, 'display/study.py', report='display/results.txt')
+        execute(work, 'display/verify.py')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
         execute(work, 'memory/bound.py', report='memory/results.txt')
         execute(work, 'memory/audit.py')
