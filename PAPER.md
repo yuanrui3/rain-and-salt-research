@@ -115,6 +115,16 @@ Keeping the ten-second state after full removal caused 220 raw errors across 442
 
 We [decomposed the change](support/README.md) on the same synthetic footprint after seeing the earlier means. Between eight and ten seconds, absolute roughness contrast rose by 0.009061 when averaged over film shared by both orders at each time. Removing the 39 departing points from the early sample contributed +0.011041. Within the remaining 110 locations the mean fell by 0.001981, with 41 decreases and no increases. No points entered. The normal vector distance behaved differently, rising at 22 retained points and falling at 19. We therefore report changing membership separately from comparisons at common locations. After release we withhold comparisons requiring shared film.
 
+### 4.8 Does a cheaper state estimate preserve material accuracy?
+
+Reducing the exposure grid from 4,096 to 128 candidates cut the isolated query from 12,297 to 393 physical event steps including replay. On the [same training storms](inverse-cost/README.md), the increase in thickness error averaged 0.000180 mm (paired 95% interval 0.000100 to 0.000274). The upper endpoints for the mean roughness penalty were 0.0000546 for the network and 0.0000568 for the table. Both exceeded the engineering allowance of 0.00005. We therefore retain the denser baseline. The synthetic tolerances were set with knowledge of prior training results. No inference about visual detectability or real-time speed follows.
+
+### 4.9 Could time integration explain the apparent benefit of history?
+
+We [changed the reference calculation](integration/README.md) while holding pre-skip observations and predictions fixed. With the same 96 training storms and 4,096 candidate exposures, three readings reduced mean thickness error by 0.009638 mm relative to one reading under the continuous reference and by 0.009637 mm under two-second replay. The improvement relative to fixed exposure also persisted. In still air the two observation histories gave identical estimates under both references.
+
+Under wind, six of 3,072 endpoints changed their packed frost byte. None switched between active and inactive support. The dense history fit's neural roughness error shifted from 0.00053535 to 0.00053614, and the corresponding table error from 0.00035208 to 0.00035365. Both materials received the same reference coverage within each comparison. These checks address numerical sensitivity within the same model. They leave the effects of misspecified physics, noisy forcing and motion in real images unresolved.
+
 ## 5. Evaluation still required
 
 The [proposed experiment](PROTOCOL.md) compares predictor and renderer independently, then together. The decisive outcome would be improved realism with correct physical contrasts, stable moving views and a measurable cost advantage over competitive alternatives. A negative result could show that an ordinary solver with neural shading is preferable, or that physical material control already accounts for the apparent gain.

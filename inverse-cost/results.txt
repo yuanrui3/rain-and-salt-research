@@ -1,0 +1,31 @@
+PASS same training quadratic, 894 vs 915 scalars, dense vs indexed, order, mask and melt.
+Training replay only. 96 storms, 16 sites per storm, 2 orders per site.
+K   standalone steps   shared steps/site   bytes compared/site   material samples/site/renderer
+128 393 33 1152 32
+4096 12297 777 36864 32
+Calm
+method              thickness        order    net rough    net angle  table rough  table angle
+fixed              0.06124567   0.01193026   0.00185296   0.02422562   0.00170767   0.01990453
+last 128           0.06124567   0.01191865   0.00185143   0.02421168   0.00170607   0.01989437
+history 128        0.06124567   0.01191865   0.00185143   0.02421168   0.00170607   0.01989437
+last 4096          0.06124567   0.01192989   0.00185296   0.02422562   0.00170767   0.01990453
+history 4096       0.06124567   0.01192989   0.00185296   0.02422562   0.00170767   0.01990453
+known              0.00000000   0.00000000   0.00021713   0.01398313   0.00001346   0.00850356
+Wind
+method              thickness        order    net rough    net angle  table rough  table angle
+fixed              0.06849476   0.01329067   0.00229063   0.02687668   0.00216197   0.02281162
+last 128           0.01954122   0.00608590   0.00071848   0.01654754   0.00054750   0.01164180
+history 128        0.00998319   0.00531643   0.00055613   0.01571983   0.00037391   0.01061499
+last 4096          0.01944182   0.00606041   0.00070762   0.01650223   0.00053638   0.01155626
+history 4096       0.00980364   0.00528128   0.00053535   0.01563259   0.00035208   0.01048200
+known              0.00000000   0.00000000   0.00021386   0.01380258   0.00001330   0.00839668
+Paired differences, 128 minus 4096, 5000 storm draws
+endpoint            mean          low         high       margin    within
+thickness    +0.000179554 +0.000099545 +0.000274402 0.001000000    True
+order        +0.000035145 +0.000012961 +0.000062456 0.001000000    True
+net rough    +0.000020778 +0.000001758 +0.000054596 0.000050000    False
+net angle    +0.000087240 -0.000025601 +0.000294639 0.005000000    True
+table rough  +0.000021832 +0.000001972 +0.000056776 0.000050000    False
+table angle  +0.000132989 +0.000011088 +0.000360321 0.005000000    True
+All training margins met: False
+PASS published means, exact calm ties, known exposure and zero support

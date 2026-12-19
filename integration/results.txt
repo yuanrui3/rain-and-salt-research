@@ -1,0 +1,62 @@
+PASS same training quadratic, 894 vs 915 scalars, dense vs indexed, order, mask and melt.
+Only training weather. All lengths in mm, angles in degrees.
+Calm
+Independent scalar paths 16 and all dense-history physical scores passed
+Continuous
+method             thickness        order    net rough    net angle  table rough  table angle
+fixed            0.061245667  0.011930256  0.001852956  0.024225616  0.001707675  0.019904533
+last 128         0.061245667  0.011918647  0.001851431  0.024211680  0.001706069  0.019894368
+history 128      0.061245667  0.011918647  0.001851431  0.024211680  0.001706069  0.019894368
+last 4096        0.061245667  0.011929891  0.001852956  0.024225616  0.001707675  0.019904533
+history 4096     0.061245667  0.011929891  0.001852956  0.024225616  0.001707675  0.019904533
+known            0.000000000  0.000000000  0.000217134  0.013983133  0.000013461  0.008503557
+Thickness gain vs last, fixed +0.000000000 -0.000000000
+Two seconds
+method             thickness        order    net rough    net angle  table rough  table angle
+fixed            0.061244170  0.011929460  0.001852979  0.024231073  0.001707574  0.019907578
+last 128         0.061244170  0.011917852  0.001851454  0.024217137  0.001705968  0.019897413
+history 128      0.061244170  0.011917852  0.001851454  0.024217137  0.001705968  0.019897413
+last 4096        0.061244170  0.011929095  0.001852979  0.024231073  0.001707574  0.019907578
+history 4096     0.061244170  0.011929095  0.001852979  0.024231073  0.001707574  0.019907578
+known            0.000030540  0.000007136  0.000218936  0.013991530  0.000015732  0.008507751
+Thickness gain vs last, fixed +0.000000000 +0.000000000
+Changes in thickness and order MAE, stepped minus continuous
+fixed           -0.000001497 -0.000000795
+last 128        -0.000001497 -0.000000795
+history 128     -0.000001497 -0.000000795
+last 4096       -0.000001497 -0.000000795
+history 4096    -0.000001497 -0.000000795
+known           +0.000030540 +0.000007136
+Target branches 3072 changed cover, frost, support 11 4 0
+Wind
+Independent scalar paths 16 and all dense-history physical scores passed
+Continuous
+method             thickness        order    net rough    net angle  table rough  table angle
+fixed            0.068494755  0.013290668  0.002290634  0.026876684  0.002161970  0.022811620
+last 128         0.019541219  0.006085898  0.000718482  0.016547544  0.000547499  0.011641797
+history 128      0.009983192  0.005316427  0.000556130  0.015719832  0.000373912  0.010614988
+last 4096        0.019441817  0.006060413  0.000707620  0.016502231  0.000536384  0.011556262
+history 4096     0.009803637  0.005281282  0.000535352  0.015632592  0.000352081  0.010481998
+known            0.000000000  0.000000000  0.000213861  0.013802580  0.000013302  0.008396676
+Thickness gain vs last, fixed +0.009638180 +0.058691118
+Two seconds
+method             thickness        order    net rough    net angle  table rough  table angle
+fixed            0.068493662  0.013290730  0.002289132  0.026877173  0.002159762  0.022809239
+last 128         0.019542021  0.006085707  0.000719264  0.016545441  0.000549070  0.011637982
+history 128      0.009986028  0.005316600  0.000556914  0.015717747  0.000375486  0.010611193
+last 4096        0.019441780  0.006059729  0.000708402  0.016500128  0.000537955  0.011552447
+history 4096     0.009804337  0.005280888  0.000536136  0.015630506  0.000353654  0.010478204
+known            0.000037809  0.000008781  0.000216282  0.013811178  0.000016601  0.008403761
+Thickness gain vs last, fixed +0.009637443 +0.058689325
+Changes in thickness and order MAE, stepped minus continuous
+fixed           -0.000001093 +0.000000062
+last 128        +0.000000802 -0.000000191
+history 128     +0.000002836 +0.000000174
+last 4096       -0.000000037 -0.000000684
+history 4096    +0.000000700 -0.000000394
+known           +0.000037809 +0.000008781
+Target branches 3072 changed cover, frost, support 6 6 0
+History minus last continuous thickness 95% interval -0.012979422 -0.006651954
+Fractional improvement and neural roughness gain 0.495744803 +0.000172268
+Both gains retained under two-second labels True
+Dense history training screen True
