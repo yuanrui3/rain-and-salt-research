@@ -318,6 +318,10 @@ Keep a record of the specimen, spatial support, time interval and source reading
 
 We [specified an arithmetic control](interaction/Derived.md) for how scoring density together with its inputs changes the weight assigned to different errors.
 
+#### 5.2.4 Should a derived label get a separate vote?
+
+In a [constructed log-density comparison](interaction/Weights.md), scoring mass per area, thickness and their derived density equally reversed 384 of 3,240 comparisons relative to scoring the two inputs. One predictor won despite larger errors on both measured channels. Its two errors cancelled in the density ratio. Accounting for the induced covariance recovered the two-input loss on all 81 compatible triples. These grid counts describe an explicit weighting choice. They estimate no frequency in a real experiment.
+
 ### 5.3 Can an unseen light expose a reversed history response?
 
 We [constructed two pairs](relighting/README.md) at a fixed site with known illumination. The first pair has opposite shading tilts. The second has two highlight widths chosen to agree at the original light elevation. Exchanging the branches incurred zero image error under both initial lights. Changing only elevation revealed the width error and missed the tilt error. Changing only azimuth revealed the tilt error and missed the width error. Changing both gave absolute errors of 0.529052 and 0.252000 in the signed tilt and width intensity contrasts, respectively. These are unitless values from an artificial response function.

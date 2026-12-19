@@ -36,7 +36,7 @@ def check_files():
 def compare_lines(actual, expected, name):
     if name in ('availability/results.txt', 'surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
                 'availability/boundary.txt', 'contact/witness.txt', 'contact/gaps.txt',
-                'interaction/carryover.txt', 'interaction/balance.txt',
+                'interaction/carryover.txt', 'interaction/balance.txt', 'interaction/derived.txt',
                 'contact/offset.txt', 'contact/slopes.txt', 'contact/paired.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt',
                 'availability/assignment.txt', 'availability/assignment.svg', 'availability/crossing.txt',
@@ -191,6 +191,7 @@ def main():
         execute(work, 'acquisition/inverse.py', report='acquisition/inverse.txt')
         execute(work, 'interaction/carryover.py', report='interaction/carryover.txt')
         execute(work, 'interaction/balance.py', report='interaction/balance.txt')
+        execute(work, 'interaction/derived.py', report='interaction/derived.txt')
         execute(work, 'restart/check.py', report='restart/results.txt')
         execute(work, 'restart/audit.py')
         execute(work, 'surveys/check.py', report='surveys/results.txt')

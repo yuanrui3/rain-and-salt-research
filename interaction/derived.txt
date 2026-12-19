@@ -1,0 +1,9 @@
+compatible 81 inconsistent_rejected 81
+reversal 384
+primitive_only_tie 112
+triple_only_tie 144
+both_tied 104
+agree 2496
+max_ratio 32/13
+error_then_losses -4 -4 32 32
+error_then_losses -3 2 13 38
