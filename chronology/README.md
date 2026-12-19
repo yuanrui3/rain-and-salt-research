@@ -27,6 +27,8 @@ Balanced accuracy averages recall for 486 positive and 22 negative nights. Zero 
 
 ## What can WeatherFlag learn?
 
+A [post hoc comparison of sign weights](Weights.md) asks how counting every night equally changes the interpretation of balanced sign accuracy.
+
 For a common standardized weather vector x and balanced order s = ±1, each unclipped quadratic output has form q(x) + s b(x). The common part q is quadratic and the signed part b is affine. The squared order column is redundant with the unpenalized intercept. For targets m ± d, the paired squared loss is 2(q − m)² + 2(b − d)². Thus two separate regressions with half the original penalty reproduce the output. The constant in b remains penalized because it multiplies s. Clipping endpoints can change the contrast. The observed one-sided predictions do not follow by mathematical necessity.
 
 Run `python chronology/study_controls.py` at the repository root. The program checks this reduction before clipping, the Flag training mean and shrinkage, independent input reconstruction, augmented least squares, centered SVD, alternate material evaluation, group totals and agreement with the earlier Combined scores. The two numerical steps reuse nights. These exploratory controls cannot establish performance on new storms or show that a particular number of bits is necessary.
