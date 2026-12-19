@@ -30,6 +30,10 @@ Let y be a scalar or vector at a fixed site. For weather order h and schedule s,
 
 We report mean absolute error (MAE) at the endpoint, MAE of the signed response and root mean square (RMS) drift. We form signed differences before taking absolute values or Euclidean norms. For normal response error we measure the distance between two vector differences in a common tangent frame. We retain clear sites and use the same sites in both schedules.
 
+### When does a stable state contrast stay stable?
+
+Imagine both histories shift by the same amount under a later update. Their difference stays fixed. If one history lands on a steep part of the frost curve and the other is already saturated, the shifts can have different effects on appearance. In fact, a continuous map on a convex domain preserves every such zero-drift contrast exactly if and only if it is affine. The [derivation](penalties/Curvature.md) bounds output drift by two terms. One depends on drift in the full state contrast. The other depends on how far the states move, their separation and how quickly the slope changes. This is a possibility result for a fixed map before rounding. It cannot by itself explain how often the effect occurs in the [finite check](penalties/Grid.md) or in weather data.
+
 ### Matched physical updates
 
 The [synthetic pond model](transition/cell.py) tracks signed heat H in millimetres of ice equivalent and a rime fraction between zero and one. Within a constant weather block, the continuous model obeys H′ = a − b max(H, 0). Ice thickness is max(−H, 0). Wind exposure, radiation, air and water temperature and precipitation enter the coefficients. While ice persists, rime relaxes toward a weather-dependent deposit level. Complete melt clears it. This model supplies a controlled numerical reference and has no field calibration.
