@@ -31,6 +31,8 @@ The [input checker](availability/README.md) distinguishes a coverage prediction 
 3. **Transfer.** Hold out complete source storm families, initial surface instances and camera paths. Keep every variant of a paired scene together. Compare unseen durations and trajectory shapes. Reserve a second material process for a separately reported transfer test. Distinguish retraining from zero-shot transfer. The existing 768 frost pairs remain exploratory.
 4. **Reference packet.** Save build and material hashes, initial state, timestamped weather and interventions, model parameters, actual update times, camera calibration, fixed exposure and lighting, surface identity, physical fields, footprint support, normal and roughness maps, depth, motion and clean RGB. Keep engine-only targets out of learned inputs. Keep variants of a given test on the same build. Reuse approved recordings only if the necessary signals were saved.
 
+For the synthetic lighting diagnostic, distinguish whole-night exclusion from material calibration and from reuse of sampling locations. The [current design](availability/Transfer.md) assigns one phase and one coordinate set per night. A [prospective crossed comparison](availability/Crossing.md) varies those two factors separately. It does not establish transfer to new materials.
+
 ## Endpoints and failure criteria
 
 - **Direction 2.** Estimate state error, error in signed intervention differences, error after a long skip versus subdivided replay, and frequency of stale or invented effects. Report effects near zero separately. Denote simulator uncertainty using fine versus finer steps.

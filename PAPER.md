@@ -94,6 +94,8 @@ On the 508 nights with a resolved sign, [overall accuracy](chronology/Accuracy.m
 
 Under [synthetic lighting](sensitivity/Lighting.md), the same reading reduced shaded interaction error by 31.3–34.4% across three materials, two light groups and two replay steps. A [fitted table with a quadratic term](lookup/README.md) used 894 coefficients and beat the network on endpoint error throughout. Small neural advantages on the interaction under four off-plane lights disappeared when one light was removed in a post hoc check. The table exploited knowledge of the analytic target. No independent photograph entered this comparison.
 
+The [assignment rules](availability/Transfer.md) separate two kinds of exclusion. Each forecast fold excludes 128 whole nights, 32 for each of four surface phases. The scalar model does not receive the phase. Both material fits exclude all four phases during calibration, but the same phases recur across forecast folds. Each phase also selects its own set of sampling locations. Omitting a phase therefore changes the nights and locations together with the surface pattern.
+
 ## 4. Interpretation and limits
 
 The most consequential distinction is between preserving the level of a quantity and preserving its response to a changed history. A smaller endpoint error can be useful even when most of it cancels in the contrast. A more stable contrast can coexist with a less accurate estimate of that contrast. Passing the state through a nonlinear material and a discrete interface adds another source of sensitivity.
