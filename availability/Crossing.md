@@ -22,6 +22,8 @@ To examine sensitivity within a night, retain the individual differences from ch
 
 Check the coefficients by exact enumeration of all 16 possible anchors and all nine draws per anchor. Check the equal-weight alternative as a negative control. Verify the same calculations independently by inclusion counts. Use no outcomes. Before an actual experiment, specify the measured response, missing-cell handling, randomization seed, tolerances, uncertainty method and whether full enumeration is affordable. Three extra cells per night save evaluations relative to 15 extra cells but introduce sampling error. Equal expectation does not guarantee a precise estimate. Missing cells must not be silently replaced or dropped. No new transfer or performance result follows from this proposal.
 
+The [uncertainty calculation](Variance.md) shows why one random crossing cannot estimate its own variance without more assumptions. Two independent crossings allow a variance estimate conditional on the nights and fixed cell values.
+
 ## Exact check of the proposed weights
 
 For each possible original cell, we enumerated all nine pairs of alternative levels. The 144 layouts give 256 expected coefficients, one per anchor and target cell. Each equals 1/16 in exact rational arithmetic. For comparison, the equal-weight mean assigns 1/4 in expectation to the original cell, 1/12 to each cell differing on one factor, and 1/36 to each cell differing on both. The equal-weight mean can still be correct for particular responses.

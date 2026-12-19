@@ -37,6 +37,7 @@ def compare_lines(actual, expected, name):
     if name in ('availability/results.txt', 'surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
                 'availability/boundary.txt', 'contact/witness.txt', 'penalties/trace.txt',
                 'availability/assignment.txt', 'availability/assignment.svg', 'availability/crossing.txt',
+                'availability/variance.txt',
                 'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
                 'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt'):
         if actual.splitlines() != expected.splitlines():
@@ -202,6 +203,7 @@ def main():
         execute(work, 'availability/assignment.py', report='availability/assignment.txt')
         execute(work, 'availability/assignment_figure.py', report='availability/assignment.svg')
         execute(work, 'availability/crossing.py', report='availability/crossing.txt')
+        execute(work, 'availability/variance.py', report='availability/variance.txt')
         execute(work, 'cancellation/measure.py', report='cancellation/results.txt')
         execute(work, 'cancellation/figure.py', report='cancellation/normal.svg')
         execute(work, 'article/check.py')

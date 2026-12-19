@@ -1,0 +1,3 @@
+anchors 16 ordered_pairs_per_anchor 81 mixed_difference -1/128
+distinct_cells 4:9 6:36 7:36 mean 56/9
+PASS 4096 quadratic entries across all anchors
