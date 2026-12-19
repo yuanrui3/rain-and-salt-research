@@ -33,6 +33,16 @@ def table(text, expected):
 
 
 def timing(abstract, methods, results):
+    grid = rows('penalties/grid.txt')
+    need(one(grid, 'total') == '104976 bound_failures 0 integral_failures 0 control_failures 0'.split(),
+         'finite grid checks')
+    zero, _, changed = one(grid, 'state_zero')
+    created, _, erased = one(grid, 'created')
+    need(erased == '0', 'finite grid erasures')
+    claim(methods, f'{int(zero):,} quadruples had exactly zero drift',
+          f'{int(changed):,} had nonzero drift in continuous frost',
+          f'Rounding created {created} additional cases and erased none',
+          'rime on a fully melted surface')
     report = rows('penalties/weather.txt')
     info = one(report, 'pairs')
     n = sum(map(int, info[2:6]))

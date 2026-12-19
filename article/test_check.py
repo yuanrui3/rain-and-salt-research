@@ -18,6 +18,10 @@ def run():
     paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
     check.check(paper)
     changes = [
+        ('2,774 quadruples', '2,775 quadruples', 'claim'),
+        ('1,876 had nonzero', '1,875 had nonzero', 'claim'),
+        ('erased none', 'erased one', 'claim'),
+        ('rime on a fully melted surface', 'rime only on ice', 'claim'),
         ('Lower weight | Higher weight', 'Higher weight | Lower weight', 'table'),
         ('0.00127917', '0.00127918', 'table'),
         ('Roughness response drift', 'Normal response drift', 'table'),
@@ -73,6 +77,8 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('penalties/grid.txt', 'total', 3, '1', 'finite grid checks'),
+        ('penalties/grid.txt', 'created', 3, '1', 'finite grid erasures'),
         ('penalties/results.txt', 'both', 4, '8', 'loss projections'),
         ('availability/assignment.txt', 'fold 2', 4, '31', 'night assignment'),
         ('availability/assignment.txt', 'coordinates 1', 3, '128', 'grid assignment'),

@@ -38,7 +38,7 @@ def compare_lines(actual, expected, name):
                 'availability/boundary.txt', 'contact/witness.txt', 'contact/gaps.txt',
                 'interaction/carryover.txt', 'interaction/balance.txt', 'interaction/derived.txt',
                 'contact/offset.txt', 'contact/slopes.txt', 'contact/paired.txt',
-                'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt',
+                'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'availability/assignment.txt', 'availability/assignment.svg', 'availability/crossing.txt',
                 'availability/variance.txt', 'penalties/counts.txt', 'penalties/test_threshold.txt',
                 'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
@@ -157,6 +157,8 @@ def main():
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
+        execute(work, 'penalties/grid.py', report='penalties/grid.txt')
+        execute(work, 'penalties/verify_grid.py')
         execute(work, 'penalties/test_threshold.py', report='penalties/test_threshold.txt')
         execute(work, 'penalties/nonlinear.py', report='penalties/nonlinear.txt')
         execute(work, 'penalties/stage_figure.py', report='penalties/stages.svg')

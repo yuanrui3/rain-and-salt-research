@@ -32,7 +32,9 @@ We report mean absolute error (MAE) at the endpoint, MAE of the signed response 
 
 ### When does a stable state contrast stay stable?
 
-Imagine both histories shift by the same amount under a later update. Their difference stays fixed. If one history lands on a steep part of the frost curve and the other is already saturated, the shifts can have different effects on appearance. In fact, a continuous map on a convex domain preserves every such zero-drift contrast exactly if and only if it is affine. The [derivation](penalties/Curvature.md) bounds output drift by two terms. One depends on drift in the full state contrast. The other depends on how far the states move, their separation and how quickly the slope changes. This is a possibility result for a fixed map before rounding. It cannot by itself explain how often the effect occurs in the [finite check](penalties/Grid.md) or in weather data.
+Imagine both histories shift by the same amount under a later update. Their difference stays fixed. If one history lands on a steep part of the frost curve and the other is already saturated, the shifts can have different effects on appearance. In fact, a continuous map on a convex domain preserves every such zero-drift contrast exactly if and only if it is affine. The [derivation](penalties/Curvature.md) bounds output drift by two terms. One depends on drift in the full state contrast. The other depends on how far the states move, their separation and how quickly the slope changes.
+
+On a [finite grid](penalties/Equal.md), 2,774 quadruples had exactly zero drift in the full state contrast. Among them, 1,876 had nonzero drift in continuous frost. Rounding created 40 additional cases and erased none. These counts include combinations that the solver can exclude, such as rime on a fully melted surface. They establish a mechanism without estimating its frequency in weather data.
 
 ### Matched physical updates
 

@@ -1,0 +1,9 @@
+total 104976 bound_failures 0 integral_failures 0 control_failures 0
+max_packing_error 59/10880
+state_zero 2774 continuous_nonzero 1876
+created 40 erased 0
+max_abs_continuous 17/20
+x 0 0 0 0
+y 0 1 0 0
+x+b 1 0 0 0
+y+a 1 1 17/20 217
