@@ -42,7 +42,7 @@ python reproduce.py
 
 The [runner](reproduce.py) verifies the manifest, refits both models in a temporary directory, checks the resulting arrays, and compares experiment outputs to the reference reports. It leaves the checkout unchanged. A successful run ends with `All CPU checks passed.` For a quick file integrity check, run `python reproduce.py --verify-only`.
 
-The [article checks](article/check.py) compare 22 main article table values, the roughness decomposition and selected phrases with released measurements, including joint drift counts, sign accuracy denominators and 12 lighting gains. The [fault tests](article/test_check.py) change 33 claims and eight input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
+The [article checks](article/check.py) compare 22 main article table values, the roughness decomposition and selected phrases with released measurements, including joint drift counts, sign accuracy denominators, surface assignments and 12 lighting gains. The [fault tests](article/test_check.py) change 35 claims and ten input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
 
 ## Experiments
 
@@ -92,6 +92,8 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Can the measurement separate state, material and image changes? | [Calibration controls](calibration/README.md) | `python calibration/test_calibrate.py` |
 | Do both views observe the same ice? | [Synthetic visibility controls](observability/README.md) | `python observability/test_validate.py` |
 | What could the predictor know at issue time? | [Evidence and timing checks](availability/README.md) | `python availability/test_evidence.py` |
+| Are nights and surface patterns held out together? | [Assignment trace](availability/Transfer.md) | `python availability/assignment.py` |
+| Can four sampled combinations represent sixteen? | [Crossed sampling design](availability/Crossing.md) | `python availability/crossing.py` |
 | How does a table compare at similar size? | [Matched material control](lookup/README.md) | `python lookup/trial.py` |
 
 The single training commands in the subfolders can replace stored outputs. Use the top-level runner for a clean reproduction.

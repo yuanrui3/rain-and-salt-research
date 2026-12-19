@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="485" viewBox="0 0 1060 485">
+<title>Balanced nights, fixed sampling positions</title>
+<desc>Each forecast fold includes 32 excluded nights per phase. Each phase uses a single set of 64 sampling positions across all 128 of its nights.</desc>
+<rect x="0" y="0" width="1060" height="485" fill="#f6f9f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="46" font-size="29" font-weight="700" text-anchor="start" fill="#16333a">Each fold spans four phases. Each phase uses one grid.</text>
+<text x="36" y="80" font-size="19" font-weight="400" text-anchor="start" fill="#45626a">Both tables count the same 512 nights once. Columns identify the surface phase seed.</text>
+<text x="36" y="133" font-size="21" font-weight="700" text-anchor="start" fill="#16333a">Nights excluded from each fit</text>
+<text x="166" y="171" font-size="17" font-weight="600" text-anchor="middle" fill="#16333a">100</text>
+<text x="262" y="171" font-size="17" font-weight="600" text-anchor="middle" fill="#16333a">101</text>
+<text x="358" y="171" font-size="17" font-weight="600" text-anchor="middle" fill="#16333a">102</text>
+<text x="454" y="171" font-size="17" font-weight="600" text-anchor="middle" fill="#16333a">103</text>
+<text x="36" y="215" font-size="18" font-weight="400" text-anchor="start" fill="#16333a">Fold 0</text>
+<rect x="120" y="184" width="92" height="49" fill="#a9d7cf"/>
+<text x="166" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="216" y="184" width="92" height="49" fill="#a9d7cf"/>
+<text x="262" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="312" y="184" width="92" height="49" fill="#a9d7cf"/>
+<text x="358" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="408" y="184" width="92" height="49" fill="#a9d7cf"/>
+<text x="454" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<text x="36" y="268" font-size="18" font-weight="400" text-anchor="start" fill="#16333a">Fold 1</text>
+<rect x="120" y="237" width="92" height="49" fill="#a9d7cf"/>
+<text x="166" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="216" y="237" width="92" height="49" fill="#a9d7cf"/>
+<text x="262" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="312" y="237" width="92" height="49" fill="#a9d7cf"/>
+<text x="358" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="408" y="237" width="92" height="49" fill="#a9d7cf"/>
+<text x="454" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<text x="36" y="321" font-size="18" font-weight="400" text-anchor="start" fill="#16333a">Fold 2</text>
+<rect x="120" y="290" width="92" height="49" fill="#a9d7cf"/>
+<text x="166" y="321" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="216" y="290" width="92" height="49" fill="#a9d7cf"/>
+<text x="262" y="321" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="312" y="290" width="92" height="49" fill="#a9d7cf"/>
+<text x="358" y="321" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="408" y="290" width="92" height="49" fill="#a9d7cf"/>
+<text x="454" y="321" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<text x="36" y="374" font-size="18" font-weight="400" text-anchor="start" fill="#16333a">Fold 3</text>
+<rect x="120" y="343" width="92" height="49" fill="#a9d7cf"/>
+<text x="166" y="374" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="216" y="343" width="92" height="49" fill="#a9d7cf"/>
+<text x="262" y="374" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="312" y="343" width="92" height="49" fill="#a9d7cf"/>
+<text x="358" y="374" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<rect x="408" y="343" width="92" height="49" fill="#a9d7cf"/>
+<text x="454" y="374" font-size="19" font-weight="600" text-anchor="middle" fill="#16333a">32</text>
+<text x="555" y="133" font-size="21" font-weight="700" text-anchor="start" fill="#16333a">Nights at each sampling grid</text>
+<text x="685" y="171" font-size="17" font-weight="600" text-anchor="middle" fill="#16333a">100</text>
+<text x="781" y="171" font-size="17" font-weight="600" text-anchor="middle" fill="#16333a">101</text>
+<text x="877" y="171" font-size="17" font-weight="600" text-anchor="middle" fill="#16333a">102</text>
+<text x="973" y="171" font-size="17" font-weight="600" text-anchor="middle" fill="#16333a">103</text>
+<text x="555" y="215" font-size="18" font-weight="400" text-anchor="start" fill="#16333a">Grid 0</text>
+<rect x="639" y="184" width="92" height="49" fill="#12675f"/>
+<text x="685" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#ffffff">128</text>
+<rect x="735" y="184" width="92" height="49" fill="#e8eeed"/>
+<text x="781" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="831" y="184" width="92" height="49" fill="#e8eeed"/>
+<text x="877" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="927" y="184" width="92" height="49" fill="#e8eeed"/>
+<text x="973" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<text x="555" y="268" font-size="18" font-weight="400" text-anchor="start" fill="#16333a">Grid 1</text>
+<rect x="639" y="237" width="92" height="49" fill="#e8eeed"/>
+<text x="685" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="735" y="237" width="92" height="49" fill="#12675f"/>
+<text x="781" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#ffffff">128</text>
+<rect x="831" y="237" width="92" height="49" fill="#e8eeed"/>
+<text x="877" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="927" y="237" width="92" height="49" fill="#e8eeed"/>
+<text x="973" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<text x="555" y="321" font-size="18" font-weight="400" text-anchor="start" fill="#16333a">Grid 2</text>
+<rect x="639" y="290" width="92" height="49" fill="#e8eeed"/>
+<text x="685" y="321" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="735" y="290" width="92" height="49" fill="#e8eeed"/>
+<text x="781" y="321" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="831" y="290" width="92" height="49" fill="#12675f"/>
+<text x="877" y="321" font-size="19" font-weight="600" text-anchor="middle" fill="#ffffff">128</text>
+<rect x="927" y="290" width="92" height="49" fill="#e8eeed"/>
+<text x="973" y="321" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<text x="555" y="374" font-size="18" font-weight="400" text-anchor="start" fill="#16333a">Grid 3</text>
+<rect x="639" y="343" width="92" height="49" fill="#e8eeed"/>
+<text x="685" y="374" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="735" y="343" width="92" height="49" fill="#e8eeed"/>
+<text x="781" y="374" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="831" y="343" width="92" height="49" fill="#e8eeed"/>
+<text x="877" y="374" font-size="19" font-weight="600" text-anchor="middle" fill="#627777">0</text>
+<rect x="927" y="343" width="92" height="49" fill="#12675f"/>
+<text x="973" y="374" font-size="19" font-weight="600" text-anchor="middle" fill="#ffffff">128</text>
+<text x="36" y="434" font-size="19" font-weight="400" text-anchor="start" fill="#16333a">Omitting a phase also removes its grid and its nights. Their effects cannot be separated here.</text>
+<text x="36" y="464" font-size="17" font-weight="400" text-anchor="start" fill="#45626a">Each grid has 64 sites. Both material fits used the same separate calibration seeds, 0–15.</text>
+</g></svg>

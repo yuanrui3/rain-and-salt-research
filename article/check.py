@@ -267,6 +267,23 @@ def lighting(results):
           'under four off-plane lights disappeared when one light was removed in a post hoc check')
 
 
+def assignment(action):
+    data = rows('availability/assignment.txt')
+    need(one(data, 'calibration', 'matching_rows') == ['24576', 'seeds', '16', 'overlap', '0'],
+         'calibration overlap')
+    for i in range(4):
+        need(one(data, 'fold', str(i)) == ['excluded']+['32']*4+['training']+['96']*4,
+             'night assignment')
+        need(one(data, 'coordinates', str(i)) == ['nights']+
+             [str(128*int(i == j)) for j in range(4)], 'grid assignment')
+    for key in ('neural', 'reference', 'lookup', 'audit'):
+        need(one(data, 'path', key) == ['branches', '2048', 'sites_per_branch', '64'],
+             'branch assignment')
+    claim(action, 'Each forecast fold excludes 128 whole nights, 32 for each of four surface phases',
+          'Both material fits exclude all four phases during calibration',
+          'Each phase also selects its own set of sampling locations')
+
+
 def check(text):
     def section(start, end):
         need(text.count(start) == text.count(end) == 1, start)
@@ -277,6 +294,7 @@ def check(text):
     action = section('### 3.3 ', '## 4. ')
     signs(abstract, action)
     lighting(action)
+    assignment(action)
 
 
 if __name__ == '__main__':

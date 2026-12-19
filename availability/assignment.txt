@@ -1,0 +1,14 @@
+calibration matching_rows 24576 seeds 16 overlap 0
+fold 0 excluded 32 32 32 32 training 96 96 96 96
+fold 1 excluded 32 32 32 32 training 96 96 96 96
+fold 2 excluded 32 32 32 32 training 96 96 96 96
+fold 3 excluded 32 32 32 32 training 96 96 96 96
+path neural branches 2048 sites_per_branch 64
+path reference branches 2048 sites_per_branch 64
+path lookup branches 2048 sites_per_branch 64
+path audit branches 2048 sites_per_branch 64
+coordinates 0 nights 128 0 0 0
+coordinates 1 nights 0 128 0 0
+coordinates 2 nights 0 0 128 0
+coordinates 3 nights 0 0 0 128
+PASS calibration design, fold balance, four paths and eight rejected swaps

@@ -51,6 +51,8 @@ def run():
         ('two replay steps', 'one replay step', 'claim'),
         ('off-plane lights', 'in-plane lights', 'claim'),
         ('post hoc check', 'planned check', 'claim'),
+        ('32 for each of four surface phases', '64 for each of two surface phases', 'claim'),
+        ('exclude all four phases', 'include all four phases', 'claim'),
     ]
     for before, after, reason in changes:
         if paper.count(before) != 1:
@@ -61,6 +63,8 @@ def run():
     original = check.rows
     for path, prefix, index, value, reason in [
         ('penalties/results.txt', 'both', 4, '8', 'loss projections'),
+        ('availability/assignment.txt', 'fold 2', 4, '31', 'night assignment'),
+        ('availability/assignment.txt', 'coordinates 1', 3, '128', 'grid assignment'),
         ('penalties/influence.txt', 'joint byte L T T', 5, '46', 'joint coverage'),
         ('penalties/stages.txt', 'rms omit30 continuous_input', 6, 'H', 'stage direction'),
         ('penalties/stages.txt', 'ms all byte difference', 6, '0', 'signed terms'),
@@ -78,7 +82,7 @@ def run():
         with patch.object(check, 'rows', modified):
             reject(paper, reason)
     check.check(paper)
-    print(f'PASS {len(changes)} altered claims, 8 altered records and the original article')
+    print(f'PASS {len(changes)} altered claims, 10 altered records and the original article')
 
 
 if __name__ == '__main__':

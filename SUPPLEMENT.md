@@ -173,6 +173,14 @@ All eight roughness cross terms were positive on average. The table and network 
 
 In a separate [runtime check](availability/README.md#checking-the-defrost-predictor) we exercised the defrost predictor on invented inputs. For each fold, we replaced the post-arrival labels of all 128 excluded nights with zeros. Predictions on those nights agreed with the originals within 10⁻¹⁰ in all 24 fold and output comparisons. Each output changed on at least one other night per replacement. This tests label isolation for one input adapter and perturbation. It does not establish that future weather is predictable or supply evidence of accuracy on new nights.
 
+#### 4.6.8 Which surface patterns recur?
+
+We [traced the assignments](availability/Transfer.md) separately from forecast accuracy. All four evaluation phases were absent from the 24,576 calibration inputs used by both material fits. Within the 512 nights, each phase recurred in every forecast fold but only at one set of 64 coordinates. The four evaluation paths agreed on the assignments for all 2,048 branches.
+
+![Night assignment by forecast fold and by sampling grid. Each grid appears with only one surface phase.](availability/assignment.svg)
+
+A [proposed design](availability/Crossing.md) keeps the original cell and adds a random alternative phase, an independently chosen alternative grid and their combination. Weighting these four cells in the ratio 1:3:3:9 targets the equal-weight mean over all 16 combinations in expectation. Exact enumeration verifies the weights. No additional material outcomes were scored.
+
 ### 4.7 Which observations are eligible?
 
 A [synthetic metadata check](observability/README.md) held history, physical state, geometry, light and exposure fixed while varying either the shader or the camera. It recovered the shared point in all three positive fixtures, withheld scores for six pairs without shared visible support and rejected 23 invalid comparisons. One constructed pair contained five anchors per view but only one eligible positive correspondence. Missing depth at that point left no basis for scoring stability. These are interface checks. They establish neither the visibility of real ice detail nor the visual quality of the renderer.

@@ -17,3 +17,13 @@ There are 512 occupied cells out of 512 × 4 × 4 possible night, phase and coor
 ## Scope of the assignment check
 
 Check the existing code using indices and input metadata only. Observe both calibration designs up to but excluding target construction and optimization. Require identical calibration inputs and disjoint evaluation seeds. Trace phase and coordinate assignment at the renderer call boundaries without generating material responses. Check every branch against the analytic split above and compare the two renderer paths with the independent forecast audit. Reject inconsistent seed or coordinate assignments even when the counts remain balanced. Do not load weather histories, estimate new errors, train predictors or change any published rule. An assignment check does not establish accuracy or perceptual quality.
+
+## What the implementation actually assigned
+
+![Each of four forecast folds has 32 excluded nights per phase. Each phase occurs with just one grid.](assignment.svg)
+
+We compared the 24,576 inputs prepared by each calibration routine and stopped both at the boundary where target construction would begin. The input locations, frost values, seeds and feature matrices matched exactly. No evaluation seed appeared in these calibration inputs.
+
+We then passed a unique tag for each combination of night, order and action through the neural, reference, table and independent forecast-audit paths. A recorder replaced material evaluation. It captured the requested positions and seed, then returned the tag in an otherwise unused channel to verify that each result went back to the correct branch. All four paths assigned the same phase and 64 positions for every one of the 2,048 branches. Each grid has 128 nights. Eight count-preserving swaps of either phase or grid were rejected. This test checks assignment and indexing only.
+
+Run `python -B availability/assignment.py` to repeat the [trace](assignment.py) and compare with the [report](assignment.txt). The [figure code](assignment_figure.py) uses that report. The [crossed design](Crossing.md) describes one way to break the dependence in a future study.
