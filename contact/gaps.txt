@@ -1,0 +1,13 @@
+interval pairs 784 plus missing and zero resolution
+malformed records rejected 14
+schedules 19680 completions 174760 refinement_pairs 49208
+complete unit schedules agreeing with original 510
+ticks 0 1 4 5 8 9 12
+complete RRQQQQQ bracket:1:4:8
+obscured RRQ?QQQ bracket:1:4:8 bracket:5:8:4
+last-missing RRQQQQ? bracket:1:4:8 censored:12
+rebound RRQRQQQ bracket:5:8:4
+before-rebound R??RQQQ bracket:5:8:4
+never-or-lost Q?QQQQQ bracket:1:4:8 never
+no-evidence ??????? bracket:0:1:11 bracket:1:4:8 bracket:4:5:7 bracket:5:8:4 censored:12 never
+PASS long gaps preserve visit counts and elapsed follow-up

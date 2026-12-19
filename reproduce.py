@@ -35,7 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('availability/results.txt', 'surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
-                'availability/boundary.txt', 'contact/witness.txt', 'penalties/trace.txt',
+                'availability/boundary.txt', 'contact/witness.txt', 'contact/gaps.txt', 'penalties/trace.txt',
                 'availability/assignment.txt', 'availability/assignment.svg', 'availability/crossing.txt',
                 'availability/variance.txt',
                 'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
@@ -167,6 +167,7 @@ def main():
         execute(work, 'contact/compare.py', report='contact/results.txt')
         execute(work, 'contact/figure.py', report='contact/support.svg')
         execute(work, 'contact/test_witness.py', report='contact/witness.txt')
+        execute(work, 'contact/test_gaps.py', report='contact/gaps.txt')
         execute(work, 'restart/check.py', report='restart/results.txt')
         execute(work, 'restart/audit.py')
         execute(work, 'surveys/check.py', report='surveys/results.txt')

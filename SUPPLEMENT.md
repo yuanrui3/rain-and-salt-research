@@ -225,6 +225,10 @@ We [tested four synchronized records](contact/Evidence.md) for one invented site
 
 Adding 0.04 mm to both limited-storage branches changed all seven measurements in each branch from second 6 onward but left their difference unchanged. Reversing the response preserved its magnitude. We therefore retain branch levels and the signed effect independently. These are constructed records. No actual collision or physical clearing was observed.
 
+#### 4.7.8 What if a visit was missed?
+
+A [separate test](contact/Intervals.md) preserves every planned visit and lets each missing value be either resolved or quiet. In one invented record an obscured visit at tick 5 left two possible final brackets, (1, 4] and (5, 8]. A rebound could have occurred at that visit. The reverse scan agreed with exhaustive completion in 19,680 schedule and observation cases and with the original rule on all 510 complete unit-clock cases. These counts test an algorithm. They do not estimate how often field observations miss a rebound. A [shared reference error](contact/Offset.md) can restrict which completions are feasible.
+
 ### 4.8 Does a cheaper state estimate preserve material accuracy?
 
 Reducing the exposure grid from 4,096 to 128 candidates cut the isolated query from 12,297 to 393 physical event steps including replay. On the [same training storms](inverse-cost/README.md), the increase in thickness error averaged 0.000180 mm (paired 95% interval 0.000100 to 0.000274). The upper endpoints for the mean roughness penalty were 0.0000546 for the network and 0.0000568 for the table. Both exceeded the engineering allowance of 0.00005. We therefore retain the denser baseline. The synthetic tolerances were set with knowledge of prior training results. No inference about visual detectability or real-time speed follows.
