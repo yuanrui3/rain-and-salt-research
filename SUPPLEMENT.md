@@ -305,6 +305,16 @@ Use the lake study to motivate a measurement design. Record the same patch under
 
 A [separate ideal sensor check](calibration/Signs.md) identified 488 strict interaction signs in 1,296 constructed tuples with one exposure. Adding a compatible half exposure raised this to 990. Treating the original saturated values as exact instead reversed 60 signs at fixed panel values. The distinction matters for directional highlights. A one-sided constraint can sometimes settle which action response is larger while leaving its magnitude unbounded.
 
+#### 5.1.3 A recording can reveal when freezing ended
+
+[Tavaststjerna, Picken and Garcia (2024), §2 and Figs. 3–4](https://doi.org/10.1021/acs.langmuir.4c00323) studied freezing on modified glass under controlled humidity. They compared surfaces with and without a deposited droplet and repeated each measurement at least three times per sample. Thermal imaging tracked the spread of freezing. The authors distinguish intervals between snapshots from time to onset.
+
+The stopping rule matters for forecasting. Recording began shortly before cooling and ended one minute after the freezing event had been observed to cross the surface. If raw timestamps preserve that rule and the cooling start is known, elapsed recording time after cooling minus one minute estimates the observer's completion time. Even a timestamp from early in the recording can encode that duration if divided by the length of the complete clip. This is a risk in repurposing recordings for forecast evaluation. The authors were measuring events and did not claim to forecast them this way.
+
+The 4TU dataset listing for this study describes thermal videos. We could consult the indexed catalogue description and the [paper](https://pure.tudelft.nl/ws/portalfiles/portal/212184409/tavaststjerna-et-al-2024-role-of-molecular-water-layer-state-on-freezing-front-propagation-rate-and-mode-studied-with.pdf) but could not verify the archive contents or clocks. No videos were accessed. Before using any clip, verify whether it is trimmed, establish cooling start independently, and distinguish onset, local arrival, isolated freezing and completion. Keep all repeats of a physical slide together. Test transfer to a new surface treatment separately from a repeat on the same treatment.
+
+Such measurements could challenge the timing of a predicted freezing front. They cannot directly validate visible roughness, registered shading normals or an effect of reversing weather order. We [specified a time-input check](availability/Stopping.md) using invented records only.
+
 ### 5.2 Can the instruments resolve the physical contrast?
 
 We propose [separate calibration of six measurement channels](calibration/Plan.md). We group repeats by storm family, surface and camera path. For each configuration we add an encoding allowance to the largest null residual among fitting groups. Independent development groups must keep every null within that bound and resolve known perturbations in the expected direction. We then select eligible points using reference evidence alone. The same points apply to every candidate. Missing predictions on eligible points remain failures.
