@@ -20,6 +20,8 @@ The assumed material adds a constant diffuse response to nonnegative isotropic G
 
 This deduction depends on the specified law, a common normal and unchanged parameters across views. Adjusting a scalar roughness alone, or adding more such lobes, cannot remove this particular discrepancy. The experiment does not identify the cause. Angular calibration, footprint changes, aperture, surface structure and light transport within the snow all merit attention. It supplies no evidence that a learned normal field will solve the problem.
 
+A [finite-aperture check](../receiver/Results.md) relaxes the single-ray assumption. Under arbitrary nonnegative detector weights the same pair still excludes the family at 1% for each specimen, but no longer excludes it at 5%.
+
 ## Which bands exclude the family?
 
 Each count is out of three specimens. Thresholds are strict relative error limits for the printed measurements. No decision was unresolved.

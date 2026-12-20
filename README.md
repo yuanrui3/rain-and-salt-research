@@ -99,7 +99,7 @@ The [article checks](article/check.py) compare 28 main article table values, the
 | Can a rising response still contradict the flat shader? | [Measured angular bounds](angular-shape/Results.md) | `python angular-shape/report.py` |
 | Can separate angular checks require incompatible corrections? | [Joint measurement results](joint-shape/Results.md) | `python joint-shape/measure_joint.py` |
 | Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |
-| Would angular averaging change that conclusion? | [Finite detector sensitivity design](receiver/Plan.md) | Design only |
+| Would angular averaging change that conclusion? | [Finite detector sensitivity](receiver/Results.md) | `python receiver/study.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
