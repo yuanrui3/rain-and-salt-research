@@ -54,6 +54,7 @@ def compare_lines(actual, expected, name):
                 'registration-law/results.txt', 'registration-law/dependence.svg',
                 'registration-law/expected.txt', 'registration-law/means.svg',
                 'area-average/results.txt', 'area-average/width.svg', 'area-average/widths.txt',
+                'area-average/lit.svg',
                 'schedule-pairs/pairing.svg',
                 'flag-reliability/thresholds.svg',
                 'reachable/threshold.svg',
@@ -428,6 +429,7 @@ def main():
         execute(work, 'area-average/lit.py', report='area-average/lit.txt')
         execute(work, 'area-average/verify_lit.py')
         execute(work, 'area-average/test_lit_report.py')
+        execute(work, 'area-average/lit_figure.py', report='area-average/lit.svg')
         execute(work, 'registration-law/check_expected.py')
         execute(work, 'registration-law/risk_figure.py', report='registration-law/means.svg')
         execute(work, 'traffic/test_measure.py')

@@ -6,6 +6,8 @@ The stronger effect was the size of the error. For **both** methods in every gro
 
 [Design published before scoring](https://github.com/yuanrui3/rain-and-salt-research/blob/842d3d27f2d918a214bd5463be96df4ce6baf0b2/area-average/Lighting.md) · [All lamps, scores and controls](lit.txt)
 
+![Matched prediction and reference areas lower the errors of both methods across all four probe groups.](lit.svg)
+
 ## What the light probes measured
 
 At 8 and 12 seconds we subtracted the unstamped image from the stamped image. We measured how accurately each model reproduced that signed change at 165 sites with an overhead view. Each row averages squared errors equally over eight planar lamps or four lamps outside that plane. The four rows describe two times on the same synthetic film.
@@ -46,4 +48,4 @@ Both materials beat omission for every active lamp and setting. All errors were 
 
 This is a synthetic light-response test with the same assumed material target as the earlier experiment. It does not measure visibility, camera realism or performance on fresh surfaces. The probes share the same film, geometry and view. The individual lamp counts are descriptive.
 
-Run `python -B area-average/test_signal_controls.py`, then `python -B area-average/test_lit.py` and `python -B area-average/lit.py` from the repository root. Compare the [output](lit.txt) with the replay. The first three lines describe the record formats. Lamp numbers follow the order in the design. Run `python -B area-average/verify_lit.py` and `python -B area-average/test_lit_report.py` to reconstruct group comparisons and test altered records.
+Run `python -B area-average/test_signal_controls.py`, then `python -B area-average/test_lit.py` and `python -B area-average/lit.py` from the repository root. Compare the [output](lit.txt) with the replay. The first three lines describe the record formats. Lamp numbers follow the order in the design. Run `python -B area-average/verify_lit.py` and `python -B area-average/test_lit_report.py` to reconstruct group comparisons and test altered records. Generate the chart with `python -B area-average/lit_figure.py`. A [separate design](StormLighting.md) tests the light response when a solver changes its update time.

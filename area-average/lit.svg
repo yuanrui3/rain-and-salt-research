@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 612" role="img">
+<title>Matching the area cut both errors and reversed which model won</title>
+<rect width="1040" height="612" fill="#fbfaf5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38" y="46" font-size="30" fill="#183649" font-weight="700" text-anchor="start">Measuring the same patch cut both prediction errors</text>
+<text x="38" y="79" font-size="19" fill="#475b65" font-weight="400" text-anchor="start">The reference always covers a 5 mm square. Only the prediction area changes.</text>
+<path d="M40 117h26" stroke="#754597" stroke-width="5" fill="none"/>
+<text x="77" y="123" font-size="17" fill="#754597" font-weight="700" text-anchor="start">Neural material</text>
+<path d="M245 117h26" stroke="#006655" stroke-width="5" fill="none"/>
+<text x="282" y="123" font-size="17" fill="#006655" font-weight="700" text-anchor="start">Fitted table</text>
+<circle cx="457.000" cy="117" r="6" stroke="#183649" stroke-width="2.5" fill="#183649"/>
+<text x="473" y="123" font-size="17" fill="#183649" font-weight="400" text-anchor="start">5 mm prediction</text>
+<circle cx="688.000" cy="117" r="6" stroke="#183649" stroke-width="2.5" fill="white"/>
+<text x="704" y="123" font-size="17" fill="#183649" font-weight="400" text-anchor="start">Point prediction</text>
+<text x="38" y="178" font-size="16" fill="#475b65" font-weight="700" text-anchor="start">Time and lamp group</text>
+<text x="1000" y="178" font-size="16" fill="#475b65" font-weight="700" text-anchor="end">Error ratio</text>
+<path d="M253 192V499" stroke="#c8d5d5" stroke-width="1" fill="none"/>
+<text x="253" y="178" font-size="17" fill="#475b65" font-weight="400" text-anchor="middle">10⁻⁸</text>
+<path d="M404 192V499" stroke="#c8d5d5" stroke-width="1" fill="none"/>
+<text x="404" y="178" font-size="17" fill="#475b65" font-weight="400" text-anchor="middle">10⁻⁷</text>
+<path d="M555 192V499" stroke="#c8d5d5" stroke-width="1" fill="none"/>
+<text x="555" y="178" font-size="17" fill="#475b65" font-weight="400" text-anchor="middle">10⁻⁶</text>
+<path d="M706 192V499" stroke="#c8d5d5" stroke-width="1" fill="none"/>
+<text x="706" y="178" font-size="17" fill="#475b65" font-weight="400" text-anchor="middle">10⁻⁵</text>
+<path d="M857 192V499" stroke="#c8d5d5" stroke-width="1" fill="none"/>
+<text x="857" y="178" font-size="17" fill="#475b65" font-weight="400" text-anchor="middle">10⁻⁴</text>
+<text x="38" y="234" font-size="18" fill="#183649" font-weight="700" text-anchor="start">8 s</text>
+<text x="104" y="234" font-size="18" fill="#183649" font-weight="400" text-anchor="start">Planar</text>
+<path d="M446.390 218H854.938" stroke="#754597" stroke-width="2.5" fill="none"/>
+<circle cx="446.390" cy="218" r="6" stroke="#754597" stroke-width="2.5" fill="#754597"/>
+<circle cx="854.938" cy="218" r="6" stroke="#754597" stroke-width="2.5" fill="white"/>
+<text x="1000" y="224" font-size="17" fill="#754597" font-weight="700" text-anchor="end">508×</text>
+<path d="M394.977 241H855.339" stroke="#006655" stroke-width="2.5" fill="none"/>
+<circle cx="394.977" cy="241" r="6" stroke="#006655" stroke-width="2.5" fill="#006655"/>
+<circle cx="855.339" cy="241" r="6" stroke="#006655" stroke-width="2.5" fill="white"/>
+<text x="1000" y="247" font-size="17" fill="#006655" font-weight="700" text-anchor="end">1,119×</text>
+<text x="38" y="313" font-size="18" fill="#183649" font-weight="700" text-anchor="start">8 s</text>
+<text x="104" y="313" font-size="18" fill="#183649" font-weight="400" text-anchor="start">Off-plane</text>
+<path d="M443.418 297H850.037" stroke="#754597" stroke-width="2.5" fill="none"/>
+<circle cx="443.418" cy="297" r="6" stroke="#754597" stroke-width="2.5" fill="#754597"/>
+<circle cx="850.037" cy="297" r="6" stroke="#754597" stroke-width="2.5" fill="white"/>
+<text x="1000" y="303" font-size="17" fill="#754597" font-weight="700" text-anchor="end">493×</text>
+<path d="M405.599 320H850.479" stroke="#006655" stroke-width="2.5" fill="none"/>
+<circle cx="405.599" cy="320" r="6" stroke="#006655" stroke-width="2.5" fill="#006655"/>
+<circle cx="850.479" cy="320" r="6" stroke="#006655" stroke-width="2.5" fill="white"/>
+<text x="1000" y="326" font-size="17" fill="#006655" font-weight="700" text-anchor="end">884×</text>
+<text x="38" y="392" font-size="18" fill="#183649" font-weight="700" text-anchor="start">12 s</text>
+<text x="104" y="392" font-size="18" fill="#183649" font-weight="400" text-anchor="start">Planar</text>
+<path d="M374.627 376H829.869" stroke="#754597" stroke-width="2.5" fill="none"/>
+<circle cx="374.627" cy="376" r="6" stroke="#754597" stroke-width="2.5" fill="#754597"/>
+<circle cx="829.869" cy="376" r="6" stroke="#754597" stroke-width="2.5" fill="white"/>
+<text x="1000" y="382" font-size="17" fill="#754597" font-weight="700" text-anchor="end">1,035×</text>
+<path d="M348.383 399H831.110" stroke="#006655" stroke-width="2.5" fill="none"/>
+<circle cx="348.383" cy="399" r="6" stroke="#006655" stroke-width="2.5" fill="#006655"/>
+<circle cx="831.110" cy="399" r="6" stroke="#006655" stroke-width="2.5" fill="white"/>
+<text x="1000" y="405" font-size="17" fill="#006655" font-weight="700" text-anchor="end">1,574×</text>
+<text x="38" y="471" font-size="18" fill="#183649" font-weight="700" text-anchor="start">12 s</text>
+<text x="104" y="471" font-size="18" fill="#183649" font-weight="400" text-anchor="start">Off-plane</text>
+<path d="M373.783 455H823.011" stroke="#754597" stroke-width="2.5" fill="none"/>
+<circle cx="373.783" cy="455" r="6" stroke="#754597" stroke-width="2.5" fill="#754597"/>
+<circle cx="823.011" cy="455" r="6" stroke="#754597" stroke-width="2.5" fill="white"/>
+<text x="1000" y="461" font-size="17" fill="#754597" font-weight="700" text-anchor="end">944×</text>
+<path d="M335.979 478H823.538" stroke="#006655" stroke-width="2.5" fill="none"/>
+<circle cx="335.979" cy="478" r="6" stroke="#006655" stroke-width="2.5" fill="#006655"/>
+<circle cx="823.538" cy="478" r="6" stroke="#006655" stroke-width="2.5" fill="white"/>
+<text x="1000" y="484" font-size="17" fill="#006655" font-weight="700" text-anchor="end">1,694×</text>
+<text x="555" y="527" font-size="17" fill="#183649" font-weight="700" text-anchor="middle">Mean squared error in the light response to stamping  ·  Log scale</text>
+<text x="38" y="565" font-size="17" fill="#475b65" font-weight="400" text-anchor="start">Lower is better. Ratios divide point error by matched error for the same model.</text>
+<text x="38" y="592" font-size="16" fill="#475b65" font-weight="400" text-anchor="start">Synthetic film at 165 sites. Each score averages eight planar lamps or four off-plane lamps.</text>
+</g></svg>
