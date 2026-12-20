@@ -148,6 +148,8 @@ A [separate check on measured snow](snow-angle/Results.md) asks which angular re
 
 [Allowing a finite detector aperture](receiver/Results.md) weakened that inference. With any normalized nonnegative weighting allowed inside each 2.05° cone, the same pair still excludes this family at 1% for all three specimens. At 5% all three ratios become compatible under extreme weighting near the rim. This is a sensitivity to the measurement model. The actual detector weights are unknown.
 
+[Requiring equal weights at opposite offsets](aperture-balance/Results.md) restores the 5% exclusion in all three specimens. It holds even when up to one tenth of each view's weight can remain unmatched. At a limit of one quarter, two exclusions remain and the third is unresolved. These cases use the same observations. The conclusion depends on how a detector averages directions.
+
 A decisive test needs independent material measurements, verified correspondence during camera motion and observations of real contact. The [prospective protocol](PROTOCOL.md) compares ordinary, fitted and learned shading at the same physical state before varying the state predictor. If ordinary shading matches the learned material on held-out lights, motion and blind comparisons, the neural component has no demonstrated benefit. The [supplement](SUPPLEMENT.md) records failures, coverage and contact checks, source limitations and the remaining measurements.
 
 ## Reproducibility

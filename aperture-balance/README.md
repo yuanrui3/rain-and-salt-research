@@ -1,5 +1,7 @@
 # The effect of weighting opposite rays equally
 
+[Results and chart](Results.md) · [All bounds and decisions](results.txt) · [Reproduce the analysis](Results.md#verification)
+
 The [earlier check](../receiver/Results.md) allowed two recorded views to use different points near the detector rim. What if light from opposite points contributes equally? The [design](Plan.md) also considers intermediate cases by limiting the mass that can remain after matching opposite weights.
 
 For example, a detector with 75% of its sensitivity at one point and 25% at the opposite point has half its mass in a balanced pair. The unmatched half is free. Its total variation distance from its reflection is 1/2. A detector with all its weight on the central ray has distance zero.

@@ -46,6 +46,7 @@ def compare_lines(actual, expected, name):
                 'moments/risk.svg',
                 'snow-angle/counts.txt', 'angular-shape/counts.txt', 'joint-shape/counts.txt',
                 'cross-view/counts.txt', 'receiver/results.txt',
+                'aperture-balance/results.txt', 'aperture-balance/sensitivity.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
                 'pass-direction/results.txt', 'pass-direction/offset.svg',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
@@ -278,6 +279,9 @@ def main():
         execute(work, 'receiver/study.py', report='receiver/results.txt')
         execute(work, 'receiver/check_results.py')
         execute(work, 'aperture-balance/test_symmetry.py')
+        execute(work, 'aperture-balance/measure.py', report='aperture-balance/results.txt')
+        execute(work, 'aperture-balance/audit.py')
+        execute(work, 'aperture-balance/figure.py', report='aperture-balance/sensitivity.svg')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')

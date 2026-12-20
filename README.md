@@ -100,7 +100,7 @@ The [article checks](article/check.py) compare 28 main article table values, the
 | Can separate angular checks require incompatible corrections? | [Joint measurement results](joint-shape/Results.md) | `python joint-shape/measure_joint.py` |
 | Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |
 | Would angular averaging change that conclusion? | [Finite detector sensitivity](receiver/Results.md) | `python receiver/study.py` |
-| How much does weighting opposite rays equally matter? | [Detector symmetry design](aperture-balance/README.md) | `python aperture-balance/test_symmetry.py` |
+| How much does weighting opposite rays equally matter? | [Sensitivity to angular weighting](aperture-balance/Results.md) | `python aperture-balance/measure.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |

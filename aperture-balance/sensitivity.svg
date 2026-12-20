@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" role="img">
+  <title>Detector asymmetry and the minimum error for each snow sample</title>
+  <desc>Each bar brackets a minimum relative error for a pair of readings. The dashed line marks five percent. These are numerical bounds.</desc>
+  <rect width="920" height="440" fill="#fcfcf9" />
+  <text x="30" y="37" fill="#213b49" font-size="24" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">Minimum error for the two snow readings</text>
+  <text x="30" y="63" fill="#213b49" font-size="14" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">2.05° half-angle  ·  700 nm  ·  Bars show numerical bounds for each specimen</text>
+  <text x="30" y="101" fill="#213b49" font-size="13" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">Asymmetry</text>
+  <text x="30" y="117" fill="#213b49" font-size="13" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">limit</text>
+  <text x="146.000" y="107" fill="#48616b" font-size="14" text-anchor="middle" font-weight="normal" font-family="Arial, sans-serif">0%</text>
+  <line x1="146.000" x2="146.000" y1="120" y2="391" stroke="#dce3e3" stroke-dasharray="none" />
+  <text x="237.000" y="107" fill="#48616b" font-size="14" text-anchor="middle" font-weight="normal" font-family="Arial, sans-serif">1%</text>
+  <line x1="237.000" x2="237.000" y1="120" y2="391" stroke="#dce3e3" stroke-dasharray="none" />
+  <text x="328.000" y="107" fill="#48616b" font-size="14" text-anchor="middle" font-weight="normal" font-family="Arial, sans-serif">2%</text>
+  <line x1="328.000" x2="328.000" y1="120" y2="391" stroke="#dce3e3" stroke-dasharray="none" />
+  <text x="419.000" y="107" fill="#48616b" font-size="14" text-anchor="middle" font-weight="normal" font-family="Arial, sans-serif">3%</text>
+  <line x1="419.000" x2="419.000" y1="120" y2="391" stroke="#dce3e3" stroke-dasharray="none" />
+  <text x="510.000" y="107" fill="#48616b" font-size="14" text-anchor="middle" font-weight="normal" font-family="Arial, sans-serif">4%</text>
+  <line x1="510.000" x2="510.000" y1="120" y2="391" stroke="#dce3e3" stroke-dasharray="none" />
+  <text x="601.000" y="107" fill="#944718" font-size="14" text-anchor="middle" font-weight="bold" font-family="Arial, sans-serif">5%</text>
+  <line x1="601.000" x2="601.000" y1="120" y2="391" stroke="#944718" stroke-dasharray="5 3" />
+  <text x="692.000" y="107" fill="#48616b" font-size="14" text-anchor="middle" font-weight="normal" font-family="Arial, sans-serif">6%</text>
+  <line x1="692.000" x2="692.000" y1="120" y2="391" stroke="#dce3e3" stroke-dasharray="none" />
+  <text x="783.000" y="107" fill="#48616b" font-size="14" text-anchor="middle" font-weight="normal" font-family="Arial, sans-serif">7%</text>
+  <line x1="783.000" x2="783.000" y1="120" y2="391" stroke="#dce3e3" stroke-dasharray="none" />
+  <text x="874.000" y="107" fill="#48616b" font-size="14" text-anchor="middle" font-weight="normal" font-family="Arial, sans-serif">8%</text>
+  <line x1="874.000" x2="874.000" y1="120" y2="391" stroke="#dce3e3" stroke-dasharray="none" />
+  <text x="717" y="61" fill="#13568b" font-size="16" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">S1</text>
+  <line x1="768.142" x2="808.946" y1="130" y2="130" stroke="#13568b" stroke-width="5" stroke-linecap="round">
+    <title>S1 at 0, 6.836730% to 7.285117%</title>
+  </line>
+  <line x1="730.104" x2="808.946" y1="176" y2="176" stroke="#13568b" stroke-width="5" stroke-linecap="round">
+    <title>S1 at 1/10, 6.418730% to 7.285117%</title>
+  </line>
+  <line x1="673.168" x2="808.946" y1="222" y2="222" stroke="#13568b" stroke-width="5" stroke-linecap="round">
+    <title>S1 at 1/4, 5.793052% to 7.285117%</title>
+  </line>
+  <line x1="578.593" x2="756.711" y1="268" y2="268" stroke="#13568b" stroke-width="5" stroke-linecap="round">
+    <title>S1 at 1/2, 4.753771% to 6.711107%</title>
+  </line>
+  <line x1="484.416" x2="660.947" y1="314" y2="314" stroke="#13568b" stroke-width="5" stroke-linecap="round">
+    <title>S1 at 3/4, 3.718857% to 5.658754%</title>
+  </line>
+  <line x1="390.634" x2="565.660" y1="360" y2="360" stroke="#13568b" stroke-width="5" stroke-linecap="round">
+    <title>S1 at 1, 2.688285% to 4.611652%</title>
+  </line>
+  <text x="777" y="61" fill="#a53a62" font-size="16" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">S2</text>
+  <text x="30" y="145" fill="#213b49" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">0</text>
+  <line x1="740.652" x2="781.472" y1="140" y2="140" stroke="#a53a62" stroke-width="5" stroke-linecap="round">
+    <title>S2 at 0, 6.534635% to 6.983209%</title>
+  </line>
+  <text x="30" y="191" fill="#213b49" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">1/10</text>
+  <line x1="702.599" x2="781.472" y1="186" y2="186" stroke="#a53a62" stroke-width="5" stroke-linecap="round">
+    <title>S2 at 1/10, 6.116470% to 6.983209%</title>
+  </line>
+  <text x="30" y="237" fill="#213b49" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">1/4</text>
+  <line x1="645.642" x2="781.472" y1="232" y2="232" stroke="#a53a62" stroke-width="5" stroke-linecap="round">
+    <title>S2 at 1/4, 5.490566% to 6.983209%</title>
+  </line>
+  <text x="30" y="283" fill="#213b49" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">1/2</text>
+  <line x1="551.037" x2="729.215" y1="278" y2="278" stroke="#a53a62" stroke-width="5" stroke-linecap="round">
+    <title>S2 at 1/2, 4.450961% to 6.408961%</title>
+  </line>
+  <text x="30" y="329" fill="#213b49" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">3/4</text>
+  <line x1="456.837" x2="633.416" y1="324" y2="324" stroke="#a53a62" stroke-width="5" stroke-linecap="round">
+    <title>S2 at 3/4, 3.415791% to 5.356222%</title>
+  </line>
+  <text x="30" y="375" fill="#213b49" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">1</text>
+  <line x1="363.038" x2="538.101" y1="370" y2="370" stroke="#a53a62" stroke-width="5" stroke-linecap="round">
+    <title>S2 at 1, 2.385028% to 4.308804%</title>
+  </line>
+  <text x="837" y="61" fill="#126954" font-size="16" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">S3</text>
+  <line x1="690.010" x2="730.860" y1="150" y2="150" stroke="#126954" stroke-width="5" stroke-linecap="round">
+    <title>S3 at 0, 5.978130% to 6.427029%</title>
+  </line>
+  <line x1="651.931" x2="730.860" y1="196" y2="196" stroke="#126954" stroke-width="5" stroke-linecap="round">
+    <title>S3 at 1/10, 5.559682% to 6.427029%</title>
+  </line>
+  <line x1="594.939" x2="730.860" y1="242" y2="242" stroke="#126954" stroke-width="5" stroke-linecap="round">
+    <title>S3 at 1/4, 4.933392% to 6.427029%</title>
+  </line>
+  <line x1="500.285" x2="678.566" y1="288" y2="288" stroke="#126954" stroke-width="5" stroke-linecap="round">
+    <title>S3 at 1/2, 3.893242% to 5.852369%</title>
+  </line>
+  <line x1="406.046" x2="582.706" y1="334" y2="334" stroke="#126954" stroke-width="5" stroke-linecap="round">
+    <title>S3 at 3/4, 2.857649% to 4.798971%</title>
+  </line>
+  <line x1="312.219" x2="487.343" y1="380" y2="380" stroke="#126954" stroke-width="5" stroke-linecap="round">
+    <title>S3 at 1, 1.826584% to 3.751019%</title>
+  </line>
+  <text x="30" y="421" fill="#213b49" font-size="14" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">0 requires equal weights at opposite offsets. 1 permits any weights. The dashed line marks 5%.</text>
+</svg>
