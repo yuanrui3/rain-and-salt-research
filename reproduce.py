@@ -35,7 +35,8 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
-                'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg'):
+                'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
+                'spill/gate.svg'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -134,7 +135,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name == 'visibility/results.txt':
         atol, rtol = 1e-12, 0.
-    if name == 'spill/shore.txt':
+    if name in ('spill/shore.txt','spill/gate.txt'):
         atol, rtol = 1e-12, 0.
     if name == 'trampling/readout.txt':
         atol, rtol = 2e-14, 6e-12
@@ -525,6 +526,12 @@ def main():
         execute(work, 'spill/report_shore.py', report='spill/shore.txt')
         execute(work, 'spill/audit_shore.py')
         execute(work, 'spill/test_shore_report.py')
+        execute(work, 'spill/test_lemma.py')
+        execute(work, 'spill/test_clock.py')
+        execute(work, 'spill/report_gate.py', report='spill/gate.txt')
+        execute(work, 'spill/audit_gate.py')
+        execute(work, 'spill/test_gate_report.py')
+        execute(work, 'spill/gate_figure.py', report='spill/gate.svg')
         execute(work, 'trampling/test_readout.py')
         execute(work, 'trampling/report_readout.py', report='trampling/readout.txt')
         execute(work, 'trampling/check_readout.py')

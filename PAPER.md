@@ -20,6 +20,8 @@ We ask whether training a model to preserve the effect of weather order across u
 
 We replay each weather history twice, moving one numerical update within an otherwise identical weather block. We compare the wet-first and dry-first predictions at the same surface coordinates, first in physical state and then in material properties. We also remove individual storms from scoring and training to check how much the result depends on particular histories. A separate [return example](Appendices.md#what-must-survive-a-time-skip) shows why changing when the player acts is a different experiment.
 
+For example, [opening a passage](spill/GateResults.md) just after a flood can leave a bank drier than opening it beforehand. Even the final geometry and the full water level history can agree. Replaying this synthetic example from water levels requires the opening time or equivalent information about past access. Moving a purely numerical update should preserve the physical experiment.
+
 ### Relation to prior work
 
 [Dorsey, Pedersen and Hanrahan](https://graphics.cs.yale.edu/sites/default/files/dorsey_flow.pdf) stored absorbed water and deposits in surface maps. [Günther, Rohmer and Grosch](https://www2.in.tu-clausthal.de/~cgstore/publications/old/MaterialAging.pdf) computed shading detail from evolving material amounts. [Liu and Ritschel](https://arxiv.org/html/2410.07128v1) fit a continuous appearance process to a visual exemplar. Their temporal coherence and integration tests motivate a further question. At the same surface location, does the effect of changing an earlier event survive a different update schedule?
