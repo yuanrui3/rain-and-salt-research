@@ -396,6 +396,8 @@ The [site-specific comparison](display/Local.md) found attainable gaps on both s
 
 The [sharing protocol](display/Sharing.md) separates a single choice of lighting for the whole study from choices per night and per site. It tests what can change by selecting a single direction without mixing frames and bounds what can change under a common mixture.
 
+The [scope comparison](display/Scope.md) found that any fixed mixture within a light group preserved all 12 forecast rankings. Giving each night its own single light chosen from the errors could reverse all 12. With forecast states, all eight material rankings were reversible even with one light shared across all nights.
+
 ### 5.4 A candidate for a fixed-view lighting test
 
 The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) provides a different kind of evidence from the flash sequence. The [drying rock](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) has 11 reported times under six lights at one view. [Gu et al., §4.2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=4) used all lighting and viewing directions to estimate specular parameters. Those fits could leak information about an excluded light. The [format notes](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_format.html) also identify the rock as lacking a temporal factorization for specular strength and roughness.

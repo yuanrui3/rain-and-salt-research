@@ -69,7 +69,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name == 'penalties/packing.txt':
         atol, rtol = 1e-14, 0.
-    if name in ('display/balanced.txt', 'display/mixtures.txt'):
+    if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
     if name == 'penalties/nonlinear.txt':
         atol, rtol = 1e-12, 0.
@@ -245,6 +245,9 @@ def main():
         execute(work, 'display/test_mixtures.py')
         execute(work, 'display/mixtures.py', report='display/mixtures.txt')
         execute(work, 'display/audit_mixtures.py')
+        execute(work, 'display/test_sharing.py')
+        execute(work, 'display/sharing.py', report='display/sharing.txt')
+        execute(work, 'display/audit_sharing.py')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
         execute(work, 'memory/bound.py', report='memory/results.txt')
         execute(work, 'memory/audit.py')
