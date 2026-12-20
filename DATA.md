@@ -6,6 +6,8 @@ The separate [snow core audit](interaction/Cores.md) uses [12 pairs of measured 
 
 The [tractor track audit](contact/Depths.md) uses selected depth columns and tire pressure labels from Poteko, Volk and Noack, [Table 3](https://doi.org/10.15150/lt.2023.3285), © Authors 2023, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [calculation](contact/track.py) rearranges the depth summaries by measurement method and converts them to millimetres. No individual trials are reconstructed.
 
+The [repeated traffic study](traffic/README.md) adapts the 29 reported surface volumes and one missing entry from Ferenčík et al., [Table 9](https://doi.org/10.3390/f13070976), © 2022 the authors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We retained decimal precision, converted cubic metres to litres for arithmetic, graphed changes from each plot's baseline and computed minimum shape discrepancies.
+
 The [drying-rock review](staf/README.md) uses documentation, a ZIP directory count and the plain-text calibration guide. The [geometry audit](staf/Geometry.md) computes aggregate bounds from six lamp records in the original dome specification. The standard tests use invented coordinates. This repository includes no third-party rock data, calibration files or fits.
 
 The [survey allocation check](surveys/README.md) uses aggregate counts derived from [Epple et al. (2026), Table 2](https://doi.org/10.5194/essd-18-1275-2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The optional source check reads a separately supplied workbook. The repository contains no original table, location list, imagery or point clouds. The runner requires exact integer counts.

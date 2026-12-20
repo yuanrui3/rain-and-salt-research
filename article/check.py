@@ -562,6 +562,48 @@ def acquisition(section):
           f'got {hit[-3]} of {hit[-1]} simultaneous targets right')
 
 
+def traffic(section):
+    import csv
+    from fractions import Fraction as F
+    with (ROOT/'traffic'/'volumes.csv').open(encoding='utf8',newline='') as f:
+        data = list(csv.reader(f))
+    passes = list(map(int,data[0][1:]))
+    lkt = {n:D(v)*1000 for n,v in zip(passes,one(data,'LKT'))}
+    coarse = [lkt[n] for n in range(0,41,10)]
+    need(coarse==sorted(coarse,reverse=True), 'traffic coarse direction')
+    pairs = [(lkt[q]-lkt[p],p,q) for p in passes for q in passes if p<q]
+    rise,a,b = max(pairs)
+    need((rise,a,b)==(8,25,30), 'traffic contrast')
+    records = rows('traffic/results.txt')
+    need(len(records)==49,'traffic row count')
+    need(one(records,'LKT','rounded','ten','monotone')==['5','0','-'],'traffic coarse')
+    n,d,w = one(records,'LKT','rounded','all','monotone')
+    units = [D(1).scaleb(lkt[i].as_tuple().exponent)*1000 for i in (a,b)]
+    need(units==[1,1],'traffic resolution')
+    delta = (rise-sum(units)/2)/2
+    need(n=='10' and w==f'{a},{b}' and F(d)==F(delta),'traffic precision')
+    claim(section, "LKT plot's measured surface volume never increased at ten-pass checkpoints",
+          f'Between passes {a} and {b} it rose by {rise:.0f} L',
+          f'at least {delta:.1f} L of extra tolerance per observation after allowing for printed precision',
+          'It cannot identify a physical cause or test a solver.')
+    report = (ROOT/'traffic'/'README.md').read_text(encoding='utf8')
+    def cell(value):
+        return format(D(value.numerator)/value.denominator,'.2f').rstrip('0').rstrip('.')
+    expected = [('Plot','Rule','All reported','Every tenth','Odd','Extra tolerance hidden by thinning')]
+    zero = []
+    for plot,shape in product(('HSM','LKT','UAT'),('monotone','convex')):
+        all_pts,ten,odd = [F(one(records,plot,'rounded',grid,shape)[1])
+                           for grid in ('all','ten','odd')]
+        missing = F(one(records,'hidden',plot,'rounded',shape)[0])
+        need(all_pts-ten==missing>0,'traffic thinning')
+        if ten==0:
+            zero.append((plot,shape))
+        name = 'Nonincreasing' if shape=='monotone' else 'Also convex'
+        expected.append((plot,name,*map(cell,(all_pts,ten,odd,missing))))
+    need(zero==[('LKT','monotone')],'traffic compatibility')
+    table(report,expected)
+
+
 def check(text):
     def section(start, end):
         need(text.count(start) == text.count(end) == 1, start)
@@ -576,6 +618,7 @@ def check(text):
     site_identity(action)
     light_history(action)
     random_lights(action)
+    traffic(section('## 4. Interpretation and limits','## Reproducibility'))
     acquisition(section('## 4. Interpretation and limits', '## Reproducibility'))
     windshield(abstract, section('## 4. Interpretation and limits', '## Reproducibility'))
 

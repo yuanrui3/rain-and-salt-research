@@ -18,6 +18,10 @@ def run():
     paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
     check.check(paper)
     changes = [
+        ('rose by 8 L','fell by 8 L','claim'),
+        ('3.5 L of extra tolerance','3 L of extra tolerance','claim'),
+        ('Between passes 25 and 30','Between passes 20 and 30','claim'),
+        ('It cannot identify a physical cause','It can identify a physical cause','claim'),
         ('43.75%', '43.76%', 'claim'),
         ('759,852', '759,853', 'claim'),
         ('bounded above by 10⁻⁹⁹', 'bounded below by 10⁻⁹⁹', 'claim'),
@@ -113,6 +117,10 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('traffic/results.txt','LKT rounded all monotone',5,'4','traffic precision'),
+        ('traffic/results.txt','LKT rounded ten monotone',5,'1','traffic coarse'),
+        ('traffic/results.txt','hidden HSM rounded convex',4,'26','traffic thinning'),
+        ('traffic/results.txt','UAT rounded odd convex',5,'17','table'),
         ('moments/results.txt','family material 512',8,'0.151','moment union'),
         ('moments/results.txt','family material 512',7,'0.151','group maximum'),
         ('moments/results.txt','10 outside material Combined 512',13,'0','moment polynomial'),
