@@ -46,6 +46,8 @@ Let y be a scalar or vector at a fixed site. For weather order h and schedule s,
 
 We report mean absolute error (MAE) at the endpoint, MAE of the signed response and root mean square (RMS) drift. We form signed differences before taking absolute values or Euclidean norms. For normal response error we measure the distance between two vector differences in a common tangent frame. We retain clear sites and use the same sites in both schedules.
 
+Why keep the signs? In a [two-channel example](scope/Margins.md), two predictors have identical RMS error in each of four images and in all four comparisons that change only one factor. The first predictor makes the same error in the weather response under both schedules, so its drift is zero. The second makes opposite errors, giving RMS drift of about 0.283. The difference depends on how the two signed response errors align. For squared errors on a common support, we give sharp bounds from the average image, weather and schedule mean squares. These bounds do not convert the reported MAEs into drift.
+
 ### When does a stable state contrast stay stable?
 
 Imagine both histories shift by the same amount under a later update. Their difference stays fixed. If one history lands on a steep part of the frost curve and the other is already saturated, the shifts can have different effects on appearance. In fact, a continuous map on a convex domain preserves every such zero-drift contrast exactly if and only if it is affine. The [derivation](penalties/Curvature.md) bounds output drift by two terms. One depends on drift in the full state contrast. The other depends on how far the states move, their separation and how quickly the slope changes.

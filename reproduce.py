@@ -207,6 +207,7 @@ def main():
                                ('lookup/trial.py', 'lookup/results.txt')]:
             execute(work, script, report=report)
         execute(work, 'scope/check.py', report='scope/results.txt')
+        execute(work, 'scope/test_margins.py')
         execute(work, 'penalties/verify.py', report='penalties/results.txt')
         execute(work, 'penalties/test_tails.py')
         execute(work, 'deletion/partition.py')
