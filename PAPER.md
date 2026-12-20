@@ -200,4 +200,6 @@ A decisive test needs independent material measurements, verified correspondence
 
 ## Reproducibility
 
+The [counts of reused inputs](DATA.md) distinguish histories from decisions. For example, the 3,120 fitted stamp decisions reduce to 432 combinations of shader, event and feasible set on one surface. Within each combination all recorded outputs agree. We retain the original weighting by probe observation.
+
 Run `python -B reproduce.py` in the [documented environment](README.md). The [public data notes](DATA.md) identify the synthetic inputs, reference calculations and reused groups. The complete release includes the negative comparisons and the [numerical reports](penalties/weather.txt). All studies are exploratory.

@@ -20,6 +20,25 @@ The [survey allocation check](surveys/README.md) uses aggregate counts derived f
 
 The [drying surface check](drying/README.md) uses invented geometry and clocks in the offline runner. A separate optional metadata check reports aggregate counts for Columbia’s [clay archive](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php). The reader ignores sample intensity values and fitted parameters. The original files are excluded. The offline runner tests parsing and checks the synthetic rank and allocation report exactly.
 
+## What counts as a separate example?
+
+The pond and stamp experiments reuse inputs across comparisons. A score row counts a calculation. The number of rows can be much larger than the number of simulated histories or surfaces.
+
+| Comparison | Source examples | Repeated calculations |
+|---|---|---|
+| [Pond update timing](penalties/Plan.md) | 164 of 512 training pairs, selected by the common weather duration | Two histories and two schedules give 656 cells per method. Sixteen registered sites share the state of each cell. |
+| [Storm deletions](deletion/Plan.md) | The same 164 pairs | Five channels for each omitted pair give 820 rows. Two different omissions share 162 of their 163 scored pairs. |
+| [Predicted ice coverage](coverage/Results.md) | The same 164 pairs and fitted corrections | Mask source and renderer change. Physical predictions stay fixed. |
+| [Stamp after another event](contact/ContinuationResults.md) | One film path, 260 constructed readings, 36 distinct feasible sets | Six events give 1,560 decisions. The [fitted comparison](contact/TransferResults.md) evaluates two materials on each, giving 3,120 decisions. |
+
+The pond selection uses common durations of 24, 32, 40, 48 and 56 minutes, contributing 38, 33, 43, 25 and 25 pairs respectively. The four prediction folds contain 45, 42, 39 and 38 pairs. The two orders of each pair stay together. The [observation timing comparison](observations/Plan.md) also uses 56 pairs at 64 or 128 minutes for its one-versus-eight test. Those durations are disjoint from the 164-pair selection.
+
+Among the 13 primary probe positions for the stamp, the same four feasible sets recur with multiplicities 5, 3, 1 and 4 from left to right. After one second of drying, the two-history rule improved on the one-history rule with the table shader at four positions, corresponding to two of the four sets. These are two summaries of the same comparison. Neither gives a frequency on new surfaces.
+
+Grouping the 1,560 analytic decisions by event and exact feasible set leaves 216 groups. Separating the two fitted shaders gives 432 groups for the 3,120 fitted decisions. Within each group every archived output matches exactly, including numerical bounds. The groups still share the same surface and drying process. Counting each group once would change the weighting of the reported comparisons, so we retain the original scores.
+
+Run `python -B article/test_units.py` for the [source checks](article/test_units.py). They use the training generator and the archived identifiers, branch order, fold assignments and intervals. They do not draw a new storm group or fit a model.
+
 ## Paired windshield histories
 
 The separate [meltwater calculation](interaction/Carryover.md) uses four published ratios from the two flat brass controls in [Rahman (2013), Table 4.2](https://www.ideals.illinois.edu/items/45554/bitstreams/134940/data.pdf). It tests a conditional mass balance. No source files, imagery or experimental traces are distributed. No model uses these numbers for fitting or evaluation.
