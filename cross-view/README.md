@@ -2,6 +2,8 @@
 
 A material may pass every test within each viewing sweep and still brighten too much between sweeps. The [design](Plan.md) bounds the ratio of any two readings for a mixture of flat GGX lobes and constant diffuse reflection. Its assumptions and the order of the comparisons are fixed before computing ratios from the measurements.
 
+[Measured results](Results.md) show the same pair of views contradicts the specified flat material for all three snow specimens at 700 nm.
+
 Run the synthetic proof checks with Python and NumPy from the repository root.
 
 ```sh

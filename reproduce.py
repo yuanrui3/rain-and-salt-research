@@ -45,6 +45,7 @@ def compare_lines(actual, expected, name):
                 'display/results.txt',
                 'moments/risk.svg',
                 'snow-angle/counts.txt', 'angular-shape/counts.txt', 'joint-shape/counts.txt',
+                'cross-view/counts.txt',
                 'traffic/volumes.svg', 'traffic/results.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
@@ -270,6 +271,8 @@ def main():
         execute(work, 'joint-shape/measure_joint.py', report='joint-shape/counts.txt')
         execute(work, 'joint-shape/test_results.py')
         execute(work, 'cross-view/test_bound.py')
+        execute(work, 'cross-view/measure_pairs.py', report='cross-view/counts.txt')
+        execute(work, 'cross-view/test_pairs.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')

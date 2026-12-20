@@ -98,7 +98,7 @@ The [article checks](article/check.py) compare 28 main article table values, the
 | Does measured snow follow the ordering of a flat GGX material? | [Red and infrared comparisons](snow-angle/Results.md) | `python snow-angle/measure.py` |
 | Can a rising response still contradict the flat shader? | [Measured angular bounds](angular-shape/Results.md) | `python angular-shape/report.py` |
 | Can separate angular checks require incompatible corrections? | [Joint measurement results](joint-shape/Results.md) | `python joint-shape/measure_joint.py` |
-| Can one flat material explain several viewing zeniths? | [Continuous bounds on brightness ratios](cross-view/Plan.md) | `python cross-view/test_bound.py` |
+| Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
