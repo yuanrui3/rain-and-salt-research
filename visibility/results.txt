@@ -1,0 +1,31 @@
+band total depth rime either both
+first 5 5 5 5 5
+second 1 1 1 1 1
+outside 322 0 0 0 0
+all 328 6 6 6 6
+same_raw 0
+changed_raw closed tied 6
+changed_raw closed different 0
+changed_raw open tied 0
+changed_raw open different 0
+thickness 6 3.2057923049765e-04 5 4.1013394402683e-04
+input raw reference 0 0.0000000000000e+00 0 0.0000000000000e+00
+input raw open 6 1.7238785057625e-05 5 2.2307295885399e-05
+input byte reference 0 0.0000000000000e+00 0 0.0000000000000e+00
+input byte open 0 0.0000000000000e+00 0 0.0000000000000e+00
+render raw reference neural rough 8.7766655458349e-18 1.2412079447332e-17 unresolved unresolved
+render raw reference neural normal 1.7409241989765e-18 2.4282523816353e-18 unresolved unresolved
+render raw reference analytic rough 8.5992555401557e-18 1.2137018494106e-17 unresolved unresolved
+render raw reference analytic normal 1.1324442833199e-18 1.5579915065230e-18 unresolved unresolved
+render raw open neural rough 6.9560618578828e-06 9.0023438195318e-06 resolved resolved
+render raw open neural normal 1.2585252567808e-06 1.6286653635312e-06 resolved resolved
+render raw open analytic rough 6.9546487762508e-06 9.0005121058584e-06 resolved resolved
+render raw open analytic normal 1.2781887768454e-06 1.6541113734254e-06 resolved resolved
+render byte reference neural rough 0.0000000000000e+00 0.0000000000000e+00 unresolved unresolved
+render byte reference neural normal 0.0000000000000e+00 0.0000000000000e+00 unresolved unresolved
+render byte reference analytic rough 0.0000000000000e+00 0.0000000000000e+00 unresolved unresolved
+render byte reference analytic normal 0.0000000000000e+00 0.0000000000000e+00 unresolved unresolved
+render byte open neural rough 0.0000000000000e+00 0.0000000000000e+00 unresolved unresolved
+render byte open neural normal 0.0000000000000e+00 0.0000000000000e+00 unresolved unresolved
+render byte open analytic rough 0.0000000000000e+00 0.0000000000000e+00 unresolved unresolved
+render byte open analytic normal 0.0000000000000e+00 0.0000000000000e+00 unresolved unresolved

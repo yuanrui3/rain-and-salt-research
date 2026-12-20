@@ -123,6 +123,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-15, 1e-9
     if name in ('area-average/lit.txt','area-average/storm.txt'):
         atol, rtol = 1e-14, 0.
+    if name == 'visibility/results.txt':
+        atol, rtol = 1e-12, 0.
     if name == 'reachable/origin.txt':
         atol, rtol = 1e-18, 1e-8
     if name in ('cancellation/results.txt', 'schedule-pairs/results.txt',
@@ -266,6 +268,10 @@ def main():
         execute(work, 'visibility/test_inputs.py')
         execute(work, 'visibility/test_steps.py')
         execute(work, 'visibility/test_scores.py')
+        execute(work, 'visibility/test_tables.py')
+        execute(work, 'visibility/test_readout.py')
+        execute(work, 'visibility/test_replay.py')
+        execute(work, 'visibility/measure.py', report='visibility/results.txt')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
