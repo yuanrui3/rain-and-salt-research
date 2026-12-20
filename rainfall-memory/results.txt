@@ -1,0 +1,12 @@
+selected_rows 1107540
+cells_one_two_three 0 0 45
+texture state free_H free_T H_first_H H_first_T T_first_H T_first_T common
+L R1 0.155 0 0.275 0.01 0.325 0.005 no
+L R2 0.345 0.07 0.85 0.25 0.875 0.205 no
+L R3 0.65 0.11 1.39 0.305 1.39 0.305 yes
+LS R1 0.18 0 0.51 0.005 0.51 0.005 yes
+LS R2 0.57 0.045 1.48 0.13 1.48 0.13 yes
+LS R3 1.045 0.12 2.865 0.385 2.865 0.385 yes
+SL R1 0.095 0 0.15 0.005 0.15 0.005 yes
+SL R2 0.445 0.06 1.1 0.19 1.1 0.19 yes
+SL R3 0.875 0.125 1.555 0.345 1.86 0.335 no

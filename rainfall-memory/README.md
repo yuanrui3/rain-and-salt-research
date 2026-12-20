@@ -4,7 +4,7 @@ Five successive storms have the same dose. We ask whether three fixed prediction
 
 ## Status
 
-The [first archive check](Identifiers.md) stopped on the spelling of the texture and preparation fields before converting any relief measurements. The amended reader was checked on invented cases. No measured relief results are reported here. The article's description of trends was known before design.
+The [first archive check](Identifiers.md) stopped at the group labels. The corrected reader passed. [Results](Results.md) give all nine groups and the limits of interpreting the measured differences. Run `python -B rainfall-memory/test_table.py` to check the displayed table against the released aggregates without downloading any data.
 
 ## Reproduce the controls
 
