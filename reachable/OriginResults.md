@@ -42,3 +42,5 @@ With two-second or continuous replay before C, the four smaller ε values gave f
 ## Reproduce
 
 Run `python -B reachable/test_threshold_band.py` and `python -B reachable/origin.py` from the repository root. Compare the latter with [the full report](origin.txt). Seconds equal to zero denotes continuous integration of the three preceding events only. Each four-digit string gives wet-first then dry-first for the short-first schedule, then the same order for the long-first schedule. The [implementation](origin.py) checks the closed form against direct rational stepping at both finite steps, vector replay to absolute tolerance 10⁻¹², and code equality away from the tie. Continuous replay uses a floating-point exponential, with the final two steps evaluated on the resulting binary values. The printed heat radius is for the ideal midpoint, with the approximation error bounded above.
+
+Run `python -B reachable/rescore_origin.py` for a [separate 70-digit decimal reconstruction](rescore_origin.py). It solves directly for the initial heat at each rounding boundary. It checks the 15 scored cases, 60 codes, ten radii and all 25 numerical table entries after the ε labels.
