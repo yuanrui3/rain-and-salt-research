@@ -439,6 +439,8 @@ def main():
         execute(work, 'area-average/test_joint.py')
         execute(work, 'area-average/joint.py', report='area-average/joint.txt')
         execute(work, 'area-average/verify_joint.py')
+        execute(work, 'area-average/verify_midpoint.py')
+        execute(work, 'area-average/test_light_claims.py')
         execute(work, 'registration-law/check_expected.py')
         execute(work, 'registration-law/risk_figure.py', report='registration-law/means.svg')
         execute(work, 'traffic/test_measure.py')

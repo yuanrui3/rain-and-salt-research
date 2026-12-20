@@ -26,6 +26,8 @@ The primary comparison changes the penalty on drift in the weather response. Bot
 
 **Could simultaneous lighting reverse the result?** Ten of twelve lamps individually showed more light-response drift at the higher training weight. We [combined their signals before scoring](area-average/JointResults.md) within each group. Every fixed mixture of the seven agreeing planar directions and every fixed mixture of the three agreeing off-plane directions still gave more drift. At the mixture minimizing that increase in each group, however, the higher weight gave smaller error against the fixed target. These are retrospective subsets of synthetic lamps.
 
+**Does the way we combine lights affect accuracy?** Under [four equally weighted off-plane lamps](area-average/JointResults.md#does-averaging-the-lamps-change-which-model-is-more-accurate), scoring each lamp separately favoured the lower weight. Combining the signals first favoured the higher weight. The eight planar lamps favoured the lower weight either way. This comparison uses all lamps in each group, including the two exceptions for drift.
+
 ### Removing a storm from scoring or from training
 
 ![Refitting changed the sign of 36 roughness comparisons and 27 normal comparisons with eight-bit frost. It changed one of each with continuous frost.](deletion/deletion.svg)

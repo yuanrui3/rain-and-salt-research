@@ -25,6 +25,23 @@ The last two rows restore lamps 1 and 11, which already favoured the higher weig
 
 We scored contrast errors at the same drift witnesses against the fixed reference. We did not choose mixtures to improve accuracy. At the two primary minima, mean squared contrast error **fell** by 14.732 and 27.583 in the same units even as drift increased. At the two primary maxima it rose by 361.602 and 304.033. The ranking for timing sensitivity alone does not determine which prediction is closer to the reference.
 
+## Does averaging the lamps change which model is more accurate?
+
+**For the four off-plane lamps the ranking switched.** With equal weights, averaging the four squared errors favoured the lower training weight. Averaging the four light signals first and scoring the result favoured the higher weight. The planar lamps favoured the lower weight both ways. Both groups still showed more drift at the higher weight.
+
+This is a follow-up calculation on the recorded uniform mixtures. All columns show higher minus lower mean squared contrast error in units of 10⁻⁹ squared signal. A negative number favours the higher weight. The first column measures each lamp separately. The next two columns explain the last column, which measures simultaneous lighting. Values are rounded independently.
+
+| Lamps | Separate | Midpoint | Timing | Together |
+|---|---:|---:|---:|---:|
+| Planar 2–8 | +59.995 | −29.702 | +34.811 | +5.109 |
+| Off-plane 9, 10, 12 | +75.240 | −49.897 | +33.988 | −15.909 |
+| All planar | +52.252 | −24.577 | +26.708 | +2.131 |
+| All off-plane | +55.869 | −31.416 | +19.149 | −12.266 |
+
+For each site and weather pair, the midpoint is the mean of the early and late predictions of the weather contrast. The squared error of this midpoint plus a quarter of the squared drift equals the mean squared error over the two schedules. With simultaneous light, the higher weight moved the midpoint closer to the target on average in all four rows. Only in the two off-plane rows did this improvement outweigh the added timing error.
+
+Individual lamps already disagreed about accuracy. The switch concerns two ways to combine the same observations. Neither model changed, and the mixture was never fitted to error. We checked [all twelve recorded mixtures](verify_midpoint.py) by averaging the schedules within each history before subtracting histories and by reconstructing the separate losses directly from the endpoints. Run `python -B area-average/verify_midpoint.py` and `python -B area-average/test_light_claims.py` from the repository root.
+
 ## Verification
 
 We enumerated 127, 7, 255 and 15 nonempty supports in table order. There were 17, 3, 19 and 4 feasible stationary candidates, including vertices. No restricted system was singular. The [bordered calculation](faces.py) and [independent last-coordinate elimination](determinant.py) agreed exactly. We checked every reported mixture by combining the binary intensities as rationals before forming contrasts. The RMS differences at all twelve reported witnesses exceeded 10⁻⁹ in magnitude. The [records](joint.txt) include separate method scores, both RMS values, exact weights and the accuracy comparison.
