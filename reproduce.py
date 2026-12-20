@@ -70,6 +70,7 @@ def compare_lines(actual, expected, name):
                 'contact/position.svg', 'contact/position.txt', 'contact/risk.txt',
                 'contact/slope.txt', 'contact/cover.txt',
                 'contact/admissible_summary.txt', 'contact/admissible.svg',
+                'contact/continuation.txt', 'contact/continuation_summary.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -361,6 +362,12 @@ def main():
         execute(work, 'contact/plot_admissible.py', report='contact/admissible.svg')
         execute(work, 'contact/test_admissible_report.py')
         execute(work, 'contact/test_enclose.py')
+        execute(work, 'contact/test_continuation.py')
+        execute(work, 'contact/continuation.py', report='contact/continuation.txt')
+        execute(work, 'contact/verify_continuation.py')
+        execute(work, 'contact/continuation_summary.py', report='contact/continuation_summary.txt')
+        execute(work, 'contact/test_continuation_report.py')
+        execute(work, 'contact/test_continuation_text.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')
