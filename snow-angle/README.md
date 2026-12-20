@@ -11,3 +11,17 @@ The [Dumont et al. dataset](https://doi.pangaea.de/10.1594/PANGAEA.935028) separ
 We checked the final 16,567 bytes of the publisher's 114,378,843-byte ZIP using both the Python ZIP directory reader and a direct header walk. The directory identifies 160 entries, including the three selected scan names in Appendix A. The optical directory includes no separate file named readme. Its scan files have no extension. Verify the data conventions independently before interpreting any entries.
 
 The SHA-256 digest of the directory and end record together was `8d44084b4a012d6c061ec19ccb918d7d09bb8eaffdce2a9410498e9df0748abc`. This identifies the metadata portion only. See the [source citation and license](Plan.md#source-and-geometry).
+
+## Checks after fixing the design
+
+The three declared files matched their ZIP checksums. Each line had five fields. The azimuth, viewing zenith and illumination zenith grids matched Appendix A. The spectral coordinate ranges agree with the table when converted from micrometres to nanometres. Each file contains one more wavelength than a uniform 20 nm grid over the stated range. We found two 10 nm steps in each. Use exact coordinates rather than row offsets.
+
+| Scan | Spectral coordinates | Directions per coordinate | Rows | Missing values across all rows |
+|---|---:|---:|---:|---:|
+| S1 | 44 | 42 | 1,848 | 484 |
+| S2 | 116 | 42 | 4,872 | 1,276 |
+| S3 | 116 | 84 | 9,744 | 1,945 |
+
+At 700 nm all three scans lack the 0° azimuth entry at 30° viewing zenith. Nine of the twelve planned sweeps have seven finite entries before other eligibility checks. The pattern repeats at 900 nm. At 1300 and 1500 nm the 0° entry at 45° viewing zenith is also missing. No cause is assigned to a missing value. We have not scored reflectance ordering. Field interpretation still requires an independent check of the measurement convention and calibration.
+
+The [exact bounds](order.py) are tested on synthetic values. Run `python -B snow-angle/test_order.py` for [interval feasibility and direct vector checks](test_order.py). These checks require no source files.
