@@ -34,12 +34,14 @@ A post hoc bound shows that these two examples survive a small amount of smoothi
 
 With w = 0.0001 and a slope increase of 0.48, each cell increases by at most 12 millionths after masking. Two cells enter with each sign. Each signed contrast therefore changes by at most 24 millionths, and so does its RMS by the reverse triangle inequality. The difference of two RMS values changes by at most 48 millionths. Both observed margins exceed that bound. The opposite rankings thus also occur with continuously differentiable responses. This argument gives a sufficient smoothing width. It does not identify how gradual a real transition would be.
 
+The [independent replay](audit_smoothing.py) uses the two original bends at full precision. It keeps both fixed when switching arithmetic paths. For each pair of mean squares x > y and bound d ≥ 0, it checks √x − √y > d by requiring x−y−d² > 0 and (x−y−d²)² > 4d²y. This avoids rounding a square root near a decision. Direct replay confirmed that smoothing changed at least one cell in each example and preserved both rankings on both paths.
+
 ## How the bounds were checked
 
 For mask m, frost f and bend t, the law is 0.09 + m[A f + (B−A) max(f−t,0)] with both slopes in [0.18,0.66]. Dividing the difference in mean squared drift by A² gives a piecewise quadratic in k = B/A−1 and v = kt. Each interval between observed frost levels gives two triangles in this plane. We optimized on the closed triangles, including their interiors. The signs determine the RMS ordering. A single reversing law at all 16 sites is sufficient. Positive minima also cover different fixed laws per site because the squared gaps average with positive scale factors.
 
 We reconstructed the original coverage and base scores and checked the constant-slope identities. An ascending sweep updated affected storm rows together at each tied event. An independent descending sweep accumulated ordered cell products at the lesser of the two frost levels. The polynomials agreed exactly on every interval after converting the binary inputs to rational numbers. A second optimizer eliminated t first. Direct response replay verified the witnesses, with cross-path RMS agreement within 10⁻¹².
 
-Run `python spill/test_triangle.py`, `python spill/test_hinge.py` and `python spill/test_hinge_report.py` for invented controls. Run `python spill/report_hinge.py` to reproduce the table and `python spill/audit_hinge.py` for the independent check.
+Run `python spill/test_triangle.py`, `python spill/test_hinge.py` and `python spill/test_hinge_report.py` for invented controls. Run `python spill/report_hinge.py` to reproduce the table and `python spill/audit_hinge.py` for the independent check. Run `python spill/audit_smoothing.py` to check the post hoc bound and `python spill/hinge_figure.py` to regenerate the [comparison figure](hinge.svg).
 
 These are retrospective bounds at fixed coverage. We did not alter either fit, measure a real material, test a held-out storm, assess shading normals or establish that players can see these differences.
