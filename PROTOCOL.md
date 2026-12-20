@@ -22,6 +22,8 @@ For new patch measurements, [compare the joint weights over sites and acquisitio
 
 If the two clocks have an independently bounded constant offset, use [one shared delay](observability/Clock.md) across all readings and methods on the same clock. Report whether alignment is possible and whether it holds throughout the calibration interval. Keep the nominal decision and never fit a delay to evaluation outcomes.
 
+When independently calibrated rates of signal change are available, [bound the effect of finite exposure](observability/Exposure.md) separately for a linear scalar reading. Keep each registered site’s spatial weight fixed. Apply a single delay to the whole observation and compare fixed predictions against one common target interval.
+
 ## What information does each prediction use?
 
 Declare a [forecast, forced replay or endpoint rendering](availability/Plan.md) before comparing errors. A known weather path can test dynamics without testing the ability to forecast that path. A final coverage mask can isolate the appearance calculation while supplying part of the state a forecast would need to predict. Trace derived inputs back to their observations and release times. Compare methods with the same information.

@@ -28,6 +28,8 @@ If one calibrated probe averages a bounded scalar, [bound the desired average or
 
 If a fixed timing offset is uncertain, [test the allowed delays jointly](Clock.md). Two exact matches at different delays can be incompatible on the same instrument.
 
+With a calibrated limit on how fast the observable changes at each registered site, [bound the difference in the measured average](Exposure.md). The discrepancy in sampling weights alone cannot give that rate.
+
 The [Finse archive check](Finse.md) illustrates why counts alone cannot establish simultaneous coverage by three cameras.
 
 ## Reproduction
