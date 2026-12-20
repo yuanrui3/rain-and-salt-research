@@ -50,6 +50,7 @@ def compare_lines(actual, expected, name):
                 'centroid/results.txt',
                 'site-link/results.txt',
                 'shift/limits.svg',
+                'shift/precision.txt',
                 'drift-terms/allocation.svg',
                 'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
@@ -328,6 +329,9 @@ def main():
         execute(work, 'shift/audit.py')
         execute(work, 'shift/figure.py', report='shift/limits.svg')
         execute(work, 'shift/test_report.py')
+        execute(work, 'shift/test_precision.py')
+        execute(work, 'shift/precision.py', report='shift/precision.txt')
+        execute(work, 'shift/test_precision_report.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')

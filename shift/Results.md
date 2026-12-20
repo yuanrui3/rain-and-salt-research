@@ -32,6 +32,8 @@ The [report](results.txt) lists the first and second methods in subtraction orde
 
 ## Verification
 
+A [separate numerical check](Precision.md) found that perturbing each reference component by up to 10⁻¹² preserved all 28 crossing brackets with the predictions fixed.
+
 Run these commands at the repository root.
 
 ```sh
