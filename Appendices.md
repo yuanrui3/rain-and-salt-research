@@ -16,6 +16,8 @@ With fixed rates, [a bound on continuous frost drift](reachable/Near.md) also co
 
 In that narrowest floating-point example the [coverage weight](reachable/Material.md) was only 0.000443. The one-code jump produced about 7 × 10⁻⁷ RMS roughness drift with either material. Opening the mask raised that to 0.00158. Coverage therefore matters when interpreting the size of the shading drift.
 
+Can reversing weather alone produce the threshold crossing? With [a common starting heat](reachable/OriginResults.md) chosen for ten-second replay, all five constructed event pairs gave a positive one-code drift despite negative continuous drift. Keeping that starting heat and refining only the earlier replay removed four of the five reversals. This establishes that the crossing is possible and sensitive to how the preceding events are integrated.
+
 ## B. Sensitivity
 
 The primary comparison changes the penalty on drift in the weather response. Both histories use the same schedule in each contrast.

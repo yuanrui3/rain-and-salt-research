@@ -4,7 +4,7 @@ For the [reflected steps](Reflection.md), exact conservation of the thickness an
 
 This is an analytic construction for the uncorrected discrete cell. It uses two chosen starting heats, without asserting they arose by reversing two storms. No training examples were selected. The result concerns the frost value before masking and does not imply visible flicker.
 
-A [follow-up design](Origin.md) asks whether a common initial state and reversed weather events can produce the same effect, and how small a change in initial heat or rounding threshold could remove it.
+A [follow-up design](Origin.md) asks whether a common initial state and reversed weather events can produce the same effect, and how small a change in initial heat or rounding threshold could remove it. The [results](OriginResults.md) include the two finer replay controls.
 
 ## A bound before rounding
 

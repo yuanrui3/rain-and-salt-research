@@ -108,6 +108,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 1e-9
     if name == 'penalties/stages.txt':
         atol, rtol = 1e-15, 1e-9
+    if name == 'reachable/origin.txt':
+        atol, rtol = 1e-18, 1e-8
     if name in ('cancellation/results.txt', 'schedule-pairs/results.txt',
                 'flag-reliability/results.txt', 'flag-reliability/spatial.txt'):
         atol, rtol = 1e-12, 0.
@@ -241,6 +243,7 @@ def main():
         execute(work, 'reachable/test_reflection.py')
         execute(work, 'reachable/test_nearby.py')
         execute(work, 'reachable/test_threshold_band.py')
+        execute(work, 'reachable/origin.py', report='reachable/origin.txt')
         execute(work, 'reachable/near_figure.py', report='reachable/threshold.svg')
         execute(work, 'reachable/test_transmission.py')
         execute(work, 'reachable/transmit.py', report='reachable/transmission.txt')
@@ -451,6 +454,7 @@ def main():
         execute(work, 'cancellation/figure.py', report='cancellation/normal.svg')
         execute(work, 'article/check.py')
         execute(work, 'article/test_check.py')
+        execute(work, 'article/test_appendices.py')
     print('All CPU checks passed.')
 
 
