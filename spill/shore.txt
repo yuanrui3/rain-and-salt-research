@@ -1,0 +1,17 @@
+final spill unmet peak histories profiles pairs changed fraction
+0 0 0 2 15 3 105 54 18/35
+0 0 0 4 15 6 105 84 4/5
+2 0 2 2 30 1 435 0 0
+2 0 2 4 15 3 105 54 18/35
+4 0 4 4 15 1 105 0 0
+histories groups nonsingletons profiles pairs
+90 5 5 14 855
+schedule_checks max_records max_absolute_error
+2880 2 0
+changed fraction max_difference first_pair
+192 64/285 3/8 -2,0,0,2,2,-2 -2,2,2,-2,0,0
+material channel above_tolerance maximum half_maximum first_pair
+reference roughness 192 1.31007723438434e-01 6.55038617192168e-02 0,0,2,2,-2,-2 2,2,-2,-2,0,0
+reference normal 192 1.88666675976195e-02 9.43333379880973e-03 0,0,2,2,-2,-2 2,2,-2,-2,0,0
+neural roughness 192 1.31154709165655e-01 6.55773545828275e-02 0,0,2,2,-2,-2 2,2,-2,-2,0,0
+neural normal 192 1.87278255467851e-02 9.36391277339256e-03 0,0,2,2,-2,-2 2,2,-2,-2,0,0

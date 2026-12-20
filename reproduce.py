@@ -134,6 +134,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name == 'visibility/results.txt':
         atol, rtol = 1e-12, 0.
+    if name == 'spill/shore.txt':
+        atol, rtol = 1e-12, 0.
     if name == 'trampling/readout.txt':
         atol, rtol = 2e-14, 6e-12
     if name == 'reachable/origin.txt':
@@ -519,6 +521,10 @@ def main():
         execute(work, 'spill/test_transfer.py')
         execute(work, 'spill/test_queries.py')
         execute(work, 'spill/figure.py', report='spill/transfer.svg')
+        execute(work, 'spill/test_shore.py')
+        execute(work, 'spill/report_shore.py', report='spill/shore.txt')
+        execute(work, 'spill/audit_shore.py')
+        execute(work, 'spill/test_shore_report.py')
         execute(work, 'trampling/test_readout.py')
         execute(work, 'trampling/report_readout.py', report='trampling/readout.txt')
         execute(work, 'trampling/check_readout.py')
