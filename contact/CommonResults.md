@@ -45,6 +45,8 @@ We also checked all eight original [mask regions](ZoneResults.md), where each si
 
 All 40 decisions about signed depth agreed with those about signed roughness. In each original free zone at least one site had film in just one branch, so knowing the complete signed depth map determined the loss wherever it mattered. Restricting drying to sites wet in both branches removed that source of information. The original result therefore depends on where the loss occurs.
 
+The [next comparison](Position.md) asks what one or two patch readings can resolve when the instrument position is uncertain.
+
 ## Reproduce
 
 From the repository root run `python -B contact/common_loss.py` and compare with [common_loss.txt](common_loss.txt). The [calculation](common_loss.py) checks masks, totals and depth differences as exact fractions. Original rows list decisions on the three targets in table order. Step rows give the smallest decrease and unresolved count. Gap rows report distance, half distance and whether distance exceeds 1e−12.

@@ -328,6 +328,7 @@ def main():
         execute(work, 'contact/test_appearance_report.py')
         execute(work, 'contact/test_shared_depth.py')
         execute(work, 'contact/test_probe_count.py')
+        execute(work, 'contact/test_position_bounds.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')
