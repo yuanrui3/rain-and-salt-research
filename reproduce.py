@@ -210,6 +210,8 @@ def main():
         execute(work, 'penalties/paired_figure.py', report='penalties/paired.svg')
         execute(work, 'penalties/test_scores.py')
         execute(work, 'schedule-pairs/test_budget.py')
+        execute(work, 'schedule-pairs/test_inputs.py')
+        execute(work, 'schedule-pairs/inputs.py')
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
