@@ -8,6 +8,8 @@
 
 We compared stamping at 3 seconds with omitting the stamp. The wash always occurred at 7 seconds. The earlier [event order comparison](../footprint/README.md) varied when the wash happened. Here both branches have the same removal history. The record of the stamp remains in memory after complete film removal at 14 seconds. Evicting that record at 16 seconds changes no film values.
 
+In a [return after hidden drying](ReturnResults.md), both wet-area maps together distinguished only four groups of losses. Clearing dry cells while leaving other depths unchanged increased the error in the signed stamp effect.
+
 ## What was lost by dropping the action?
 
 We used the same fixed 17 × 13 grid throughout. Each cell in the diagram shows whether film is present. A shared cell may still have different thicknesses in the two branches. The report labels unequal support as `edge`, including the entire interior of a surviving mark when the other branch is clear.

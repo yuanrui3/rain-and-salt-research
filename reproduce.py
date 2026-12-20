@@ -66,6 +66,7 @@ def compare_lines(actual, expected, name):
                 'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
                 'pass-direction/results.txt', 'pass-direction/offset.svg',
+                'contact/return.svg',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -92,6 +93,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name == 'penalties/packing.txt':
         atol, rtol = 1e-14, 0.
+    if name == 'contact/return_loss.txt':
+        atol, rtol = 1e-12, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
     if name == 'offset-sweep/binary.txt':
@@ -302,6 +305,10 @@ def main():
         execute(work, 'contact/figure.py', report='contact/support.svg')
         execute(work, 'contact/test_witness.py', report='contact/witness.txt')
         execute(work, 'contact/test_class_risk.py')
+        execute(work, 'contact/test_class_oracle.py')
+        execute(work, 'contact/return_loss.py', report='contact/return_loss.txt')
+        execute(work, 'contact/check_loss.py')
+        execute(work, 'contact/return_figure.py', report='contact/return.svg')
         execute(work, 'contact/test_gaps.py', report='contact/gaps.txt')
         execute(work, 'contact/test_offset.py', report='contact/offset.txt')
         execute(work, 'contact/test_slopes.py', report='contact/slopes.txt')
