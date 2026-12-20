@@ -607,6 +607,8 @@ The [DiLiGenT-MV documentation](https://sites.google.com/site/photometricstereod
 
 A [constructed reference-patch test](acquisition/Phase.md) illustrates how angular alignment enters the comparison. We divided the target’s fourth harmonic by that of an unchanged reference under the same light. One unknown angle shared between visits forces an increase for the two example readings. Letting the angle change by 0.025° permits both signs. The threshold depends on the chosen signals and uncertainty disks. We have no corresponding bound for an actual camera.
 
+[Allowing error in the reference reading](acquisition/RawReference.md) changes the decision even with fixed alignment. On the same constructed centers, independent reference errors up to 0.05% preserve the increase. At 0.1% both signs and a tie are possible. The error limits apply to the complex harmonic coefficient, with the target uncertainty held fixed. They describe this example alone.
+
 #### 5.8.1 What does a measured roughness label establish?
 
 [Guo et al., §§3.1–3.2 and Figs. 1–4](https://photometricstereo.github.io/imgs/diligentrt/CameraPaper.pdf#page=4) describe [DiLiGenRT](https://photometricstereo.github.io/diligentrt.html). Nine mold finishes crossed with six silicone formulations give 54 specimens of the same nominal shape. Each has 100 light directions. The authors measure local height using interferometry and report Sa, the average absolute height deviation from the local mean. They measure transmission separately on thin disks. Neither measurement directly gives a registered map of the exponent or roughness in our shader.

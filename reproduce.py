@@ -451,6 +451,7 @@ def main():
         execute(work, 'acquisition/test_phase.py')
         execute(work, 'acquisition/phase_figure.py', report='acquisition/phase.svg')
         execute(work, 'acquisition/test_phase_text.py')
+        execute(work, 'acquisition/test_raw_reference.py')
         execute(work, 'acquisition/test_finite.py')
         execute(work, 'acquisition/finite.py', report='acquisition/finite.txt')
         execute(work, 'acquisition/shutter_figure.py', report='acquisition/shutter.svg')

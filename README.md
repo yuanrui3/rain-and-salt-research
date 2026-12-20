@@ -109,6 +109,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Which frame should stay still? | [Shading on a rotating object](motion/README.md) | `python motion/turn.py` and `python motion/audit.py` |
 | Can all views still miss the sign of a material change? | [Angular averaging and illumination](acquisition/Angular.md) | `python acquisition/test_angular.py` |
 | When does a stable reference resolve the sign? | [Alignment between visits](acquisition/Phase.md) | `python acquisition/test_phase.py` |
+| What if both readings have error? | [Uncertain reference](acquisition/RawReference.md) | `python acquisition/test_raw_reference.py` |
 | Can a perfect interpolation identify a changing surface? | [Synthetic lighting and timing controls](highlights/README.md) | `python highlights/study.py` |
 | Can an unseen light miss a reversed material response? | [Directional lighting controls](relighting/README.md) | `python relighting/study.py` |
 | Can matched temporal filtering reverse the material ranking? | [Light history and display error](display/README.md) | `python display/study.py` |
