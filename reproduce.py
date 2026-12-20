@@ -68,6 +68,7 @@ def compare_lines(actual, expected, name):
                 'pass-direction/results.txt', 'pass-direction/offset.svg',
                 'contact/return.svg', 'contact/zones.txt', 'contact/common.svg',
                 'contact/position.svg', 'contact/position.txt', 'contact/risk.txt',
+                'contact/slope.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -342,6 +343,10 @@ def main():
         execute(work, 'contact/verify_risk.py')
         execute(work, 'contact/test_risk_report.py')
         execute(work, 'contact/test_risk_slope.py')
+        execute(work, 'contact/test_slope_report.py')
+        execute(work, 'contact/slope_report.py', report='contact/slope.txt')
+        execute(work, 'contact/verify_slope.py')
+        execute(work, 'contact/test_slope_text.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')
