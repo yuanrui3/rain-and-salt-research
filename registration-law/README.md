@@ -12,7 +12,7 @@ The answer can range from zero to one half. Draw a uniform magnitude U between 0
 
 Each marginal gives probability one half to the central interval, so the joint event cannot exceed that. All three cases have the same marginal distributions and covariance. This example asks whether the two errors are small together.
 
-The [proposed experiment](Plan.md) asks how much this distinction matters for [the contact maps](../shared-shift/Results.md). Those maps measure changes in shading normals and roughness after a stamp. The earlier area bounds describe independent uniform offsets. Here we allow the same uniform marginals to occur together in other ways. No new material results are reported yet.
+The [experiment](Plan.md) asks how much this distinction matters for [the contact maps](../shared-shift/Results.md). Those maps measure changes in shading normals and roughness after a stamp. The earlier area bounds describe independent uniform offsets. Here we allow the same uniform marginals to occur together in other ways. [Results and figure](Results.md) show two explicit distributions with the same marginals.
 
 ## Why the boundary matters
 

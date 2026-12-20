@@ -164,6 +164,8 @@ At twelve seconds the unstamped field was constant, so separate translations and
 
 ![Shared reference shifts that favour one material at eight seconds need not do so at twelve seconds.](shared-shift/alignment.svg)
 
+**Can separate error histograms tell us how often the network wins?** We [kept each shift coordinate uniform](registration-law/Results.md) over the same range. Independent coordinates gave the network all four wins with probability 27.69–27.72%. With the same marginal distributions, one pairing of coordinates gave zero such wins and another gave 123/256 (48.05%). Even with independent fair signs, two ways of pairing the magnitudes gave 20.70% and 34.38%. Both had zero correlation. These constructions show why a calibration record should retain horizontal and vertical residuals together. They do not estimate the distribution of any camera's errors.
+
 ## 4. Interpretation and limits
 
 The reference matters when measuring drift. In a [separate check](penalties/Conditional.md), we gave each material and the analytic target the same four frost codes. Across 6,906,894 ordered quadruples with unchanged input contrast, the base produced zero drift but missed the target’s changing response. Its RMS errors in roughness and normal drift were 0.009881 and 0.003876. The neural material changed more and had smaller errors of 0.000372 and 0.000539. Here the target follows the supplied inputs. In the storm comparison the reference for each history is fixed, so faithfully rendering a spurious state change still counts against the full system.

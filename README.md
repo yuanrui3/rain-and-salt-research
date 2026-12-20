@@ -122,7 +122,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Which site recovered first? | [Recovery without site labels](site-link/Results.md) | `python site-link/measure.py` |
 | How much misalignment changes the winner? | [Shared and separate translations](shift/Results.md) | `python shift/measure.py` |
 | Does one alignment favour a material at both times? | [Joint rankings on the synthetic film](shared-shift/Results.md) | `python shared-shift/study.py` |
-| What if the two axes of registration error are dependent? | [Fixed marginal distributions and joint wins](registration-law/README.md) | `python registration-law/test_law.py` |
+| What if the two axes of registration error are dependent? | [Fixed marginal distributions and joint wins](registration-law/Results.md) | `python registration-law/calibrate.py` |
 | Did the object lift, the trace expire or the effect disappear? | [Contact evidence checks](contact/Evidence.md) | `python contact/test_witness.py` |
 | Can a missing visit conceal a rebound? | [Possible loss intervals](contact/Intervals.md) | `python contact/test_gaps.py` |
 | Could relief alone change the light response? | [Slope uncertainty](contact/Relief.md) | `python contact/test_slopes.py` |
