@@ -85,7 +85,9 @@ The higher weight reduced thickness drift relative to both weighting controls. I
 
 **Where did the drift increase start?** The [material inputs](penalties/Path.md) already carried it. Although thickness drift fell, rime drift rose by 0.30%. With all pairs included, drift in the frost signal rose by 0.82% before rounding and 21.58% after rounding. Omitting pair 30 reversed the continuous change at the input to the network. Both shading measures followed the direction of the frost input in all four comparisons. This limits what we can attribute to the neural material.
 
-**Did the change survive lighting?** With eight-bit frost, [drift in the light response](area-average/StormResults.md) rose by 17.71% under eight planar lamps and 15.65% under four off-plane lamps. Error against the fixed synthetic reference rose in both groups. Ten of the twelve individual directions showed more drift. Averaging intensity over the 16 registered sites retained most of the increase.
+**Did the change survive lighting?** We first scored each lamp separately and averaged the squared drifts and errors within two groups. With eight-bit frost, [RMS drift in the light response](area-average/StormResults.md) rose by 17.71% under eight planar lamps and 15.65% under four off-plane lamps. Error against the fixed synthetic reference rose in both groups. Ten of the twelve individual directions showed more drift. Averaging intensity over the 16 registered sites retained most of the increase.
+
+We then [averaged the light signals before scoring](area-average/JointResults.md#does-averaging-the-lamps-change-which-model-is-more-accurate), keeping the same predictions and equal lamp weights. Drift still rose in both groups. The accuracy ranking changed only for the four off-plane lamps. There, the higher training weight brought the average of the early and late predictions closer to the target by enough to offset their greater disagreement. The choice of lighting measurement can therefore change which prediction appears more accurate.
 
 The storms responsible for this result changed with precision. Pair 30 more than accounted for the net increase in squared frost drift before rounding. After rounding it contributed nothing to the increase. [Timing, refitting and contributions by storm](Appendices.md#b-sensitivity)
 
@@ -145,6 +147,8 @@ A lower mean error in all four comparisons need not imply a single offset at whi
 ## 4. Interpretation and limits
 
 The most consequential distinction is between preserving the level of a quantity and preserving its response to a changed history. A smaller endpoint error can be useful even when most of it cancels in the contrast. A more stable contrast can coexist with a less accurate estimate of that contrast. Passing the state through a nonlinear material and a discrete interface adds another source of sensitivity.
+
+In a [separate synthetic contact check](contact/Evidence.md), the object lifted between seconds 3 and 4. A capacity limit evicted its record at second 6. The measured difference between a hit and a miss fell below resolution only between seconds 8 and 9. In a second version, adding 0.04 mm to both levels from eviction onward changed all seven remaining readings in each branch while leaving every signed difference intact. A test of action memory needs the two levels, the contact observations and the storage log alongside the signed response.
 
 The pond, exposure, windshield and contact studies answer different questions. Their separate synthetic samples cannot establish end-to-end performance. A [separate recurrent correction](transition/README.md) improved rime but increased weather-order error on 128 development pairs. We retain the physical solver and the fitted material as controls. No result here establishes a learned advantage in a game, transfer to natural ice or a perceptible difference in motion.
 

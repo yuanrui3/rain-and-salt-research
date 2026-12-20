@@ -488,6 +488,7 @@ def main():
         execute(work, 'article/check.py')
         execute(work, 'article/test_check.py')
         execute(work, 'article/test_appendices.py')
+        execute(work, 'article/test_observations.py')
     print('All CPU checks passed.')
 
 
