@@ -495,6 +495,7 @@ def main():
         execute(work, 'sampling/verify.py')
         execute(work, 'moments/witness.py')
         execute(work, 'traffic/test_support.py')
+        execute(work, 'return-grid/test_centre.py')
         execute(work, 'trampling/test_visits.py')
         execute(work, 'trampling/visits.py', report='trampling/visits.txt')
         execute(work, 'trampling/test_patch.py')
