@@ -80,6 +80,8 @@ We compare the network and fitted table on roughness and normal vectors at simul
 
 **Can a material win on average without ever winning all four comparisons together?** Under the pairing with zero probability of a simultaneous neural win, [the network had smaller expected squared error](registration-law/Means.md) on each channel at both times. With each shift coordinate still uniform over ±2.5 mm, even arbitrary dependence could change each mean difference by less than 24% of its independent magnitude. No mean could reverse or tie. The result depends on the marginal distributions. At perfect alignment the table won throughout. We have no evidence these small synthetic differences are visible.
 
+**How much can the two measurement widths differ?** In the [square averaging test](area-average/ToleranceResults.md), widening the reference by about 0.029 mm relative to the predictions could flip one of four comparisons. A common pair that flipped all four required about 1.954 mm of mismatch. When the predictions covered at least as much area as the reference, the fitted table won throughout. These synthetic thresholds concern the sampling of material fields before lighting.
+
 ![Expected reductions in material error stay positive under all pairings with the specified uniform marginals.](registration-law/means.svg)
 
 ## E. Measurement

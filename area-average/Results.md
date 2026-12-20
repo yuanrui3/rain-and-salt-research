@@ -35,4 +35,4 @@ These comparisons use a single constructed film on a flat surface, fixed masks a
 
 ## Reproduce
 
-From the repository root run `python -B area-average/test_isolate.py`, `python -B area-average/test_average.py`, then `python -B area-average/average.py` and compare stdout with [results.txt](results.txt). Run `python -B area-average/check_report.py` to verify the table and signs. Recreate [the figure](width.svg) with `python -B area-average/figure.py`. The [next test](Tolerance.md) asks how accurately the two widths must agree.
+From the repository root run `python -B area-average/test_isolate.py`, `python -B area-average/test_average.py`, then `python -B area-average/average.py` and compare stdout with [results.txt](results.txt). Run `python -B area-average/check_report.py` to verify the table and signs. Recreate [the figure](width.svg) with `python -B area-average/figure.py`. The [follow-up](ToleranceResults.md) bounds how closely the two widths must agree.

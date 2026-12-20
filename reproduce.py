@@ -53,7 +53,7 @@ def compare_lines(actual, expected, name):
                 'shared-shift/results.txt', 'shared-shift/alignment.svg', 'shared-shift/detail.svg',
                 'registration-law/results.txt', 'registration-law/dependence.svg',
                 'registration-law/expected.txt', 'registration-law/means.svg',
-                'area-average/results.txt', 'area-average/width.svg',
+                'area-average/results.txt', 'area-average/width.svg', 'area-average/widths.txt',
                 'schedule-pairs/pairing.svg',
                 'flag-reliability/thresholds.svg',
                 'reachable/threshold.svg',
@@ -417,6 +417,10 @@ def main():
         execute(work, 'area-average/average.py', report='area-average/results.txt')
         execute(work, 'area-average/check_report.py')
         execute(work, 'area-average/figure.py', report='area-average/width.svg')
+        execute(work, 'area-average/test_strips.py')
+        execute(work, 'area-average/test_widths.py')
+        execute(work, 'area-average/widths.py', report='area-average/widths.txt')
+        execute(work, 'area-average/audit_widths.py')
         execute(work, 'registration-law/check_expected.py')
         execute(work, 'registration-law/risk_figure.py', report='registration-law/means.svg')
         execute(work, 'traffic/test_measure.py')
