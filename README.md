@@ -109,6 +109,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Is a full-rank signal strong enough? | [Noise and unknown brightness](sensitivity/README.md) | `python sensitivity/measure.py` and `python sensitivity/audit.py` |
 | Does the forecast gain reach the shaded surface? | [Defrost under twelve lights](sensitivity/Lighting.md) | `python sensitivity/transfer.py` |
 | Which frame should stay still? | [Shading on a rotating object](motion/README.md) | `python motion/turn.py` and `python motion/audit.py` |
+| Does a mirrored tangent frame change the winner? | [Shared rotation and handedness](motion/Frame.md) | `python motion/test_frame.py` |
 | Can all views still miss the sign of a material change? | [Angular averaging and illumination](acquisition/Angular.md) | `python acquisition/test_angular.py` |
 | When does a stable reference resolve the sign? | [Alignment between visits](acquisition/Phase.md) | `python acquisition/test_phase.py` |
 | What if both readings have error? | [Uncertain reference](acquisition/RawReference.md) | `python acquisition/test_raw_reference.py` |

@@ -488,6 +488,7 @@ def main():
         execute(work, 'motion/turn.py', report='motion/results.txt')
         execute(work, 'motion/audit.py')
         execute(work, 'motion/test_returns.py')
+        execute(work, 'motion/test_frame.py')
         execute(work, 'motion/returns.py', report='motion/returns.txt')
         execute(work, 'motion/figure.py', report='motion/drift.svg')
         execute(work, 'support/compare.py', report='support/results.txt')
