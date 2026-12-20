@@ -28,6 +28,8 @@ The [first schema check](dune/Empty.md) stopped before scoring. The ZIP director
 
 For the [amended comparison](dune/Results.md), we derived coverage counts, bounds and limiting labels from the processed measurements in [Conti, Splinter and Turner, Zenodo v1, archive 4.1](https://doi.org/10.5281/zenodo.15718380), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The release includes no coordinates. Offline reproduction checks the derived summaries. Recomputing the bounds requires the pinned external archive. The [coordinate screen](dune/Schema.md) cannot establish that every return came from sand.
 
+The [support sensitivity analysis](dune/SupportResults.md) adds derived per-run deletion counts for the same profiles, under the same attribution. The [material trace analysis](observability/TraceResults.md) separately reuses only the 512 synthetic training nights and the two existing surface approximations.
+
 The [drying surface check](drying/README.md) uses invented geometry and clocks in the offline runner. A separate optional metadata check reports aggregate counts for Columbia’s [clay archive](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php). The reader ignores sample intensity values and fitted parameters. The original files are excluded. The offline runner tests parsing and checks the synthetic rank and allocation report exactly.
 
 ## What counts as a separate example?

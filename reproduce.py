@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
+    if name in ('dune/recount.txt', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
                 'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
@@ -134,7 +134,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name in ('acquisition/trailing.txt','acquisition/window.txt'):
         atol, rtol = 1e-14, 0.
-    if name == 'visibility/results.txt':
+    if name in ('visibility/results.txt', 'observability/traces.txt'):
         atol, rtol = 1e-12, 0.
     if name in ('spill/ranking.txt','spill/hinge.txt'):
         atol, rtol = 1e-14, 1e-10
@@ -352,6 +352,8 @@ def main():
         execute(work, 'observability/test_quartet.py')
         execute(work, 'observability/hidden.py')
         execute(work, 'observability/test_trace.py')
+        execute(work, 'observability/test_trace_sensitivity.py')
+        execute(work, 'observability/trace_sensitivity.py', report='observability/traces.txt')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
@@ -689,6 +691,7 @@ def main():
         execute(work, 'dune/test_amended.py')
         execute(work, 'dune/test_summary.py')
         execute(work, 'dune/test_support.py')
+        execute(work, 'dune/recount.py', report='dune/recount.txt')
         execute(work, 'dune/summary.py', report='dune/results.txt')
         execute(work, 'pass-direction/test_offset.py')
         execute(work, 'pass-direction/test_report.py')
