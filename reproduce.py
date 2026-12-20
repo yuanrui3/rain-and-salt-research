@@ -349,6 +349,7 @@ def main():
         execute(work, 'development/interpretation.py', report='development/interpretation.txt')
         execute(work, 'development/figure.py', report='development/shared.svg')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
+        execute(work, 'observability/test_quartet.py')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
