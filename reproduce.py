@@ -416,6 +416,7 @@ def main():
         execute(work, 'contact/test_missing.py', report='contact/missing.txt')
         execute(work, 'acquisition/study.py', report='acquisition/results.txt')
         execute(work, 'acquisition/verify.py')
+        execute(work, 'acquisition/test_shutter.py')
         execute(work, 'acquisition/speed.py', report='acquisition/speed.txt')
         execute(work, 'acquisition/spatial.py', report='acquisition/spatial.txt')
         execute(work, 'acquisition/inverse.py', report='acquisition/inverse.txt')
