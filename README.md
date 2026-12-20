@@ -136,7 +136,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can the same overflow leave a pond empty or full? | [Storage and transfer](spill/Storage.md) and [action timing](spill/Queries.md) | `python spill/test_transfer.py` |
 | What does a wet bank remember after a skip? | [Shoreline results](spill/ShoreResults.md) | `python spill/report_shore.py` |
 | Can an opening change which wet marks survive? | [Passage timing](spill/GateResults.md) and [drying clocks](spill/PassageLemma.md) | `python spill/report_gate.py` |
-| Does the timing effect survive uncertainty in terrain heights? | [Shared terrain design](spill/DatumPlan.md) | `python spill/test_datum.py` (invented controls) |
+| Does the timing effect survive uncertainty in terrain heights? | [Three robust histories](spill/DatumResults.md) | `python spill/audit_datum.py` |
 | Can an exact total hide a poor drying clock? | [Geometric fit](spill/ClockBound.md) | `python spill/audit_clock_fit.py` |
 | Which dry intervals can actually occur? | [Site ordering and drying](spill/ReachableClock.md) | `python spill/test_reachable_clock.py` |
 | When does a state error constrain a material? | [Response bounds](spill/ResponseResults.md) | `python spill/report_response.py` |

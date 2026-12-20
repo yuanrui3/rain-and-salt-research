@@ -22,6 +22,8 @@ We replay each weather history twice, moving one numerical update within an othe
 
 For example, [opening a passage](spill/GateResults.md) just after a flood can leave a bank drier than opening it beforehand. Even the final geometry and the full water level history can agree. Replaying this synthetic example from water levels requires the opening time or equivalent information about past access. Moving a purely numerical update should preserve the physical experiment.
 
+In a [terrain sensitivity check](spill/DatumResults.md), counting contact at exactly the water level gave an effect of opening time in 5 of 360 histories. Requiring positive depth gave 59. A later wetting can erase an earlier difference, so stricter contact can leave more differences intact. Just three histories retained an effect across every allowed perturbation of the bank and wall heights. The comparison fixes water levels and omits travel time.
+
 ### Relation to prior work
 
 [Dorsey, Pedersen and Hanrahan](https://graphics.cs.yale.edu/sites/default/files/dorsey_flow.pdf) stored absorbed water and deposits in surface maps. [Günther, Rohmer and Grosch](https://www2.in.tu-clausthal.de/~cgstore/publications/old/MaterialAging.pdf) computed shading detail from evolving material amounts. [Liu and Ritschel](https://arxiv.org/html/2410.07128v1) fit a continuous appearance process to a visual exemplar. Their temporal coherence and integration tests motivate a further question. At the same surface location, does the effect of changing an earlier event survive a different update schedule?

@@ -1,0 +1,8 @@
+stratum n min min_mask max max_mask every some_only none site_every site_some_only site_none
+all 360 3 2 59 2031744 3 58 299 6 360 5394
+positive 180 2 2 4 0 2 2 176 4 12 2864
+zero 180 1 0 57 2031744 1 56 123 2 348 2530
+stratum low high common low_sites high_sites common_sites
+all 5 59 3 22 240 10
+positive 4 2 2 16 4 4
+zero 1 57 1 6 236 6

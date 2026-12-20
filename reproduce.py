@@ -37,7 +37,7 @@ def compare_lines(actual, expected, name):
     if name in ('return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
-                'spill/hinge.svg'):
+                'spill/hinge.svg', 'spill/datum.txt'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -536,6 +536,10 @@ def main():
         execute(work, 'spill/test_gate_report.py')
         execute(work, 'spill/gate_figure.py', report='spill/gate.svg')
         execute(work, 'spill/test_datum.py')
+        execute(work, 'spill/datum_groups.py')
+        execute(work, 'spill/datum.py', report='spill/datum.txt')
+        execute(work, 'spill/audit_datum.py')
+        execute(work, 'spill/test_datum_report.py')
         execute(work, 'spill/test_clock_bound.py')
         execute(work, 'spill/audit_clock_fit.py')
         execute(work, 'spill/clock_figure.py', report='spill/clock.svg')
