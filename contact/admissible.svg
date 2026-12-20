@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="462" viewBox="0 0 1040 462" font-family="Arial, sans-serif">
+<title>Drying histories consistent with three reports at minus six centimetres</title>
+<rect width="1040" height="462" fill="white"/>
+<text x="35" y="40" font-size="28" fill="#162F40" font-weight="700" text-anchor="start">Can the predicted history explain the reading?</text>
+<text x="35" y="70" font-size="18" fill="#4A6374" font-weight="400" text-anchor="start">Three archived readings at the same nominal probe position (−6 cm). Each has its own feasible set.</text>
+<circle cx="43" cy="105" r="6" fill="#007A71"/>
+<text x="58" y="111" font-size="17" fill="#162F40" font-weight="400" text-anchor="start">Histories allowed by the reading</text>
+<path d="M 366 96 l 9 9 -9 9 -9 -9 Z" fill="#B94C20" stroke="#fff" stroke-width="1.5"/>
+<text x="383" y="111" font-size="17" fill="#162F40" font-weight="400" text-anchor="start">Best single history before requiring agreement with the reading</text>
+<text x="315" y="155" font-size="17" fill="#4A6374" font-weight="400" text-anchor="middle">0</text>
+<path d="M315 165 V386" stroke="#D5E2E6" stroke-dasharray="4 5"/>
+<text x="440" y="155" font-size="17" fill="#4A6374" font-weight="400" text-anchor="middle">¼</text>
+<path d="M440 165 V386" stroke="#D5E2E6" stroke-dasharray="4 5"/>
+<text x="565" y="155" font-size="17" fill="#4A6374" font-weight="400" text-anchor="middle">½</text>
+<path d="M565 165 V386" stroke="#D5E2E6" stroke-dasharray="4 5"/>
+<text x="690" y="155" font-size="17" fill="#4A6374" font-weight="400" text-anchor="middle">¾</text>
+<path d="M690 165 V386" stroke="#D5E2E6" stroke-dasharray="4 5"/>
+<text x="815" y="155" font-size="17" fill="#4A6374" font-weight="400" text-anchor="middle">1</text>
+<path d="M815 165 V386" stroke="#D5E2E6" stroke-dasharray="4 5"/>
+<text x="940" y="154" font-size="17" fill="#162F40" font-weight="600" text-anchor="middle">Error ratio</text>
+<text x="35" y="192" font-size="19" fill="#162F40" font-weight="600" text-anchor="start">Both readings</text>
+<text x="35" y="216" font-size="16" fill="#4A6374" font-weight="400" text-anchor="start">Error up to 1/256 mm each</text>
+<path d="M315 195 H815" stroke="#C7D5DC" stroke-width="3"/>
+<path d="M690.0 195 H815.0" stroke="#007A71" stroke-width="10"/>
+<circle cx="690.0" cy="195" r="6" fill="#007A71"/>
+<circle cx="815.0" cy="195" r="6" fill="#007A71"/>
+<path d="M 752.5168 186 l 9 9 -9 9 -9 -9 Z" fill="#B94C20" stroke="#fff" stroke-width="1.5"/>
+<text x="940" y="202" font-size="21" fill="#162F40" font-weight="600" text-anchor="middle">1.000×</text>
+<text x="35" y="275" font-size="19" fill="#162F40" font-weight="600" text-anchor="start">Final depth</text>
+<text x="35" y="299" font-size="16" fill="#4A6374" font-weight="400" text-anchor="start">Error up to 1/256 mm</text>
+<path d="M315 278 H815" stroke="#C7D5DC" stroke-width="3"/>
+<path d="M315.0 278 H440.0" stroke="#007A71" stroke-width="10"/>
+<circle cx="315.0" cy="278" r="6" fill="#007A71"/>
+<circle cx="440.0" cy="278" r="6" fill="#007A71"/>
+<path d="M759.4444 278 H815.0" stroke="#007A71" stroke-width="10"/>
+<circle cx="759.4444" cy="278" r="6" fill="#007A71"/>
+<circle cx="815.0" cy="278" r="6" fill="#007A71"/>
+<path d="M 565.2504 269 l 9 9 -9 9 -9 -9 Z" fill="#B94C20" stroke="#fff" stroke-width="1.5"/>
+<text x="940" y="285" font-size="21" fill="#162F40" font-weight="600" text-anchor="middle">1.501×</text>
+<text x="35" y="358" font-size="19" fill="#162F40" font-weight="600" text-anchor="start">Final depth</text>
+<text x="35" y="382" font-size="16" fill="#4A6374" font-weight="400" text-anchor="start">No additive error</text>
+<path d="M315 361 H815" stroke="#C7D5DC" stroke-width="3"/>
+<path d="M315.0 361 H315.0" stroke="#007A71" stroke-width="10"/>
+<circle cx="315.0" cy="361" r="6" fill="#007A71"/>
+<path d="M759.4444 361 H759.4444" stroke="#007A71" stroke-width="10"/>
+<circle cx="759.4444" cy="361" r="6" fill="#007A71"/>
+<path d="M 537.4178 352 l 9 9 -9 9 -9 -9 Z" fill="#B94C20" stroke="#fff" stroke-width="1.5"/>
+<text x="940" y="368" font-size="21" fill="#162F40" font-weight="600" text-anchor="middle">2.000×</text>
+<text x="315" y="409" font-size="16" fill="#4A6374" font-weight="400" text-anchor="start">All loss on right</text>
+<text x="815" y="409" font-size="16" fill="#4A6374" font-weight="400" text-anchor="end">All loss on left</text>
+<text x="35" y="445" font-size="17" fill="#162F40" font-weight="400" text-anchor="start">Ratio compares worst-case roughness error for a consistent history with the unrestricted map optimum.</text>
+</svg>
