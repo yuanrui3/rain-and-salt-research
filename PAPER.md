@@ -200,6 +200,8 @@ The reference determines which changes count as errors. A material can faithfull
 
 The measurement window mattered even under simultaneous lighting. In [one synthetic ice comparison](acquisition/ShutterResults.md), a 120-second exposure reduced the measured error against an instantaneous continuous-frost target by about 8.1% with either material. It increased the error against the instantaneous eight-bit target. Averaging across frost code transitions changed the measurement while the solver and material stayed fixed.
 
+What counts as a better measurement depends on the target. In a [replication with a common closing time](acquisition/TrailingResults.md), a 120-second exposure estimated the instantaneous analytic response more closely than a 90-second exposure (RMS × 1,000 fell from 0.05810 to 0.01040). Against the continuous response averaged over each matching exposure, error instead rose from 0.02900 to 0.05062. Rounding partly cancelled the change over time at 120 seconds. The analytic direction was known in advance. The neural material showed the same reversal on the same pair. We therefore distinguish accuracy at an instant from accuracy over a camera exposure.
+
 A decisive test needs independent material measurements, verified correspondence during camera motion and observations of real contact. The [prospective protocol](PROTOCOL.md) compares ordinary, fitted and learned shading at the same physical state before varying the state predictor. If ordinary shading matches the learned material on held-out lights, motion and blind comparisons, the neural component has no demonstrated benefit. The [supplement](SUPPLEMENT.md) records failures, coverage and contact checks, source limitations and the remaining measurements.
 
 ## Reproducibility
