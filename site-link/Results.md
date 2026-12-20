@@ -40,7 +40,7 @@ A registered measurement separates two questions. Did the surface as a whole rec
 
 The calculation assumes an exact reference, a known release, monotone decay and a fixed bound on change per tick. It deliberately sets aside [instrument lag](../contact/Recovery.md), [occluded visits](../contact/Intervals.md), lighting and physical rebound. There are no field observations in these counts. They do not show that any model or renderer makes this error.
 
-[How much registration uncertainty can the material comparison tolerate?](../shift/Plan.md) The next study keeps the grid and allows a bounded displacement of the measured field.
+[How much registration uncertainty can the material comparison tolerate?](../shift/Results.md) The paired study keeps the grid and allows a bounded displacement of the measured field.
 
 ## Verification
 

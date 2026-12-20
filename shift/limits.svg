@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 665" width="1090" height="665" role="img">
+<title>Registration uncertainty at eight seconds</title>
+<desc>At a shared 2.5 mm displacement both materials still beat omission. With separate shifts both normal comparisons can reverse.</desc>
+<rect width="100%" height="100%" fill="#fbfcf8"/>
+<text x="30" y="38" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#142e3c" font-weight="700" text-anchor="start">How far can the reference move before a tie is possible?</text>
+<text x="30" y="67" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#435f6b" font-weight="400" text-anchor="start">Eight seconds after the start of the synthetic replay. Longer bars mean the ranking tolerates more displacement.</text>
+<text x="30" y="112" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#435f6b" font-weight="700" text-anchor="start">First method wins at zero</text>
+<text x="285" y="109" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#435f6b" font-weight="700" text-anchor="start">Offset per axis in mm · log scale</text>
+<text x="804" y="111" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#006d68" font-weight="700" text-anchor="middle">Shared</text>
+<text x="912" y="111" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#bd4e21" font-weight="700" text-anchor="middle">Separate</text>
+<text x="1010" y="111" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#634f93" font-weight="700" text-anchor="middle">Local</text>
+<path d="M285.00 153.00L285.00 551.00" stroke="#ced9d6" stroke-width="1"/>
+<text x="285" y="144" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#435f6b" font-weight="400" text-anchor="middle">0.01</text>
+<path d="M422.00 153.00L422.00 551.00" stroke="#ced9d6" stroke-width="1"/>
+<text x="422" y="144" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#435f6b" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M559.00 153.00L559.00 551.00" stroke="#ced9d6" stroke-width="1"/>
+<text x="559" y="144" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#435f6b" font-weight="400" text-anchor="middle">1</text>
+<path d="M696.00 153.00L696.00 551.00" stroke="#ced9d6" stroke-width="1"/>
+<text x="696" y="144" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#435f6b" font-weight="400" text-anchor="middle">10</text>
+<path d="M613.52 153.00L613.52 551.00" stroke="#7e6032" stroke-width="2"/>
+<text x="614" y="144" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#7e6032" font-weight="700" text-anchor="middle">2.5</text>
+<text x="30" y="177" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#435f6b" font-weight="700" text-anchor="start">ROUGHNESS</text>
+<text x="30" y="216" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#142e3c" font-weight="500" text-anchor="start">Neural vs omission</text>
+<path d="M285.00 201.00L696.00 201.00" stroke="#006d68" stroke-width="5"/>
+<path d="M696 196l8 5 -8 5Z" fill="#006d68"/>
+<text x="804" y="216" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#006d68" font-weight="700" text-anchor="middle">&gt;10</text>
+<path d="M285.00 211.00L696.00 211.00" stroke="#bd4e21" stroke-width="5"/>
+<path d="M696 206l8 5 -8 5Z" fill="#bd4e21"/>
+<text x="912" y="216" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#bd4e21" font-weight="700" text-anchor="middle">&gt;10</text>
+<path d="M285.00 221.00L653.92 221.00" stroke="#634f93" stroke-width="5"/>
+<text x="1010" y="216" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#634f93" font-weight="700" text-anchor="middle">4.930</text>
+<text x="30" y="269" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#142e3c" font-weight="500" text-anchor="start">Table vs omission</text>
+<path d="M285.00 254.00L696.00 254.00" stroke="#006d68" stroke-width="5"/>
+<path d="M696 249l8 5 -8 5Z" fill="#006d68"/>
+<text x="804" y="269" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#006d68" font-weight="700" text-anchor="middle">&gt;10</text>
+<path d="M285.00 264.00L696.00 264.00" stroke="#bd4e21" stroke-width="5"/>
+<path d="M696 259l8 5 -8 5Z" fill="#bd4e21"/>
+<text x="912" y="269" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#bd4e21" font-weight="700" text-anchor="middle">&gt;10</text>
+<path d="M285.00 274.00L653.92 274.00" stroke="#634f93" stroke-width="5"/>
+<text x="1010" y="269" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#634f93" font-weight="700" text-anchor="middle">4.930</text>
+<text x="30" y="322" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#142e3c" font-weight="500" text-anchor="start">Table vs neural</text>
+<path d="M285.00 307.00L484.89 307.00" stroke="#006d68" stroke-width="5"/>
+<text x="804" y="322" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#006d68" font-weight="700" text-anchor="middle">0.288</text>
+<path d="M285.00 317.00L451.25 317.00" stroke="#bd4e21" stroke-width="5"/>
+<text x="912" y="322" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#bd4e21" font-weight="700" text-anchor="middle">0.163</text>
+<path d="M285.00 327.00L349.97 327.00" stroke="#634f93" stroke-width="5"/>
+<text x="1010" y="322" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#634f93" font-weight="700" text-anchor="middle">0.030</text>
+<path d="M30.00 344.00L1056.00 344.00" stroke="#ced9d6" stroke-width="1"/>
+<text x="30" y="376" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#435f6b" font-weight="700" text-anchor="start">NORMAL VECTOR</text>
+<text x="30" y="415" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#142e3c" font-weight="500" text-anchor="start">Neural vs omission</text>
+<path d="M285.00 400.00L628.17 400.00" stroke="#006d68" stroke-width="5"/>
+<text x="804" y="415" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#006d68" font-weight="700" text-anchor="middle">3.198</text>
+<path d="M285.00 410.00L611.41 410.00" stroke="#bd4e21" stroke-width="5"/>
+<text x="912" y="415" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#bd4e21" font-weight="700" text-anchor="middle">2.413</text>
+<path d="M285.00 420.00L594.35 420.00" stroke="#634f93" stroke-width="5"/>
+<text x="1010" y="415" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#634f93" font-weight="700" text-anchor="middle">1.811</text>
+<text x="30" y="468" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#142e3c" font-weight="500" text-anchor="start">Table vs omission</text>
+<path d="M285.00 453.00L627.92 453.00" stroke="#006d68" stroke-width="5"/>
+<text x="804" y="468" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#006d68" font-weight="700" text-anchor="middle">3.185</text>
+<path d="M285.00 463.00L611.02 463.00" stroke="#bd4e21" stroke-width="5"/>
+<text x="912" y="468" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#bd4e21" font-weight="700" text-anchor="middle">2.397</text>
+<path d="M285.00 473.00L594.18 473.00" stroke="#634f93" stroke-width="5"/>
+<text x="1010" y="468" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#634f93" font-weight="700" text-anchor="middle">1.806</text>
+<text x="30" y="521" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#142e3c" font-weight="500" text-anchor="start">Table vs neural</text>
+<path d="M285.00 506.00L357.10 506.00" stroke="#006d68" stroke-width="5"/>
+<text x="804" y="521" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#006d68" font-weight="700" text-anchor="middle">0.034</text>
+<path d="M285.00 516.00L340.39 516.00" stroke="#bd4e21" stroke-width="5"/>
+<text x="912" y="521" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#bd4e21" font-weight="700" text-anchor="middle">0.025</text>
+<path d="M285.00 526.00L290.39 526.00" stroke="#634f93" stroke-width="5"/>
+<text x="1010" y="521" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#634f93" font-weight="700" text-anchor="middle">0.011</text>
+<path d="M30.00 543.00L1056.00 543.00" stroke="#ced9d6" stroke-width="1"/>
+<text x="30" y="582" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#435f6b" font-weight="400" text-anchor="start">Shared uses one offset for both branches. Separate allows one per branch. Local allows one per branch and site.</text>
+<text x="30" y="609" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#435f6b" font-weight="400" text-anchor="start">Values use the first non-strict grid point, rounded to 0.001 mm. Arrows mark a strict ranking through the 10 mm limit.</text>
+<text x="30" y="636" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#142e3c" font-weight="600" text-anchor="start">These are sensitivity bounds for a bilinear reference field. They do not measure camera accuracy.</text>
+</svg>

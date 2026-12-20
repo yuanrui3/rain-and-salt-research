@@ -49,6 +49,7 @@ def compare_lines(actual, expected, name):
                 'aperture-balance/results.txt', 'aperture-balance/sensitivity.svg',
                 'centroid/results.txt',
                 'site-link/results.txt',
+                'shift/limits.svg',
                 'drift-terms/allocation.svg',
                 'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
@@ -83,7 +84,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name == 'offset-sweep/binary.txt':
         atol, rtol = 1e-8, 0.
-    if name in ('drift-terms/results.txt', 'path-bounds/results.txt'):
+    if name in ('drift-terms/results.txt', 'path-bounds/results.txt', 'shift/results.txt'):
         atol, rtol = 1e-14, 0.
     if name in ('reachable/results.txt','offset-sweep/results.txt'):
         atol, rtol = 1e-12, 0.
@@ -322,6 +323,11 @@ def main():
         execute(work, 'site-link/measure.py', report='site-link/results.txt')
         execute(work, 'site-link/audit.py')
         execute(work, 'site-link/test_tables.py')
+        execute(work, 'shift/test_geometry.py')
+        execute(work, 'shift/measure.py', report='shift/results.txt')
+        execute(work, 'shift/audit.py')
+        execute(work, 'shift/figure.py', report='shift/limits.svg')
+        execute(work, 'shift/test_report.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
