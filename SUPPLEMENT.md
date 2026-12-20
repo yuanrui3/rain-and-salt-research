@@ -376,6 +376,10 @@ A renderer can retain earlier illumination even at a perfectly registered site. 
 
 The [matched filter test](display/README.md) reversed the instantaneous ranking for some history weight in 46 of 81 light pairs. In 30 of those, both individual frames favored the same candidate. Opposite signed errors can cancel before scoring. This motivates separating a linear current-frame measurement from a display comparison with specified history.
 
+#### 5.3.2 Can the instantaneous ranking be recovered from displayed images?
+
+[Reversing a pair of lights](display/Reverse.md) can leave two different rankings compatible with the same observations. With three lights and a blend weight unchanged by reversing each pair, the six second frames recover the three instantaneous intensities exactly. A fourth light can reveal inconsistent pair sums. We also construct an asymmetric blend that passes every such check while changing one inferred intensity. Independent calibration of the history response remains necessary if this method is used instead of direct measurement.
+
 ### 5.4 A candidate for a fixed-view lighting test
 
 The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) provides a different kind of evidence from the flash sequence. The [drying rock](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) has 11 reported times under six lights at one view. [Gu et al., §4.2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=4) used all lighting and viewing directions to estimate specular parameters. Those fits could leak information about an excluded light. The [format notes](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_format.html) also identify the rock as lacking a temporal factorization for specular strength and roughness.

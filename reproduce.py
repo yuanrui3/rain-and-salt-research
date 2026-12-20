@@ -236,6 +236,7 @@ def main():
         execute(work, 'relighting/verify.py')
         execute(work, 'display/study.py', report='display/results.txt')
         execute(work, 'display/verify.py')
+        execute(work, 'display/reverse.py')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
         execute(work, 'memory/bound.py', report='memory/results.txt')
         execute(work, 'memory/audit.py')
