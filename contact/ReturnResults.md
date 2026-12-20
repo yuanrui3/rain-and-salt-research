@@ -35,6 +35,8 @@ The stamped mask changes at indices 32, 64 and 96. The unstamped mask changes on
 
 At the sensor site, the two starting films were 192 and 64 in units of 1/256 mm. With loss 64, the correct difference is 128. Carrying both levels preserves that difference by cancellation. Clearing only the dry branch leaves a difference of 192. This is one way a correct mask can coexist with a worse action estimate. The table concerns signed effects. Carrying obsolete film would still leave incorrect endpoint values.
 
+When [the two sides dry independently](ZoneResults.md), one depth no longer suffices. Even exact totals and both wet-area maps can leave a local ambiguity.
+
 ## Checks and scope
 
 Run `python -B contact/test_class_risk.py` and `python -B contact/test_class_oracle.py`. Compare `python -B contact/return_loss.py` with [the records](return_loss.txt), then run `python -B contact/check_loss.py` and compare `python -B contact/return_figure.py` with [the figure](return.svg).

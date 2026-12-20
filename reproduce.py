@@ -66,7 +66,7 @@ def compare_lines(actual, expected, name):
                 'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
                 'pass-direction/results.txt', 'pass-direction/offset.svg',
-                'contact/return.svg',
+                'contact/return.svg', 'contact/zones.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -306,6 +306,9 @@ def main():
         execute(work, 'contact/test_witness.py', report='contact/witness.txt')
         execute(work, 'contact/test_class_risk.py')
         execute(work, 'contact/test_zone_box.py')
+        execute(work, 'contact/test_zones.py')
+        execute(work, 'contact/zones.py', report='contact/zones.txt')
+        execute(work, 'contact/test_zone_table.py')
         execute(work, 'contact/test_class_oracle.py')
         execute(work, 'contact/return_loss.py', report='contact/return_loss.txt')
         execute(work, 'contact/check_loss.py')

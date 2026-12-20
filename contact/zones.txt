@@ -1,0 +1,75 @@
+sensors_cm 1,0 -6,0 1,0
+box 0,0 32,64 31,63 2 17,13 63,56 80,69
+cell masks 0,0 67934 70656 limit
+cell stamp_sum 0,0 0 168076288/4761 limit
+cell both_sums 0,0 0 0 attained
+cell one_depth 0,0 16337 17408 limit
+cell two_depths 0,0 0 0 attained
+box 0,64 32,32 31,32 2 17,32 63,0 80,32
+cell masks 0,64 49105 50176 limit
+cell stamp_sum 0,64 31248 888832/25 attained
+cell both_sums 0,64 0 0 attained
+cell one_depth 0,64 16337 17408 limit
+cell two_depths 0,64 0 0 attained
+box 32,0 32,64 31,63 2 41,13 0,56 41,69
+cell masks 32,0 90998 95232 limit
+cell stamp_sum 32,0 0 222263296/4761 limit
+cell both_sums 32,0 0 0 attained
+cell one_depth 32,0 39401 41984 limit
+cell two_depths 32,0 0 0 attained
+box 32,64 32,32 31,32 2 41,32 0,0 41,32
+cell masks 32,64 72169 74752 limit
+cell stamp_sum 32,64 0 2392064/41 attained
+cell both_sums 32,64 0 2392064/41 attained
+cell one_depth 32,64 39401 41984 limit
+cell two_depths 32,64 0 0 attained
+box 64,0 32,64 31,63 2 24,13 0,56 24,69
+cell masks 64,0 74661 77824 limit
+cell stamp_sum 64,0 13528 13852672/529 limit
+cell both_sums 64,0 0 0 attained
+cell one_depth 64,0 23064 24576 limit
+cell two_depths 64,0 0 0 attained
+box 64,64 32,32 31,32 2 24,32 0,0 24,32
+cell masks 64,64 55832 57344 limit
+cell stamp_sum 64,64 32928 43008 limit
+cell both_sums 64,64 32928 43008 limit
+cell one_depth 64,64 23064 24576 limit
+cell two_depths 64,64 0 0 attained
+box 96,0 0,64 0,63 1 0,13 0,56 0,69
+cell masks 96,0 51597 53248 limit
+cell stamp_sum 96,0 0 0 attained
+cell both_sums 96,0 0 0 attained
+cell one_depth 96,0 0 0 attained
+cell two_depths 96,0 0 0 attained
+box 96,64 0,32 0,32 1 0,32 0,0 0,32
+cell masks 96,64 32768 32768 attained
+cell stamp_sum 96,64 0 0 attained
+cell both_sums 96,64 0 0 attained
+cell one_depth 96,64 0 0 attained
+cell two_depths 96,64 0 0 attained
+boxes_by_dimension 0 2 6
+grid_misses masks 0
+bound masks grid 8 0 2 6 45499/7241728 7.926470022559e-02 3.963235011279e-02 attained
+pair masks grid 32,0 63,63 45499/7241728
+bound masks continuous 8 0 2 6 93/14144 8.108776877152e-02 4.054388438576e-02 limit
+pair masks continuous 32,0 48,32 93/56576
+grid_misses stamp_sum 3
+bound stamp_sum grid 3 0 0 3 1029/452608 4.768113385835e-02 2.384056692918e-02 attained
+pair stamp_sum grid 64,85 92,64 1029/452608
+bound stamp_sum continuous 6 0 0 6 73/18122 6.346851937940e-02 3.173425968970e-02 attained
+pair stamp_sum continuous 32,80 1824/41,64 73/72488
+pair stamp_sum missed 0,2560/207 32/3,0 164137/606056256
+grid_misses both_sums 1
+bound both_sums grid 1 0 0 1 1029/452608 4.768113385835e-02 2.384056692918e-02 attained
+pair both_sums grid 64,85 92,64 1029/452608
+bound both_sums continuous 2 0 0 2 73/18122 6.346851937940e-02 3.173425968970e-02 attained
+pair both_sums continuous 32,80 1824/41,64 73/72488
+pair both_sums missed 32,224/3 4960/123,64 73/163098
+grid_misses one_depth 0
+bound one_depth grid 6 0 0 6 39401/14483456 5.215759047035e-02 2.607879523517e-02 attained
+pair one_depth grid 32,0 63,0 39401/14483456
+bound one_depth continuous 6 0 0 6 41/14144 5.384009338874e-02 2.692004669437e-02 limit
+pair one_depth continuous 32,0 48,0 41/56576
+grid_misses two_depths 0
+bound two_depths grid 0 0 0 0 0 0.000000000000e+00 0.000000000000e+00 attained
+bound two_depths continuous 0 0 0 0 0 0.000000000000e+00 0.000000000000e+00 attained
