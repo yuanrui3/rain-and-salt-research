@@ -126,6 +126,8 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |
 | Do hidden film depths change the material response? | [Matched roughness and normal comparisons](contact/AppearanceResults.md) | `python contact/appearance.py` |
 | Is the signed depth map enough to shade the stamp? | [Common drying and missing depths](contact/CommonResults.md) | `python contact/common_loss.py` |
+| Should a probe keep both readings? | [Depth and position uncertainty](contact/PositionResults.md) | `python contact/position.py` |
+| Can different measurements conceal equally large roughness errors? | [Worst-case comparisons](contact/CoverResults.md) | `python contact/verify_cover.py` |
 | Which site recovered first? | [Recovery without site labels](site-link/Results.md) | `python site-link/measure.py` |
 | How much misalignment changes the winner? | [Shared and separate translations](shift/Results.md) | `python shift/measure.py` |
 | Does one alignment favour a material at both times? | [Joint rankings on the synthetic film](shared-shift/Results.md) | `python shared-shift/study.py` |

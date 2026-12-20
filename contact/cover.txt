@@ -1,0 +1,9 @@
+case 0 change 9/10 7 7 yes yes tie
+case 1 change 9/10 7 7 yes yes tie
+case -6 final 8/9 2 2 yes yes tie
+case -5 final 8/9 2 2 yes yes tie
+case -4 final 8/9 2 2 yes yes tie
+case -3 final 8/9 2 2 yes yes tie
+case -2 final 8/9 2 2 yes yes tie
+case -1 final 8/9 4 2 yes yes tie
+case 2 final 56/81 5 2 yes no open 45/1258 218/629
