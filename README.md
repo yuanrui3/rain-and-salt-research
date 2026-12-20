@@ -208,7 +208,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Did the rate limit keep the same winner? | [Rate results](observability/RateResults.md) and [a geometric limit](observability/Tangent.md) | `python observability/rate_comparison.py` and `python observability/audit_rates.py` |
 | How much detail survives in three maps of frost? | [Exploratory raw arrays](texture/Pilot.md) | `python texture/pilot.py` |
 | Does that comparison survive block compression? | [Frozen plan](texture/Plan.md) and [eight-phase results](texture/Results.md) | `python texture/measure.py` and `python texture/audit.py` |
-| Can a compact material capture the effect of defrost under different weather histories? | [Follow-up protocol](texture/InteractionPlan.md) | `python texture/test_contrast.py` checks the algebra |
+| Can a compact material capture the effect of defrost under different weather histories? | [Protocol](texture/InteractionPlan.md) and [four-branch results](texture/InteractionResults.md) | `python texture/replay.py` and `python texture/check_replay.py` |
 | Can two views aimed at the same spot sample different soil? | [Probe geometry](observability/Cone.md) | `python observability/cone.py` |
 | Does one camera pose support the comparison? | [Shared registration bounds](observability/Bounds.md) | `python observability/shared.py` |
 | Can switching site labels reverse a ranking? | [Arrival frost and material sensitivity](sensitivity/Sites.md) | `python sensitivity/identity.py` |

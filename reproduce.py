@@ -134,6 +134,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name in ('acquisition/trailing.txt','acquisition/window.txt'):
         atol, rtol = 1e-14, 0.
+    if name == 'texture/replay.txt':
+        atol, rtol = 1e-12, 0.
     if name == 'texture/results.txt':
         atol, rtol = 1e-10, 0.
     if name == 'texture/pilot.txt':
@@ -373,6 +375,10 @@ def main():
         execute(work, 'texture/measure.py', report='texture/results.txt')
         execute(work, 'texture/audit.py')
         execute(work, 'texture/test_contrast.py')
+        execute(work, 'texture/test_registered.py')
+        execute(work, 'texture/test_replay.py')
+        execute(work, 'texture/replay.py', report='texture/replay.txt')
+        execute(work, 'texture/check_replay.py')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
