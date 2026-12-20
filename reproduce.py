@@ -423,6 +423,7 @@ def main():
         execute(work, 'forecast/figure.py', report='forecast/forecast.svg')
         execute(work, 'chronology/study_controls.py', report='chronology/results.txt')
         execute(work, 'flag-reliability/test_curves.py')
+        execute(work, 'flag-reliability/test_spatial.py')
         execute(work, 'flag-reliability/test_report.py')
         execute(work, 'flag-reliability/reliability.py', report='flag-reliability/results.txt')
         execute(work, 'flag-reliability/check_curves.py')
