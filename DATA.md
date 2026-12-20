@@ -22,6 +22,8 @@ The [survey allocation check](surveys/README.md) uses aggregate counts derived f
 
 The [dune inventory](dune/Directory.md) reports counts derived from the profile ZIP directory in [Conti, Splinter and Turner, Zenodo 15718380 v1](https://doi.org/10.5281/zenodo.15718380), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The archive is external. No profile values were used.
 
+The [registration audit](dune/Registration.md) checks three additional members of that same archive, comprising its guide, a translation table and the text of the processing script. The numerical offsets and coverage flags are derived from those sources under the same attribution. No third-party code is included. The [comparison design](dune/Plan.md) is fixed before reading measured profiles.
+
 The [drying surface check](drying/README.md) uses invented geometry and clocks in the offline runner. A separate optional metadata check reports aggregate counts for Columbia’s [clay archive](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php). The reader ignores sample intensity values and fitted parameters. The original files are excluded. The offline runner tests parsing and checks the synthetic rank and allocation report exactly.
 
 ## What counts as a separate example?
