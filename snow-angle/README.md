@@ -22,6 +22,6 @@ The three declared files matched their ZIP checksums. Each line had five fields.
 | S2 | 116 | 42 | 4,872 | 1,276 |
 | S3 | 116 | 84 | 9,744 | 1,945 |
 
-At 700 nm all three scans lack the 0° azimuth entry at 30° viewing zenith. Nine of the twelve planned sweeps have seven finite entries before other eligibility checks. The pattern repeats at 900 nm. At 1300 and 1500 nm the 0° entry at 45° viewing zenith is also missing. No cause is assigned to a missing value. We have not scored reflectance ordering. Field interpretation still requires an independent check of the measurement convention and calibration.
+At 700 nm all three scans lack the 0° azimuth entry at 30° viewing zenith. Nine of the twelve planned sweeps have seven finite entries before other eligibility checks. The pattern repeats at 900 nm. At 1300 and 1500 nm the 0° entry at 45° viewing zenith is also missing. No cause is assigned to a missing value. The [ordering study](Results.md) gives the subsequent checks and results.
 
 The [exact bounds](order.py) are tested on synthetic values. Run `python -B snow-angle/test_order.py` for [interval feasibility and direct vector checks](test_order.py). These checks require no source files.

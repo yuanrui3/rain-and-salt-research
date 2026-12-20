@@ -44,6 +44,7 @@ def compare_lines(actual, expected, name):
                 'contact/lag.txt',
                 'display/results.txt',
                 'moments/risk.svg',
+                'snow-angle/counts.txt',
                 'traffic/volumes.svg', 'traffic/results.txt',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
@@ -259,6 +260,8 @@ def main():
         execute(work, 'moments/witness.py')
         execute(work, 'traffic/test_support.py')
         execute(work, 'snow-angle/test_order.py')
+        execute(work, 'snow-angle/measure.py', report='snow-angle/counts.txt')
+        execute(work, 'snow-angle/test_report.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')

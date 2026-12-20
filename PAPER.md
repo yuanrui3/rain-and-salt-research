@@ -136,6 +136,8 @@ A measurement can introduce a third source of variation. [Kim, Wilburn and Ben-E
 
 Observation spacing alone can hide a discrepancy. In a [field survey of repeated wheel passes](traffic/README.md), the LKT plot's measured surface volume never increased at ten-pass checkpoints. Between passes 25 and 30 it rose by 8 L. A nonincreasing curve needs at least 3.5 L of extra tolerance per observation after allowing for printed precision. This concerns measurement schedules. It cannot identify a physical cause or test a solver.
 
+A [separate check on measured snow](snow-angle/Results.md) asks which angular responses a flat material can represent. At 700 nm, all nine complete sweeps admitted a nondecreasing response within 1% of each reading. A constant response required more than 3% in every sweep. Three sweeps were incomplete. This tests a necessary condition for the specified specular model. It does not establish that a single choice of roughness fits the data.
+
 A decisive test needs independent material measurements, verified correspondence during camera motion and observations of real contact. The [prospective protocol](PROTOCOL.md) compares ordinary, fitted and learned shading at the same physical state before varying the state predictor. If ordinary shading matches the learned material on held-out lights, motion and blind comparisons, the neural component has no demonstrated benefit. The [supplement](SUPPLEMENT.md) records failures, coverage and contact checks, source limitations and the remaining measurements.
 
 ## Reproducibility
