@@ -37,7 +37,7 @@ def compare_lines(actual, expected, name):
     if name in ('return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
-                'spill/hinge.svg', 'spill/datum.txt'):
+                'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -448,6 +448,9 @@ def main():
         execute(work, 'acquisition/angular.py')
         execute(work, 'acquisition/test_angular.py')
         execute(work, 'acquisition/test_angular_text.py')
+        execute(work, 'acquisition/test_phase.py')
+        execute(work, 'acquisition/phase_figure.py', report='acquisition/phase.svg')
+        execute(work, 'acquisition/test_phase_text.py')
         execute(work, 'acquisition/test_finite.py')
         execute(work, 'acquisition/finite.py', report='acquisition/finite.txt')
         execute(work, 'acquisition/shutter_figure.py', report='acquisition/shutter.svg')
