@@ -331,6 +331,7 @@ def main():
         execute(work, 'observability/test_exposure_rate.py')
         execute(work, 'observability/finse.py')
         execute(work, 'observability/tarfala.py')
+        execute(work, 'observability/test_order.py')
         execute(work, 'observability/test_band.py')
         execute(work, 'observability/shared.py', report='observability/shared.txt')
         execute(work, 'calibration/test_calibrate.py', report='calibration/results.txt')

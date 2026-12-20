@@ -16,6 +16,8 @@ Begin with the paired frost experiment for continuity. A second process should i
 
 Anchor paired labels to a converged physical replay, with an independent step-size check. Use registered high-detail physical material references with known lighting for supervised appearance, and independent real footage or photographs for realism judgments. Do not interpret agreement with the engine’s own shader as photorealism. A still cannot establish temporal stability.
 
+For a feature observed in two regions on the same clock, [separate first presence from the start of the final observed run](observability/Order.md). Fix the presence criterion and follow-up before scoring. Keep the feasible joint states of both regions at each visit. An obscured visit does not indicate absence.
+
 Before comparing views, require [fixed-state metadata](observability/README.md), [independent channel controls](calibration/Plan.md) and consistent [depth sampling](ray/README.md). Record how geometry certifies visibility at the continuous anchor. A matching set of pixel-centre IDs alone is insufficient. If visibility cannot be verified, retain the physical comparison and report the missing visual evidence.
 
 For new patch measurements, [compare the joint weights over sites and acquisition times](observability/Sampling.md) before opening the labels. Record each instrument's calibrated interval, spatial response, source observation ID and group. Use one score per probe reading and group related runs together. If the measurements cover different sites or times, retain the discrepancy and withhold the direct score until the prediction can be evaluated on the same support.
