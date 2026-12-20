@@ -34,6 +34,10 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
+    if name in ('return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg'):
+        if actual != expected:
+            raise ValueError(f'{name} exact reproduction failed')
+        return
     if name in ('availability/results.txt', 'surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
                 'availability/boundary.txt', 'contact/witness.txt', 'contact/gaps.txt',
                 'interaction/carryover.txt', 'interaction/balance.txt', 'interaction/derived.txt',
@@ -496,6 +500,12 @@ def main():
         execute(work, 'moments/witness.py')
         execute(work, 'traffic/test_support.py')
         execute(work, 'return-grid/test_centre.py')
+        execute(work, 'return-grid/test_score.py')
+        execute(work, 'return-grid/predict.py', report='return-grid/predictions.txt')
+        execute(work, 'return-grid/check_grid.py', '--predictions-only')
+        execute(work, 'return-grid/score.py', report='return-grid/scores.txt')
+        execute(work, 'return-grid/check_grid.py')
+        execute(work, 'return-grid/figure.py', report='return-grid/ranges.svg')
         execute(work, 'trampling/test_visits.py')
         execute(work, 'trampling/visits.py', report='trampling/visits.txt')
         execute(work, 'trampling/test_patch.py')

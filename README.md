@@ -126,6 +126,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Is the mean detector direction enough? | [Bounds without symmetry](centroid/Results.md) | `python centroid/measure.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
 | Can separate return estimates describe one history? | [Interpolation bound](return-grid/Centre.md) and [measurement plan](return-grid/Plan.md) | `python return-grid/test_centre.py` |
+| How much extra tolerance did intermediate surveys require? | [Observed volumes and fixed interpolation](return-grid/Results.md) | `python return-grid/check_grid.py` |
 | Can one batch reproduce five visits? | [Action timing and two recovery rates](trampling/Timing.md) | `python trampling/test_visits.py` |
 | Do extra recovery rates always identify a trail history? | [Cancellation across sites](trampling/Patch.md) | `python trampling/test_patch.py` |
 | Can a reference resolve the ambiguity? | [Exact calibration bound](trampling/Calibration.md) and [material test plan](trampling/ReadoutPlan.md) | `python trampling/test_calibration.py` |
