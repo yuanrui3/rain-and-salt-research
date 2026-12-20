@@ -33,4 +33,6 @@ The change in S has the opposite sign. If the shifts are independent then a + b 
 
 The proof permits general discrete gradients. The modified rule need not be a path average, respect partial derivative bounds or satisfy additional attribution axioms. This construction does not show that one common rule can produce any desired allocation over a whole collection of pairs. We did not use it to change the two rules or decisions in the storm study. Collinearity concerns the physical shifts and is separate from whether a scalar frost change is zero.
 
+[Monotone paths](../path-bounds/Plan.md) give finite bounds instead. An exact two-history example shows why the restriction still allows a sign change in one term.
+
 The [exact check](ambiguity.py) uses the frost polynomial on the unit square. It enumerates the nine states with both coordinates in {0, 1/2, 1} and every ordered quadruple. The correction with k = a + b preserves each scalar change. C remains fixed for all 2,289 collinear cases and changes in all 4,272 independent cases. These are constructed cases without weather data. Run `python -B drift-terms/ambiguity.py` from the repository root.

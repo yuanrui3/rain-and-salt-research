@@ -192,6 +192,7 @@ def main():
         execute(work, 'reachable/audit.py')
         execute(work, 'drift-terms/test_terms.py')
         execute(work, 'drift-terms/ambiguity.py')
+        execute(work, 'path-bounds/synthetic.py')
         execute(work, 'drift-terms/integral.py')
         execute(work, 'drift-terms/measure.py', report='drift-terms/results.txt')
         execute(work, 'drift-terms/audit.py')
