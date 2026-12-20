@@ -336,6 +336,7 @@ def main():
         execute(work, 'contact/check_position.py')
         execute(work, 'contact/plot_position.py', report='contact/position.svg')
         execute(work, 'contact/test_position_report.py')
+        execute(work, 'contact/test_position_risk.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')

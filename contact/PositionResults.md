@@ -36,6 +36,8 @@ At zero error the two levels identify t everywhere. Even then the difference alo
 
 These positions are design choices on one constructed surface. They are neither independent samples nor a probability distribution over real placements. The errors are bounded for this sensitivity analysis. We have no instrument calibration or measured drying sequence here.
 
+The [follow-up derivation](PositionRisk.md) asks which comparisons survive when we measure error in the roughness field itself.
+
 ## Reproduction
 
 From the repository root run `python -B contact/position.py` and compare with [position.txt](position.txt). Each case gives e, nominal centre, report type, D, two shifts for the first history, two for the second, t, u and the common reported value or values. For a single reading we repeat the final shift. The last 24 rows give comparison counts.
