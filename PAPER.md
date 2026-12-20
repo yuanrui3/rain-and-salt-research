@@ -24,6 +24,10 @@ These are distinct errors. To separate them, we hold the initial state and forci
 
 Consistency under subdivision also has direct precedents. [Deep-OSG](https://arxiv.org/abs/2302.03358) learns variable-time solution operators. [4DGS-JEPA, equation 24](https://arxiv.org/html/2609.25036v1) compares a direct prediction with successive predictions along the same ordered actions. Our [comparison](scope/README.md) crosses two histories with two schedules and follows the resulting signed differences through material evaluation. We make no priority claim for the composition rule.
 
+Two other tests help separate consistency from correctness. [Semigroup-JEPA, Appendix D.4](https://arxiv.org/html/2609.10464v1) changes the gravity supplied to a predictor to check whether it uses the conditioning signal. [Counterfactual Quotient Models](https://arxiv.org/abs/2608.22092) learn action differences from synchronized rollouts. Here an error shared by both histories cancels from the measured response, yet it can matter again when a nonlinear map converts state to frost.
+
+Our contribution is a diagnostic for a simulation coupled to a material. Keeping histories and surface locations paired, we measure how changing the update schedule alters a signed response at successive stages, from physical state through stored frost to roughness and shading normals. We then ask which rankings survive uncertainty in the stored values or the locations being compared. We test these questions with existing physical and learned predictors. The experiments do not establish a new world model architecture.
+
 ## 2. Measuring a history effect
 
 Let y be a scalar or vector at a fixed site. For weather order h and schedule s, write the prediction as y(h,s) and the reference as r(h). The same reference applies to both schedules. For the pond, define
@@ -134,6 +138,22 @@ With [balanced lighting histories](display/Order.md), the arrival reading still 
 
 With [uniform random light choices](sampling/README.md) independent of the errors, the forecast using the arrival reading won all 12 comparisons under every global and four-fold assignment. With one independent draw per night in each light group, the probability of losing any of these strict wins was bounded above by 10⁻⁹⁹. Material rankings were more fragile. At least one table versus network ranking reversed in 14 of 32 global assignments (43.75%) and 759,852 of 1,048,576 fold assignments (72.47%). A [sixth-moment calculation](moments/README.md) puts the probability of at least one strict material reversal under nightly draws at **15.18% or more**. Its exact value remains unknown. These probabilities describe light selection on fixed synthetic responses.
 
+### 3.4 Recovering a contact effect and ranking materials require different precision
+
+A forecast can be useful even when the experiment cannot reliably distinguish two implementations. We tested this distinction on a [synthetic film](contact/README.md). We added a mark at three seconds in one branch, left it out of the other and applied the same partial wash at seven seconds. Both materials received the prescribed film state. A control predicted zero change between branches. This isolates the material comparison from prediction of physical recovery.
+
+For each of 165 interior sites, we subtracted the unstamped reading from the stamped one. Here we used mean squared error in that signed change, separately for roughness and the normal vector. The [reference fields](shift/Plan.md) were sampled by bilinear interpolation on a 10 mm grid. Both methods faced the same translated reference. For fixed predictions p and q and reference change d, their difference in squared errors is
+
+    ‖p − d‖² − ‖q − d‖² = ‖p‖² − ‖q‖² − 2(p − q) · d.
+
+The right side is affine in d. Within each interpolation cell it is therefore affine in each translation coordinate with the others fixed. The extrema over a rectangular region occur at cell corners, including the points where a grid line cuts the region. This gives [attainable bounds](shift/Results.md) without sampling a few convenient shifts.
+
+At eight seconds, both the network and the fitted table beat omission on both channels for every shared translation up to 2.5 mm per axis. On each channel considered separately, that same uncertainty allowed either method to win. At exact registration the table won both comparisons. A tie first became possible at about 0.288 mm for roughness and 0.034 mm for normals. Allowing each branch its own translation up to 2.5 mm could even let omission win either normal comparison. We bounded each comparison separately, so the shifts that reverse those rankings may differ. The roughness comparisons with omission remained strict.
+
+![At eight seconds, the two contact-aware methods retain an advantage over omission across larger shared shifts than the table retains over the network.](shift/limits.svg)
+
+At twelve seconds the unstamped field was constant, so separate translations and a shared translation gave identical bounds. Before stamping, after removal and after record eviction, all three methods tied. These distances quantify sensitivity to registration in a constructed field. They do not measure camera accuracy or human perception.
+
 ## 4. Interpretation and limits
 
 The reference matters when measuring drift. In a [separate check](penalties/Conditional.md), we gave each material and the analytic target the same four frost codes. Across 6,906,894 ordered quadruples with unchanged input contrast, the base produced zero drift but missed the target’s changing response. Its RMS errors in roughness and normal drift were 0.009881 and 0.003876. The neural material changed more and had smaller errors of 0.000372 and 0.000539. Here the target follows the supplied inputs. In the storm comparison the reference for each history is fixed, so faithfully rendering a spurious state change still counts against the full system.
@@ -144,7 +164,7 @@ An [earlier windshield test](lookup/README.md) asked a different question. With 
 
 The most consequential distinction is between preserving the level of a quantity and preserving its response to a changed history. A smaller endpoint error can be useful even when most of it cancels in the contrast. A more stable contrast can coexist with a less accurate estimate of that contrast. Passing the state through a nonlinear material and a discrete interface adds another source of sensitivity.
 
-The three comparisons answer different questions. They use different synthetic groups and do not form an end-to-end test. A [separate recurrent correction](transition/README.md) improved rime but increased weather-order error on 128 development pairs. We retain the physical solver and the fitted material as controls. No result here establishes a learned advantage in a game, transfer to natural ice or a perceptible difference in motion.
+The pond, exposure, windshield and contact studies answer different questions. Their separate synthetic samples cannot establish end-to-end performance. A [separate recurrent correction](transition/README.md) improved rime but increased weather-order error on 128 development pairs. We retain the physical solver and the fitted material as controls. No result here establishes a learned advantage in a game, transfer to natural ice or a perceptible difference in motion.
 
 A measurement can introduce a third source of variation. [Kim, Wilburn and Ben-Ezra, Eq. 4](https://www.microsoft.com/en-us/research/wp-content/uploads/2010/09/Kim-ECCV-final.pdf#page=3) model changing orientation at fixed reflectance. [Gu et al., §4](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=3) discuss the need to capture changing materials quickly. In our [synthetic check](contact/Sweep.md), a flat surface brightened while four lights fired in sequence. In 8 of 24 orders, a tilted surface with constant diffuse gain could explain the same readings. In one such order, the [three-light predictor](contact/Withheld.md) reproduced 4 of 4 excluded readings exactly and got 0 of 4 simultaneous targets right. A good prediction under a new light can therefore preserve a timing error. To interpret a signed difference between histories, establish a common measurement time independently of the solver schedule.
 

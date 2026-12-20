@@ -20,6 +20,7 @@ The [decision table](SUPPLEMENT.md#411-which-decisions-does-the-evidence-support
 
 - **Steadier thickness did not guarantee steadier shading.** In [164 training pairs](penalties/README.md), increasing the penalty on timing sensitivity reduced drift in the thickness response but increased it for roughness and shading normals. The physical solver estimated the thickness response more accurately than all six learned corrections.
 - **The rounding rule mattered.** Moving only the [shared threshold for frost](offset-sweep/Results.md) reversed the comparison for frost input, roughness and shading normals together over 34.53% of the offset range.
+- **Registration affected which material won.** At eight seconds in a [synthetic contact test](shift/Results.md), both materials beat omission under every shared shift up to 2.5 mm per axis. On each channel considered separately, either material could rank first within that range.
 - **A material can preserve a state error.** The streaming predictor retained substantial frost in [11 of 181 clear histories](coupled/melt.txt), even though the material itself clears perfectly when given zero.
 - **A simple physical control was hard to beat.** In [128 development pairs](transition/README.md), a learned correction reduced rime error but increased errors in heat and the effect of swapping two weather events.
 - **Prior readings helped when the wind blew.** In [96 new synthetic storms](development/README.md), three observations reduced a physical estimator’s thickness error by 67.37% relative to one. In calm air the estimates tied. Both roughness intervals crossed the cost allowance on training storms and fell below it on development storms.
@@ -43,7 +44,7 @@ python reproduce.py
 
 The [runner](reproduce.py) verifies the manifest, refits both models in a temporary directory, checks the resulting arrays, and compares experiment outputs to the reference reports. It leaves the checkout unchanged. A successful run ends with `All CPU checks passed.` For a quick file integrity check, run `python reproduce.py --verify-only`.
 
-The [article checks](article/check.py) compare 28 main article table values, the roughness decomposition and selected claims with released measurements. They cover the equal-shift and material grids, the windshield and code comparisons, joint drift counts, the continuous frost decomposition, common rounding results, pair 30’s contribution before coverage, sign accuracy denominators, surface assignments, 12 lighting gains, 24 site identification comparisons, the balanced and site-specific lighting results, all 120 light selection decisions and the timing counterexample. The [fault tests](article/test_check.py) change 96 claims and 53 input records individually. These checks depend on the current wording and leave scientific interpretation to human review.
+The [article checks](article/check.py) compare numerical claims with the released records, including the weather and action contrasts, frost rounding, lighting and registration bounds. The [fault tests](article/test_check.py) change one claim or input record at a time and require a rejection for the expected reason. Separate tests check the [snow comparisons](centroid/test_claims.py), [recovery tables](site-link/test_tables.py) and [shift figure](shift/test_report.py). These tests protect the reported numbers. Scientific interpretation requires separate review.
 
 ## Experiments
 
@@ -58,6 +59,7 @@ The [article checks](article/check.py) compare 28 main article table values, the
 | Can equal state shifts change the material contrast? | [Finite grid](penalties/Equal.md) | `python penalties/grid.py` and `python penalties/verify_grid.py` |
 | Can two orders of the same weather actually produce such shifts? | [Two orders of a clear night](reachable/Results.md) | `python reachable/experiment.py` |
 | How much does shared motion contribute to frost drift? | [Cancellation between contributions](drift-terms/Results.md) | `python drift-terms/measure.py` |
+| Can a different monotone path overturn that explanation? | [Bounds for both contributions](path-bounds/Results.md) | `python path-bounds/envelope.py` |
 | Does moving the byte threshold change the comparison? | [Sensitivity to common rounding](offset-sweep/Results.md) | `python offset-sweep/measure.py` |
 | Can the most stable material miss the target response? | [Fixed input contrasts](penalties/Conditional.md) | `python penalties/codes.py` |
 | Does the network also beat a fitted table? | [Accuracy and stability by channel](penalties/Choice.md) | `python penalties/table.py` and `python penalties/test_table.py` |
@@ -105,11 +107,14 @@ The [article checks](article/check.py) compare 28 main article table values, the
 | Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |
 | Would angular averaging change that conclusion? | [Finite detector sensitivity](receiver/Results.md) | `python receiver/study.py` |
 | How much does weighting opposite rays equally matter? | [Sensitivity to angular weighting](aperture-balance/Results.md) | `python aperture-balance/measure.py` |
+| Is the mean detector direction enough? | [Bounds without symmetry](centroid/Results.md) | `python centroid/measure.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |
+| Which site recovered first? | [Recovery without site labels](site-link/Results.md) | `python site-link/measure.py` |
+| How much misalignment changes the winner? | [Shared and separate translations](shift/Results.md) | `python shift/measure.py` |
 | Did the object lift, the trace expire or the effect disappear? | [Contact evidence checks](contact/Evidence.md) | `python contact/test_witness.py` |
 | Can a missing visit conceal a rebound? | [Possible loss intervals](contact/Intervals.md) | `python contact/test_gaps.py` |
 | Could relief alone change the light response? | [Slope uncertainty](contact/Relief.md) | `python contact/test_slopes.py` |

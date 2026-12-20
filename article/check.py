@@ -667,6 +667,60 @@ def traffic(section):
     table(report,expected)
 
 
+def registration(results):
+    """Check strict and reversible comparisons separately, including both radius bounds."""
+    data = rows('shift/results.txt')
+    need(len(data) == 91 and data[0][5] == 'strict_limit_over_1048576', 'shift scale')
+    grid = 2**20
+    spacing = D(10)
+    def record(t, channel, a, b, pose):
+        r = one(data, str(t), channel, a, b, pose)
+        need(len(r) == 10, 'shift length')
+        for i in (1, 4, 7):
+            x, y = map(D, r[i:i+2])
+            need(x <= y, 'shift endpoints')
+            label = ('first' if y < 0 else 'second' if x > 0 else 'tie'
+                     if x == y else 'both_signs' if x < 0 < y else 'touches_zero')
+            need(r[i+2] == label, 'shift sign')
+        return r
+
+    plan = (ROOT/'shift'/'Plan.md').read_text(encoding='utf8')
+    need('15 × 11 interior sites of the original 17 × 13 grid' in plan
+         and 'One spacing is one centimetre.' in plan, 'contact protocol')
+    sites = 15*11
+    radii = {}
+    for channel in ('rough', 'normal'):
+        for a, b in (('neural','omitted'), ('table','omitted'), ('neural','table')):
+            common = record(8, channel, a, b, 'common')
+            separate = record(8, channel, a, b, 'separate')
+            need(record(12, channel, a, b, 'common') == record(12, channel, a, b, 'separate'),
+                 'constant unstamped field')
+            for t, pose in product(('2','14','16'), ('common','separate','local')):
+                null = record(t, channel, a, b, pose)
+                need(null[0] == 'tie' and null[3::3] == ['tie']*3, 'contact null')
+            if b == 'omitted':
+                need(common[6] == 'first', 'contact versus omission')
+                need(separate[6] == ('first' if channel == 'rough' else 'both_signs'),
+                     'branch translation')
+            else:
+                need(common[3] == 'second' and common[6] == 'both_signs', 'material reversal')
+                low, high = map(int, common[0].split(':'))
+                need(0 <= low < high <= grid//4 and low+1 == high, 'contact bracket')
+                endpoints = {f'{spacing*i/grid:.3f}' for i in (low, high)}
+                need(len(endpoints) == 1, 'contact rounding')
+                radii[channel] = endpoints.pop()
+
+    claim(results, f'For each of {sites} interior sites', 'mean squared error in that signed change',
+          f'bilinear interpolation on a {spacing} mm grid',
+          f'both the network and the fitted table beat omission on both channels for every shared translation up to {spacing/4} mm per axis',
+          'At exact registration the table won both comparisons.',
+          f"A tie first became possible at about {radii['rough']} mm for roughness and {radii['normal']} mm for normals.",
+          f'Allowing each branch its own translation up to {spacing/4} mm could even let omission win either normal comparison.',
+          'The roughness comparisons with omission remained strict.',
+          'separate translations and a shared translation gave identical bounds',
+          'all three methods tied.', 'They do not measure camera accuracy or human perception.')
+
+
 def check(text):
     def section(start, end):
         need(text.count(start) == text.count(end) == 1, start)
@@ -674,7 +728,8 @@ def check(text):
     abstract = section('## Abstract', '## 1. ')
     timing(abstract, section('## 2. ', '## 3. '), section('### 3.1 ', '### 3.2 '))
     history(section('### 3.2 ', '### 3.3 '))
-    action = section('### 3.3 ', '## 4. ')
+    action = section('### 3.3 ', '### 3.4 ')
+    registration(section('### 3.4 ', '## 4. '))
     signs(abstract, action)
     lighting(action)
     assignment(action)

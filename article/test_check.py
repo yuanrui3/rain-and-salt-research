@@ -18,6 +18,16 @@ def run():
     paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
     check.check(paper)
     changes = [
+        ('165 interior sites','221 interior sites','claim'),
+        ('mean squared error in that signed change','mean absolute error in that signed change','claim'),
+        ('every shared translation up to 2.5 mm','every shared translation up to 3 mm','claim'),
+        ('0.288 mm for roughness','0.188 mm for roughness','claim'),
+        ('0.034 mm for normals','0.34 mm for normals','claim'),
+        ('At exact registration the table won','At exact registration the network won','claim'),
+        ('let omission win either normal comparison.','let omission win either roughness comparison.','claim'),
+        ('The roughness comparisons with omission remained strict.',
+         'The roughness comparisons with omission also reversed.','claim'),
+        ('all three methods tied.', 'no methods tied.', 'claim'),
         ('together over 34.53% of the offset range', 'together over 44.53% of the offset range', 'claim'),
         ('over 40.33% of offsets', 'over 40.32% of offsets', 'claim'),
         ('38.32% and 41.91%', '38.32% and 41.99%', 'claim'),
@@ -128,6 +138,13 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('shift/results.txt','8 normal neural omitted common',11,'second','shift sign'),
+        ('shift/results.txt','8 rough table omitted common',10,'0.1','shift sign'),
+        ('shift/results.txt','8 normal neural table common',5,'3521:3523','contact bracket'),
+        ('shift/results.txt','8 rough neural table common',5,'20173:20174','claim'),
+        ('shift/results.txt','8 normal table omitted separate',10,'-1e-8','shift sign'),
+        ('shift/results.txt','12 normal neural table separate',5,'1:2','constant unstamped field'),
+        ('shift/results.txt','14 rough table omitted common',5,'through_one','contact null'),
         ('path-bounds/results.txt', 'open all difference squares', 5, '-7.60e-9', 'claim'),
         ('path-bounds/results.txt', 'open all difference cross', 4, '1.60e-8', 'claim'),
         ('path-bounds/results.txt', 'open all both cross', 5, '0', 'path cancellation'),
