@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 519">
+<title>First error rate where saving order no longer beats five adaptive frost bits.</title>
+<rect width="1000" height="519" fill="#fbfbf7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="31" y="39" font-size="24" text-anchor="start" font-weight="700" fill="#1c3442">How often can the saved order be wrong before its advantage disappears?</text>
+<text x="31" y="69" font-size="16" text-anchor="start" font-weight="400" fill="#455966">First tested error rate where four frost bits plus order cease to beat five adaptive frost bits. Two-second replay.</text>
+<circle cx="44" cy="104" r="5.3" fill="#007662"/>
+<text x="59" y="110" font-size="16" text-anchor="start" font-weight="400" fill="#1c3442">Exclusive errors</text>
+<path d="M245 97 l7 7 -7 7 -7 -7Z" fill="#29509b"/>
+<text x="260" y="110" font-size="16" text-anchor="start" font-weight="400" fill="#1c3442">Independent errors</text>
+<rect x="467" y="99" width="10" height="10" fill="#b14a18"/>
+<text x="487" y="110" font-size="16" text-anchor="start" font-weight="400" fill="#1c3442">Shared errors</text>
+<path d="M682 104 H725" stroke="#bdcbd0" stroke-width="11"/>
+<text x="740" y="110" font-size="16" text-anchor="start" font-weight="400" fill="#1c3442">Range across pairings</text>
+<path d="M200.0 137 V448" stroke="#d6dee0"/>
+<text x="200.0" y="471" font-size="15" text-anchor="middle" font-weight="400" fill="#455966">0%</text>
+<path d="M305.0 137 V448" stroke="#d6dee0"/>
+<text x="305.0" y="471" font-size="15" text-anchor="middle" font-weight="400" fill="#455966">5%</text>
+<path d="M410.0 137 V448" stroke="#d6dee0"/>
+<text x="410.0" y="471" font-size="15" text-anchor="middle" font-weight="400" fill="#455966">10%</text>
+<path d="M515.0 137 V448" stroke="#d6dee0"/>
+<text x="515.0" y="471" font-size="15" text-anchor="middle" font-weight="400" fill="#455966">15%</text>
+<path d="M620.0 137 V448" stroke="#d6dee0"/>
+<text x="620.0" y="471" font-size="15" text-anchor="middle" font-weight="400" fill="#455966">20%</text>
+<path d="M725.0 137 V448" stroke="#d6dee0"/>
+<text x="725.0" y="471" font-size="15" text-anchor="middle" font-weight="400" fill="#455966">25%</text>
+<path d="M830.0 137 V448" stroke="#d6dee0"/>
+<text x="830.0" y="471" font-size="15" text-anchor="middle" font-weight="400" fill="#455966">30%</text>
+<path d="M935.0 137 V448" stroke="#d6dee0"/>
+<text x="935.0" y="471" font-size="15" text-anchor="middle" font-weight="400" fill="#455966">35%</text>
+<text x="31" y="166" font-size="16" text-anchor="start" font-weight="400" fill="#1c3442">Endpoint</text>
+<path d="M860.3515625 161 H860.3515625" stroke="#bdcbd0" stroke-width="11"/>
+<circle cx="860.3515625" cy="148" r="5.3" fill="#007662"/>
+<path d="M860.3515625 154 l7 7 -7 7 -7 -7Z" fill="#29509b"/>
+<rect x="855.3515625" y="169" width="10" height="10" fill="#b14a18"/>
+<text x="31" y="218" font-size="16" text-anchor="start" font-weight="400" fill="#1c3442">Action response</text>
+<path d="M839.84375 213 H839.84375" stroke="#bdcbd0" stroke-width="11"/>
+<circle cx="839.84375" cy="200" r="5.3" fill="#007662"/>
+<path d="M839.84375 206 l7 7 -7 7 -7 -7Z" fill="#29509b"/>
+<rect x="834.84375" y="221" width="10" height="10" fill="#b14a18"/>
+<text x="31" y="270" font-size="16" text-anchor="start" font-weight="700" fill="#1c3442">Interaction</text>
+<path d="M790.625 265 H856.25" stroke="#bdcbd0" stroke-width="11"/>
+<circle cx="856.25" cy="252" r="5.3" fill="#007662"/>
+<path d="M835.7421875 258 l7 7 -7 7 -7 -7Z" fill="#29509b"/>
+<rect x="785.625" y="273" width="10" height="10" fill="#b14a18"/>
+<text x="31" y="322" font-size="16" text-anchor="start" font-weight="400" fill="#1c3442">Roughness</text>
+<path d="M800.87890625 317 H868.5546875" stroke="#bdcbd0" stroke-width="11"/>
+<circle cx="868.5546875" cy="304" r="5.3" fill="#007662"/>
+<path d="M845.99609375 310 l7 7 -7 7 -7 -7Z" fill="#29509b"/>
+<rect x="795.87890625" y="325" width="10" height="10" fill="#b14a18"/>
+<text x="31" y="374" font-size="16" text-anchor="start" font-weight="400" fill="#1c3442">Normal vector</text>
+<path d="M784.47265625 369 H852.1484375" stroke="#bdcbd0" stroke-width="11"/>
+<circle cx="852.1484375" cy="356" r="5.3" fill="#007662"/>
+<path d="M829.58984375 362 l7 7 -7 7 -7 -7Z" fill="#29509b"/>
+<rect x="779.47265625" y="377" width="10" height="10" fill="#b14a18"/>
+<text x="31" y="426" font-size="16" text-anchor="start" font-weight="700" fill="#1c3442">Sign loss</text>
+<path d="M304.58984375 421 H804.98046875" stroke="#bdcbd0" stroke-width="11"/>
+<circle cx="335.3515625" cy="408" r="5.3" fill="#007662"/>
+<path d="M339.453125 414 l7 7 -7 7 -7 -7Z" fill="#29509b"/>
+<rect x="457.5" y="429" width="10" height="10" fill="#b14a18"/>
+<text x="31" y="503" font-size="15" text-anchor="start" font-weight="400" fill="#455966">Each history has the same chance of a wrong flag. The pairing determines how often both histories are wrong together.</text>
+</g></svg>

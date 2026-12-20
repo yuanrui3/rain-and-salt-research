@@ -54,6 +54,7 @@ def compare_lines(actual, expected, name):
                 'registration-law/results.txt', 'registration-law/dependence.svg',
                 'registration-law/expected.txt', 'registration-law/means.svg',
                 'schedule-pairs/pairing.svg',
+                'flag-reliability/thresholds.svg',
                 'deletion/deletion.svg',
                 'soil-colour/intervals.svg', 'soil-colour/results.txt',
                 'repeat-support/results.txt',
@@ -106,7 +107,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 1e-9
     if name == 'penalties/stages.txt':
         atol, rtol = 1e-15, 1e-9
-    if name in ('cancellation/results.txt', 'schedule-pairs/results.txt'):
+    if name in ('cancellation/results.txt', 'schedule-pairs/results.txt', 'flag-reliability/results.txt'):
         atol, rtol = 1e-12, 0.
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -422,6 +423,10 @@ def main():
         execute(work, 'forecast/figure.py', report='forecast/forecast.svg')
         execute(work, 'chronology/study_controls.py', report='chronology/results.txt')
         execute(work, 'flag-reliability/test_curves.py')
+        execute(work, 'flag-reliability/test_report.py')
+        execute(work, 'flag-reliability/reliability.py', report='flag-reliability/results.txt')
+        execute(work, 'flag-reliability/check_curves.py')
+        execute(work, 'flag-reliability/figure.py', report='flag-reliability/thresholds.svg')
         execute(work, 'chronology/weights.py', report='chronology/weights.txt')
         execute(work, 'availability/test_evidence.py', report='availability/results.txt')
         execute(work, 'availability/boundary.py', report='availability/boundary.txt')
