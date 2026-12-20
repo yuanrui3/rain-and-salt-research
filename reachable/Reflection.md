@@ -4,7 +4,7 @@ The [constructed pond](Results.md) had exactly the same physical contrast under 
 
 **Result.** Fix two incoming states, a single constant forcing and two lengths 0 < x < y in hours. Use one discrete update per length. Suppose the shorter step does not saturate rime relaxation (kx < 1). If reversing the steps leaves the difference between the histories in **both thickness and rime** unchanged, it also leaves the difference in continuous frost unchanged. The same implication holds for any common deterministic encoding of that frost, including byte rounding. Equality of the signed heat and rime contrast also suffices.
 
-This is an exact statement about the [discrete equations](../transition/cell.py). It does not bound nearly equal contrasts. It does not apply to the learned corrections.
+This is an exact statement about the [discrete equations](../transition/cell.py). A [separate bound](Near.md) addresses nearly equal contrasts and a [material design](Transmission.md) specifies the downstream test. It does not apply to the learned corrections.
 
 ## The two updates
 

@@ -1,0 +1,11 @@
+# Does the single-code jump survive the material and coverage mask?
+
+The [threshold example](Near.md) proves a one-code discontinuity in pre-mask frost. It leaves open whether the fixed renderer transmits the jump. Publish this design before evaluating the new inputs through either material. This is a constructed diagnostic, using no storms or observed surfaces.
+
+Use the two rational starting heats from each bracket after 0, 4, 12 and 20 bisections. Use exactly the same constant event, 8 + 24 and 24 + 8 schedules, half-up rounding and frost function. Require the threshold proof tests and vector-solver codes to reproduce. Retain the 0.160 and 0.161 pair as a second control. No substitution for zero or conflicting results.
+
+For each starting heat advance the same 32-minute event with ten-second steps. Freeze the resulting coverage value for both schedules using the [earlier rule](experiment.py), smoothstep of (coverage byte / 255 − 0.04) / 0.90 with clipping. Repeat with two-second steps to test mask stability, and with fully open and closed masks. Check the two finite-step masks independently by rational liquid recurrence through freezing and linear ice growth thereafter, including all rounded codes. Print both mask values and keep any differences.
+
+Use the earlier 16 sites, phase 100 and fixed analytic and neural material implementations. Compare raw frost and the byte divided by 255. Compute left minus right at 8 + 24 minus left minus right at 24 + 8. Report the RMS across sites for scalar roughness and for the Euclidean magnitude of the normal contrast drift, separately. Require the [alternate scalar implementation](surface.py) to agree to absolute tolerance 10⁻¹² and both subtraction orders to agree. Closed masks and the noncrossing pair under byte input must give zero to that tolerance.
+
+**Primary.** At depth 20 under the ten-second mask, does byte input give drift above 10⁻¹² and larger than continuous drift by over 10⁻¹² in both channels for both materials? Report each difference, all failures and the same four decisions for the other masks. Treat 10⁻¹² as a numerical threshold only. Do not promote a positive result to a visible effect, an empirical frequency or a comparison of model accuracy.

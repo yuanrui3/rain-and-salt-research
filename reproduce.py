@@ -55,6 +55,7 @@ def compare_lines(actual, expected, name):
                 'registration-law/expected.txt', 'registration-law/means.svg',
                 'schedule-pairs/pairing.svg',
                 'flag-reliability/thresholds.svg',
+                'reachable/threshold.svg',
                 'deletion/deletion.svg',
                 'soil-colour/intervals.svg', 'soil-colour/results.txt',
                 'repeat-support/results.txt',
@@ -238,6 +239,8 @@ def main():
         execute(work, 'penalties/verify_grid.py')
         execute(work, 'reachable/test_identity.py')
         execute(work, 'reachable/test_reflection.py')
+        execute(work, 'reachable/test_nearby.py')
+        execute(work, 'reachable/near_figure.py', report='reachable/threshold.svg')
         execute(work, 'reachable/surface.py')
         execute(work, 'reachable/experiment.py', report='reachable/results.txt')
         execute(work, 'reachable/audit.py')
