@@ -138,6 +138,8 @@ Observation spacing alone can hide a discrepancy. In a [field survey of repeated
 
 A [separate check on measured snow](snow-angle/Results.md) asks which angular responses a flat material can represent. At 700 nm, all nine complete sweeps admitted a nondecreasing response within 1% of each reading. A constant response required more than 3% in every sweep. Three sweeps were incomplete. This tests a necessary condition for the specified specular model. It does not establish that a single choice of roughness fits the data.
 
+[Higher-order tests](angular-shape/Results.md) also constrain how quickly a flat GGX response can rise. No individual inequality excluded the specified family within 1% in any complete red sweep. In the 1500 nm infrared diagnostic, first differences excluded it at 5% in one of six complete sweeps and third differences in all six. The infrared result does not imply a visible discrepancy. Even if every inequality passes separately, the required changes to a given reading can conflict.
+
 A decisive test needs independent material measurements, verified correspondence during camera motion and observations of real contact. The [prospective protocol](PROTOCOL.md) compares ordinary, fitted and learned shading at the same physical state before varying the state predictor. If ordinary shading matches the learned material on held-out lights, motion and blind comparisons, the neural component has no demonstrated benefit. The [supplement](SUPPLEMENT.md) records failures, coverage and contact checks, source limitations and the remaining measurements.
 
 ## Reproducibility

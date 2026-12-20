@@ -13,4 +13,4 @@ python -B angular-shape/test_shape.py
 
 The first script checks direction conventions against explicit unit vectors. The second checks 104 rational examples on five nodes and tests every subset of two or more nodes in 72 synthetic sweeps at 80-digit precision. Each sweep has seven nodes. The direct formula and its rearrangement must agree to within 10⁻⁶⁰ on the synthetic grid. These tests need no external files.
 
-This follow-up uses the [same three specimens](../snow-angle/Results.md). The design follows inspection of the original order results. Only the synthetic checks are reported here. A lower bound for separate inequalities cannot prove a joint fit, establish an instrument error budget or identify a physical cause.
+This follow-up uses the [same three specimens](../snow-angle/Results.md). The design follows inspection of the original order results. The [measured comparison](Results.md) reports each order separately and includes the exclusions. A lower bound for separate inequalities cannot prove a joint fit, establish an instrument error budget or identify a physical cause.
