@@ -24,6 +24,8 @@ The [dune inventory](dune/Directory.md) reports counts derived from the profile 
 
 The [registration audit](dune/Registration.md) checks three additional members of that same archive, comprising its guide, a translation table and the text of the processing script. The numerical offsets and coverage flags are derived from those sources under the same attribution. No third-party code is included. The [comparison design](dune/Plan.md) is fixed before reading measured profiles.
 
+The [first schema check](dune/Empty.md) stopped before scoring. The ZIP directory confirms both T05 line-3 entries have zero bytes. The amendment preserves T05 and T26 as separate missing cases. Only derived inventory counts and invented test fixtures are included for this check.
+
 The [drying surface check](drying/README.md) uses invented geometry and clocks in the offline runner. A separate optional metadata check reports aggregate counts for Columbia’s [clay archive](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php). The reader ignores sample intensity values and fitted parameters. The original files are excluded. The offline runner tests parsing and checks the synthetic rank and allocation report exactly.
 
 ## What counts as a separate example?

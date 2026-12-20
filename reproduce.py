@@ -683,6 +683,8 @@ def main():
         execute(work, 'traffic/verify.py')
         execute(work, 'dune/test_directory.py')
         execute(work, 'dune/test_strip.py')
+        execute(work, 'dune/test_empty.py')
+        execute(work, 'dune/test_amended.py')
         execute(work, 'pass-direction/test_offset.py')
         execute(work, 'pass-direction/test_report.py')
         execute(work, 'pass-direction/study.py', report='pass-direction/results.txt')
