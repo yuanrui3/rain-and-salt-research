@@ -14,6 +14,8 @@ Each marginal gives probability one half to the central interval, so the joint e
 
 The [experiment](Plan.md) asks how much this distinction matters for [the contact maps](../shared-shift/Results.md). Those maps measure changes in shading normals and roughness after a stamp. The earlier area bounds describe independent uniform offsets. Here we allow the same uniform marginals to occur together in other ways. [Results and figure](Results.md) show two explicit distributions with the same marginals.
 
+The [expected error design](Risk.md) asks whether the pairing can also reverse the sign of the mean loss difference. Run `python -B registration-law/test_risk.py` for the invented controls. No new material scores are reported in this design.
+
 ## Why the boundary matters
 
 If X equals Y, both can be uniform while all their probability lies on a diagonal. For the event X > Y a grid with m bins per axis encloses the lowest probability between 0 and 1/m. It encloses the supremum between 1 − 1/m and 1. To see the upper extreme, pair each horizontal bin after the first with the preceding vertical bin and wrap the first bin to the end. The supremum is one, but X > Y almost surely would give unequal means.

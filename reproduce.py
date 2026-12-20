@@ -381,6 +381,7 @@ def main():
         execute(work, 'shared-shift/test_study.py')
         execute(work, 'registration-law/test_law.py')
         execute(work, 'registration-law/test_fields.py')
+        execute(work, 'registration-law/test_risk.py')
         execute(work, 'shared-shift/test_figure.py')
         execute(work, 'shared-shift/test_verify.py')
         execute(work, 'shared-shift/study.py', report='shared-shift/results.txt')
