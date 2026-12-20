@@ -128,6 +128,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Is the signed depth map enough to shade the stamp? | [Common drying and missing depths](contact/CommonResults.md) | `python contact/common_loss.py` |
 | Should a probe keep both readings? | [Depth and position uncertainty](contact/PositionResults.md) | `python contact/position.py` |
 | Can the best physical history contradict the reading? | [Feasible histories and constrained errors](contact/AdmissibleResults.md) | `python contact/verify_admissible.py` |
+| Do two possible histories suffice after another time skip? | [Normal maps after drying and washing](contact/Continuation.md) | `python contact/test_enclose.py` |
 | Can different measurements conceal equally large roughness errors? | [Worst-case comparisons](contact/CoverResults.md) | `python contact/verify_cover.py` |
 | Which site recovered first? | [Recovery without site labels](site-link/Results.md) | `python site-link/measure.py` |
 | How much misalignment changes the winner? | [Shared and separate translations](shift/Results.md) | `python shift/measure.py` |

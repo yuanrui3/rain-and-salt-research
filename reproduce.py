@@ -360,6 +360,7 @@ def main():
         execute(work, 'contact/admissible_summary.py', report='contact/admissible_summary.txt')
         execute(work, 'contact/plot_admissible.py', report='contact/admissible.svg')
         execute(work, 'contact/test_admissible_report.py')
+        execute(work, 'contact/test_enclose.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')
