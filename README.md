@@ -75,6 +75,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Did thickness and shading drift change together? | [Pair counts and sensitivity to omissions](penalties/Concentration.md) | `python penalties/influence.py` |
 | What if we also remove the storm from training? | [Paired scores before and after refitting](deletion/Results.md) | `python deletion/refit.py` |
 | Where did the drift increase start? | [From rime to shaded ice](penalties/Path.md) | `python penalties/stages.py` |
+| Does the result depend on knowing the ice coverage? | [Reference and predicted coverage](coverage/Plan.md) | `python coverage/test_mask_scores.py` |
 | Does surface detail stay attached when a camera moves? | [Planar reprojection and mask checks](materials/README.md) | `python materials/check.py` |
 | How much appearance error comes from state? | [Crossed comparison](coupled/README.md) | `python coupled/run.py` |
 | When does predicted frost fail to clear? | [Post hoc thaw analysis](coupled/melt.txt) | `python coupled/melt.py` |

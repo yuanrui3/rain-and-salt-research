@@ -257,6 +257,7 @@ def main():
         execute(work, 'schedule-pairs/check_results.py')
         execute(work, 'schedule-pairs/figure.py', report='schedule-pairs/pairing.svg')
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
+        execute(work, 'coverage/test_mask_scores.py')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
