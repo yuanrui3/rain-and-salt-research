@@ -1,6 +1,6 @@
 # Does a steadier ice prediction yield steadier shading?
 
-Rain & Salt Research · Working paper · 19 December 2026
+Rain & Salt Research · Working paper · 20 December 2026
 
 [Supplementary experiments and limitations](SUPPLEMENT.md) · [Data and code](DATA.md) · [Reproduction](README.md) · [Prospective evaluation](PROTOCOL.md)
 
@@ -187,6 +187,8 @@ Observation spacing alone can hide a discrepancy. In a [field survey of repeated
 **What do measured surfaces tell us?** In [laboratory measurements of snow](snow-angle/Results.md) at 700 nm, all nine complete angular sweeps passed the [within-view tests](joint-shape/Results.md) at 1% error per reading. But a [pair of viewing angles](cross-view/Results.md) exposed a limitation. At the nominal directions, no mixture of the specified flat GGX lobes and constant diffuse reflection could match both readings within 5% for any of the three specimens.
 
 In a [repeated rainfall experiment](rainfall-memory/Results.md), the last five events each delivered 20 mm. For each of nine soil groups, we allowed three fixed predictions of surface height standard deviation, one for each possible tray, with free reassignment at every observation. The smallest achievable worst discrepancy ranged from 0.095 to 1.045 mm. Three predictions fit the surface area ratio exactly in three groups. These are bounds on recorded relief. Measurement uncertainty, elapsed time and accumulated dose prevent a causal interpretation of order.
+
+In a [retrospective transfer test](rainfall-memory/Transfer.md), we kept one early survey and added the average change observed in two other textures under the same preparation and rain schedule. Across 27 targets two to four events later, mean absolute error in height standard deviation was 0.576 mm, against 0.772 mm using the other textures' mean directly and 1.283 mm keeping the survey unchanged. Only one of three held textures improved against both controls. Refreshing the survey one event before each target reduced mean error to 0.188 mm but worsened eight predictions. One early transfer predicted an impossible surface area ratio below one. The donor trajectories include the target event. This tests transfer under a known schedule.
 
 This conclusion depends on the detector. Inside a 2.05° half-angle, [unrestricted angular weights](receiver/Results.md) allow all three pairs to fit at 5%. If the [mean ray points along each nominal axis](centroid/Results.md), all three again exclude the model. Even the closest specimen requires more than 5.44% adjustment to at least one reading. Allowing a mean displacement of one tenth of the tangent radius leaves that specimen unresolved. The true detector response is unknown. This retrospective check constrains one reflection law. It does not compare learned and conventional shading on real snow.
 

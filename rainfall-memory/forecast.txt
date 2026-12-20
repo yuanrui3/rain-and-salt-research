@@ -1,0 +1,29 @@
+channel group n library keep4 apply4 keep_recent apply_recent vs_library vs_keep4
+below_range counts_in_rule_order
+recent_vs_early better tie worse
+H all 27 139/180 5197/4050 2333/4050 877/2025 1519/8100 better better
+H L 9 727/675 761/675 292/675 383/900 1301/5400 better better
+H LS 9 1511/1800 4753/2700 923/1080 647/1350 319/1350 worse better
+H SL 9 2161/5400 2597/2700 2381/5400 71/180 461/5400 worse better
+H R1 9 251/900 97/450 389/1350 181/1350 281/2700 worse worse
+H R2 9 1979/1350 3793/2700 619/2700 77/180 74/675 better better
+H R3 9 386/675 6019/2700 3269/2700 1991/2700 157/450 worse better
+H gap2 9 2311/2700 799/900 47/100 601/1350 103/540 better better
+H gap3 9 1021/1350 1913/1350 1457/2700 527/900 121/900 better better
+H gap4 9 317/450 4171/2700 97/135 29/108 641/2700 worse better
+below_range H 0 0 0 0 0
+recent_vs_early H 19 0 8
+decision H pooled 1 all_textures 0
+T all 27 131/900 677/2700 2/45 493/8100 119/4050 better better
+T L 9 263/1350 647/2700 2/75 14/225 29/1080 better better
+T LS 9 209/1080 154/675 289/5400 37/900 3/100 better better
+T SL 9 29/600 64/225 287/5400 107/1350 169/5400 worse better
+T R1 9 7/1350 1/225 4/675 1/300 1/675 worse worse
+T R2 9 497/2700 701/2700 47/900 14/225 17/900 better better
+T R3 9 167/675 659/1350 203/2700 79/675 61/900 better better
+T gap2 9 463/2700 479/2700 47/1350 149/2700 19/540 better better
+T gap3 9 61/450 737/2700 67/1350 22/225 13/300 better better
+T gap4 9 7/54 163/540 11/225 4/135 13/1350 better better
+below_range T 0 0 1 0 0
+recent_vs_early T 20 0 7
+decision T pooled 1 all_textures 0
