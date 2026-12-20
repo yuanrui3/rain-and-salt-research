@@ -390,6 +390,8 @@ The [full comparison](display/Order.md) reports all 24 decisions. A previous-fra
 
 The [local mixture design](display/Mixtures.md) allows different sites on the same night to combine different lights. A maximum error gap at a site needs at most two lights when processing is shared across branches. The design also bounds how much that conclusion could change if defrost and parking lead to different history weights.
 
+The [site-specific comparison](display/Local.md) found attainable gaps on both sides of zero in all 24 cases. The stress test uses error information to choose a separate lighting mixture at every site on every night, while sharing it across the four branches. These extrema do not establish a failure rate for adaptive rendering.
+
 ### 5.4 A candidate for a fixed-view lighting test
 
 The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) provides a different kind of evidence from the flash sequence. The [drying rock](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) has 11 reported times under six lights at one view. [Gu et al., §4.2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=4) used all lighting and viewing directions to estimate specular parameters. Those fits could leak information about an excluded light. The [format notes](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_format.html) also identify the rock as lacking a temporal factorization for specular strength and roughness.
