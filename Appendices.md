@@ -24,6 +24,8 @@ The primary comparison changes the penalty on drift in the weather response. Bot
 
 **What if the histories update at different times?** We [changed only the pairing of the existing predictions](schedule-pairs/Results.md). Each history still used each checkpoint half the time. The thickness response error for the higher interaction weight minus the lower one went from +0.000001284 mm under matched timing to −0.000010818 mm under independent timing. Both errors rose, with a larger increase for the lower weight. The two-second reference gave the same reversal. Switching only storm 153 to opposite timing also reversed the ordering. The coarse solver retained smaller errors than the higher weight on every measure for every subset of such switches. This sensitivity concerns how the histories are compared. The original drift measures and failed joint decision remain unchanged.
 
+**Could simultaneous lighting reverse the result?** Ten of twelve lamps individually showed more light-response drift at the higher training weight. We [combined their signals before scoring](area-average/JointResults.md) within each group. Every fixed mixture of the seven agreeing planar directions and every fixed mixture of the three agreeing off-plane directions still gave more drift. At the mixture minimizing that increase in each group, however, the higher weight gave smaller error against the fixed target. These are retrospective subsets of synthetic lamps.
+
 ### Removing a storm from scoring or from training
 
 ![Refitting changed the sign of 36 roughness comparisons and 27 normal comparisons with eight-bit frost. It changed one of each with continuous frost.](deletion/deletion.svg)

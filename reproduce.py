@@ -54,7 +54,7 @@ def compare_lines(actual, expected, name):
                 'registration-law/results.txt', 'registration-law/dependence.svg',
                 'registration-law/expected.txt', 'registration-law/means.svg',
                 'area-average/results.txt', 'area-average/width.svg', 'area-average/widths.txt',
-                'area-average/lit.svg',
+                'area-average/lit.svg', 'area-average/joint.txt',
                 'schedule-pairs/pairing.svg',
                 'flag-reliability/thresholds.svg',
                 'reachable/threshold.svg',
@@ -435,6 +435,10 @@ def main():
         execute(work, 'area-average/verify_storm.py')
         execute(work, 'area-average/test_storm_report.py')
         execute(work, 'area-average/test_faces.py')
+        execute(work, 'area-average/test_determinant.py')
+        execute(work, 'area-average/test_joint.py')
+        execute(work, 'area-average/joint.py', report='area-average/joint.txt')
+        execute(work, 'area-average/verify_joint.py')
         execute(work, 'registration-law/check_expected.py')
         execute(work, 'registration-law/risk_figure.py', report='registration-law/means.svg')
         execute(work, 'traffic/test_measure.py')
