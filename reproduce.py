@@ -378,6 +378,7 @@ def main():
         execute(work, 'contact/transfer_summary.py', report='contact/transfer_summary.txt')
         execute(work, 'contact/plot_transfer.py', report='contact/transfer.svg')
         execute(work, 'contact/test_transfer_text.py')
+        execute(work, 'contact/test_recovery_scope.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')

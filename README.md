@@ -130,6 +130,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can the best physical history contradict the reading? | [Feasible histories and constrained errors](contact/AdmissibleResults.md) | `python contact/verify_admissible.py` |
 | Do two possible histories suffice after another time skip? | [Normal maps after drying and washing](contact/ContinuationResults.md) | `python contact/verify_continuation.py` |
 | Does the result hold for an approximate shader? | [Fitted predictions and worst-case error](contact/TransferResults.md) | `python contact/verify_transfer.py` |
+| How much shader error can change the decision? | [Decision margin and prior work](contact/RecoveryScope.md) | `python contact/test_recovery_scope.py` |
 | Can different measurements conceal equally large roughness errors? | [Worst-case comparisons](contact/CoverResults.md) | `python contact/verify_cover.py` |
 | Which site recovered first? | [Recovery without site labels](site-link/Results.md) | `python site-link/measure.py` |
 | How much misalignment changes the winner? | [Shared and separate translations](shift/Results.md) | `python shift/measure.py` |
