@@ -19,6 +19,7 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 The [decision table](SUPPLEMENT.md#411-which-decisions-does-the-evidence-support) separates what the synthetic tests resolve from questions that need real observations or performance measurements.
 
 - **Steadier thickness did not guarantee steadier shading.** In [164 training pairs](penalties/README.md), increasing the penalty on timing sensitivity reduced drift in the thickness response but increased it for roughness and shading normals. The physical solver estimated the thickness response more accurately than all six learned corrections.
+- **The training sample mattered.** Removing one storm pair at a time from scoring preserved the eight-bit shading result in every case. [Refitting without that pair](deletion/Results.md) reversed at least one shading comparison in 38 of 164 cases.
 - **The rounding rule mattered.** Moving only the [shared threshold for frost](offset-sweep/Results.md) reversed the comparison for frost input, roughness and shading normals together over 34.53% of the offset range.
 - **Registration affected which material won.** At eight seconds in a [synthetic contact test](shift/Results.md), both materials beat omission under every shared shift up to 2.5 mm per axis. On each channel considered separately, either material could rank first within that range.
 - **A material can preserve a state error.** The streaming predictor retained substantial frost in [11 of 181 clear histories](coupled/melt.txt), even though the material itself clears perfectly when given zero.
@@ -67,6 +68,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does threshold position affect the comparison? | [Shared rounding](penalties/Shared.md) | `python penalties/test_threshold.py` |
 | Does the mean survive shading? | [Material interpolation](penalties/Interpolation.md) | `python penalties/nonlinear.py` |
 | Did thickness and shading drift change together? | [Pair counts and sensitivity to omissions](penalties/Concentration.md) | `python penalties/influence.py` |
+| What if we also remove the storm from training? | [Paired scores before and after refitting](deletion/Results.md) | `python deletion/refit.py` |
 | Where did the drift increase start? | [From rime to shaded ice](penalties/Path.md) | `python penalties/stages.py` |
 | Does surface detail stay attached when a camera moves? | [Planar reprojection and mask checks](materials/README.md) | `python materials/check.py` |
 | How much appearance error comes from state? | [Crossed comparison](coupled/README.md) | `python coupled/run.py` |

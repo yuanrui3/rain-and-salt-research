@@ -15,6 +15,8 @@ In the original comparison, increasing the interaction weight reduced the sensit
 
 Thickness drift fell in every deletion. With eight-bit frost, roughness drift changed from an increase to a decrease in 36 comparisons. Normal drift did so in 27. Both reversed together in 25. There were no ties. With continuous frost the two material increases reversed together when removing either pair 30 or pair 106. Only pair 30 reversed them when the fits stayed fixed.
 
+![Refitting changed the sign of 36 roughness comparisons and 27 normal comparisons with eight-bit frost. It changed one of each with continuous frost.](deletion.svg)
+
 These are overlapping stress tests on 164 previously examined synthetic pairs. The counts describe the sensitivity of this fitted comparison. They cannot estimate how often an effect occurs in independent weather. Neither the [original failure against the physical solver](../penalties/README.md) nor the test of absolute accuracy changes.
 
 ## Which part of removing a pair mattered?
@@ -45,10 +47,12 @@ python -B deletion/refit.py
 python -B deletion/summarize.py
 python -B deletion/rebuild.py
 python -B deletion/test_report.py
+python -B deletion/figure.py
+python -B deletion/test_figure.py
 ```
 
 The [partition check](partition.py) reconstructs folds independently and tests exclusions. The [refits](refit.py) keep the original assignment, coverage, network, storm order and random feature draws. For all 984 changed fits, two ridge formulations must agree to 10⁻⁹ in corrections and give identical packed bytes. A separate check physically removes the rows before calling the original training routine for the first pair of each fold and indices 0, 30 and 163. It compares predictions, codes, RMS values and signs.
 
 A [full replay](rebuild.py) also recomputes all 164 deletions with the original six objectives and checks all 1,640 full-deletion RMS values and 820 directions. It uses the same solver and data, with separate row selection and score aggregation.
 
-The [second reduction](summarize.py) recomputes all scores for the fixed predictors, checks the two increments in D and rejects six corrupted reports. The [summary](summary.txt) lists the nine transitions per channel in row order L, T, H for scoring alone and column order L, T, H after retraining. The letters mean lower drift, a tie within 10⁻⁹ or higher drift. The final columns identify the extreme additional changes due to refitting. The [table check](test_report.py) verifies the displayed counts and examples.
+The [second reduction](summarize.py) recomputes all scores for the fixed predictors, checks the two increments in D and rejects six corrupted reports. The [summary](summary.txt) lists the nine transitions per channel in row order L, T, H for scoring alone and column order L, T, H after retraining. The letters mean lower drift, a tie within 10⁻⁹ or higher drift. The final columns identify the extreme additional changes due to refitting. The [table check](test_report.py) verifies the displayed counts and examples. The [figure check](test_figure.py) reconstructs all 656 lines from the two RMS values for each condition.

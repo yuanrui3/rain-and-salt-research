@@ -50,6 +50,7 @@ def compare_lines(actual, expected, name):
                 'centroid/results.txt',
                 'site-link/results.txt',
                 'shift/limits.svg',
+                'deletion/deletion.svg',
                 'shift/precision.txt',
                 'drift-terms/allocation.svg',
                 'offset-sweep/share.svg',
@@ -190,6 +191,8 @@ def main():
         execute(work, 'deletion/summarize.py', report='deletion/summary.txt')
         execute(work, 'deletion/rebuild.py')
         execute(work, 'deletion/test_report.py')
+        execute(work, 'deletion/figure.py', report='deletion/deletion.svg')
+        execute(work, 'deletion/test_figure.py')
         execute(work, 'penalties/paired_figure.py', report='penalties/paired.svg')
         execute(work, 'penalties/test_scores.py')
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
