@@ -1,0 +1,115 @@
+# Supporting analyses for the ice and shading study
+
+Return to the [working paper](PAPER.md). Sections A and B examine the pond experiment. Sections C and D use separate synthetic samples. Section E describes what different references can establish.
+
+## A. Mechanism
+
+We ask whether changing the update schedule can change the frost contrast when the underlying state contrast stays fixed. The answer depends on which schedules and states are possible.
+
+On a [finite grid](penalties/Equal.md), 2,774 quadruples had exactly zero drift in the full state contrast. Among them, 1,876 had nonzero drift in continuous frost. Rounding created 40 additional cases and erased none. These counts include combinations that the solver can exclude, such as rime on a fully melted surface. They establish a mechanism without estimating its frequency in weather data.
+
+The [pond solver itself](reachable/Results.md) produced this effect on one constructed weather pair. Changing the final 32 minutes from steps of 8 and 24 minutes to two equal steps shifted rime in both histories by exactly −529/703125. The heat and rime contrasts stayed fixed. Because the ice thicknesses differed, the continuous frost contrast changed by −5.99 × 10⁻⁶. Both material models registered a change with continuous frost. All readings rounded to the same byte, removing the drift. Reversing the two unequal steps also gave zero drift. That last comparison uses the reflected timing of our main experiment, so this example cannot explain its empirical results.
+
+For the uncorrected cell we can [rule out that mechanism under reflected timing](reachable/Reflection.md). With constant forcing and two unequal steps exchanged, suppose the shorter step leaves some rime relaxation unfinished. If both thickness and rime contrasts stay exactly fixed, so must the frost contrast. With positive deposition and relaxation, two intervals of starting heat can give a nonzero shift in ice state. The rime shift distinguishes the intervals and the thickness shift identifies the starting heat within each. The training generator satisfies the rate condition. This implication concerns exact equality and makes no prediction about learned endpoint corrections.
+
+With fixed rates, [a bound on continuous frost drift](reachable/Near.md) also covers small departures from equality. The corresponding guarantee fails for eight-bit frost. For two liquid starting states approaching the same rounding threshold, the drift in thickness contrast approaches zero and the rime contrast stays fixed. Continuous frost drift approaches zero from below, while the stored difference changes by one positive code. The vector solver reproduced this reversal down to an initial gap of 9.54 × 10⁻⁹ mm ice equivalent. The example gives no estimate of frequency or visibility.
+
+In that narrowest floating-point example the [coverage weight](reachable/Material.md) was only 0.000443. The one-code jump produced about 7 × 10⁻⁷ RMS roughness drift with either material. Opening the mask raised that to 0.00158. Coverage therefore matters when interpreting the size of the shading drift.
+
+## B. Sensitivity
+
+The primary comparison changes the penalty on drift in the weather response. Both histories use the same schedule in each contrast.
+
+**What if the histories update at different times?** We [changed only the pairing of the existing predictions](schedule-pairs/Results.md). Each history still used each checkpoint half the time. The thickness response error for the higher interaction weight minus the lower one went from +0.000001284 mm under matched timing to −0.000010818 mm under independent timing. Both errors rose, with a larger increase for the lower weight. The two-second reference gave the same reversal. Switching only storm 153 to opposite timing also reversed the ordering. The coarse solver retained smaller errors than the higher weight on every measure for every subset of such switches. This sensitivity concerns how the histories are compared. The original drift measures and failed joint decision remain unchanged.
+
+### Removing a storm from scoring or from training
+
+![Refitting changed the sign of 36 roughness comparisons and 27 normal comparisons with eight-bit frost. It changed one of each with continuous frost.](deletion/deletion.svg)
+
+![Of the 67 pairs with lower thickness drift, 47 tied on both material drifts with eight-bit frost. With continuous frost, both material drifts fell in 28 pairs and rose in 26.](penalties/paired.svg)
+
+### Tracing the change back to frost
+
+**Why did continuous frost drift rise?** A [decomposition of the same predictions](drift-terms/Results.md) separates changes in the physical contrast from shifts shared by the two histories. Before coverage, the two squared contributions together fell by 9.25 × 10⁻⁹. They also cancelled each other less. The cross term rose by 17.82 × 10⁻⁹, leaving a net increase of 8.58 × 10⁻⁹ in mean squared drift. With reference coverage, the squares alone already increased. Both overall increases reversed when pair 30 was omitted from scoring.
+
+**Could a different path change that explanation?** The two contributions [can switch signs in a constructed example](path-bounds/Plan.md#synthetic-witness). On these 164 pairs, however, the [bounds for every path](path-bounds/Results.md) along which neither thickness nor rime reverses direction give the same conclusion before coverage. The sum of squares fell by at least 7.57 × 10⁻⁹ and the cross term rose by at least 16.15 × 10⁻⁹. The two contributions therefore cancelled each other less under every such rule. The bounds apply to these fitted predictions. They leave the sensitivity to omitting one storm unchanged.
+
+**Which storms accounted for the increase in frost input drift?** With continuous frost, one pair contributed more than the net increase. With eight-bit frost, that pair contributed nothing to the increase. Before applying the coverage mask, we [reconstructed its contribution](penalties/Cancellation.md) by subtracting the sum over the remaining 163 pairs from the full sum. The table shows changes from the lower to the higher interaction weight in summed squared drift. We multiply frost by 255 before squaring so both columns use squared code units.
+
+| Storm pairs | Continuous frost | Eight-bit frost |
+|---|---:|---:|
+| Pair 30 | +0.276872 | 0 |
+| Remaining 163 | −0.185395 | +11 |
+| All 164 | +0.091477 | +11 |
+
+The magnitude of pair 30’s drift rose from 0.646 to 0.833 codes before rounding. After rounding, its magnitude was one code at both weights. The entire rise from 23 to 34 squared codes came from the other 163 pairs collectively. These totals neither identify the sign of the pair's drift nor measure its contribution to the final shading. [Small scoring checks](penalties/test_scores.py) illustrate why the order of rounding, differencing and pooling matters.
+
+## C. Defrost
+
+The windshield experiment compares the change caused by idling with automatic defrost across two weather orders. The baseline predictor knows the order. The augmented predictor also sees a four-bit frost reading on arrival.
+
+We next [changed only the reliability of the saved order flag](flag-reliability/Results.md). At a 10% probability of error per history, independent mistakes gave a smaller interaction error than using five adaptive frost bits alone (0.29872 versus 0.52417) but worse balanced sign accuracy (74.32% versus 76.08%). At 28.125% error the order-aware forecast still had lower interaction error under independent mistakes, yet lost when the two flags were always wrong together. Pairing could not change mean endpoint or action errors at a fixed rate. These are assumed failure probabilities in the two-second replay.
+
+A single flag must apply across the windshield. On [85 of the 512 nights](flag-reliability/Surface.md), two sites favoured opposite error pairings for their normal vectors. Enforcing one pairing per night reduced the range of expected normal errors by only 0.00374% relative to letting each site choose independently. For roughness there was no reduction. The two-second replay thus separates a detectable violation of shared history from its small effect on the aggregate score.
+
+### How lighting and site identity affect the comparison
+
+Under [synthetic lighting](sensitivity/Lighting.md), the same reading reduced shaded interaction error by 31.3–34.4% across three materials, two light groups and two replay steps. A [fitted table with a quadratic term](lookup/README.md) used 894 coefficients and beat the network on endpoint error throughout. Small neural advantages on the interaction under four off-plane lights disappeared when one light was removed in a post hoc check. The table exploited knowledge of the analytic target. No independent photograph entered this comparison.
+
+The [assignment rules](availability/Transfer.md) separate two kinds of exclusion. Each forecast fold excludes 128 whole nights, 32 for each of four surface phases. The scalar model does not receive the phase. Both material fits exclude all four phases during calibration, but the same phases recur across forecast folds. Each phase also selects its own set of sampling locations. Omitting a phase therefore changes the nights and locations together with the surface pattern.
+
+A [site identification test](sensitivity/Sites.md) exchanged entire reference traces between mutually nearest probes. Each exchange applied to both forecasts and all 128 nights using that surface pattern. Across all 12 comparisons, the extra frost reading still lowered shaded interaction error under every allowed exchange pattern. Each of the 8 material rankings with forecast states could reverse under at least one allowed pattern. In 3 of those comparisons, one pair exchange could erase a strict preference. The original labels are known. The test measures sensitivity to losing them, without estimating how often such errors occur.
+
+With [balanced lighting histories](display/Order.md), the arrival reading still reduced interaction error in all 12 comparisons across the full range of common two-frame blend weights. With replay states, the table retained its advantage over the neural material in all four comparisons. With forecast states, changing the previous light and blend weight could reverse six of eight material rankings. Bounds were inconclusive for the other two. These are numerical results for a linear blend on the same synthetic nights. They do not quantify visible differences.
+
+[Who chooses the light?](display/Scope.md) The forecast using the arrival reading won all 12 comparisons under any single mixture shared across all nights and sites within each light group. Allowing one direction per night, selected using that night's errors and applied to all 64 sites, could reverse all 12 rankings without blending. For the two materials evaluated with forecast states, even one fixed direction for the whole study could reverse the ranking in each of eight comparisons. These are worst cases selected separately for each comparison. They do not estimate how frequently a camera or renderer encounters them.
+
+With [uniform random light choices](sampling/README.md) independent of the errors, the forecast using the arrival reading won all 12 comparisons under every global and four-fold assignment. With one independent draw per night in each light group, the probability of losing any of these strict wins was bounded above by 10⁻⁹⁹. Material rankings were more fragile. At least one table versus network ranking reversed in 14 of 32 global assignments (43.75%) and 759,852 of 1,048,576 fold assignments (72.47%). A [sixth-moment calculation](moments/README.md) puts the probability of at least one strict material reversal under nightly draws at **15.18% or more**. Its exact value remains unknown. These probabilities describe light selection on fixed synthetic responses.
+
+## D. Registration
+
+We compare the network and fitted table on roughness and normal vectors at simulation times of eight and twelve seconds. A single translation of up to 2.5 mm per axis moves the reference for all four comparisons.
+
+**Could the same shift favour one material throughout?** We [kept one reference offset](shared-shift/Results.md) across both channels and both active times. At perfect alignment the table won all four comparisons. Across the square of allowed translations, the table kept that four-way lead on 0.004% to 0.006% of the area. The network won all four on 27.693% to 27.716%. Only nine of the 16 strict ranking patterns were possible. The two materials still beat omission throughout the square. Area measures sensitivity to displacement. Estimating how often a ranking changes in practice would require the distribution of registration errors.
+
+![Shared reference shifts that favour one material at eight seconds need not do so at twelve seconds.](shared-shift/alignment.svg)
+
+**Can separate error histograms tell us how often the network wins?** We [kept each shift coordinate uniform](registration-law/Results.md) over the same range. Independent coordinates gave the network all four wins with probability 27.69–27.72%. With the same marginal distributions, one pairing of coordinates gave zero such wins and another gave 123/256 (48.05%). Even with independent fair signs, two ways of pairing the magnitudes gave 20.70% and 34.38%. Both had zero correlation. These constructions show why a calibration record should retain horizontal and vertical residuals together. They do not estimate the distribution of any camera's errors.
+
+**Can a material win on average without ever winning all four comparisons together?** Under the pairing with zero probability of a simultaneous neural win, [the network had smaller expected squared error](registration-law/Means.md) on each channel at both times. With each shift coordinate still uniform over ±2.5 mm, even arbitrary dependence could change each mean difference by less than 24% of its independent magnitude. No mean could reverse or tie. The result depends on the marginal distributions. At perfect alignment the table won throughout. We have no evidence these small synthetic differences are visible.
+
+![Expected reductions in material error stay positive under all pairings with the specified uniform marginals.](registration-law/means.svg)
+
+## E. Measurement
+
+### A moving target and a fixed target
+
+The reference matters when measuring drift. In a [separate check](penalties/Conditional.md), we gave each material and the analytic target the same four frost codes. Across 6,906,894 ordered quadruples with unchanged input contrast, the base produced zero drift but missed the target’s changing response. Its RMS errors in roughness and normal drift were 0.009881 and 0.003876. The neural material changed more and had smaller errors of 0.000372 and 0.000539. Here the target follows the supplied inputs. In the storm comparison the reference for each history is fixed, so faithfully rendering a spurious state change still counts against the full system.
+
+A [fitted 24-knot table](penalties/Choice.md) changed the conclusion by channel. Its roughness drift error was smaller than the network’s (0.000070 versus 0.000372 RMS), while its normal drift error was larger (0.000595 versus 0.000539 RMS). Both rankings held for shifts of one code. This test uses one surface phase and an analytic target whose structure informed the table design.
+
+An [earlier windshield test](lookup/README.md) asked a different question. With reference states in two groups of 128 nights each, the table had smaller errors on all four measures. These were endpoint roughness and normal angle after idling, plus the signed roughness responses to weather order and to idling with defrost. On longer nights with predicted state, the intervals for the two response differences included zero. The code comparison above measures a difference of normal vectors across histories and schedules. A smaller angular error at one endpoint need not predict a smaller error in that difference. The two tests also used different inputs, so we cannot isolate the effect of the metric.
+
+### Sequential and simultaneous lights
+
+A measurement can introduce a third source of variation. [Kim, Wilburn and Ben-Ezra, Eq. 4](https://www.microsoft.com/en-us/research/wp-content/uploads/2010/09/Kim-ECCV-final.pdf#page=3) model changing orientation at fixed reflectance. [Gu et al., §4](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=3) discuss the need to capture changing materials quickly. In our [synthetic check](contact/Sweep.md), a flat surface brightened while four lights fired in sequence. In 8 of 24 orders, a tilted surface with constant diffuse gain could explain the same readings. In one such order, the [three-light predictor](contact/Withheld.md) reproduced 4 of 4 excluded readings exactly and got 0 of 4 simultaneous targets right. A good prediction under a new light can therefore preserve a timing error. To interpret a signed difference between histories, establish a common measurement time independently of the solver schedule.
+
+### Observations between wheel passes
+
+Observation spacing alone can hide a discrepancy. In a [field survey of repeated wheel passes](traffic/README.md), the LKT plot's measured surface volume never increased at ten-pass checkpoints. Between passes 25 and 30 it rose by 8 L. A nonincreasing curve needs at least 3.5 L of extra tolerance per observation after allowing for printed precision. This concerns measurement schedules. It cannot identify a physical cause or test a solver.
+
+[Allowing a constant offset after uphill passes](pass-direction/Results.md) reduced the LKT discrepancy to 3 L on the positive-pass schedule. All optimal offsets were between −8 and −1 L. Requiring that the average loss per pass also never increase changed the optimal offset to +7.675 L. Under this stronger assumption one offset required 4.317 L more tolerance than separate curves for the two directions. The gap was zero on the other two plots. The inferred sign therefore depends on the assumed damage law.
+
+### Snow and the detector response
+
+**What do measured surfaces tell us?** In [laboratory measurements of snow](snow-angle/Results.md) at 700 nm, all nine complete angular sweeps passed the [within-view tests](joint-shape/Results.md) at 1% error per reading. But a [pair of viewing angles](cross-view/Results.md) exposed a limitation. At the nominal directions, no mixture of the specified flat GGX lobes and constant diffuse reflection could match both readings within 5% for any of the three specimens.
+
+This conclusion depends on the detector. Inside a 2.05° half-angle, [unrestricted angular weights](receiver/Results.md) allow all three pairs to fit at 5%. If the [mean ray points along each nominal axis](centroid/Results.md), all three again exclude the model. Even the closest specimen requires more than 5.44% adjustment to at least one reading. Allowing a mean displacement of one tenth of the tangent radius leaves that specimen unresolved. The true detector response is unknown. This retrospective check constrains one reflection law. It does not compare learned and conventional shading on real snow.
+
+### Rainfall history and soil measurements
+
+In a [repeated rainfall experiment](rainfall-memory/Results.md), the last five events each delivered 20 mm. For each of nine soil groups, we allowed three fixed predictions of surface height standard deviation, one for each possible tray, with free reassignment at every observation. The smallest achievable worst discrepancy ranged from 0.095 to 1.045 mm. Three predictions fit the surface area ratio exactly in three groups. These are bounds on recorded relief. Measurement uncertainty, elapsed time and accumulated dose prevent a causal interpretation of order.
+
+In a [retrospective transfer test](rainfall-memory/Transfer.md), we kept one early survey and added the average change observed in two other textures under the same preparation and rain schedule. Across 27 targets two to four events later, mean absolute error in height standard deviation was 0.576 mm, against 0.772 mm using the other textures' mean directly and 1.283 mm keeping the survey unchanged. Only one of three held textures improved against both controls. Refreshing the survey one event before each target reduced mean error to 0.188 mm but worsened eight predictions. One early transfer predicted an impossible surface area ratio below one. The donor trajectories include the target event. This tests transfer under a known schedule.
+
+A [soil study](soil-colour/Results.md) illustrates how hard it can be to test whether an extra state variable helps. We grouped 679 mean spectra of one sample by the moisture reported at 2 cm depth. We allowed each group its own spectral shape and each observation an arbitrary brightness. At 470, 550 and 650 nm, 2 of 127 groups with repeated readings required more than 5% relative error in at least one band. Adding temperature reduced the required tolerance below 0.4% but left just five pairs. In a [retrospective comparison](repeat-support/Results.md) preserving the number of pairs at each moisture reading, all three possible partitions tied. The pair setting the worst error was unavoidable. This score cannot show whether temperature helps predict the spectrum.

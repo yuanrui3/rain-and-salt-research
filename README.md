@@ -8,7 +8,7 @@ Take two windshields through the same rain and cold. Reverse the order of those 
 
 This is the first evaluation pair, number 512, from the [synthetic windshield data](DATA.md). It illustrates what can go wrong when a predictor loses event order. All aggregate results below include both branches of every eligible pair.
 
-[Working paper](PAPER.md) · [Supplementary evidence](SUPPLEMENT.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
+[Working paper](PAPER.md) · [Supporting analyses](Appendices.md) · [Supplementary evidence](SUPPLEMENT.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
 
 ## What we found
 

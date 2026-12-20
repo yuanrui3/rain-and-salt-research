@@ -55,9 +55,7 @@ def images(fields):
 
 
 def run():
-    paper = HERE.parent/'PAPER.md'
-    if not paper.exists():
-        paper = HERE.parent/'Manuscript.md'
+    paper = HERE.parent/'Appendices.md'
     texts = [(HERE/'Results.md').read_text(),paper.read_text(),(HERE/'results.txt').read_text()]
     validate(*texts)
     for i,a,b in ((0,'39,832','39,831'),(0,'3,131','3,130'),(1,'27.693%','27.694%'),

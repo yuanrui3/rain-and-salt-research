@@ -15,7 +15,21 @@ def reject(text, reason):
 
 
 def run():
-    paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
+    main = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
+    appendix = (check.ROOT/'Appendices.md').read_text(encoding='utf8')
+    for source, extra, reason in (
+        (main.replace('#a-mechanism', '#b-sensitivity'), appendix, 'appendix link'),
+        (main, appendix.replace('## D. Registration', '## D. Shift'), 'appendix heading'),
+        (main, appendix.split('## E. Measurement')[0], 'appendix count'),
+    ):
+        try:
+            check.assemble(source, extra)
+        except ValueError as error:
+            if not str(error).startswith(reason):
+                raise
+        else:
+            raise AssertionError('Accepted broken appendix structure')
+    paper = check.read_article()
     check.check(paper)
     changes = [
         ('165 interior sites','221 interior sites','claim'),

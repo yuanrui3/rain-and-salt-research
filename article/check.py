@@ -721,6 +721,26 @@ def registration(results):
           'all three methods tied.', 'They do not measure camera accuracy or human perception.')
 
 
+def assemble(main, appendix):
+    """Check claims within their own sections even after splitting the paper."""
+    titles = ('A. Mechanism', 'B. Sensitivity', 'C. Defrost',
+              'D. Registration', 'E. Measurement')
+    blocks = appendix.split('\n## ')[1:]
+    need(len(blocks) == len(titles), 'appendix count')
+    for title, block in zip(titles, blocks):
+        heading, _, body = block.partition('\n')
+        need(heading == title and body.strip(), 'appendix heading ' + title)
+        link = '(Appendices.md#' + title.lower().replace('. ', '-') + ')'
+        need(main.count(link) == 1, 'appendix link ' + title)
+        main = main.replace(link, link + '\n\n' + body.strip() + '\n\n')
+    return main
+
+
+def read_article():
+    return assemble((ROOT/'PAPER.md').read_text(encoding='utf8'),
+                    (ROOT/'Appendices.md').read_text(encoding='utf8'))
+
+
 def check(text):
     def section(start, end):
         need(text.count(start) == text.count(end) == 1, start)
@@ -742,5 +762,5 @@ def check(text):
 
 
 if __name__ == '__main__':
-    check((ROOT/'PAPER.md').read_text(encoding='utf8'))
+    check(read_article())
     print('PASS article tables, schedule effects, history, sign counts and lighting comparisons')

@@ -49,9 +49,7 @@ def check():
         phrase = f'{value:,} of {total[-1]:,} ({100*value/total[-1]:.4f}%)'
         assert phrase in report
     assert 'All three partitions in the narrower set tied' in report
-    paper = HERE.parent/'PAPER.md'
-    if not paper.exists():
-        paper = HERE.parent/'Manuscript.md'
+    paper = HERE.parent/'Appendices.md'
     assert 'all three possible partitions tied' in paper.read_text()
     print('PASS choice counts, five-pair totals, rank ties and manuscript claims')
 

@@ -133,7 +133,7 @@ def verify(texts, evidence):
 
 
 def test():
-    texts = (read('PAPER.md'), read('SUPPLEMENT.md'), read('centroid/Results.md'))
+    texts = (read('Appendices.md'), read('SUPPLEMENT.md'), read('centroid/Results.md'))
     evidence = study_evidence(), tables()
     verify(texts, evidence)
     edits = [(0, '5.44%', '5.45%'), (0, 'leaves that specimen unresolved', 'rules out that specimen'),
