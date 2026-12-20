@@ -87,6 +87,8 @@ The higher weight reduced thickness drift relative to both weighting controls. I
 
 The magnitude of pair 30’s drift rose from 0.646 to 0.833 codes before rounding. After rounding, its magnitude was one code at both weights. The entire rise from 23 to 34 squared codes came from the other 163 pairs collectively. These totals neither identify the sign of the pair's drift nor measure its contribution to the final shading. [Small scoring checks](penalties/test_scores.py) illustrate why the order of rounding, differencing and pooling matters.
 
+**Does the eight-bit result depend on the rounding convention?** In a [shared threshold sweep](offset-sweep/Results.md), the higher penalty increased all three drifts together over 40.33% of the offset range and reduced all three over 34.53%. The remainder contained mixed signs or ties. We changed only the threshold for predicted frost. These percentages measure sensitivity to one numerical choice on fixed predictions. They are not probabilities over storms.
+
 ### 3.2 Earlier readings primarily reduced a shared error
 
 In a [separate development comparison](development/README.md), a physical estimator inferred local wind exposure in 96 new synthetic storms at 16 new sites. It compared either the last reading or three hourly readings with a bank of 4,096 candidates. Each reading contained quantized coverage, thickness and frost. We replayed the same two future weather blocks in both orders, followed by a common ending, for each estimate.
