@@ -52,6 +52,7 @@ def compare_lines(actual, expected, name):
                 'shift/limits.svg',
                 'shared-shift/results.txt', 'shared-shift/alignment.svg', 'shared-shift/detail.svg',
                 'registration-law/results.txt', 'registration-law/dependence.svg',
+                'registration-law/expected.txt', 'registration-law/means.svg',
                 'schedule-pairs/pairing.svg',
                 'deletion/deletion.svg',
                 'soil-colour/intervals.svg', 'soil-colour/results.txt',
@@ -393,6 +394,11 @@ def main():
         execute(work, 'registration-law/calibrate.py', report='registration-law/results.txt')
         execute(work, 'registration-law/check_laws.py')
         execute(work, 'registration-law/figure.py', report='registration-law/dependence.svg')
+        execute(work, 'registration-law/test_quadrature.py')
+        execute(work, 'registration-law/test_expected.py')
+        execute(work, 'registration-law/expected.py', report='registration-law/expected.txt')
+        execute(work, 'registration-law/check_expected.py')
+        execute(work, 'registration-law/risk_figure.py', report='registration-law/means.svg')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')

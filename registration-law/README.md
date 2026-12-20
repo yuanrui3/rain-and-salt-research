@@ -14,7 +14,7 @@ Each marginal gives probability one half to the central interval, so the joint e
 
 The [experiment](Plan.md) asks how much this distinction matters for [the contact maps](../shared-shift/Results.md). Those maps measure changes in shading normals and roughness after a stamp. The earlier area bounds describe independent uniform offsets. Here we allow the same uniform marginals to occur together in other ways. [Results and figure](Results.md) show two explicit distributions with the same marginals.
 
-The [expected error design](Risk.md) asks whether the pairing can also reverse the sign of the mean loss difference. Run `python -B registration-law/test_risk.py` for the invented controls. No new material scores are reported in this design.
+The [expected error design](Risk.md) asks whether the pairing can also reverse the sign of the mean loss difference. [All four expected errors](Means.md) favour the network even under a pairing with zero simultaneous wins. The report includes exact checks and reproduction commands.
 
 ## Why the boundary matters
 
