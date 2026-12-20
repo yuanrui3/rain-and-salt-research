@@ -309,6 +309,7 @@ def main():
         execute(work, 'contact/test_zones.py')
         execute(work, 'contact/zones.py', report='contact/zones.txt')
         execute(work, 'contact/test_zone_table.py')
+        execute(work, 'contact/test_appearance.py')
         execute(work, 'contact/test_class_oracle.py')
         execute(work, 'contact/return_loss.py', report='contact/return_loss.txt')
         execute(work, 'contact/check_loss.py')
