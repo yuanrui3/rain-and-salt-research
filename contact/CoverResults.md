@@ -34,6 +34,8 @@ This example shows why the last comparison remains open. For Final, the [two end
 
 Across the original 312 comparisons, the three rules together now certify 149 ties and 162 strict orderings. These are consequences of one known analytic material and a predictor allowed to return any signed response vector. A predictor constrained to a physically possible history may behave differently.
 
+A [subsequent argument](LastInterval.md) combines the five segments at +2 cm with a bound on how quickly roughness can change. The table above records the coverage test alone.
+
 ## Reproduction
 
 Run `python -B contact/cover_report.py` from the repository root and compare with [cover.txt](cover.txt). Each row gives centre, comparison design, diameter, segment counts, two coverage flags, decision and any uncovered endpoints. The [calculation](cover_report.py) uses rational vertices. Run `python -B contact/verify_cover.py` for the [independent elimination check](verify_cover.py) using the event replay, `python -B contact/test_endpoint_cover.py` for invented controls and `python -B contact/test_cover_text.py` for the table.

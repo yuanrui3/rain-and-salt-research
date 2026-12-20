@@ -351,6 +351,8 @@ def main():
         execute(work, 'contact/cover_report.py', report='contact/cover.txt')
         execute(work, 'contact/verify_cover.py')
         execute(work, 'contact/test_cover_text.py')
+        execute(work, 'contact/test_last_interval.py')
+        execute(work, 'contact/test_admissible.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')
