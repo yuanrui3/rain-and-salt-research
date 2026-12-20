@@ -6,7 +6,7 @@ from study import CUTS, classify, check_decision, loss, readings, display
 
 def synthetic():
     examples = [F(1),F(11,10),F(2)]
-    for t,l,u in product(CUTS,examples,examples):
+    for t,l,u in product((F(0), *CUTS),examples,examples):
         if l>u:
             continue
         for x in (F(1),F(10),l*(1+t)/(1-t),u*(1+t)/(1-t)):
@@ -18,6 +18,9 @@ def synthetic():
             # Reverse the readings and invert the directed restriction.
             assert loss(x,F(1),u)==max(F(0),(x/u-1)/(x/u+1))
             assert loss(F(1),x,1/u)==0 or loss(x,F(1),u)==0
+    check_decision(F(3),F(2),F(2),F(2),F(0),'compatible')
+    check_decision(F(3),F(2),F(3,2),F(2),F(0),'unresolved')
+    check_decision(F(3),F(2),F(1),F(5,4),F(0),'excluded')
     assert classify(F(1),F(1),F(1),F(1),F(0))=='compatible'
     assert classify(F(100),F(1),F(1),F(2),F(1,2))=='excluded'
     assert classify(F(5,4),F(1),F(5,4),F(3,2),F(0))=='unresolved'

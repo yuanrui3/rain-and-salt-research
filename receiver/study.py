@@ -55,7 +55,9 @@ def check_decision(x,y,l,u,t,decision):
     assert 0<=a<=b<=loss(x,y,F(1))
     if a>t:
         assert decision=='excluded'
-    elif b<t or loss(x,y,F(1))<=t:
+    # At zero tolerance the clipped loss b cannot distinguish an exact
+    # boundary from a strict crossing. Preserve that sign for this check.
+    elif b<t or (t==0 and x<l*y) or loss(x,y,F(1))<=t:
         assert decision=='compatible'
     else:
         assert decision=='unresolved'
