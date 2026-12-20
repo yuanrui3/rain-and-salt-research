@@ -540,6 +540,8 @@ def main():
         execute(work, 'spill/datum.py', report='spill/datum.txt')
         execute(work, 'spill/audit_datum.py')
         execute(work, 'spill/test_datum_report.py')
+        execute(work, 'spill/test_robust_site.py')
+        execute(work, 'spill/check_pointwise.py')
         execute(work, 'spill/test_clock_bound.py')
         execute(work, 'spill/audit_clock_fit.py')
         execute(work, 'spill/clock_figure.py', report='spill/clock.svg')
