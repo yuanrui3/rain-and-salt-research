@@ -107,7 +107,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 1e-9
     if name == 'penalties/stages.txt':
         atol, rtol = 1e-15, 1e-9
-    if name in ('cancellation/results.txt', 'schedule-pairs/results.txt', 'flag-reliability/results.txt'):
+    if name in ('cancellation/results.txt', 'schedule-pairs/results.txt',
+                'flag-reliability/results.txt', 'flag-reliability/spatial.txt'):
         atol, rtol = 1e-12, 0.
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -428,6 +429,9 @@ def main():
         execute(work, 'flag-reliability/reliability.py', report='flag-reliability/results.txt')
         execute(work, 'flag-reliability/check_curves.py')
         execute(work, 'flag-reliability/figure.py', report='flag-reliability/thresholds.svg')
+        execute(work, 'flag-reliability/test_surface.py')
+        execute(work, 'flag-reliability/surface.py', report='flag-reliability/spatial.txt')
+        execute(work, 'flag-reliability/check_surface.py')
         execute(work, 'chronology/weights.py', report='chronology/weights.txt')
         execute(work, 'availability/test_evidence.py', report='availability/results.txt')
         execute(work, 'availability/boundary.py', report='availability/boundary.txt')

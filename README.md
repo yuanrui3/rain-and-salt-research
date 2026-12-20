@@ -88,6 +88,8 @@ The [article checks](article/check.py) compare numerical claims with the release
 | How much action information does a frost reading lose? | [Snapshot error bounds](memory/README.md) | `python memory/bound.py` and `python memory/audit.py` |
 | How well do the codes predict action responses? | [Fold-excluded forecasts](forecast/README.md) | `python forecast/study.py` and `python forecast/audit.py` |
 | Does the frost reading help once order is known? | [Matched input controls](chronology/README.md) | `python chronology/study_controls.py` |
+| How reliable must the order flag be? | [Paired flag errors](flag-reliability/Results.md) | `python flag-reliability/reliability.py` |
+| Can sites on one surface disagree? | [Common history across a windshield](flag-reliability/Surface.md) | `python flag-reliability/surface.py` |
 | Can a shading error offset a forecast error? | [Signed errors at fixed points](cancellation/README.md) | `python cancellation/measure.py` |
 | Can a changing comparison set reverse the trend? | [Fixed anchor analysis](support/README.md) | `python support/compare.py` |
 | What is known about an independent melt sequence? | [Source and timing audit](flash/README.md) | `python flash/offline.py` |
