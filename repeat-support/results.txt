@@ -1,0 +1,3 @@
+control lower equal higher fit_5_percent total inclusive_share fit_share
+total 26540011 1740656 5008927435 4717259352 5037208102 28280667/5037208102 2358629676/2518604051
+within 0 3 0 3 3 1 1

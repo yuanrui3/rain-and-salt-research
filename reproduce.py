@@ -52,6 +52,7 @@ def compare_lines(actual, expected, name):
                 'shift/limits.svg',
                 'deletion/deletion.svg',
                 'soil-colour/intervals.svg', 'soil-colour/results.txt',
+                'repeat-support/results.txt',
                 'shift/precision.txt',
                 'drift-terms/allocation.svg',
                 'offset-sweep/share.svg',
@@ -186,6 +187,9 @@ def main():
         execute(work, 'soil-colour/tables.py')
         execute(work, 'soil-colour/test_report.py')
         execute(work, 'repeat-support/test_matching.py')
+        execute(work, 'repeat-support/test_ledger.py')
+        execute(work, 'repeat-support/ledger.py', report='repeat-support/results.txt')
+        execute(work, 'repeat-support/test_report.py')
         execute(work, 'subdivision/compare.py', report='subdivision/results.txt')
         execute(work, 'subdivision/verify.py')
         execute(work, 'observations/study.py', report='observations/results.txt')
@@ -344,6 +348,7 @@ def main():
         execute(work, 'site-link/audit.py')
         execute(work, 'site-link/test_tables.py')
         execute(work, 'shift/test_geometry.py')
+        execute(work, 'shared-shift/test_area.py')
         execute(work, 'shift/measure.py', report='shift/results.txt')
         execute(work, 'shift/audit.py')
         execute(work, 'shift/figure.py', report='shift/limits.svg')

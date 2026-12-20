@@ -651,7 +651,9 @@ Only 300 of 679 observations shared their reported moisture value with another r
 
 ![For two records with equal probe readings, the ratios compatible with five percent band error do not overlap.](soil-colour/intervals.svg)
 
-Adding temperature reduced the required tolerance to below 0.4%, but only ten observations still belonged to repeated groups. This comparison cannot establish a predictive benefit of temperature. There is no controlled reversal of weather order. We have no independent measurement of surface moisture. A mean spectrum cannot verify the attachment of shading detail to a site.
+Adding temperature reduced the required tolerance to below 0.4%, but only ten observations still belonged to repeated groups. We [checked this change retrospectively](repeat-support/Results.md) by counting all ways to form five disjoint pairs with equal reported moisture within each pair. Of 5,037,208,102 partitions, 28,280,667 (0.5614%) matched or improved on the observed maximum error. At the original 5% tolerance, 93.6483% passed.
+
+Fixing the number of pairs at each moisture reading left only three partitions. Four pairs were fixed, including the one that set the largest error. Every choice for the remaining pair had smaller error. All three partitions therefore tied. These are counts of ways to group the same records. They cannot establish predictive benefit or isolate temperature from the timing of observations. There is no controlled reversal of weather order, independent surface moisture measurement or site-level shading reference.
 
 ## 6. Reproduction and limitations
 
