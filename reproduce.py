@@ -314,6 +314,7 @@ def main():
         execute(work, 'contact/appearance.py', report='contact/appearance.txt')
         execute(work, 'contact/check_appearance.py')
         execute(work, 'contact/test_appearance_report.py')
+        execute(work, 'contact/test_shared_depth.py')
         execute(work, 'contact/test_class_oracle.py')
         execute(work, 'contact/return_loss.py', report='contact/return_loss.txt')
         execute(work, 'contact/check_loss.py')
