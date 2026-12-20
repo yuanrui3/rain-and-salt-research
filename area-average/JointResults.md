@@ -6,7 +6,7 @@
 
 ## What changes when the lamps shine together?
 
-A lamp can brighten one site while another lamp dims it relative to the previous schedule. Adding signals before measuring drift allows these changes to cancel. Averaging squared drift after evaluating each lamp separately removes that possibility. We compared the two operations on the same 164 synthetic weather pairs and the same 16 sites. Each mixture kept a single set of nonnegative weights summing to one across all sites, schedules, histories and methods.
+At the same site, changing the schedule can increase the wet-first minus dry-first intensity under one lamp and decrease it under another. Adding signals before measuring drift allows these changes to cancel. Averaging squared drift after evaluating each lamp separately removes that possibility. We compared the two operations on the same 164 synthetic weather pairs and the same 16 sites. Each mixture kept a single set of nonnegative weights summing to one across all sites, schedules, histories and methods.
 
 The gap is the higher weight's mean squared drift minus the lower weight's mean squared drift, in units of 10⁻⁹ squared signal. The first three numeric columns add lamp signals before scoring. The last column averages separate scores with equal lamp weights. All sites retain their individual measurements.
 
