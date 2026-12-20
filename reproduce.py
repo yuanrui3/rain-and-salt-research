@@ -493,6 +493,8 @@ def main():
         execute(work, 'sampling/verify.py')
         execute(work, 'moments/witness.py')
         execute(work, 'traffic/test_support.py')
+        execute(work, 'trampling/test_visits.py')
+        execute(work, 'trampling/visits.py', report='trampling/visits.txt')
         execute(work, 'snow-angle/test_order.py')
         execute(work, 'snow-angle/measure.py', report='snow-angle/counts.txt')
         execute(work, 'snow-angle/test_report.py')

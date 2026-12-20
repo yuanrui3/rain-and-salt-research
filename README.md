@@ -125,6 +125,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | How much choice remains after matching temperature? | [Five soil pairs and the effect of fixing the moisture groups](repeat-support/Results.md) | `python repeat-support/ledger.py` |
 | Is the mean detector direction enough? | [Bounds without symmetry](centroid/Results.md) | `python centroid/measure.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
+| Can one batch reproduce five visits? | [Action timing and two recovery rates](trampling/Timing.md) | `python trampling/test_visits.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |

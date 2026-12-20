@@ -16,6 +16,8 @@ In a separate synthetic stamp experiment, averaging the responses of two possibl
 
 Imagine two ponds after the same final hour of weather. One received rain before a cold spell. The other received the same events in reverse. A model that always predicts their average thickness will erase any difference. A model that adds the same error to both ponds will preserve the difference exactly. A third model could give a different answer just because the player paused halfway through the hour.
 
+The timing of an action has a different role from the timing of a solver update. In a [constructed trail example](trampling/Timing.md), one batch of five passes cannot reproduce both losses left by five spaced visits. Even the best batch time misses one normalized response by at least 0.04835. Subdividing the recovery intervals while keeping the visits fixed leaves both responses unchanged. This distinction follows from the assumed two recovery rates. We have no estimate of that discrepancy in a real forest.
+
 These are distinct errors. To separate them, we hold the initial state and forcing fixed within each history, then change the update schedule. We evaluate the same contrast first in physical state and then in material properties. Our main question is whether a training objective that improves the stability of the first contrast also improves the second. A storm contributes to its own score and to the fits used for other storms. We test how much that second role matters by removing the storm from both scoring and training. We also ask when past observations help recover the contrast and whether its consequences extend to an action.
 
 ### Relation to prior work
