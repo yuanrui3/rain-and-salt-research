@@ -262,6 +262,7 @@ def main():
         execute(work, 'snow-angle/test_order.py')
         execute(work, 'snow-angle/measure.py', report='snow-angle/counts.txt')
         execute(work, 'snow-angle/test_report.py')
+        execute(work, 'angular-shape/test_shape.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
