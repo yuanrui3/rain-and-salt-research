@@ -42,6 +42,12 @@ There is also a failure case if the independence assumption is dropped. In the f
 
 The minimizing terrain can depend on the site. Even if every site individually permits a tie, simultaneous ties need not be possible. Do not add site minima to get the fewest affected histories on a common terrain. The argument also loses its independence guarantee if several vertices share a height error or several crests move together.
 
+## Related geometric questions
+
+[Driemel et al.](https://doi.org/10.20382/jocg.v4i1a3) study drainage and watershed uncertainty under interval elevations. [Rav, Lowe and Agarwal](https://pure.au.dk/portal/en/publications/flood-risk-analysis-on-terrains/) estimate flooding probabilities over uncertain terrains given rainfall. [Arge et al.](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SWAT.2020.6) support sea-rise queries with changing forecasts and terrain edits. Here the water history is given. We ask if two opening schedules leave different moisture at one point under every common assignment of the signs. We claim no priority for uncertain terrain analysis, dynamic flooding queries or the general idea of separating independent variables.
+
+## Checks
+
 Run `python spill/test_robust_site.py` for the two analytical examples and 729 invented triangle configurations. The test compares the possible threshold pairs with all 64 sign assignments per triangle when p < c. For the distinct threshold cases it checks 5,500 histories and opening times by forward replay. These are numerical checks of a discrete threshold model. They do not estimate channel flow, perceptibility or the cost of integrating the method in a renderer.
 
 As a post hoc check, `python spill/check_pointwise.py` computes the guaranteed differences from the eight fields on the original bank graph. It then compares those decisions against the full sign enumeration. It reproduced all 5,760 history–site decisions, including the six guaranteed differences. This verifies the same previously observed outcomes using a separate calculation.
