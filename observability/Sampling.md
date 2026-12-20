@@ -26,6 +26,8 @@ This rule covers linear averages of the same observable in registered coordinate
 
 If one calibrated probe averages a bounded scalar, [bound the desired average or contrast](Band.md) as a separate sensitivity calculation. The result preserves cancellation on overlapping supports. Keep the original direct comparison decision visible.
 
+If a fixed timing offset is uncertain, [test the allowed delays jointly](Clock.md). Two exact matches at different delays can be incompatible on the same instrument.
+
 The [Finse archive check](Finse.md) illustrates why counts alone cannot establish simultaneous coverage by three cameras.
 
 ## Reproduction
