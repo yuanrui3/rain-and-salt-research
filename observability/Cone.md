@@ -23,7 +23,7 @@ Assume a flat surface, a circular sample of radius 5 cm, a 12.5° half-angle and
 | 40° | 3.56 | 4.64 | 0.2355 |
 | 50° | 4.69 | 7.29 | 0.3324 |
 
-At 50° the fixed-distance footprint fits. The fixed-height footprint extends beyond the model tray. The last column describes **unclipped** ellipses. It does not characterize a reading after clipping the support to the tray, renormalizing weights or admitting background.
+At 50° the fixed-distance footprint fits. The fixed-height footprint extends beyond the model tray. The last column describes **unclipped** ellipses. It does not characterize a reading after clipping the support to the tray, renormalizing weights or admitting background. Under [uniform sensitivity per solid angle](Angular.md) the same centred edge gives equal readings, even as a different static pattern gives a larger discrepancy.
 
 ## Calculation
 
