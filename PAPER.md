@@ -158,6 +158,10 @@ At eight seconds, both the network and the fitted table beat omission on both ch
 
 At twelve seconds the unstamped field was constant, so separate translations and a shared translation gave identical bounds. Before stamping, after removal and after record eviction, all three methods tied. These distances quantify sensitivity to registration in a constructed field. They do not measure camera accuracy or human perception.
 
+**Could the same shift favour one material throughout?** We [kept one reference offset](shared-shift/Results.md) across both channels and both active times. At perfect alignment the table won all four comparisons. Across the square of allowed translations, the table kept that four-way lead on 0.004% to 0.006% of the area. The network won all four on 27.693% to 27.716%. Only nine of the 16 strict ranking patterns were possible. The two materials still beat omission throughout the square. Area measures sensitivity to displacement. Estimating how often a ranking changes in practice would require the distribution of registration errors.
+
+![Shared reference shifts that favour one material at eight seconds need not do so at twelve seconds.](shared-shift/alignment.svg)
+
 ## 4. Interpretation and limits
 
 The reference matters when measuring drift. In a [separate check](penalties/Conditional.md), we gave each material and the analytic target the same four frost codes. Across 6,906,894 ordered quadruples with unchanged input contrast, the base produced zero drift but missed the target’s changing response. Its RMS errors in roughness and normal drift were 0.009881 and 0.003876. The neural material changed more and had smaller errors of 0.000372 and 0.000539. Here the target follows the supplied inputs. In the storm comparison the reference for each history is fixed, so faithfully rendering a spurious state change still counts against the full system.

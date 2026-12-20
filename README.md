@@ -21,7 +21,7 @@ The [decision table](SUPPLEMENT.md#411-which-decisions-does-the-evidence-support
 - **Steadier thickness did not guarantee steadier shading.** In [164 training pairs](penalties/README.md), increasing the penalty on timing sensitivity reduced drift in the thickness response but increased it for roughness and shading normals. The physical solver estimated the thickness response more accurately than all six learned corrections.
 - **The training sample mattered.** Removing one storm pair at a time from scoring preserved the eight-bit shading result in every case. [Refitting without that pair](deletion/Results.md) reversed at least one shading comparison in 38 of 164 cases.
 - **The rounding rule mattered.** Moving only the [shared threshold for frost](offset-sweep/Results.md) reversed the comparison for frost input, roughness and shading normals together over 34.53% of the offset range.
-- **Registration affected which material won.** At eight seconds in a [synthetic contact test](shift/Results.md), both materials beat omission under every shared shift up to 2.5 mm per axis. On each channel considered separately, either material could rank first within that range.
+- **Registration affected which material won.** At eight seconds in a [synthetic contact test](shift/Results.md), both materials beat omission under every shared shift up to 2.5 mm per axis. The fitted table [won on both channels at both active times](shared-shift/Results.md) at exact alignment. That lead persisted across about 0.005% of the shift square.
 - **A material can preserve a state error.** The streaming predictor retained substantial frost in [11 of 181 clear histories](coupled/melt.txt), even though the material itself clears perfectly when given zero.
 - **A simple physical control was hard to beat.** In [128 development pairs](transition/README.md), a learned correction reduced rime error but increased errors in heat and the effect of swapping two weather events.
 - **Prior readings helped when the wind blew.** In [96 new synthetic storms](development/README.md), three observations reduced a physical estimator’s thickness error by 67.37% relative to one. In calm air the estimates tied. Both roughness intervals crossed the cost allowance on training storms and fell below it on development storms.
@@ -119,7 +119,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |
 | Which site recovered first? | [Recovery without site labels](site-link/Results.md) | `python site-link/measure.py` |
 | How much misalignment changes the winner? | [Shared and separate translations](shift/Results.md) | `python shift/measure.py` |
-| Does one alignment favour a material at both times? | [Plan and synthetic area checks](shared-shift/Plan.md) | `python shared-shift/test_area.py` |
+| Does one alignment favour a material at both times? | [Joint rankings on the synthetic film](shared-shift/Results.md) | `python shared-shift/study.py` |
 | Did the object lift, the trace expire or the effect disappear? | [Contact evidence checks](contact/Evidence.md) | `python contact/test_witness.py` |
 | Can a missing visit conceal a rebound? | [Possible loss intervals](contact/Intervals.md) | `python contact/test_gaps.py` |
 | Could relief alone change the light response? | [Slope uncertainty](contact/Relief.md) | `python contact/test_slopes.py` |

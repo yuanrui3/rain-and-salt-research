@@ -72,6 +72,7 @@ The [arrival-code diagnostic](memory/Plan.md) uses only the 512 training pairs i
 - [Synthetic highlights](highlights/Plan.md) use analytic intensities at fixed sample positions. The 100 ranks and irregular clock are constructed. No source pixels, timestamps or lighting measurements were imported.
 - [Directional lighting controls](relighting/Plan.md) use three constructed pairs and five known directions at one point. No measured material, camera or weather data entered this calculation.
 - [Contact and omission](contact/Plan.md) reuse the artificial stamp and wash grid at nine times. The support diagram is a plot of the two integer film calculations. All material targets are synthetic.
+- [Joint alignment areas](shared-shift/Results.md) reuse that synthetic grid and the original table and network. The two maps show shared displacements of the reference, with a 16× central crop for visibility. No camera error distribution is assumed.
 - [Saving and restoring the film](restart/Plan.md) uses that same grid, a fixed removal schedule and three record policies. Early eviction and loss of state are injected separately. No saved game or real contact data enter this test.
 
 ## Wind exposure development fixture

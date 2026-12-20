@@ -50,6 +50,7 @@ def compare_lines(actual, expected, name):
                 'centroid/results.txt',
                 'site-link/results.txt',
                 'shift/limits.svg',
+                'shared-shift/results.txt', 'shared-shift/alignment.svg', 'shared-shift/detail.svg',
                 'deletion/deletion.svg',
                 'soil-colour/intervals.svg', 'soil-colour/results.txt',
                 'repeat-support/results.txt',
@@ -356,6 +357,16 @@ def main():
         execute(work, 'shift/test_precision.py')
         execute(work, 'shift/precision.py', report='shift/precision.txt')
         execute(work, 'shift/test_precision_report.py')
+        execute(work, 'shared-shift/test_corners.py')
+        execute(work, 'shared-shift/test_readout.py')
+        execute(work, 'shared-shift/test_study.py')
+        execute(work, 'shared-shift/test_figure.py')
+        execute(work, 'shared-shift/test_verify.py')
+        execute(work, 'shared-shift/study.py', report='shared-shift/results.txt')
+        execute(work, 'shared-shift/verify.py')
+        execute(work, 'shared-shift/figure.py', report='shared-shift/alignment.svg')
+        execute(work, 'shared-shift/detail.py', report='shared-shift/detail.svg')
+        execute(work, 'shared-shift/test_report.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
