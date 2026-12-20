@@ -434,6 +434,7 @@ def main():
         execute(work, 'area-average/storm.py', report='area-average/storm.txt')
         execute(work, 'area-average/verify_storm.py')
         execute(work, 'area-average/test_storm_report.py')
+        execute(work, 'area-average/test_faces.py')
         execute(work, 'registration-law/check_expected.py')
         execute(work, 'registration-law/risk_figure.py', report='registration-law/means.svg')
         execute(work, 'traffic/test_measure.py')

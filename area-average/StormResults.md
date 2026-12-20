@@ -17,7 +17,7 @@ We reused the 164 previously inspected pairs with their existing out-of-fold pre
 | Scaled control | 733.19 | 687.56 | 984.79 | 910.94 |
 | Uncorrected solver | 0.00 | 0.00 | 743.86 | 695.06 |
 
-The higher weight also had more drift and error than the scaled control. The uncorrected solver had zero drift after rounding and the smallest error of the four. Its nonzero errors show that changing nothing between schedules can still leave a prediction wrong. Lamps 1 and 11 individually showed **less** drift at the higher weight. The other ten showed more.
+The higher weight also had more drift and error than the scaled control. The uncorrected solver had zero drift after rounding and the smallest error of the four. Its nonzero errors show that changing nothing between schedules can still leave a prediction wrong. Lamps 1 and 11 individually showed **less** drift at the higher weight. The other ten showed more. A [follow-up design](JointLamps.md) distinguishes averaging scores across probes from adding light signals before scoring.
 
 ## What changed when we averaged the sites?
 
