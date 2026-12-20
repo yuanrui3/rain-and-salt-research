@@ -100,6 +100,7 @@ The [article checks](article/check.py) compare 28 main article table values, the
 | Can separate angular checks require incompatible corrections? | [Joint measurement results](joint-shape/Results.md) | `python joint-shape/measure_joint.py` |
 | Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
+| Can the last direction explain a rise after traffic? | [A direction bit and a running damage value](pass-direction/README.md) | `python pass-direction/test_offset.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |

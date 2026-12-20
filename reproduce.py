@@ -276,6 +276,7 @@ def main():
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
+        execute(work, 'pass-direction/test_offset.py')
         execute(work, 'traffic/figure.py', report='traffic/volumes.svg')
         execute(work, 'moments/test_kernel.py')
         execute(work, 'moments/measure.py', report='moments/results.txt')
