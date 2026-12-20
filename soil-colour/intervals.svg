@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="395" viewBox="0 0 1020 395">
+<title>Two readings at the same recorded soil moisture</title>
+<desc>Each segment gives the ratios of the 470 nm and 650 nm bands consistent with five percent relative error in both bands. The segments do not overlap.</desc>
+<rect width="1020" height="395" fill="#f6f9f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="35" y="47" text-anchor="start" font-size="28" font-weight="700" fill="#102f37">Changing brightness alone cannot match both readings</text>
+<text x="35" y="82" text-anchor="start" font-size="20" font-weight="400" fill="#43636b">Both observations have the same moisture reading. Each band can vary by up to 5%.</text>
+<path d="M190.0000 126V290" stroke="#d8e3df" stroke-width="1"/>
+<text x="190.0000" y="318" text-anchor="middle" font-size="16" font-weight="400" fill="#43636b">0.25</text>
+<path d="M300.0000 126V290" stroke="#d8e3df" stroke-width="1"/>
+<text x="300.0000" y="318" text-anchor="middle" font-size="16" font-weight="400" fill="#43636b">0.30</text>
+<path d="M410.0000 126V290" stroke="#d8e3df" stroke-width="1"/>
+<text x="410.0000" y="318" text-anchor="middle" font-size="16" font-weight="400" fill="#43636b">0.35</text>
+<path d="M520.0000 126V290" stroke="#d8e3df" stroke-width="1"/>
+<text x="520.0000" y="318" text-anchor="middle" font-size="16" font-weight="400" fill="#43636b">0.40</text>
+<path d="M630.0000 126V290" stroke="#d8e3df" stroke-width="1"/>
+<text x="630.0000" y="318" text-anchor="middle" font-size="16" font-weight="400" fill="#43636b">0.45</text>
+<path d="M740.0000 126V290" stroke="#d8e3df" stroke-width="1"/>
+<text x="740.0000" y="318" text-anchor="middle" font-size="16" font-weight="400" fill="#43636b">0.50</text>
+<path d="M850.0000 126V290" stroke="#d8e3df" stroke-width="1"/>
+<text x="850.0000" y="318" text-anchor="middle" font-size="16" font-weight="400" fill="#43636b">0.55</text>
+<path d="M960.0000 126V290" stroke="#d8e3df" stroke-width="1"/>
+<text x="960.0000" y="318" text-anchor="middle" font-size="16" font-weight="400" fill="#43636b">0.60</text>
+<rect x="474.3036" y="125" width="127.1965" height="165" fill="#f5e4cf"/>
+<text x="537.9018" y="211" text-anchor="middle" font-size="16" font-weight="600" fill="#784017">No overlap</text>
+<text x="35" y="167" text-anchor="start" font-size="20" font-weight="600" fill="#146b64">Record 414</text>
+<path d="M322.9560 160H474.3036" stroke="#146b64" stroke-width="6"/>
+<path d="M322.9560 149v22" stroke="#146b64" stroke-width="3"/>
+<text x="322.9560" y="142" text-anchor="middle" font-size="16" font-weight="600" fill="#146b64">0.310</text>
+<path d="M474.3036 149v22" stroke="#146b64" stroke-width="3"/>
+<text x="474.3036" y="142" text-anchor="middle" font-size="16" font-weight="600" fill="#146b64">0.379</text>
+<circle cx="394.8461" cy="160" r="7" fill="#146b64" stroke="white" stroke-width="2"/>
+<text x="35" y="259" text-anchor="start" font-size="20" font-weight="600" fill="#394e87">Record 641</text>
+<path d="M601.5001 252H814.5749" stroke="#394e87" stroke-width="6"/>
+<path d="M601.5001 241v22" stroke="#394e87" stroke-width="3"/>
+<text x="601.5001" y="234" text-anchor="middle" font-size="16" font-weight="600" fill="#394e87">0.437</text>
+<path d="M814.5749 241v22" stroke="#394e87" stroke-width="3"/>
+<text x="814.5749" y="234" text-anchor="middle" font-size="16" font-weight="600" fill="#394e87">0.534</text>
+<circle cx="702.7107" cy="252" r="7" fill="#394e87" stroke="white" stroke-width="2"/>
+<text x="575" y="350" text-anchor="middle" font-size="18" font-weight="600" fill="#102f37">Ratio of the 470 nm and 650 nm bands</text>
+<text x="35" y="382" text-anchor="start" font-size="17" font-weight="400" fill="#43636b">Dots show recorded ratios. Lines show allowed ratios for a common spectral shape.</text>
+</g></svg>

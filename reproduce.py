@@ -51,6 +51,7 @@ def compare_lines(actual, expected, name):
                 'site-link/results.txt',
                 'shift/limits.svg',
                 'deletion/deletion.svg',
+                'soil-colour/intervals.svg', 'soil-colour/results.txt',
                 'shift/precision.txt',
                 'drift-terms/allocation.svg',
                 'offset-sweep/share.svg',
@@ -178,6 +179,12 @@ def main():
         execute(work, 'penalties/verify.py', report='penalties/results.txt')
         execute(work, 'deletion/partition.py')
         execute(work, 'soil-colour/test_shape.py')
+        execute(work, 'soil-colour/extract.py')
+        execute(work, 'soil-colour/test_groups.py')
+        execute(work, 'soil-colour/report.py', report='soil-colour/results.txt')
+        execute(work, 'soil-colour/figure.py', report='soil-colour/intervals.svg')
+        execute(work, 'soil-colour/tables.py')
+        execute(work, 'soil-colour/test_report.py')
         execute(work, 'subdivision/compare.py', report='subdivision/results.txt')
         execute(work, 'subdivision/verify.py')
         execute(work, 'observations/study.py', report='observations/results.txt')

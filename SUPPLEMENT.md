@@ -643,6 +643,16 @@ This is a proposed state sufficiency test. The published experiment changed the 
 
 We checked the documentation and column names in the [versioned release](https://doi.org/10.5281/zenodo.19462976). The [spectral table](https://github.com/DeniseHck/soil-moisture-reflectance-spectroscopy/blob/v.1.3/Data/sample_spectra.csv#L1) identifies sample, moisture, wavelength and reflectance. The [attributes](https://github.com/DeniseHck/soil-moisture-reflectance-spectroscopy/blob/v.1.3/Data/samples_attributes.csv#L1) and [sample lookup](https://github.com/DeniseHck/soil-moisture-reflectance-spectroscopy/blob/v.1.3/Data/samples_LUCASID_lookuptable.csv#L1) add soil properties and location identifiers. Those headers do not establish branch, cycle, observation time or an independent near-surface water reading. Sorting moisture levels cannot recover that information. We therefore exclude these tables from the paired path test. We did not inspect measurement rows or score a model.
 
+#### 5.9.3 Can a moisture reading determine the ratios between bands?
+
+We tested a narrower question on the [Karlsruhe data](soil-colour/Results.md). [Riese and Keller](https://doi.org/10.5281/zenodo.1227836) report a moisture reading at 2 cm depth and a mean spectrum for each observation of one soil sample. For each exact moisture reading we allowed an independent shape across the 470, 550 and 650 nm bands. An observation could scale its entire shape by any positive factor. The [plan](soil-colour/Plan.md) fixed the three bands and relative error tests before we inspected measurement rows.
+
+Only 300 of 679 observations shared their reported moisture value with another record. At 5% tolerance, two groups containing six observations could not be represented this way. The minimum tolerance for all groups was above 8.5308% and at most 8.5309%. Records 414 and 641 alone require this much freedom. The allowed intervals for their 470-to-650 nm ratios cannot overlap at a smaller tolerance than this bound.
+
+![For two records with equal probe readings, the ratios compatible with five percent band error do not overlap.](soil-colour/intervals.svg)
+
+Adding temperature reduced the required tolerance to below 0.4%, but only ten observations still belonged to repeated groups. This comparison cannot establish a predictive benefit of temperature. There is no controlled reversal of weather order. We have no independent measurement of surface moisture. A mean spectrum cannot verify the attachment of shading detail to a site.
+
 ## 6. Reproduction and limitations
 
 The [public reproduction](README.md) rebuilds the models from [synthetic inputs](DATA.md) and compares outcomes to frozen reports. The same weather pairs have been used in successive exploratory comparisons. The material target is analytic and deliberately simple. The lookup model exploits prior knowledge of that family. The full rendering study is prospective. No blinded preference, natural weather forecast, GPU timing or engine performance result is reported here.

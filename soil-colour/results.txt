@@ -1,0 +1,19 @@
+state groups repeated records_in_repeats largest last_fail_ppm first_fit_ppm
+tolerance_percent incompatible_groups their_records triangle_only_groups their_records
+constant 1 1 679 679 126380 126381
+1 1 679 0 0
+5 1 679 0 0
+10 1 679 0 0
+integer 18 15 676 97 87302 87303
+1 14 672 0 0
+5 5 313 0 0
+10 0 0 0 0
+reported 506 127 300 5 85308 85309
+1 55 141 0 0
+5 2 6 0 0
+10 0 0 0 0
+primary incompatible
+joint 674 5 10 2 3843 3844
+1 0 0 0 0
+5 0 0 0 0
+10 0 0 0 0
