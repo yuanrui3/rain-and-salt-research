@@ -185,6 +185,7 @@ def main():
         execute(work, 'soil-colour/figure.py', report='soil-colour/intervals.svg')
         execute(work, 'soil-colour/tables.py')
         execute(work, 'soil-colour/test_report.py')
+        execute(work, 'repeat-support/test_matching.py')
         execute(work, 'subdivision/compare.py', report='subdivision/results.txt')
         execute(work, 'subdivision/verify.py')
         execute(work, 'observations/study.py', report='observations/results.txt')
