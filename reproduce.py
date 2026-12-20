@@ -109,6 +109,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 1e-9
     if name == 'penalties/stages.txt':
         atol, rtol = 1e-15, 1e-9
+    if name == 'area-average/lit.txt':
+        atol, rtol = 1e-14, 0.
     if name == 'reachable/origin.txt':
         atol, rtol = 1e-18, 1e-8
     if name in ('cancellation/results.txt', 'schedule-pairs/results.txt',
@@ -422,6 +424,10 @@ def main():
         execute(work, 'area-average/widths.py', report='area-average/widths.txt')
         execute(work, 'area-average/audit_widths.py')
         execute(work, 'area-average/test_signal_controls.py')
+        execute(work, 'area-average/test_lit.py')
+        execute(work, 'area-average/lit.py', report='area-average/lit.txt')
+        execute(work, 'area-average/verify_lit.py')
+        execute(work, 'area-average/test_lit_report.py')
         execute(work, 'registration-law/check_expected.py')
         execute(work, 'registration-law/risk_figure.py', report='registration-law/means.svg')
         execute(work, 'traffic/test_measure.py')
