@@ -73,6 +73,7 @@ def compare_lines(actual, expected, name):
                 'availability/assignment.txt', 'availability/assignment.svg', 'availability/crossing.txt',
                 'availability/variance.txt', 'penalties/counts.txt', 'penalties/test_threshold.txt',
                 'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
+                'penalties/tails.svg',
                 'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
@@ -91,7 +92,7 @@ def compare_lines(actual, expected, name):
     if name in ('acquisition/results.txt', 'acquisition/speed.txt', 'acquisition/spatial.txt',
                 'acquisition/inverse.txt', 'penalties/codes.txt', 'penalties/table.txt'):
         atol, rtol = 1e-10, 0.
-    if name == 'penalties/packing.txt':
+    if name in ('penalties/packing.txt', 'penalties/tail_scores.txt'):
         atol, rtol = 1e-14, 0.
     if name in ('contact/return_loss.txt', 'contact/appearance.txt', 'contact/common_loss.txt'):
         atol, rtol = 1e-12, 0.
@@ -230,6 +231,11 @@ def main():
         execute(work, 'deletion/refit.py', report='deletion/scores.txt')
         execute(work, 'deletion/summarize.py', report='deletion/summary.txt')
         execute(work, 'deletion/rebuild.py')
+        execute(work, 'penalties/test_tail_report.py')
+        execute(work, 'penalties/tail_report.py', report='penalties/tail_scores.txt')
+        execute(work, 'penalties/verify_tails.py')
+        execute(work, 'penalties/plot_tails.py', report='penalties/tails.svg')
+        execute(work, 'penalties/test_tail_claims.py')
         execute(work, 'deletion/test_report.py')
         execute(work, 'deletion/figure.py', report='deletion/deletion.svg')
         execute(work, 'deletion/test_figure.py')

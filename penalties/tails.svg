@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="505" viewBox="0 0 1200 505">
+<title>How the number of storms averaged affects the direction of drift</title>
+<desc>Each strip compares the two fits at each of 164 tail sizes. The final column shows the direction under pooled RMS.</desc>
+<rect width="1200" height="505" rx="12" fill="#f8faf9"/>
+<g font-family="Arial, sans-serif" fill="#162e36">
+<text x="32" y="43" text-anchor="start" font-size="28" font-weight="bold">Does more interaction weight make the prediction steadier?</text>
+<text x="33" y="78" text-anchor="start" font-size="20" font-weight="normal">For each fit, average its k largest storm drifts. Compare those averages at the same k.</text>
+<text x="297" y="132" text-anchor="start" font-size="18" font-weight="bold">Number of storms averaged (k)</text>
+<text x="1121" y="132" text-anchor="middle" font-size="17" font-weight="bold">Pooled RMS</text>
+<text x="299.0" y="162" text-anchor="middle" font-size="17" font-weight="normal">1</text>
+<text x="384.5" y="162" text-anchor="middle" font-size="17" font-weight="normal">20</text>
+<text x="474.5" y="162" text-anchor="middle" font-size="17" font-weight="normal">40</text>
+<text x="564.5" y="162" text-anchor="middle" font-size="17" font-weight="normal">60</text>
+<text x="654.5" y="162" text-anchor="middle" font-size="17" font-weight="normal">80</text>
+<text x="744.5" y="162" text-anchor="middle" font-size="17" font-weight="normal">100</text>
+<text x="834.5" y="162" text-anchor="middle" font-size="17" font-weight="normal">120</text>
+<text x="924.5" y="162" text-anchor="middle" font-size="17" font-weight="normal">140</text>
+<text x="1032.5" y="162" text-anchor="middle" font-size="17" font-weight="normal">164</text>
+<text x="32" y="200" text-anchor="start" font-size="20" font-weight="normal">Thickness</text>
+<rect x="297" y="177" width="4.5" height="32" fill="#be5127"/>
+<rect x="301.5" y="177" width="733.5" height="32" fill="#08756b"/>
+<rect x="1090" y="177" width="62" height="32" fill="#08756b"/>
+<text x="32" y="248" text-anchor="start" font-size="20" font-weight="normal">Roughness · 8-bit</text>
+<rect x="297" y="225" width="4.5" height="32" fill="#d1dadb"/>
+<rect x="301.5" y="225" width="31.5" height="32" fill="#08756b"/>
+<rect x="333.0" y="225" width="702.0" height="32" fill="#be5127"/>
+<rect x="1090" y="225" width="62" height="32" fill="#be5127"/>
+<text x="32" y="296" text-anchor="start" font-size="20" font-weight="normal">Normal · 8-bit</text>
+<rect x="297" y="273" width="4.5" height="32" fill="#d1dadb"/>
+<rect x="301.5" y="273" width="733.5" height="32" fill="#be5127"/>
+<rect x="1090" y="273" width="62" height="32" fill="#be5127"/>
+<text x="32" y="344" text-anchor="start" font-size="20" font-weight="normal">Roughness · continuous</text>
+<rect x="297" y="321" width="738.0" height="32" fill="#be5127"/>
+<rect x="1090" y="321" width="62" height="32" fill="#be5127"/>
+<text x="32" y="392" text-anchor="start" font-size="20" font-weight="normal">Normal · continuous</text>
+<rect x="297" y="369" width="738.0" height="32" fill="#be5127"/>
+<rect x="1090" y="369" width="62" height="32" fill="#be5127"/>
+<rect x="297" y="439" width="18" height="18" fill="#08756b"/>
+<text x="324" y="455" text-anchor="start" font-size="18" font-weight="normal">Less drift</text>
+<rect x="492" y="439" width="18" height="18" fill="#be5127"/>
+<text x="519" y="455" text-anchor="start" font-size="18" font-weight="normal">More drift</text>
+<rect x="692" y="439" width="18" height="18" fill="#d1dadb"/>
+<text x="719" y="455" text-anchor="start" font-size="18" font-weight="normal">Within tolerance</text>
+<text x="33" y="487" text-anchor="start" font-size="17" font-weight="normal">Colours show direction only. Each fit can have different storms in its worst k.</text>
+</g></svg>
