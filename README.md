@@ -138,7 +138,8 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can an exact total hide a poor drying clock? | [Geometric fit](spill/ClockBound.md) | `python spill/audit_clock_fit.py` |
 | Which dry intervals can actually occur? | [Site ordering and drying](spill/ReachableClock.md) | `python spill/test_reachable_clock.py` |
 | When does a state error constrain a material? | [Response bounds](spill/ResponseResults.md) | `python spill/report_response.py` |
-| Can slope geometry improve the normal bound? | [Product and chord](spill/ChordPlan.md) | Follow-up design |
+| Can slope geometry improve the normal bound? | [Product and chord](spill/ChordResults.md) | `python spill/report_chord.py` |
+| Does the drift ranking hold for a family of roughness laws? | [Quadratic laws](spill/RankingPlan.md) | Plan and synthetic controls |
 | Which reference helps the two ice materials? | [Readout results](trampling/Readout.md) | `python trampling/check_readout.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
