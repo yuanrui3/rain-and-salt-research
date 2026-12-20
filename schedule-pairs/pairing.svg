@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 582" role="img">
+<title>Changing checkpoint pairing reverses the thickness error ranking.</title>
+<rect width="1000" height="582" fill="#fbfbf8"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="41" font-size="28" fill="#153446" font-weight="700" text-anchor="start">How the two histories are paired changes which fit wins</text>
+<text x="42" y="72" font-size="16" fill="#48606b" font-weight="400" text-anchor="start">Each history uses each checkpoint half the time. Rows show wet-first timing and columns show dry-first timing.</text>
+<text x="205" y="118" font-size="21" fill="#153446" font-weight="700" text-anchor="middle">Matched</text>
+<text x="169" y="146" font-size="15" fill="#48606b" font-weight="400" text-anchor="middle">Early</text>
+<text x="120" y="177" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">Early</text>
+<rect x="133" y="151" width="70" height="38" fill="#006c69" rx="3"/>
+<text x="168" y="176" font-size="16" fill="white" font-weight="700" text-anchor="middle">50%</text>
+<rect x="205" y="151" width="70" height="38" fill="#e5ebeb" rx="3"/>
+<text x="240" y="176" font-size="16" fill="#153446" font-weight="700" text-anchor="middle">0%</text>
+<text x="241" y="146" font-size="15" fill="#48606b" font-weight="400" text-anchor="middle">Late</text>
+<text x="120" y="217" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">Late</text>
+<rect x="133" y="191" width="70" height="38" fill="#e5ebeb" rx="3"/>
+<text x="168" y="216" font-size="16" fill="#153446" font-weight="700" text-anchor="middle">0%</text>
+<rect x="205" y="191" width="70" height="38" fill="#006c69" rx="3"/>
+<text x="240" y="216" font-size="16" fill="white" font-weight="700" text-anchor="middle">50%</text>
+<text x="520" y="118" font-size="21" fill="#153446" font-weight="700" text-anchor="middle">Independent</text>
+<text x="484" y="146" font-size="15" fill="#48606b" font-weight="400" text-anchor="middle">Early</text>
+<text x="435" y="177" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">Early</text>
+<rect x="448" y="151" width="70" height="38" fill="#8bc9c1" rx="3"/>
+<text x="483" y="176" font-size="16" fill="#153446" font-weight="700" text-anchor="middle">25%</text>
+<rect x="520" y="151" width="70" height="38" fill="#8bc9c1" rx="3"/>
+<text x="555" y="176" font-size="16" fill="#153446" font-weight="700" text-anchor="middle">25%</text>
+<text x="556" y="146" font-size="15" fill="#48606b" font-weight="400" text-anchor="middle">Late</text>
+<text x="435" y="217" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">Late</text>
+<rect x="448" y="191" width="70" height="38" fill="#8bc9c1" rx="3"/>
+<text x="483" y="216" font-size="16" fill="#153446" font-weight="700" text-anchor="middle">25%</text>
+<rect x="520" y="191" width="70" height="38" fill="#8bc9c1" rx="3"/>
+<text x="555" y="216" font-size="16" fill="#153446" font-weight="700" text-anchor="middle">25%</text>
+<text x="835" y="118" font-size="21" fill="#153446" font-weight="700" text-anchor="middle">Opposite</text>
+<text x="799" y="146" font-size="15" fill="#48606b" font-weight="400" text-anchor="middle">Early</text>
+<text x="750" y="177" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">Early</text>
+<rect x="763" y="151" width="70" height="38" fill="#e5ebeb" rx="3"/>
+<text x="798" y="176" font-size="16" fill="#153446" font-weight="700" text-anchor="middle">0%</text>
+<rect x="835" y="151" width="70" height="38" fill="#006c69" rx="3"/>
+<text x="870" y="176" font-size="16" fill="white" font-weight="700" text-anchor="middle">50%</text>
+<text x="871" y="146" font-size="15" fill="#48606b" font-weight="400" text-anchor="middle">Late</text>
+<text x="750" y="217" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">Late</text>
+<rect x="763" y="191" width="70" height="38" fill="#006c69" rx="3"/>
+<text x="798" y="216" font-size="16" fill="white" font-weight="700" text-anchor="middle">50%</text>
+<rect x="835" y="191" width="70" height="38" fill="#e5ebeb" rx="3"/>
+<text x="870" y="216" font-size="16" fill="#153446" font-weight="700" text-anchor="middle">0%</text>
+<line x1="42" y1="255" x2="958" y2="255" stroke="#c6d4d4" stroke-width="1"/>
+<text x="42" y="289" font-size="21" fill="#153446" font-weight="700" text-anchor="start">Thickness response error, higher weight minus lower weight</text>
+<text x="958" y="289" font-size="16" fill="#48606b" font-weight="400" text-anchor="end">Units of 10⁻⁶ mm</text>
+<text x="86" y="355" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">0</text>
+<line x1="100" y1="350" x2="948" y2="350" stroke="#48606b" stroke-width="1.5"/>
+<text x="86" y="425" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">−10</text>
+<line x1="100" y1="420" x2="948" y2="420" stroke="#d6dede" stroke-width="1"/>
+<text x="86" y="495" font-size="15" fill="#48606b" font-weight="400" text-anchor="end">−20</text>
+<line x1="100" y1="490" x2="948" y2="490" stroke="#d6dede" stroke-width="1"/>
+<line x1="205" y1="341.01" x2="520" y2="425.72" stroke="#153446" stroke-width="2"/>
+<line x1="520" y1="425.72" x2="835" y2="510.44" stroke="#153446" stroke-width="2"/>
+<circle cx="205" cy="341.01" r="7" fill="#a14523" stroke="white" stroke-width="2"/>
+<text x="205" y="327.01" font-size="18" fill="#a14523" font-weight="700" text-anchor="middle">+1.28</text>
+<circle cx="520" cy="425.72" r="7" fill="#006c69" stroke="white" stroke-width="2"/>
+<text x="520" y="411.72" font-size="18" fill="#006c69" font-weight="700" text-anchor="middle">−10.82</text>
+<circle cx="835" cy="510.44" r="7" fill="#006c69" stroke="white" stroke-width="2"/>
+<text x="835" y="496.44" font-size="18" fill="#006c69" font-weight="700" text-anchor="middle">−22.92</text>
+<text x="943" y="331" font-size="16" fill="#a14523" font-weight="700" text-anchor="end">Lower weight wins above zero</text>
+<text x="108" y="468" font-size="16" fill="#006c69" font-weight="700" text-anchor="start">Higher weight wins below zero</text>
+<text x="42" y="558" font-size="16" fill="#48606b" font-weight="400" text-anchor="start">164 synthetic storm pairs. Both fits have larger errors than the uncorrected solver in all three comparisons.</text>
+</g>
+</svg>

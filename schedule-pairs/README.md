@@ -1,5 +1,7 @@
 # Pairing the schedules of two weather histories
 
+[Results and figure](Results.md) · [Every score and switch witness](results.txt). The weight that gave the smaller thickness response error changed when we let the two histories update independently. The coarse solver retained its lead over the higher weight across every subset of timing switches.
+
 The two pond histories reach the same physical time after the same number of updates. The [original test](../penalties/README.md) compared the histories when both used the early checkpoint and again when both used the late one. That comparison can cancel an error shared by both histories. The [follow-up plan](Plan.md) varies which predictions are compared while preserving how often each endpoint appears.
 
 ## Original input recovery

@@ -51,6 +51,7 @@ def compare_lines(actual, expected, name):
                 'site-link/results.txt',
                 'shift/limits.svg',
                 'shared-shift/results.txt', 'shared-shift/alignment.svg', 'shared-shift/detail.svg',
+                'schedule-pairs/pairing.svg',
                 'deletion/deletion.svg',
                 'soil-colour/intervals.svg', 'soil-colour/results.txt',
                 'repeat-support/results.txt',
@@ -103,7 +104,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 1e-9
     if name == 'penalties/stages.txt':
         atol, rtol = 1e-15, 1e-9
-    if name == 'cancellation/results.txt':
+    if name in ('cancellation/results.txt', 'schedule-pairs/results.txt'):
         atol, rtol = 1e-12, 0.
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
@@ -215,6 +216,10 @@ def main():
         execute(work, 'schedule-pairs/test_budget.py')
         execute(work, 'schedule-pairs/test_inputs.py')
         execute(work, 'schedule-pairs/inputs.py')
+        execute(work, 'schedule-pairs/test_score.py')
+        execute(work, 'schedule-pairs/score.py', report='schedule-pairs/results.txt')
+        execute(work, 'schedule-pairs/check_results.py')
+        execute(work, 'schedule-pairs/figure.py', report='schedule-pairs/pairing.svg')
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')

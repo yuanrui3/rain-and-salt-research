@@ -56,7 +56,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can a compact memory survive different time steps? | [Exponential memory and a shared learned readout](dynamics/README.md) | `python dynamics/stream.py` |
 | Do the two training penalties overlap? | [Exact loss decomposition](scope/README.md) | `python scope/check.py` |
 | Does stabilizing thickness also stabilize shading? | [Six matched losses](penalties/README.md) | `python penalties/study.py` |
-| What if the two histories update at different times? | [Matched input recovery and schedule pairing design](schedule-pairs/README.md) | `python schedule-pairs/inputs.py` |
+| What if the two histories update at different times? | [A reversal with fixed checkpoint frequencies](schedule-pairs/Results.md) | `python schedule-pairs/score.py` |
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
 | Can equal state shifts change the material contrast? | [Finite grid](penalties/Equal.md) | `python penalties/grid.py` and `python penalties/verify_grid.py` |
 | Can two orders of the same weather actually produce such shifts? | [Two orders of a clear night](reachable/Results.md) | `python reachable/experiment.py` |
