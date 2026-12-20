@@ -402,6 +402,10 @@ The [scope comparison](display/Scope.md) found that any fixed mixture within a l
 
 An assignment chosen from the errors can produce a reversal without showing how often a randomly chosen direction would do so. The [sampling design](sampling/Plan.md) compares one draw for the entire study, one per forecast fold and one per night. It conditions on the same responses and measures uncertainty from selecting lights alone. The [random light comparison](sampling/README.md) found no forecast reversals in either enumerated design. At least one material ranking reversed in 43.75% of global and 72.47% of fold assignments.
 
+#### 5.3.7 Can we show that nightly material reversal risk exceeds 5%?
+
+The [moment calculation](moments/Plan.md) specifies a lower bound for a strict reversal, complementing the upper bound on a reversal or tie. The test uses the same random lighting design. Its [arithmetic fixtures](moments/witness.py) use small artificial distributions alone.
+
 ### 5.4 A candidate for a fixed-view lighting test
 
 The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) provides a different kind of evidence from the flash sequence. The [drying rock](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) has 11 reported times under six lights at one view. [Gu et al., §4.2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=4) used all lighting and viewing directions to estimate specular parameters. Those fits could leak information about an excluded light. The [format notes](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_format.html) also identify the rock as lacking a temporal factorization for specular strength and roughness.

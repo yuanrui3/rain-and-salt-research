@@ -254,6 +254,7 @@ def main():
         execute(work, 'sampling/test_law.py')
         execute(work, 'sampling/evaluate.py', report='sampling/results.txt')
         execute(work, 'sampling/verify.py')
+        execute(work, 'moments/witness.py')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
         execute(work, 'memory/bound.py', report='memory/results.txt')
         execute(work, 'memory/audit.py')
