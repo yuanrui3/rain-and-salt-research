@@ -18,6 +18,12 @@ def run():
     paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
     check.check(paper)
     changes = [
+        ('together over 34.53% of the offset range', 'together over 44.53% of the offset range', 'claim'),
+        ('over 40.33% of offsets', 'over 40.32% of offsets', 'claim'),
+        ('38.32% and 41.91%', '38.32% and 41.99%', 'claim'),
+        ('fell by 9.25 × 10⁻⁹','fell by 7.25 × 10⁻⁹','claim'),
+        ('rose by 17.82 × 10⁻⁹','fell by 17.82 × 10⁻⁹','claim'),
+        ('net increase of 8.58 × 10⁻⁹','net decrease of 8.58 × 10⁻⁹','claim'),
         ('rose by 8 L','fell by 8 L','claim'),
         ('3.5 L of extra tolerance','3 L of extra tolerance','claim'),
         ('Between passes 25 and 30','Between passes 20 and 30','claim'),

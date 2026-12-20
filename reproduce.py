@@ -48,6 +48,7 @@ def compare_lines(actual, expected, name):
                 'cross-view/counts.txt', 'receiver/results.txt',
                 'aperture-balance/results.txt', 'aperture-balance/sensitivity.svg',
                 'drift-terms/allocation.svg',
+                'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
                 'pass-direction/results.txt', 'pass-direction/offset.svg',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
@@ -78,6 +79,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
+    if name == 'offset-sweep/binary.txt':
+        atol, rtol = 1e-8, 0.
     if name == 'drift-terms/results.txt':
         atol, rtol = 1e-14, 0.
     if name in ('reachable/results.txt','offset-sweep/results.txt'):
@@ -196,6 +199,9 @@ def main():
         execute(work, 'offset-sweep/test_scan.py')
         execute(work, 'offset-sweep/measure.py', report='offset-sweep/results.txt')
         execute(work, 'offset-sweep/audit.py')
+        execute(work, 'offset-sweep/test_binary.py')
+        execute(work, 'offset-sweep/binary.py', report='offset-sweep/binary.txt')
+        execute(work, 'offset-sweep/figure.py', report='offset-sweep/share.svg')
         execute(work, 'penalties/codes.py', report='penalties/codes.txt')
         execute(work, 'penalties/table.py', report='penalties/table.txt')
         execute(work, 'penalties/test_table.py')

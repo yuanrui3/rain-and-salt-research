@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="528" viewBox="0 0 940 528" role="img">
+  <title>How much of the rounding range favours each fit?</title>
+  <desc>All three drifts rise together on 40.33 percent and fall on 34.53 percent of the range. Omitting pair 30 changes those shares.</desc>
+  <rect width="940" height="528" fill="#fafaf7" />
+  <text x="27" y="36" fill="#183347" font-size="23" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">Does the higher penalty make the prediction steadier?</text>
+  <text x="27" y="65" fill="#183347" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">Share of the common rounding range for each outcome. All input predictions stay fixed.</text>
+  <text x="27" y="108" fill="#183347" font-size="17" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">All 164 storm pairs</text>
+  <text x="687" y="108" fill="#ad481b" font-size="14" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">More drift</text>
+  <text x="798" y="108" fill="#183347" font-size="14" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">Tie or mixed</text>
+  <text x="909" y="108" fill="#126c69" font-size="14" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">Less drift</text>
+  <text x="27" y="143" fill="#183347" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">Frost input</text>
+  <rect x="188" y="128" width="180.8656" height="19" fill="#ad481b" />
+  <text x="687" y="143" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">45.22%</text>
+  <rect x="368.8656" y="128" width="33.9496" height="19" fill="#d7dde2" />
+  <text x="798" y="143" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">8.49%</text>
+  <rect x="402.8152" y="128" width="185.1848" height="19" fill="#126c69" />
+  <text x="909" y="143" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">46.30%</text>
+  <text x="27" y="177" fill="#183347" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">Roughness</text>
+  <rect x="188" y="162" width="215.7296" height="19" fill="#ad481b" />
+  <text x="687" y="177" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">53.93%</text>
+  <text x="798" y="177" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">0.00%</text>
+  <rect x="403.7296" y="162" width="184.2704" height="19" fill="#126c69" />
+  <text x="909" y="177" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">46.07%</text>
+  <text x="27" y="211" fill="#183347" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">Shading normal</text>
+  <rect x="188" y="196" width="229.4236" height="19" fill="#ad481b" />
+  <text x="687" y="211" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">57.36%</text>
+  <rect x="417.4236" y="196" width="0.4208" height="19" fill="#d7dde2" />
+  <text x="798" y="211" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">0.11%</text>
+  <rect x="417.8444" y="196" width="170.1556" height="19" fill="#126c69" />
+  <text x="909" y="211" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">42.54%</text>
+  <text x="27" y="245" fill="#183347" font-size="15" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">All three together</text>
+  <rect x="188" y="230" width="161.3152" height="19" fill="#ad481b" />
+  <text x="687" y="245" fill="#183347" font-size="15" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">40.33%</text>
+  <rect x="349.3152" y="230" width="100.5736" height="19" fill="#d7dde2" />
+  <text x="798" y="245" fill="#183347" font-size="15" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">25.14%</text>
+  <rect x="449.8888" y="230" width="138.1112" height="19" fill="#126c69" />
+  <text x="909" y="245" fill="#183347" font-size="15" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">34.53%</text>
+  <text x="27" y="300" fill="#183347" font-size="17" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">Omitting pair 30 from scoring</text>
+  <text x="687" y="300" fill="#ad481b" font-size="14" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">More drift</text>
+  <text x="798" y="300" fill="#183347" font-size="14" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">Tie or mixed</text>
+  <text x="909" y="300" fill="#126c69" font-size="14" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">Less drift</text>
+  <text x="27" y="335" fill="#183347" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">Frost input</text>
+  <rect x="188" y="320" width="169.5536" height="19" fill="#ad481b" />
+  <text x="687" y="335" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">42.39%</text>
+  <rect x="357.5536" y="320" width="31.0656" height="19" fill="#d7dde2" />
+  <text x="798" y="335" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">7.77%</text>
+  <rect x="388.6192" y="320" width="199.3808" height="19" fill="#126c69" />
+  <text x="909" y="335" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">49.85%</text>
+  <text x="27" y="369" fill="#183347" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">Roughness</text>
+  <rect x="188" y="354" width="191.5544" height="19" fill="#ad481b" />
+  <text x="687" y="369" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">47.89%</text>
+  <text x="798" y="369" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">0.00%</text>
+  <rect x="379.5544" y="354" width="208.4456" height="19" fill="#126c69" />
+  <text x="909" y="369" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">52.11%</text>
+  <text x="27" y="403" fill="#183347" font-size="15" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">Shading normal</text>
+  <rect x="188" y="388" width="198.8444" height="19" fill="#ad481b" />
+  <text x="687" y="403" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">49.71%</text>
+  <rect x="386.8444" y="388" width="0.4208" height="19" fill="#d7dde2" />
+  <text x="798" y="403" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">0.11%</text>
+  <rect x="387.2652" y="388" width="200.7348" height="19" fill="#126c69" />
+  <text x="909" y="403" fill="#183347" font-size="15" text-anchor="end" font-weight="normal" font-family="Arial, sans-serif">50.18%</text>
+  <text x="27" y="437" fill="#183347" font-size="15" text-anchor="start" font-weight="bold" font-family="Arial, sans-serif">All three together</text>
+  <rect x="188" y="422" width="153.2844" height="19" fill="#ad481b" />
+  <text x="687" y="437" fill="#183347" font-size="15" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">38.32%</text>
+  <rect x="341.2844" y="422" width="79.0628" height="19" fill="#d7dde2" />
+  <text x="798" y="437" fill="#183347" font-size="15" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">19.77%</text>
+  <rect x="420.3472" y="422" width="167.6528" height="19" fill="#126c69" />
+  <text x="909" y="437" fill="#183347" font-size="15" text-anchor="end" font-weight="bold" font-family="Arial, sans-serif">41.91%</text>
+  <text x="27" y="483" fill="#183347" font-size="14" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">Each bar totals 100%. The middle category includes mixed directions only in the joint rows.</text>
+  <text x="27" y="507" fill="#183347" font-size="14" text-anchor="start" font-weight="normal" font-family="Arial, sans-serif">The percentages describe sensitivity to a numerical convention. They do not count storms.</text>
+</svg>

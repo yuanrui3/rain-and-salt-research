@@ -35,6 +35,12 @@ The reported half-up comparison is reproducible and sensitive to the placement o
 
 We first rounded the binary inputs to a millionth of a code, then integrated over all 820 constant intervals. The [union bound](Plan.md#numerical-convention-and-interval-guarantee) limits the change in any reported fraction from this preliminary rounding to 0.0656 percentage points on the full set, or 0.0652 after omission. This covers the offset fractions for those inputs. It does not quantify uncertainty across storms.
 
+## Check without the preliminary rounding
+
+A [second calculation](binary.py) used the exact fractions represented by the binary floating point inputs. We formed a single partition containing the breakpoints of those inputs and of the millionth-code grid. For every interval we computed both code arrays by integer division. We then recalculated the material changes with each history's fixed coverage. The arithmetic for deciding where a code changes is exact. The model predictions and material calculations still use floating point.
+
+At least one code differed over 0.01971% of the offset range. The [independent replay](binary.txt) gave a joint increase over 40.32864% and a joint decrease over 34.52767%. Both agree with the main result to two decimal places in percentage points. This check reuses the same predictions and renderer, so it supplies no additional storms.
+
 ## Verification
 
 From the repository root with Python and NumPy run
@@ -44,6 +50,9 @@ python -B offset-sweep/test_offsets.py
 python -B offset-sweep/test_scan.py
 python -B offset-sweep/measure.py
 python -B offset-sweep/audit.py
+python -B offset-sweep/test_binary.py
+python -B offset-sweep/binary.py
+python -B offset-sweep/figure.py
 ```
 
 The [event scan](scan.py) checked every left endpoint and midpoint by integer arithmetic. Full rescoring and a second calculation updating only affected pairs agreed to 10⁻¹² with identical decisions. The [scorer](measure.py) matched the original half-up codes and RMS values and verified integrated squared code drift for each record and subset using an independent variance identity. The [audit](audit.py) checks interval totals, joint bounds and the decisions in the saved report.

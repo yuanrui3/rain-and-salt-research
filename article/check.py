@@ -141,6 +141,45 @@ def timing(abstract, methods, results):
 
     stages(abstract, results, unique[0][0])
     contribution(results, n, unique[0][0])
+    rounding(abstract,results)
+
+
+def rounding(abstract,results):
+    data = rows('offset-sweep/results.txt')
+    binary = rows('offset-sweep/binary.txt')
+    scale = int(one(data,'intervals')[2])
+    need(scale==10**6,'offset scale')
+    joint = {}
+    for sample in ('all','omit30'):
+        for channel in ('input','rough','normal','joint'):
+            row = one(data,sample,channel)
+            pos,mix,neg,limit = map(int,row[4:8])
+            need(pos+mix+neg==scale and min(pos,mix,neg)>=0,'offset partition')
+            independent = list(map(D,one(binary,sample,channel)))
+            need(len(independent)==3 and abs(sum(independent)-1)<=D('2e-9'),'binary partition')
+            need(limit==(656 if sample=='all' else 652),'offset grid bound')
+            for x,y in zip((pos,mix,neg),independent,strict=True):
+                need(abs(D(x)/scale-y)<=D(limit)/scale+D('5e-10'),'binary offset agreement')
+            if channel=='joint':
+                joint[sample] = tuple(f'{D(x)/10000:.2f}%' for x in (pos,neg))
+            else:
+                need(D(row[0])>D('1e-9'),'half-up directions')
+    up,down = joint['all']
+    p,q = joint['omit30']
+    claim(abstract, f'for frost, roughness and normals together over {down} of the offset range')
+    claim(results, f'all three increased together over {up} of offsets and decreased together over {down}',
+          f'Excluding pair 30 from scoring changes the shares to {p} and {q}.')
+    energy = rows('drift-terms/results.txt')
+    for method in ('segment','axes'):
+        for gate in ('open','gated'):
+            c,s,cross,total = [D(x)*10**9 for x in one(energy,gate,method,'all','difference')]
+            need(c<0<total and cross>0 and abs(c+s+cross-total)<D('1e-5'),'drift components')
+            need((c+s<0)==(gate=='open'),'squared terms')
+            need(D(one(energy,gate,method,'omit30','difference')[-1])<0,'drift omission')
+            if (gate,method)==('open','segment'):
+                claim(results, f'two squared contributions together fell by {-(c+s):.2f} × 10⁻⁹',
+                      f'cross term rose by {cross:.2f} × 10⁻⁹',
+                      f'net increase of {total:.2f} × 10⁻⁹ in mean squared drift')
 
 
 def contribution(results, n, omitted):
