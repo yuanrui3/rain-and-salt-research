@@ -10,4 +10,4 @@ From the repository root, run the synthetic checks with Python and assertions en
 python -B pass-direction/test_offset.py
 ```
 
-The [tests](test_offset.py) cover 648 combinations of values, clocks, interval widths and shape restrictions. They also check unbounded offset ranges, reversal, translation, the analytic example and rejection of malformed inputs. No new direction effects have been estimated from field data here. The previous [volume comparison](../traffic/README.md) tested each direction separately and pooled.
+The [tests](test_offset.py) cover 648 combinations of values, clocks, interval widths and shape restrictions. They also check unbounded offset ranges, reversal, translation, the analytic example and rejection of malformed inputs. The [field results](Results.md) show why the fitted offset can change sign. The previous [volume comparison](../traffic/README.md) tested each direction separately and pooled.

@@ -47,6 +47,7 @@ def compare_lines(actual, expected, name):
                 'snow-angle/counts.txt', 'angular-shape/counts.txt', 'joint-shape/counts.txt',
                 'cross-view/counts.txt',
                 'traffic/volumes.svg', 'traffic/results.txt',
+                'pass-direction/results.txt', 'pass-direction/offset.svg',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -277,6 +278,10 @@ def main():
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
         execute(work, 'pass-direction/test_offset.py')
+        execute(work, 'pass-direction/test_report.py')
+        execute(work, 'pass-direction/study.py', report='pass-direction/results.txt')
+        execute(work, 'pass-direction/check_results.py')
+        execute(work, 'pass-direction/figure.py', report='pass-direction/offset.svg')
         execute(work, 'traffic/figure.py', report='traffic/volumes.svg')
         execute(work, 'moments/test_kernel.py')
         execute(work, 'moments/measure.py', report='moments/results.txt')
