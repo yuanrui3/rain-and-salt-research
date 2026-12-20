@@ -379,6 +379,7 @@ def main():
         execute(work, 'texture/test_replay.py')
         execute(work, 'texture/replay.py', report='texture/replay.txt')
         execute(work, 'texture/check_replay.py')
+        execute(work, 'texture/test_origins.py')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
