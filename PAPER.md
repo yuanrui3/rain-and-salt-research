@@ -73,7 +73,15 @@ The higher weight reduced thickness drift relative to both weighting controls. I
 
 **Where did the drift increase start?** The [material inputs](penalties/Path.md) already carried it. Although thickness drift fell, rime drift rose by 0.30%. With all pairs included, drift in the frost signal rose by 0.82% before rounding and 21.58% after rounding. Omitting pair 30 reversed the continuous change at the input to the network. Both shading measures followed the direction of the frost input in all four comparisons. This limits what we can attribute to the neural material.
 
-**Did the same pair drive both increases?** No. Before applying the coverage mask, we [reconstructed its contribution](penalties/Cancellation.md) from the full and reduced sums of squared input drift. We express frost in code units by multiplying it by 255. With continuous frost, the magnitude of pair 30’s drift rose from 0.646 to 0.833 codes. Its squared drift increased by 0.277, more than the net increase of 0.0915 because the other pairs partly offset it. After rounding, its magnitude was one code at both weights. The entire rise from 23 to 34 squared codes came from the other 163 pairs collectively. These totals do not determine the sign of the pair’s drift or its contribution after shading.
+**Which storms accounted for the increase in frost input drift?** With continuous frost, one pair contributed more than the net increase. With eight-bit frost, that pair contributed nothing to the increase. Before applying the coverage mask, we [reconstructed its contribution](penalties/Cancellation.md) by subtracting the sum over the remaining 163 pairs from the full sum. The table shows changes from the lower to the higher interaction weight in summed squared drift. We multiply frost by 255 before squaring so both columns use squared code units.
+
+| Storm pairs | Continuous frost | Eight-bit frost |
+|---|---:|---:|
+| Pair 30 | +0.276872 | 0 |
+| Remaining 163 | −0.185395 | +11 |
+| All 164 | +0.091477 | +11 |
+
+The magnitude of pair 30’s drift rose from 0.646 to 0.833 codes before rounding. After rounding, its magnitude was one code at both weights. The entire rise from 23 to 34 squared codes came from the other 163 pairs collectively. These totals neither identify the sign of the pair's drift nor measure its contribution to the final shading. [Small scoring checks](penalties/test_scores.py) illustrate why the order of rounding, differencing and pooling matters.
 
 ### 3.2 Earlier readings primarily reduced a shared error
 

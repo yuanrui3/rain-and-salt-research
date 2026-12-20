@@ -75,7 +75,9 @@ def timing(abstract, methods, results):
                      ('Roughness response drift', 'rough'), ('Normal response drift', 'normal')]:
         values = [errors[m][3] if k is None else drift[m, k] for m in arms]
         expected.append((label, *(f'{v:.8f}' if v else '0' for v in values)))
-    table(results, expected)
+    first, separator, _ = results.partition('**Which storms accounted')
+    need(bool(separator), 'frost attribution heading')
+    table(first, expected)
     need(all(errors['coarse'][3] < errors[m][3] for m in fits), 'six corrections')
     need(all(errors['main'][i] < errors['both'][i] < errors['scaled'][i] for i in (3, 8)),
          'both thickness references')
@@ -173,9 +175,21 @@ def contribution(results, n, omitted):
     net = full['continuous', 'both']-full['continuous', 'main']
     need(b-a > net > 0 and removed['byte', 'both'] == removed['byte', 'main'] == 1,
          'omitted contribution')
+    # Compute signed differences from the saved RMS records before rounding.
+    expected = [('Storm pairs', 'Continuous frost', 'Eight-bit frost')]
+    change = {}
+    for key in ('continuous', 'byte'):
+        total = full[key, 'both']-full[key, 'main']
+        pair = removed[key, 'both']-removed[key, 'main']
+        change[key] = (pair, total-pair, total)
+    labels = [f'Pair {omitted}', f'Remaining {n-1}', f'All {n}']
+    for name, x, y in zip(labels, change['continuous'], change['byte'], strict=True):
+        expected.append((name, f'{x:+.6f}'.replace('-', '−'), f'{y:+.0f}' if y else '0'))
+    table(results.split('**Which storms accounted')[1], expected)
     claim(results, 'Before applying the coverage mask, we [reconstructed its contribution]',
           f'magnitude of pair {omitted}’s drift rose from {a.sqrt():.3f} to {b.sqrt():.3f} codes',
-          f'squared drift increased by {b-a:.3f}, more than the net increase of {net:.4f}',
+          'one pair contributed more than the net increase',
+          'With eight-bit frost, that pair contributed nothing to the increase.',
           'After rounding, its magnitude was one code at both weights.',
           f"The entire rise from {full['byte', 'main']} to {full['byte', 'both']} squared codes "
           f'came from the other {n-1} pairs collectively.')
@@ -362,6 +376,62 @@ def site_identity(action):
           'The original labels are known.')
 
 
+def light_history(action):
+    """Reclassify each comparison from its numerical intervals."""
+    balanced = rows('display/balanced.txt')
+    shared = rows('display/sharing.txt')
+    local = rows('display/mixtures.txt')
+    need(len(balanced) == len(shared) == len(local) == 25, 'lighting count')
+    eps = D('1e-10')
+    outcomes = []
+    for step, group, kind in product(('2','10'), ('plane','outside'), ('forecast','material')):
+        keys = ('analytic','table','neural') if kind == 'forecast' else ('Replay','WeatherFlag','Combined')
+        for model in keys:
+            key = step, group, kind, model
+            base, sample_low, sample_high, lo, hi, verdict, *_ = one(balanced, *key)
+            r, x, y, l, h = map(D, (base, sample_low, sample_high, lo, hi))
+            raw, left, right, _, _, result = one(local, *key)
+            need(base == raw and abs(r)>eps and l<=x<=r<=y<=h, 'lighting baseline')
+            need(D(left)<=x and D(right)>=y and D(left)<-eps and D(right)>eps and
+                 result=='reversed', 'local interval')
+
+            def classify(lower, upper, witness):
+                if (witness[0]<-eps if r>0 else witness[1]>eps):
+                    return 'reversed'
+                if (lower>eps if r>0 else upper<-eps):
+                    return 'stable'
+                return 'unresolved'
+
+            state = classify(l,h,(x,y))
+            need(verdict == ('robust' if state=='stable' else state), 'balanced verdict')
+            other, *fields = one(shared, *key)
+            need(other == base and len(fields)==15, 'lighting scopes')
+            states, ranges = [], []
+            for j in range(5):
+                low,high,decision = fields[3*j:3*j+3]
+                a,b = D(low), D(high)
+                ranges.append((a,b))
+                need(a<=r<=b and classify(a,b,ranges[j%3])==decision, 'scope verdict')
+                states.append(decision)
+            if kind == 'forecast':
+                need(r<0 and state=='stable' and states[3]=='stable' and
+                     states[1]=='reversed', 'forecast light history')
+            elif model == 'Replay':
+                need(r<0 and state=='stable', 'replay light history')
+            else:
+                need(states[0]=='reversed', 'material light history')
+                outcomes.append(state)
+    need(len(outcomes)==8 and outcomes.count('reversed')==6 and
+         outcomes.count('unresolved')==2, 'material decisions')
+    claim(action, 'all 12 comparisons across the full range of common two-frame blend weights',
+          'the table retained its advantage over the neural material in all four comparisons',
+          'could reverse six of eight material rankings',
+          'Bounds were inconclusive for the other two.',
+          'won all 12 comparisons under any single mixture shared across all nights and sites',
+          "selected using that night's errors and applied to all 64 sites, could reverse all 12 rankings",
+          'one fixed direction for the whole study could reverse the ranking in each of eight comparisons')
+
+
 def assignment(action):
     data = rows('availability/assignment.txt')
     need(one(data, 'calibration', 'matching_rows') == ['24576', 'seeds', '16', 'overlap', '0'],
@@ -456,6 +526,7 @@ def check(text):
     lighting(action)
     assignment(action)
     site_identity(action)
+    light_history(action)
     acquisition(section('## 4. Interpretation and limits', '## Reproducibility'))
     windshield(abstract, section('## 4. Interpretation and limits', '## Reproducibility'))
 

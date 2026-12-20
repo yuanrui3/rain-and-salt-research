@@ -164,6 +164,7 @@ def main():
         execute(work, 'penalties/influence.py', report='penalties/influence.txt')
         execute(work, 'penalties/verify_influence.py', report='penalties/exclusions.txt')
         execute(work, 'penalties/paired_figure.py', report='penalties/paired.svg')
+        execute(work, 'penalties/test_scores.py')
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')

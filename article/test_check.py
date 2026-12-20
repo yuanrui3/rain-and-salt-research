@@ -82,11 +82,22 @@ def run():
         ('0 of 4 simultaneous targets', '4 of 4 simultaneous targets', 'claim'),
         ('Before applying the coverage mask', 'After applying the coverage mask', 'claim'),
         ('0.646 to 0.833 codes', '0.833 to 0.646 codes', 'claim'),
-        ('increased by 0.277', 'increased by 0.278', 'claim'),
-        ('net increase of 0.0915', 'net increase of 0.915', 'claim'),
+        ('+0.276872', '+0.276873', 'table'),
+        ('−0.185395', '+0.185395', 'table'),
+        ('+0.091477', '+0.091478', 'table'),
+        ('Continuous frost | Eight-bit frost', 'Eight-bit frost | Continuous frost', 'table'),
+        ('one pair contributed more', 'one pair contributed less', 'claim'),
+        ('that pair contributed nothing', 'that pair contributed everything', 'claim'),
         ('one code at both weights', 'zero at both weights', 'claim'),
         ('23 to 34 squared codes', '22 to 33 squared codes', 'claim'),
         ('other 163 pairs collectively', 'other 163 pairs individually', 'claim'),
+        ('common two-frame blend weights','independent two-frame blend weights','claim'),
+        ('in all four comparisons. With forecast states','in two comparisons. With forecast states','claim'),
+        ('six of eight material rankings','five of eight material rankings','claim'),
+        ('Bounds were inconclusive','Bounds were decisive','claim'),
+        ('any single mixture shared','one particular mixture shared','claim'),
+        ('could reverse all 12 rankings','could reverse 11 rankings','claim'),
+        ('in each of eight comparisons','in each of seven comparisons','claim'),
     ]
     for before, after, reason in changes:
         if paper.count(before) != 1:
@@ -132,6 +143,11 @@ def run():
         ('penalties/counts.txt', 'byte main', 3, '[22,22]', 'contribution bounds'),
         ('penalties/counts.txt', 'continuous both', 7, '[0.833,0.833]', 'contribution bounds'),
         ('penalties/counts.txt', 'byte both', 6, 'abs31', 'pair identity'),
+        ('display/balanced.txt','2 plane forecast analytic',9,'reversed','balanced verdict'),
+        ('display/mixtures.txt','2 plane forecast table',6,'-0.001','local interval'),
+        ('display/sharing.txt','10 outside forecast neural',16,'0.001','scope verdict'),
+        ('display/sharing.txt','2 plane material Replay',4,'0.001','lighting scopes'),
+        ('display/sharing.txt','10 outside material Combined',7,'stable','scope verdict'),
     ]
     for path, prefix, index, value, reason in faults:
         def modified(name):
