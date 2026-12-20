@@ -130,6 +130,8 @@ At eight seconds, both the network and the fitted table beat omission on both ch
 
 At twelve seconds the unstamped field was constant, so separate translations and a shared translation gave identical bounds. Before stamping, after removal and after record eviction, all three methods tied. These distances quantify sensitivity to registration in a constructed field. They do not measure camera accuracy or human perception.
 
+Even with perfect alignment, the area being compared mattered. When we averaged only the reference over a centred 5 mm square, the network beat the table on both channels at both active times. When we [averaged predictions and reference over the same square](area-average/Results.md), the table won all four. Its lead held at every matched width from 0 to 10 mm. These measurements average material components before lighting. They cannot establish how the surface would look in a photograph.
+
 A lower mean error in all four comparisons need not imply a single offset at which a method wins all four together. [How the distribution of shifts affects the ranking](Appendices.md#d-registration)
 
 ## 4. Interpretation and limits
