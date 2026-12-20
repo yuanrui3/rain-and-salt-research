@@ -256,6 +256,7 @@ def main():
         execute(work, 'sampling/evaluate.py', report='sampling/results.txt')
         execute(work, 'sampling/verify.py')
         execute(work, 'moments/witness.py')
+        execute(work, 'traffic/test_support.py')
         execute(work, 'moments/test_kernel.py')
         execute(work, 'moments/measure.py', report='moments/results.txt')
         execute(work, 'moments/verify_moments.py')
