@@ -134,6 +134,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name in ('acquisition/trailing.txt','acquisition/window.txt'):
         atol, rtol = 1e-14, 0.
+    if name == 'texture/pilot.txt':
+        atol, rtol = 1.1e-8, 0.
     if name in ('visibility/results.txt', 'observability/traces.txt', 'observability/rates.txt'):
         atol, rtol = 1e-12, 0.
     if name in ('spill/ranking.txt','spill/hinge.txt'):
@@ -363,6 +365,8 @@ def main():
         execute(work, 'observability/test_tangent_bound.py')
         execute(work, 'observability/turn_figure.py', report='observability/turn.svg')
         execute(work, 'observability/test_turn_figure.py')
+        execute(work, 'texture/pilot.py', report='texture/pilot.txt')
+        execute(work, 'texture/test_blocks.py')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
