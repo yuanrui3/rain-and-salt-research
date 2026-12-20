@@ -29,7 +29,7 @@ The unmatched fraction is the total variation distance between a view's angular 
 
 These results apply to the [specified reflection law](../cross-view/Plan.md), two directions and a fixed normal. They cannot establish that the physical detector has any particular symmetry, locate a threshold between the six settings, identify the cause of the discrepancy or demonstrate an advantage for learned shading. Calibrating the angular response would make this comparison more informative.
 
-[Does knowing only the detector’s mean direction suffice?](../centroid/Plan.md) A distribution can have a centred mean without assigning equal weight to opposite rays.
+[Does knowing only the detector’s mean direction suffice?](../centroid/Results.md) A distribution can have a centred mean without assigning equal weight to opposite rays. The same exclusion survives exact centring.
 
 ## Verification
 

@@ -47,6 +47,7 @@ def compare_lines(actual, expected, name):
                 'snow-angle/counts.txt', 'angular-shape/counts.txt', 'joint-shape/counts.txt',
                 'cross-view/counts.txt', 'receiver/results.txt',
                 'aperture-balance/results.txt', 'aperture-balance/sensitivity.svg',
+                'centroid/results.txt',
                 'drift-terms/allocation.svg',
                 'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
@@ -310,6 +311,8 @@ def main():
         execute(work, 'receiver/check_results.py')
         execute(work, 'aperture-balance/test_symmetry.py')
         execute(work, 'centroid/test_moment.py')
+        execute(work, 'centroid/measure.py', report='centroid/results.txt')
+        execute(work, 'centroid/audit.py')
         execute(work, 'aperture-balance/measure.py', report='aperture-balance/results.txt')
         execute(work, 'aperture-balance/audit.py')
         execute(work, 'aperture-balance/figure.py', report='aperture-balance/sensitivity.svg')
