@@ -301,6 +301,7 @@ def main():
         execute(work, 'contact/compare.py', report='contact/results.txt')
         execute(work, 'contact/figure.py', report='contact/support.svg')
         execute(work, 'contact/test_witness.py', report='contact/witness.txt')
+        execute(work, 'contact/test_class_risk.py')
         execute(work, 'contact/test_gaps.py', report='contact/gaps.txt')
         execute(work, 'contact/test_offset.py', report='contact/offset.txt')
         execute(work, 'contact/test_slopes.py', report='contact/slopes.txt')
