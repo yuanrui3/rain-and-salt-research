@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
+    if name in ('texture/offsets.svg','dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
                 'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
@@ -134,7 +134,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name in ('acquisition/trailing.txt','acquisition/window.txt'):
         atol, rtol = 1e-14, 0.
-    if name == 'texture/replay.txt':
+    if name in ('texture/replay.txt','texture/offsets.txt'):
         atol, rtol = 1e-12, 0.
     if name == 'texture/results.txt':
         atol, rtol = 1e-10, 0.
@@ -380,6 +380,11 @@ def main():
         execute(work, 'texture/replay.py', report='texture/replay.txt')
         execute(work, 'texture/check_replay.py')
         execute(work, 'texture/test_origins.py')
+        execute(work, 'texture/test_offset_scores.py')
+        execute(work, 'texture/offset_scores.py', report='texture/offsets.txt')
+        execute(work, 'texture/check_offsets.py')
+        execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
+        execute(work, 'texture/test_offset_report.py')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')

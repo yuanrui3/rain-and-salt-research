@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="590" viewBox="0 0 930 590" role="img" aria-labelledby="head detail">
+<title id="head">How often did the two errors move in opposite directions?</title>
+<desc id="detail">Counts out of eight by row. Fixed sites 5 4 5 6 / 5 6 5 7 / 8 4 5 7 / 6 4 6 4. Fixed blocks 5 6 5 5 / 4 8 7 7 / 8 8 8 5 / 7 6 8 3.</desc>
+<rect width="930" height="590" fill="#ffffff"/>
+<text x="42" y="39" text-anchor="start" fill="#123440" font-family="Arial, sans-serif" font-size="25" font-weight="700">When did the compact basis capture the change better?</text>
+<text x="42" y="67" text-anchor="start" fill="#123440" font-family="Arial, sans-serif" font-size="17" font-weight="400">Tiles with higher endpoint error and lower interaction error, out of eight.</text>
+<text x="242" y="111" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="21" font-weight="700">Fixed sites</text>
+<text x="242" y="135" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="400">Change the compression grid</text>
+<text x="242" y="165" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="14" font-weight="400">Column within block</text>
+<text x="70" y="167" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="14" font-weight="400">Row</text>
+<text x="140" y="192" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">0</text>
+<text x="70" y="239" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">0</text>
+<rect x="109" y="203" width="62" height="62" rx="5" fill="#54b0aa" stroke="#965322" stroke-width="3"/>
+<text x="140" y="243" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<rect x="177" y="203" width="62" height="62" rx="5" fill="#82c7c0"/>
+<text x="208" y="243" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">4</text>
+<rect x="245" y="203" width="62" height="62" rx="5" fill="#54b0aa"/>
+<text x="276" y="243" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<rect x="313" y="203" width="62" height="62" rx="5" fill="#237f80"/>
+<text x="344" y="243" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">6</text>
+<text x="208" y="192" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">1</text>
+<text x="70" y="307" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">1</text>
+<rect x="109" y="271" width="62" height="62" rx="5" fill="#54b0aa"/>
+<text x="140" y="311" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<rect x="177" y="271" width="62" height="62" rx="5" fill="#237f80"/>
+<text x="208" y="311" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">6</text>
+<rect x="245" y="271" width="62" height="62" rx="5" fill="#54b0aa"/>
+<text x="276" y="311" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<rect x="313" y="271" width="62" height="62" rx="5" fill="#135e63"/>
+<text x="344" y="311" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">7</text>
+<text x="276" y="192" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">2</text>
+<text x="70" y="375" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">2</text>
+<rect x="109" y="339" width="62" height="62" rx="5" fill="#0a4048"/>
+<text x="140" y="379" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">8</text>
+<rect x="177" y="339" width="62" height="62" rx="5" fill="#82c7c0"/>
+<text x="208" y="379" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">4</text>
+<rect x="245" y="339" width="62" height="62" rx="5" fill="#54b0aa"/>
+<text x="276" y="379" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<rect x="313" y="339" width="62" height="62" rx="5" fill="#135e63"/>
+<text x="344" y="379" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">7</text>
+<text x="344" y="192" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">3</text>
+<text x="70" y="443" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">3</text>
+<rect x="109" y="407" width="62" height="62" rx="5" fill="#237f80"/>
+<text x="140" y="447" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">6</text>
+<rect x="177" y="407" width="62" height="62" rx="5" fill="#82c7c0"/>
+<text x="208" y="447" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">4</text>
+<rect x="245" y="407" width="62" height="62" rx="5" fill="#237f80"/>
+<text x="276" y="447" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">6</text>
+<rect x="313" y="407" width="62" height="62" rx="5" fill="#82c7c0"/>
+<text x="344" y="447" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">4</text>
+<text x="242" y="503" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">3 of 16 positions met the full rule</text>
+<text x="689" y="111" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="21" font-weight="700">Fixed blocks</text>
+<text x="689" y="135" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="400">Move the measurement sites</text>
+<text x="689" y="165" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="14" font-weight="400">Column within block</text>
+<text x="517" y="167" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="14" font-weight="400">Row</text>
+<text x="587" y="192" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">0</text>
+<text x="517" y="239" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">0</text>
+<rect x="556" y="203" width="62" height="62" rx="5" fill="#54b0aa" stroke="#965322" stroke-width="3"/>
+<text x="587" y="243" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<rect x="624" y="203" width="62" height="62" rx="5" fill="#237f80"/>
+<text x="655" y="243" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">6</text>
+<rect x="692" y="203" width="62" height="62" rx="5" fill="#54b0aa"/>
+<text x="723" y="243" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<rect x="760" y="203" width="62" height="62" rx="5" fill="#54b0aa"/>
+<text x="791" y="243" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<text x="655" y="192" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">1</text>
+<text x="517" y="307" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">1</text>
+<rect x="556" y="271" width="62" height="62" rx="5" fill="#82c7c0"/>
+<text x="587" y="311" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">4</text>
+<rect x="624" y="271" width="62" height="62" rx="5" fill="#0a4048"/>
+<text x="655" y="311" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">8</text>
+<rect x="692" y="271" width="62" height="62" rx="5" fill="#135e63"/>
+<text x="723" y="311" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">7</text>
+<rect x="760" y="271" width="62" height="62" rx="5" fill="#135e63"/>
+<text x="791" y="311" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">7</text>
+<text x="723" y="192" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">2</text>
+<text x="517" y="375" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">2</text>
+<rect x="556" y="339" width="62" height="62" rx="5" fill="#0a4048"/>
+<text x="587" y="379" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">8</text>
+<rect x="624" y="339" width="62" height="62" rx="5" fill="#0a4048"/>
+<text x="655" y="379" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">8</text>
+<rect x="692" y="339" width="62" height="62" rx="5" fill="#0a4048"/>
+<text x="723" y="379" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">8</text>
+<rect x="760" y="339" width="62" height="62" rx="5" fill="#54b0aa"/>
+<text x="791" y="379" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">5</text>
+<text x="791" y="192" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">3</text>
+<text x="517" y="443" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">3</text>
+<rect x="556" y="407" width="62" height="62" rx="5" fill="#135e63"/>
+<text x="587" y="447" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">7</text>
+<rect x="624" y="407" width="62" height="62" rx="5" fill="#237f80"/>
+<text x="655" y="447" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">6</text>
+<rect x="692" y="407" width="62" height="62" rx="5" fill="#0a4048"/>
+<text x="723" y="447" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">8</text>
+<rect x="760" y="407" width="62" height="62" rx="5" fill="#b0dcd6"/>
+<text x="791" y="447" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="26" font-weight="700">3</text>
+<text x="689" y="503" text-anchor="middle" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="700">8 of 16 positions met the full rule</text>
+<rect x="45" y="534" width="14" height="14" rx="2" fill="none" stroke="#965322" stroke-width="3"/>
+<text x="72" y="547" text-anchor="start" fill="#123440" font-family="Arial, sans-serif" font-size="16" font-weight="400">Original corner. The full rule requires at least seven tiles and both pooled inequalities.</text>
+<text x="45" y="574" text-anchor="start" fill="#123440" font-family="Arial, sans-serif" font-size="14" font-weight="400">Synthetic shading normals   /   Two-second replay   /   512 nights per tile</text>
+</svg>
