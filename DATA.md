@@ -34,7 +34,7 @@ The [drying surface check](drying/README.md) uses invented geometry and clocks i
 
 ## What counts as a separate example?
 
-The pond and stamp experiments reuse inputs across comparisons. A score row counts a calculation. The number of rows can be much larger than the number of simulated histories or surfaces.
+The pond, stamp and frost experiments reuse inputs across comparisons. A score row counts a calculation. The number of rows can be much larger than the number of simulated histories or surfaces.
 
 | Comparison | Source examples | Repeated calculations |
 |---|---|---|
@@ -42,6 +42,9 @@ The pond and stamp experiments reuse inputs across comparisons. A score row coun
 | [Storm deletions](deletion/Plan.md) | The same 164 pairs | Five channels for each omitted pair give 820 rows. Two different omissions share 162 of their 163 scored pairs. |
 | [Predicted ice coverage](coverage/Results.md) | The same 164 pairs and fitted corrections | Mask source and renderer change. Physical predictions stay fixed. |
 | [Stamp after another event](contact/ContinuationResults.md) | One film path, 260 constructed readings, 36 distinct feasible sets | Six events give 1,560 decisions. The [fitted comparison](contact/TransferResults.md) evaluates two materials on each, giving 3,120 decisions. |
+| [Frost compression](texture/Results.md) | Eight 128 × 128 synthetic tiles, all from one equation | Five encodings share the same sixteen source levels. Each tile has fifteen intermediate levels for evaluation. |
+| [Defrost replay](texture/InteractionResults.md) | The same eight tiles crossed with 512 previously inspected training nights | Each tile contributes 512 × 64 night-site pairs at each time step. The four endpoints share the same surface location. |
+| [Block alignment](texture/OffsetResults.md) | The same eight tiles and nights, two-second replay only | In one grid the same 64 locations change position within blocks. In the other grid we sample 16 locations in each of 64 fixed blocks. |
 
 The pond selection uses common durations of 24, 32, 40, 48 and 56 minutes, contributing 38, 33, 43, 25 and 25 pairs respectively. The four prediction folds contain 45, 42, 39 and 38 pairs. The two orders of each pair stay together. The [observation timing comparison](observations/Plan.md) also uses 56 pairs at 64 or 128 minutes for its one-versus-eight test. Those durations are disjoint from the 164-pair selection.
 
