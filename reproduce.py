@@ -103,6 +103,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
+    if name == 'coverage/results.txt':
+        atol, rtol = 1e-10, 0.
     if name == 'offset-sweep/binary.txt':
         atol, rtol = 1e-8, 0.
     if name in ('drift-terms/results.txt', 'path-bounds/results.txt', 'shift/results.txt'):
@@ -258,6 +260,9 @@ def main():
         execute(work, 'schedule-pairs/figure.py', report='schedule-pairs/pairing.svg')
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
         execute(work, 'coverage/test_mask_scores.py')
+        execute(work, 'coverage/test_render.py')
+        execute(work, 'coverage/measure.py', report='coverage/results.txt')
+        execute(work, 'coverage/test_tables.py')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
