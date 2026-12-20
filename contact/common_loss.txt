@@ -1,0 +1,63 @@
+original 0,0 masks 0 0 1
+original 0,0 stamp_sum 0 0 1
+original 0,0 both_sums 1 1 1
+original 0,0 one_depth 0 0 1
+original 0,0 two_depths 1 1 1
+original 0,64 masks 0 0 1
+original 0,64 stamp_sum 0 0 1
+original 0,64 both_sums 1 1 1
+original 0,64 one_depth 0 0 1
+original 0,64 two_depths 1 1 1
+original 32,0 masks 0 0 1
+original 32,0 stamp_sum 0 0 1
+original 32,0 both_sums 1 1 1
+original 32,0 one_depth 0 0 1
+original 32,0 two_depths 1 1 1
+original 32,64 masks 0 0 1
+original 32,64 stamp_sum 0 0 1
+original 32,64 both_sums 0 0 1
+original 32,64 one_depth 0 0 1
+original 32,64 two_depths 1 1 1
+original 64,0 masks 0 0 1
+original 64,0 stamp_sum 0 0 1
+original 64,0 both_sums 1 1 1
+original 64,0 one_depth 0 0 1
+original 64,0 two_depths 1 1 1
+original 64,64 masks 0 0 1
+original 64,64 stamp_sum 0 0 1
+original 64,64 both_sums 0 0 1
+original 64,64 one_depth 0 0 1
+original 64,64 two_depths 1 1 1
+original 96,0 masks 0 0 1
+original 96,0 stamp_sum 1 1 1
+original 96,0 both_sums 1 1 1
+original 96,0 one_depth 1 1 1
+original 96,0 two_depths 1 1 1
+original 96,64 masks 0 0 1
+original 96,64 stamp_sum 1 1 1
+original 96,64 both_sums 1 1 1
+original 96,64 one_depth 1 1 1
+original 96,64 two_depths 1 1 1
+totals 637/32 1477/32 active_sites 24 19
+step 1 1.81940805846215e-06 0
+step 2 1.80244162703569e-06 0
+step 3 1.78562281374917e-06 0
+step 4 1.76895039583069e-06 0
+step 5 1.75242315988977e-06 0
+step 6 1.73603990238913e-06 0
+step 7 1.71979942925615e-06 0
+step 8 1.70370055585511e-06 0
+step 9 1.68774210704270e-06 0
+step 10 1.67192291690432e-06 0
+step 11 1.65624182889290e-06 0
+step 12 1.64069769562070e-06 0
+step 13 1.62528937872053e-06 0
+step 14 1.61001574916497e-06 0
+step 15 1.59487568655858e-06 0
+step 16 1.57986807969301e-06 0
+gap analytic rough 1.18897502490491e-03 5.94487512452455e-04 1
+gap analytic normal 5.17177555737780e-04 2.58588777868890e-04 1
+gap linear rough 0.00000000000000e+00 0.00000000000000e+00 0
+gap linear normal 0.00000000000000e+00 0.00000000000000e+00 0
+gap repeat rough 0.00000000000000e+00 0.00000000000000e+00 0
+gap repeat normal 0.00000000000000e+00 0.00000000000000e+00 0
