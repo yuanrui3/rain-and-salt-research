@@ -119,7 +119,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can separate angular checks require incompatible corrections? | [Joint measurement results](joint-shape/Results.md) | `python joint-shape/measure_joint.py` |
 | Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |
 | Would angular averaging change that conclusion? | [Finite detector sensitivity](receiver/Results.md) | `python receiver/study.py` |
-| Could one common tilted normal change the snow comparison? | [Tilt sensitivity protocol](normal-tilt/Plan.md) | Design before scoring |
+| Could one common tilted normal change the snow comparison? | [Tilt sensitivity](normal-tilt/Results.md) | `python normal-tilt/report_tilt.py` |
 | How much does weighting opposite rays equally matter? | [Sensitivity to angular weighting](aperture-balance/Results.md) | `python aperture-balance/measure.py` |
 | Can moisture alone specify soil colour up to brightness? | [Three measured bands at matching moisture readings](soil-colour/Results.md) | `python soil-colour/report.py` |
 | How much relief can a fixed response to rain explain? | [Repeated doses and uncertain tray identities](rainfall-memory/README.md) | `python rainfall-memory/test_triplets.py` |

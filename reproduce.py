@@ -34,7 +34,8 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg'):
+    if name in ('return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
+                'normal-tilt/results.txt', 'penalties/design.svg'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -245,6 +246,7 @@ def main():
         execute(work, 'observations/study.py', report='observations/results.txt')
         execute(work, 'observations/verify.py')
         execute(work, 'penalties/study.py', report='penalties/weather.txt')
+        execute(work, 'penalties/design_figure.py', report='penalties/design.svg')
         execute(work, 'penalties/audit.py')
         execute(work, 'penalties/trace.py', report='penalties/trace.txt')
         execute(work, 'penalties/packing.py', report='penalties/packing.txt')
@@ -532,6 +534,9 @@ def main():
         execute(work, 'receiver/test_study.py')
         execute(work, 'receiver/study.py', report='receiver/results.txt')
         execute(work, 'receiver/check_results.py')
+        execute(work, 'normal-tilt/test_tilt.py')
+        execute(work, 'normal-tilt/report_tilt.py', report='normal-tilt/results.txt')
+        execute(work, 'normal-tilt/audit_tilt.py')
         execute(work, 'aperture-balance/test_symmetry.py')
         execute(work, 'centroid/test_moment.py')
         execute(work, 'centroid/measure.py', report='centroid/results.txt')
