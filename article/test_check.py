@@ -24,6 +24,11 @@ def run():
         ('fell by 9.25 × 10⁻⁹','fell by 7.25 × 10⁻⁹','claim'),
         ('rose by 17.82 × 10⁻⁹','fell by 17.82 × 10⁻⁹','claim'),
         ('net increase of 8.58 × 10⁻⁹','net decrease of 8.58 × 10⁻⁹','claim'),
+        ('7.57 × 10⁻⁹', '7.58 × 10⁻⁹', 'claim'),
+        ('16.15 × 10⁻⁹', '16.16 × 10⁻⁹', 'claim'),
+        ('neither thickness nor rime reverses direction', 'thickness can reverse direction', 'claim'),
+        ('They leave the sensitivity to omitting one storm unchanged.',
+         'They eliminate the effect of omitting one storm.', 'claim'),
         ('rose by 8 L','fell by 8 L','claim'),
         ('3.5 L of extra tolerance','3 L of extra tolerance','claim'),
         ('Between passes 25 and 30','Between passes 20 and 30','claim'),
@@ -123,6 +128,12 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('path-bounds/results.txt', 'open all difference squares', 5, '-7.60e-9', 'claim'),
+        ('path-bounds/results.txt', 'open all difference cross', 4, '1.60e-8', 'claim'),
+        ('path-bounds/results.txt', 'open all both cross', 5, '0', 'path cancellation'),
+        ('path-bounds/results.txt', 'gated all difference squares', 4, '0', 'path coverage'),
+        ('path-bounds/results.txt', 'gated all difference C2', 5, '0', 'path contrast'),
+        ('path-bounds/results.txt', 'open omit30 difference D2', 5, '0', 'path omission'),
         ('traffic/results.txt','LKT rounded all monotone',5,'4','traffic precision'),
         ('traffic/results.txt','LKT rounded ten monotone',5,'1','traffic coarse'),
         ('traffic/results.txt','hidden HSM rounded convex',4,'26','traffic thinning'),

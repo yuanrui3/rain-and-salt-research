@@ -181,6 +181,30 @@ def rounding(abstract,results):
                       f'cross term rose by {cross:.2f} × 10⁻⁹',
                       f'net increase of {total:.2f} × 10⁻⁹ in mean squared drift')
 
+    bounds = rows('path-bounds/results.txt')
+    def limits(gate, group, fit, term):
+        lo, hi, _ = one(bounds, gate, group, fit, term)
+        lower, upper = D(lo)*10**9, D(hi)*10**9
+        need(lower <= upper, 'path interval')
+        return lower, upper
+
+    for gate in ('open', 'gated'):
+        for group in ('all', 'omit30'):
+            a, b = limits(gate, group, 'difference', 'D2')
+            need(a == b and (a > 0 if group == 'all' else a < 0), 'path omission')
+        need(limits(gate, 'all', 'difference', 'C2')[1] < 0, 'path contrast')
+    for fit in ('main', 'both'):
+        need(limits('open', 'all', fit, 'cross')[1] < 0, 'path cancellation')
+    need(limits('gated', 'all', 'difference', 'squares')[0] > 0, 'path coverage')
+    reduced = -limits('open', 'all', 'difference', 'squares')[1]
+    increased = limits('open', 'all', 'difference', 'cross')[0]
+    need(increased > reduced > 0, 'path signs')
+    claim(results, 'On these 164 pairs, however, the [bounds for every path](path-bounds/Results.md)',
+          'neither thickness nor rime reverses direction',
+          f'sum of squares fell by at least {int(reduced*100)/100:.2f} × 10⁻⁹',
+          f'cross term rose by at least {int(increased*100)/100:.2f} × 10⁻⁹',
+          'They leave the sensitivity to omitting one storm unchanged.')
+
 
 def contribution(results, n, omitted):
     """Independently reconstruct the omitted energy before coverage."""

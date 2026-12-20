@@ -40,6 +40,7 @@ python -B path-bounds/synthetic.py
 python -B path-bounds/test_envelope.py
 python -B path-bounds/envelope.py
 python -B path-bounds/audit.py
+python -B path-bounds/test_table.py
 ```
 
-The [scorer](envelope.py) takes the original floating point predictions and fixed coverage as inputs. After conversion to exact fractions it checks the determinant bound against all four coordinate orders using an independent smoothstep formula. Direct extrema agree with completing the square. The tests include swaps of both schedules and histories, the two original allocations, recovery of the earlier totals and recombination of the two disjoint subsets. The [table audit](audit.py) checks 90 intervals and rejects 270 single-field alterations.
+The [scorer](envelope.py) takes the original floating point predictions and fixed coverage as inputs. After conversion to exact fractions it checks the determinant bound against all four coordinate orders using an independent smoothstep formula. Direct extrema agree with completing the square. The tests include swaps of both schedules and histories, the two original allocations, recovery of the earlier totals and recombination of the two disjoint subsets. The [table audit](audit.py) checks 90 intervals and rejects 270 single-field alterations. A [separate check](test_table.py) verifies all 54 displayed values and rejects 112 alterations to the table.
