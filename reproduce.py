@@ -341,6 +341,7 @@ def main():
         execute(work, 'contact/risk_report.py', report='contact/risk.txt')
         execute(work, 'contact/verify_risk.py')
         execute(work, 'contact/test_risk_report.py')
+        execute(work, 'contact/test_risk_slope.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')

@@ -44,6 +44,8 @@ The following nominal centres remain unresolved. Positions are in centimetres.
 | Levels versus Final | 1/4 | −6, −5, −4, −3, −2, −1, 2 |
 | Located versus Final | 1/4 | −6, −5, −4, −3, −2 |
 
+A [separate derivative bound](RiskSlope.md) asks whether the diameters can resolve more cases on this material. The original decisions above stay fixed.
+
 ## Reproduction
 
 Run `python -B contact/risk_report.py` from the repository root. Compare with [risk.txt](risk.txt). Each support row gives e, centre, report, largest feasible separation D and guaranteed width w. The subsequent rows give decisions and counts, with unresolved positions last.
