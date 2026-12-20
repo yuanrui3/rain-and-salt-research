@@ -33,6 +33,8 @@ The two diameters match in each open case. Different intervals of the same lengt
 
 The 303 decisions include 141 ties. They are a property of these measurement assumptions and this analytic path. Counts do not estimate frequencies in nature or establish differences visible to a player.
 
+The [endpoint coverage test](EndpointCover.md) compares the locations of the intervals that each report can hide.
+
 ## Reproduce
 
 Run `python -B contact/slope_report.py` from the repository root. Compare the output with [slope.txt](slope.txt). Each case lists error bound, centre, reports, original decision, slope decision and source. A slope decision of unresolved preserves any previous conclusion.

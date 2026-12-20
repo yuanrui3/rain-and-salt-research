@@ -347,6 +347,7 @@ def main():
         execute(work, 'contact/slope_report.py', report='contact/slope.txt')
         execute(work, 'contact/verify_slope.py')
         execute(work, 'contact/test_slope_text.py')
+        execute(work, 'contact/test_endpoint_cover.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')
