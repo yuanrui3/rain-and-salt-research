@@ -386,6 +386,10 @@ The [balanced light protocol](display/Balanced.md) returns to the 512 previously
 
 The [full comparison](display/Order.md) reports all 24 decisions. A previous-frame weight of just 1/64 could switch the preferred material for one forecast under the four outside lights. The error gap was less than 0.000003 in magnitude on both sides of this reversal. The comparison does not set a visibility threshold.
 
+#### 5.3.4 What if different sites retain different lighting histories?
+
+The [local mixture design](display/Mixtures.md) allows different sites on the same night to combine different lights. A maximum error gap at a site needs at most two lights when processing is shared across branches. The design also bounds how much that conclusion could change if defrost and parking lead to different history weights.
+
 ### 5.4 A candidate for a fixed-view lighting test
 
 The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) provides a different kind of evidence from the flash sequence. The [drying rock](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) has 11 reported times under six lights at one view. [Gu et al., §4.2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=4) used all lighting and viewing directions to estimate specular parameters. Those fits could leak information about an excluded light. The [format notes](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_format.html) also identify the rock as lacking a temporal factorization for specular strength and roughness.
