@@ -32,7 +32,7 @@ def table(text, expected):
     need(actual == expected, f'table starting with {expected[0][0]}')
 
 
-def timing(abstract, methods, results):
+def timing(abstract, interpretation, methods, results):
     grid = rows('penalties/grid.txt')
     need(one(grid, 'total') == '104976 bound_failures 0 integral_failures 0 control_failures 0'.split(),
          'finite grid checks')
@@ -151,12 +151,12 @@ def timing(abstract, methods, results):
           f"both material drifts fell in {q['LL']} pairs and rose in {q['HH']}")
 
 
-    stages(abstract, results, unique[0][0])
+    stages(interpretation, results, unique[0][0])
     contribution(results, n, unique[0][0])
-    rounding(abstract,results)
+    rounding(interpretation,results)
 
 
-def rounding(abstract,results):
+def rounding(interpretation,results):
     data = rows('offset-sweep/results.txt')
     binary = rows('offset-sweep/binary.txt')
     scale = int(one(data,'intervals')[2])
@@ -178,7 +178,7 @@ def rounding(abstract,results):
                 need(D(row[0])>D('1e-9'),'half-up directions')
     up,down = joint['all']
     p,q = joint['omit30']
-    claim(abstract, f'for frost, roughness and normals together over {down} of the offset range')
+    claim(interpretation, f'for frost, roughness and normals together over {down} of the offset range')
     claim(results, f'all three increased together over {up} of offsets and decreased together over {down}',
           f'Excluding pair 30 from scoring changes the shares to {p} and {q}.')
     energy = rows('drift-terms/results.txt')
@@ -270,7 +270,7 @@ def contribution(results, n, omitted):
           f'came from the other {n-1} pairs collectively.')
 
 
-def stages(abstract, results, omitted):
+def stages(interpretation, results, omitted):
     data = rows('penalties/stages.txt')
     supplement = (ROOT/'SUPPLEMENT.md').read_text(encoding='utf8')
     document = (ROOT/'penalties/Path.md').read_text(encoding='utf8')
@@ -299,7 +299,7 @@ def stages(abstract, results, omitted):
     table(document, expected)
     claim(supplement, f'{shares[0]:.2f}% of the rise in mean squared roughness drift with continuous frost '
           f'and {shares[1]:.2f}% with eight-bit frost')
-    claim(abstract, 'Drift had already increased in the frost input to the shader on the full set.')
+    claim(interpretation, 'drift had already increased in the frost input to the shader on the full set.')
     claim(results, f"rime drift rose by {change('all', 'rime'):.2f}%",
           f"rose by {change('all', 'continuous_input'):.2f}% before rounding and "
           f"{change('all', 'byte_input'):.2f}% after rounding",
@@ -338,7 +338,7 @@ def history(results):
     table(results, expected)
 
 
-def signs(abstract, results):
+def signs(results):
     report = rows('chronology/results.txt')
     for step in ('2', '10'):
         scores = []
@@ -357,7 +357,7 @@ def signs(abstract, results):
         if step == '2':
             total = p+n+u
             need(sum(g[0] for g in old) == total and new[0][2] == 4, 'predicted signs')
-            claim(abstract, f'seven fewer correct signs among {p+n} resolved nights')
+            claim(results, 'seven fewer correct signs')
             claim(results, f'[{total} synthetic windshield nights]',
                   'subtracted frost after 180 seconds parked from frost after 180 seconds idling',
                   'subtracted the cold-first response from the rain-first response',
@@ -572,7 +572,7 @@ def assignment(action):
           'Each phase also selects its own set of sampling locations')
 
 
-def windshield(abstract, section):
+def windshield(section):
     data = rows('lookup/results.txt')
     starts = [i for i, row in enumerate(data) if row and row[0] in ('test:', 'longer:')]
     need([data[i] for i in starts] == [['test:', '128', 'nights'], ['longer:', '128', 'nights']],
@@ -592,7 +592,7 @@ def windshield(abstract, section):
     claim(section, 'reference states in two groups of 128 nights each',
           'the table had smaller errors on all four measures',
           'the intervals for the two response differences included zero')
-    claim(abstract, 'a fitted table better reproduced roughness changes and a network better reproduced normal vector changes')
+    claim(section, 'a fitted table better reproduced roughness changes and a network better reproduced normal vector changes')
 
 
 def acquisition(section):
@@ -758,11 +758,12 @@ def check(text):
         need(text.count(start) == text.count(end) == 1, start)
         return text.split(start)[1].split(end)[0]
     abstract = section('## Abstract', '## 1. ')
-    timing(abstract, section('## 2. ', '## 3. '), section('### 3.1 ', '### 3.2 '))
+    interpretation = section('## 4. Interpretation and limits', '## Reproducibility')
+    timing(abstract, interpretation, section('## 2. ', '## 3. '), section('### 3.1 ', '### 3.2 '))
     history(section('### 3.2 ', '### 3.3 '))
     action = section('### 3.3 ', '### 3.4 ')
     registration(section('### 3.4 ', '## 4. '))
-    signs(abstract, action)
+    signs(action)
     lighting(action)
     assignment(action)
     site_identity(action)
@@ -770,7 +771,7 @@ def check(text):
     random_lights(action)
     traffic(section('## 4. Interpretation and limits','## Reproducibility'))
     acquisition(section('## 4. Interpretation and limits', '## Reproducibility'))
-    windshield(abstract, section('## 4. Interpretation and limits', '## Reproducibility'))
+    windshield(interpretation)
 
 
 if __name__ == '__main__':

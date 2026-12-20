@@ -6,11 +6,11 @@ Rain & Salt Research · Working paper · 20 December 2026
 
 ## Abstract
 
-When a game skips ahead through a storm, should a steadier prediction of ice thickness also give steadier shading? We reverse the order of two weather events and measure how moving a solver update changes the difference between histories.
+When a game advances through a storm in two steps, should it matter when the first step ends? We reverse the order of two weather events and track the resulting difference in ice thickness through a common stretch of weather. We call the change in this contrast between schedules drift. Does reducing thickness drift also reduce drift in shading?
 
-On 164 previously inspected synthetic storm pairs, increasing the weight on the interaction between weather order and update timing reduced drift in the predicted thickness contrast by 7.9%. Its error against a common reference rose slightly. With reference coverage supplied, drift in roughness and normals rose by 16.5% and 18.1% with eight-bit frost and by 3.1% and 3.3% with continuous frost. Only 12 pairs showed all three changes together with eight-bit frost. Removing one pair from scoring reversed both continuous increases. When we also refitted the corrections, at least one eight-bit shading result reversed in 38 of 164 deletions. Drift had already increased in the frost input to the shader on the full set. Moving only the rounding threshold reversed the comparison for frost, roughness and normals together over 34.53% of the offset range.
+On 164 previously inspected synthetic storm pairs, increasing the weight on the interaction between weather order and update timing reduced drift in the predicted thickness contrast by 7.9%. Its error against a common reference rose slightly. An uncorrected solver estimated the contrast more accurately than all six learned corrections. With reference coverage supplied, drift in roughness and normals rose by 16.5% and 18.1% with eight-bit frost and by 3.1% and 3.3% with continuous frost. Only 12 pairs showed all three changes together with eight-bit frost. Removing one pair from scoring reversed both continuous increases. Refitting after each omission reversed at least one eight-bit shading comparison in 38 of 164 deletions.
 
-An uncorrected solver estimated the thickness contrast more accurately than all six learned corrections. In a separate test, a fitted table better reproduced roughness changes and a network better reproduced normal vector changes. On synthetic windshields a frost reading reduced error in the interaction between defrost and weather order but yielded seven fewer correct signs among 508 resolved nights. We recommend reporting physical and material stability alongside accuracy, including sensitivity to the storage convention. No perceptual advantage has been established.
+In a separate synthetic stamp experiment, averaging the responses of two possible drying histories reduced worst-case normal error with the exact material but increased it with the network at all 13 primary probe positions. These represented four distinct sets of histories. The largest increase in root mean square error was 9.01 × 10⁻⁷. We recommend testing stability, accuracy and the memory decision separately. We measured no perceptual outcomes.
 
 ## 1. The problem
 
@@ -128,7 +128,7 @@ On [512 synthetic windshield nights](chronology/README.md), we subtracted frost 
 
 Four-fold regression with initial temperature, weather and an order flag predicted a positive interaction on every night under two-second replay. Adding a four-bit arrival frost reading cut mean absolute interaction error from 0.3014 to 0.1906 on the unitless frost scale. It recovered 14 of 22 negative signs but lost 21 of 486 positive signs, including four predictions of zero. The order flag already allowed reconstruction of the weather sequence. The additional reading helped this predictor, without establishing a minimum memory requirement.
 
-On the 508 nights with a resolved sign, [overall accuracy](chronology/Accuracy.md) fell from 486/508 to 479/508. With equal weight per sign, the reading raised balanced accuracy from 50.00% to 79.66%. The ten-second comparison also lost seven correct signs overall. All 512 nights contributed to the error estimates, including the four whose reference signs were unresolved.
+On the 508 nights with a resolved sign, adding the frost reading yielded seven fewer correct signs. [Overall accuracy](chronology/Accuracy.md) fell from 486/508 to 479/508. With equal weight per sign, the reading raised balanced accuracy from 50.00% to 79.66%. The ten-second comparison also lost seven correct signs overall. All 512 nights contributed to the error estimates, including the four whose reference signs were unresolved.
 
 The value of remembering weather order also depended on whether mistakes affected both histories together. Under the lighting choices we tested, adding the frost reading gave a more consistent advantage than choosing one material over another. [Flag errors, site matching and lighting](Appendices.md#c-defrost)
 
@@ -182,7 +182,11 @@ The distinction matters for evaluation. On a fixed surface, reconnect observatio
 
 ## 4. Interpretation and limits
 
-The most consequential distinction is between preserving the level of a quantity and preserving its response to a changed history. A smaller endpoint error can be useful even when most of it cancels in the contrast. A more stable contrast can coexist with a less accurate estimate of that contrast. Passing the state through a nonlinear material and a discrete interface adds another source of sensitivity.
+Three comparisons call for different controls.
+
+* **Stability.** Change the update schedule while keeping the two histories fixed. On the pond pairs, drift had already increased in the frost input to the shader on the full set. Moving only the rounding threshold reversed the comparison for frost, roughness and normals together over 34.53% of the offset range.
+* **Accuracy.** Compare both schedules to the same reference. The higher weight reduced thickness drift by 7.9% while increasing mean absolute error in the thickness contrast by 0.079%. That error remained 5.09 times the uncorrected solver’s. With the [frost inputs held fixed](penalties/Choice.md), a fitted table better reproduced roughness changes and a network better reproduced normal vector changes.
+* **Memory.** Hold the observations and scoring target fixed while changing which histories are saved. In the stamp experiment, the two-history rule improved every primary comparison with the analytic material and lost every one with the network. This is a decision about how to use the saved states. It does not measure the effect of update timing.
 
 In a [separate synthetic contact check](contact/Evidence.md), the object lifted between seconds 3 and 4. A capacity limit evicted its record at second 6. The measured difference between a hit and a miss fell below resolution only between seconds 8 and 9. In a second version, adding 0.04 mm to both levels from eviction onward changed all seven remaining readings in each branch while leaving every signed difference intact. A test of action memory needs the two levels, the contact observations and the storage log alongside the signed response.
 
