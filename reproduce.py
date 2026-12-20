@@ -421,6 +421,7 @@ def main():
         execute(work, 'area-average/test_widths.py')
         execute(work, 'area-average/widths.py', report='area-average/widths.txt')
         execute(work, 'area-average/audit_widths.py')
+        execute(work, 'area-average/test_signal_controls.py')
         execute(work, 'registration-law/check_expected.py')
         execute(work, 'registration-law/risk_figure.py', report='registration-law/means.svg')
         execute(work, 'traffic/test_measure.py')
