@@ -37,7 +37,7 @@ Each later pass multiplies an earlier contribution by p. These weights are posit
 
 For the spaced example, b − a² = 15/128. Matching the first loss exactly would underestimate the second by that amount on its normalized scale. To give the single batch every advantage, allow any x in [0,1]. The minimum of max(|x − a|, |x² − b|) occurs between a and √b. Outside this range moving toward it weakly improves both errors. Inside it the first error increases and the second decreases, so the optimum solves x² + x = a + b. The [exact bracket](visits.txt) puts the minimum between 0.048357495 and 0.048357496. Restricting the batch to actual visit dates cannot improve this bound.
 
-A simulator can keep both loss fractions and update them as events arrive. It need not store the full trail history. The failure applies to replacing a sequence with a single time and a fixed pass count under this response law. It does not rule out a richer summary, different dynamics or a learned approximation.
+A simulator can keep both loss fractions and update them as events arrive. It need not store the full trail history. The failure applies to replacing a sequence with a single time and a fixed pass count under this response law. It does not rule out a richer summary, different dynamics or a learned approximation. A [two-site counterexample](Patch.md) shows why measuring these two signals only as patch averages can hide their different histories.
 
 ## Reproduce
 
