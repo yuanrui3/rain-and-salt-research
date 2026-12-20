@@ -391,6 +391,7 @@ def main():
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
+        execute(work, 'observability/road_bounds.py')
         execute(work, 'observability/angular.py', report='observability/angular.txt')
         execute(work, 'observability/test_angular.py')
         execute(work, 'observability/angular_figure.py', report='observability/angular.svg')

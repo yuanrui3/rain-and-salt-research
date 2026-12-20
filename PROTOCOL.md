@@ -35,6 +35,8 @@ If the two clocks have an independently bounded constant offset, use [one shared
 
 When independently calibrated rates of signal change are available, [bound the effect of finite exposure](observability/Exposure.md) separately for a linear scalar reading. Keep each registered site’s spatial weight fixed. Apply a single delay to the whole observation and compare fixed predictions against one common target interval.
 
+A [road sensor](observability/RoadFilm.md) may reach a site after the camera sees it. If the measurement is a point value and both spatial and temporal rates are independently bounded, report the range of possible earlier values separately from the direct score. Apply any category thresholds to the appropriate substrate. Keep uncertainty in a segment average distinct from uncertainty at its centre.
+
 ## What information does each prediction use?
 
 Declare a [forecast, forced replay or endpoint rendering](availability/Plan.md) before comparing errors. A known weather path can test dynamics without testing the ability to forecast that path. A final coverage mask can isolate the appearance calculation while supplying part of the state a forecast would need to predict. Trace derived inputs back to their observations and release times. Compare methods with the same information.
