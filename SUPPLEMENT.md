@@ -478,6 +478,8 @@ The [repeated traffic design](traffic/Plan.md) compares the same plot summaries 
 
 The [field comparison](traffic/README.md) found that the LKT plot was compatible with nonincreasing volume at ten-pass intervals. Using all observations required an extra 3.5 L per observation beyond printed rounding. All six combinations of plot and shape required strictly more tolerance with the denser observations. No timing of an individual contact can be recovered from these summaries.
 
+[Which point recovered?](site-link/Plan.md) A contact study can retain every measured depth while losing the link between repeated readings at the same place. A separate synthetic design tests how much that link matters for a threshold crossing after release.
+
 Snow offers a complementary example. [Fassnacht, Herrero and Sanow (2026), §3.1 and Table 1](https://doi.org/10.3390/glacies3010004) compared groomer tracks and the snow between them. Board profiles across these two conditions differ in orientation as well as placement. To separate the effects we would need both directions in each condition at matched locations. The [Fassnacht and Herrero PANGAEA inventory](https://doi.pangaea.de/10.1594/PANGAEA.989349?format=html) lists one coloured XYZ swath at 09:56 UTC on 19 April 2024. The four piste board photographs span 10:40–10:48. The index establishes neither simultaneous observations nor a before-and-after sequence of the same tracked patch.
 
 The XYZ row reports 26 mm native resolution. The [archive description](https://doi.pangaea.de/10.1594/PANGAEA.989349) describes about 15 mm, while the article describes interpolation onto a 10 mm grid. Grid spacing cannot settle the native sampling question. A future comparison needs the actual sample positions and spatial support, separate registration checkpoints, and calibrated illumination. Neither an RGB triplet nor the aerodynamic roughness used for sublimation supplies an optical roughness label. We inspected the inventory and methods only.
@@ -522,9 +524,37 @@ We [counted possible date splits](surveys/README.md) using the journal's [Table 
 
 The table lists 21 dates in 2020 while §2.3 describes 13 simulations that year. We need a mapping from dates to runs before assigning groups. In 2021 three listed locations share one monitored slope. We would keep related plots, storms and reference scans together. These data could test surface displacement after a time gap. They cannot by themselves establish an effect of contact or supply optical roughness targets. We evaluated no field outcomes.
 
-### 5.7 A directional test on a drying surface
+### 5.7 Directional measurements of snow and drying surfaces
 
 The [snow measurement design](snow-angle/README.md) tests whether a restricted reflection model can reproduce directional ordering before fitting its parameters. This concerns laboratory reflectance factors. No mapping from a measurement to a unique normal or roughness is assumed.
+
+#### Which assumptions matter for snow?
+
+A [separate check on measured snow](snow-angle/Results.md) asks which angular responses a flat material can represent. At 700 nm, all nine complete sweeps admitted a nondecreasing response within 1% of each reading. A constant response required more than 3% in every sweep. Three sweeps were incomplete. This tests a necessary condition for the specified specular model. It does not establish that a single choice of roughness fits the data.
+
+[Higher-order tests](angular-shape/Results.md) also constrain how quickly a flat GGX response can rise. No individual inequality excluded the specified family within 1% in any complete red sweep. In the 1500 nm infrared diagnostic, first differences excluded it at 5% in one of six complete sweeps and third differences in all six. The infrared result does not imply a visible discrepancy. Even if every inequality passes separately, the required changes to a given reading can conflict.
+
+[Requiring consistent corrections](joint-shape/Results.md) raised the minimum error in six of the 30 complete sweeps. No decision changed at 1%, 2% or 5%. Each complete red sweep admitted one corrected sequence satisfying all grid inequalities within 1% of each reading. The corrections can differ across viewing zeniths.
+
+[Comparing viewing zeniths](cross-view/Results.md) at the nominal ray directions ruled out a shared flat GGX mixture with separable Smith masking, Schlick Fresnel and constant diffuse reflection for all three specimens at 700 nm. With the light at 30° zenith, the response at 45° viewing zenith and 0° relative azimuth cannot exceed the response at 70° and 60° respectively under this model. The measured ratios ranged from 1.137 to 1.157. Even allowing both readings to change, at least one needs a relative correction exceeding 6.4% in each specimen. This retrospective test of printed measurements cannot distinguish changes in the sampled area, measurement effects or departures from the assumed reflection law.
+
+[Allowing a finite detector aperture](receiver/Results.md) weakened that inference. With any normalized nonnegative weighting allowed inside each 2.05° cone, the same pair still excludes this family at 1% for all three specimens. At 5% all three ratios become compatible under extreme weighting near the rim. This is a sensitivity to the measurement model. The actual detector weights are unknown.
+
+[Requiring equal weights at opposite offsets](aperture-balance/Results.md) restores the 5% exclusion in all three specimens. It holds even when up to one tenth of each view's weight can remain unmatched. At a limit of one quarter, two exclusions remain and the third is unresolved. These cases use the same observations. The conclusion depends on how a detector averages directions.
+
+[Constraining only the mean direction](centroid/Results.md) separates pointing from symmetry. For instance, three rays can have their tangent offsets sum to zero even when none has an opposite partner. The table counts specimens at 700 nm for the same two views, a 2.05° half-angle and a 5% tolerance on each reading. An admitted pair does not establish a fit to the full dataset.
+
+| Receiver assumption | Excluded | Unresolved | Pair admitted |
+|---|---:|---:|---:|
+| Equal opposite weights | 3 | 0 | 0 |
+| Up to 10% unmatched weight | 3 | 0 | 0 |
+| Mean ray on axis | 3 | 0 | 0 |
+| Mean offset up to 10% of tangent radius | 2 | 1 | 0 |
+| Unrestricted weights | 0 | 0 | 3 |
+
+The two 10% limits constrain different properties. If 90% of the weight is symmetric, the remainder can shift the mean by at most 10% of the tangent radius. A small mean shift alone puts no corresponding limit on unmatched weight. Under the mean constraint alone the error interval for S3 spans 4.99% to 6.43%. These bounds leave the comparison open. No calibration of the actual instrument follows from this test.
+
+#### Changes during a scan
 
 Columbia's time-varying BRDF collection offers a complementary test of reflectance. The [sample list](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php) describes drying clay and cement, each with 30 scans spaced five minutes apart. The [instrument](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/doc.php) uses four cameras and three successive light sweeps totalling 36 seconds. A scan occupies 12% of that nominal interval. We cannot assume constant moisture during a scan.
 

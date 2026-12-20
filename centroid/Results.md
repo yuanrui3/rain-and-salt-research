@@ -34,6 +34,7 @@ The [data attribution and measurement conventions](../snow-angle/Results.md#veri
 python -B centroid/test_moment.py
 python -B centroid/measure.py
 python -B centroid/audit.py
+python -B centroid/test_claims.py
 ```
 
 The [integer calculation](geometry.py) and [independent floating point check](independent.py) agreed within 10⁻⁹ on all 18,432 interval ratios. The first implementation of the floating point check mistakenly chose the looser plane at the final comparison. The discrepancy stopped scoring. We fixed that choice to follow the published design and added a check against the unrestricted plane. No readings, thresholds, slopes or partitions changed. The [audit](audit.py) reconstructs the decisions directly from the nominal discrepancies and rejects 135 altered entries.

@@ -313,6 +313,7 @@ def main():
         execute(work, 'centroid/test_moment.py')
         execute(work, 'centroid/measure.py', report='centroid/results.txt')
         execute(work, 'centroid/audit.py')
+        execute(work, 'centroid/test_claims.py')
         execute(work, 'aperture-balance/measure.py', report='aperture-balance/results.txt')
         execute(work, 'aperture-balance/audit.py')
         execute(work, 'aperture-balance/figure.py', report='aperture-balance/sensitivity.svg')
