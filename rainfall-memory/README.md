@@ -6,6 +6,8 @@ Five successive storms have the same dose. We ask whether three fixed prediction
 
 The [first archive check](Identifiers.md) stopped at the group labels. The corrected reader passed. [Results](Results.md) give all nine groups and the limits of interpreting the measured differences. Run `python -B rainfall-memory/test_table.py` to check the displayed table against the released aggregates without downloading any data.
 
+The [survey transfer design](Forecast.md) asks whether one earlier measurement helps predict relief after a gap. Only synthetic checks of this follow-up are included here.
+
 ## Reproduce the controls
 
 From the project root run the following with Python 3.11 or later and the standard library.

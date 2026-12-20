@@ -196,6 +196,7 @@ def main():
         execute(work, 'rainfall-memory/test_boxes.py')
         execute(work, 'rainfall-memory/test_report.py')
         execute(work, 'rainfall-memory/test_table.py')
+        execute(work, 'rainfall-memory/test_updates.py')
         execute(work, 'repeat-support/test_matching.py')
         execute(work, 'repeat-support/test_ledger.py')
         execute(work, 'repeat-support/ledger.py', report='repeat-support/results.txt')
