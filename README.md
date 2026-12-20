@@ -213,6 +213,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Which part of the result held across every alignment? | [Pooled error bounds and two unit-normal examples](texture/Averaging.md) | `python texture/test_ranges.py` and `python texture/test_averaging.py` |
 | Can two views aimed at the same spot sample different soil? | [Probe geometry](observability/Cone.md) | `python observability/cone.py` |
 | Can a later point reading label the road in an earlier image? | [Water-film bounds and limits of spatial matching](observability/RoadFilm.md) | `python observability/road_bounds.py` |
+| Can overlapping averages rule out a tie? | [A feasible field and a proof of the limit](observability/Footprint.md) | `python observability/test_footprint_lp.py` |
 | Does one camera pose support the comparison? | [Shared registration bounds](observability/Bounds.md) | `python observability/shared.py` |
 | Can switching site labels reverse a ranking? | [Arrival frost and material sensitivity](sensitivity/Sites.md) | `python sensitivity/identity.py` |
 | What could the predictor know at issue time? | [Evidence and timing checks](availability/README.md) | `python availability/test_evidence.py` |

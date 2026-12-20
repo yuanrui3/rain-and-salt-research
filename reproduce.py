@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('texture/offsets.svg','dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
+    if name in ('observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
                 'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
@@ -392,6 +392,8 @@ def main():
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
         execute(work, 'observability/road_bounds.py')
+        execute(work, 'observability/test_footprint_lp.py')
+        execute(work, 'observability/footprint_figure.py', report='observability/footprint.svg')
         execute(work, 'observability/angular.py', report='observability/angular.txt')
         execute(work, 'observability/test_angular.py')
         execute(work, 'observability/angular_figure.py', report='observability/angular.svg')
