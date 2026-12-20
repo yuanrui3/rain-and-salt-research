@@ -10,6 +10,8 @@ Each storm pair has two weather histories in opposite orders. We measured how mu
 
 We rounded predicted frost in code units x using floor(x + u), with a single offset u from zero up to but excluding one. The usual nearest-byte rule uses u = 1/2. Each offset applied to every storm, history, schedule and fit at once. We kept reference coverage unchanged, including its own rounding. This tests a storage convention. The fractions below describe lengths of offset intervals and have no interpretation as probabilities over weather or players.
 
+There are precedents for shifting quantization thresholds. [Jacques, equation 4](https://arxiv.org/pdf/1504.06170#page=6) applies a random translation before uniform quantization in a projected space. [Suresh et al., §5](https://proceedings.mlr.press/v162/suresh22a/suresh22a.pdf#page=5) coordinate random choices across clients for distributed estimation. We use a single deterministic offset across both fits and all four cells, then measure how much of the offset interval gives each ranking. We claim no new quantizer.
+
 ## How often did the ordering change?
 
 A positive difference means the model with higher penalty had **more drift**. A negative difference means less. Differences within 10⁻⁹ count as ties. For joint rows, the middle column also includes mixed signs. Percentages are rounded independently.

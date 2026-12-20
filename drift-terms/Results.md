@@ -38,6 +38,8 @@ The [previously identified pair 30](../penalties/Concentration.md) changes the i
 
 These are retrospective identities on previously inspected synthetic predictions. They cannot identify the effect of intervening on just one component. They concern continuous frost before byte conversion and do not establish a benefit for the higher penalty or a difference a player could see.
 
+[When is this decomposition unique?](Identification.md) The total drift is fixed. The minimum conditions on a symmetric discrete gradient determine both terms for a single pair exactly when its two physical shifts are collinear. Agreement between our two sensitivity rules is a narrower check.
+
 ## Verification
 
 Run the following from the repository root.
