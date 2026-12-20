@@ -96,7 +96,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-8, 0.
     if name in ('drift-terms/results.txt', 'path-bounds/results.txt', 'shift/results.txt'):
         atol, rtol = 1e-14, 0.
-    if name in ('reachable/results.txt','offset-sweep/results.txt'):
+    if name in ('reachable/results.txt','reachable/transmission.txt','offset-sweep/results.txt'):
         atol, rtol = 1e-12, 0.
     if name in ('sampling/results.txt','moments/results.txt'):
         atol, rtol = 1e-10, 1e-12
@@ -241,6 +241,9 @@ def main():
         execute(work, 'reachable/test_reflection.py')
         execute(work, 'reachable/test_nearby.py')
         execute(work, 'reachable/near_figure.py', report='reachable/threshold.svg')
+        execute(work, 'reachable/test_transmission.py')
+        execute(work, 'reachable/transmit.py', report='reachable/transmission.txt')
+        execute(work, 'reachable/check_transmission.py')
         execute(work, 'reachable/surface.py')
         execute(work, 'reachable/experiment.py', report='reachable/results.txt')
         execute(work, 'reachable/audit.py')

@@ -50,6 +50,8 @@ For the uncorrected cell we can [rule out that mechanism under reflected timing]
 
 With fixed rates, [a bound on continuous frost drift](reachable/Near.md) also covers small departures from equality. The corresponding guarantee fails for eight-bit frost. For two liquid starting states approaching the same rounding threshold, the drift in thickness contrast approaches zero and the rime contrast stays fixed. Continuous frost drift approaches zero from below, while the stored difference changes by one positive code. The vector solver reproduced this reversal down to an initial gap of 9.54 × 10⁻⁹ mm ice equivalent. The example gives no estimate of frequency or visibility.
 
+In that narrowest floating-point example the [coverage weight](reachable/Material.md) was only 0.000443. The one-code jump produced about 7 × 10⁻⁷ RMS roughness drift with either material. Opening the mask raised that to 0.00158. Coverage therefore matters when interpreting the size of the shading drift.
+
 ### Matched physical updates
 
 The [synthetic pond model](transition/cell.py) tracks signed heat H in millimetres of ice equivalent and a rime fraction between zero and one. Within a constant weather block, the continuous model obeys H′ = a − b max(H, 0). Ice thickness is max(−H, 0). Wind exposure, radiation, air and water temperature and precipitation enter the coefficients. While ice persists, rime relaxes toward a weather-dependent deposit level. Complete melt clears it. This model supplies a controlled numerical reference and has no field calibration.
