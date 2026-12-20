@@ -719,6 +719,7 @@ def main():
         execute(work, 'article/test_summaries.py')
         execute(work, 'article/test_decisions.py')
         execute(work, 'article/test_units.py')
+        execute(work, 'article/test_action.py')
     print('All CPU checks passed.')
 
 

@@ -52,6 +52,8 @@ The [runner](reproduce.py) verifies the manifest, refits both models in a tempor
 
 The [article checks](article/check.py) compare numerical claims with the released records, including the weather and action contrasts, frost rounding, lighting and registration bounds. The [fault tests](article/test_check.py) change one claim or input record at a time and require a rejection for the expected reason. Separate tests check the [snow comparisons](centroid/test_claims.py), [recovery tables](site-link/test_tables.py) and [shift figure](shift/test_report.py). These tests protect the reported numbers. Scientific interpretation requires separate review.
 
+[What the interaction misses](article/Action.md) uses the two weather orders to measure how much shared error disappears in subtraction. The [reproduction](article/test_action.py) compares the calculation from published means with direct paired predictions.
+
 ## Experiments
 
 | Question | Method and evidence | Run one experiment |

@@ -152,6 +152,8 @@ Four-fold regression with initial temperature, weather and an order flag predict
 
 On the 508 nights with a resolved sign, adding the frost reading yielded seven fewer correct signs. [Overall accuracy](chronology/Accuracy.md) fell from 486/508 to 479/508. With equal weight per sign, the reading raised balanced accuracy from 50.00% to 79.66%. The ten-second comparison also lost seven correct signs overall. All 512 nights contributed to the error estimates, including the four whose reference signs were unresolved.
 
+An error shared by both action responses can disappear in the interaction. For each night we counted the smaller absolute response error if both errors had the same sign, and zero otherwise. At two seconds this [overlap](article/Action.md) rose from 0.017988 to 0.020264 with the extra reading, even as mean absolute response error fell from 0.168704 to 0.115585. We saw the same pattern at ten seconds on the same nights. This retrospective check shows why we retain each response alongside the interaction.
+
 The value of remembering weather order also depended on whether mistakes affected both histories together. Under the lighting choices we tested, adding the frost reading gave a more consistent advantage than choosing one material over another. [Flag errors, site matching and lighting](Appendices.md#c-defrost)
 
 ### 3.4 Recovering a contact effect and ranking materials require different precision
