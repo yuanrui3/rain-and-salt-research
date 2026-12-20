@@ -91,6 +91,7 @@ The [article checks](article/check.py) compare 22 main article table values, the
 | Can an unseen light miss a reversed material response? | [Directional lighting controls](relighting/README.md) | `python relighting/study.py` |
 | Can matched temporal filtering reverse the material ranking? | [Light history and display error](display/README.md) | `python display/study.py` |
 | Can reversed light orders recover raw scores? | [Conditions and counterexamples](display/Reverse.md) | `python display/reverse.py` |
+| Does the frost reading still help after temporal filtering? | [Balanced windshield lighting](display/Order.md) | `python display/balanced.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |
 | Did the object lift, the trace expire or the effect disappear? | [Contact evidence checks](contact/Evidence.md) | `python contact/test_witness.py` |

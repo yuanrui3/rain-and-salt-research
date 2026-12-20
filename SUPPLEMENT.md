@@ -384,6 +384,8 @@ The [matched filter test](display/README.md) reversed the instantaneous ranking 
 
 The [balanced light protocol](display/Balanced.md) returns to the 512 previously examined synthetic nights. It asks whether changing the preceding illumination can reverse the ranking of the two forecasts or the ranking of the table and neural materials. Each comparison assigns every light exactly once as a predecessor and uses one assignment for all nights. A bound between sampled history weights distinguishes a stable ranking from an unresolved one.
 
+The [full comparison](display/Order.md) reports all 24 decisions. A previous-frame weight of just 1/64 could switch the preferred material for one forecast under the four outside lights. The error gap was less than 0.000003 in magnitude on both sides of this reversal. The comparison does not set a visibility threshold.
+
 ### 5.4 A candidate for a fixed-view lighting test
 
 The [Columbia STAF release](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) provides a different kind of evidence from the flash sequence. The [drying rock](https://www.cs.columbia.edu/CAVE/databases/staf/download.php) has 11 reported times under six lights at one view. [Gu et al., §4.2](https://www.cs.columbia.edu/CAVE/publications/pdfs/Gu_TOG06.pdf#page=4) used all lighting and viewing directions to estimate specular parameters. Those fits could leak information about an excluded light. The [format notes](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_format.html) also identify the rock as lacking a temporal factorization for specular strength and roughness.
