@@ -152,6 +152,8 @@ This conclusion depends on the detector. Inside a 2.05° half-angle, [unrestrict
 
 A [separate orientation test](normal-tilt/Results.md) kept the point rays fixed and allowed a single normal shared across both cameras to tilt by up to 2°. At 5% tolerance all three pairs became compatible with the specified family. At 1% all three remained excluded. At 2% every decision remained unresolved. This permissive test allows extreme reflectance parameters. It cannot estimate the specimen tilt or establish a fit to other directions.
 
+With [height-correlated Smith masking](receiver/Smith.md), the nominal and centred-detector comparisons still exclude all three specimens at 5%. The unrestricted detector and the tilted normal still allow all three pairs to fit. The two constructions use the same readings and cannot tell us which effect occurred in the laboratory.
+
 ### Rainfall history and soil measurements
 
 In a [repeated rainfall experiment](rainfall-memory/Results.md), the last five events each delivered 20 mm. For each of nine soil groups, we allowed three fixed predictions of surface height standard deviation, one for each possible tray, with free reassignment at every observation. The smallest achievable worst discrepancy ranged from 0.095 to 1.045 mm. Three predictions fit the surface area ratio exactly in three groups. These are bounds on recorded relief. Measurement uncertainty, elapsed time and accumulated dose prevent a causal interpretation of order.

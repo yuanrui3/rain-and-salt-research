@@ -561,6 +561,8 @@ A [separate check on measured snow](snow-angle/Results.md) asks which angular re
 
 The two 10% limits constrain different properties. If 90% of the weight is symmetric, the remainder can shift the mean by at most 10% of the tangent radius. A small mean shift alone puts no corresponding limit on unmatched weight. Under the mean constraint alone the error interval for S3 spans 4.99% to 6.43%. These bounds leave the comparison open. No calibration of the actual instrument follows from this test.
 
+[Adding height-correlated Smith masking](receiver/Smith.md) as an option leaves the largest possible A/B ratio unchanged. Every ray in B views the flat surface at a more grazing angle than every ray in A. For each specular lobe the change in masking therefore increases brightness by at least as large a factor in B. This preserves the exclusions for these two views, even after averaging over the detector. It does not establish which reflection law best represents the specimens.
+
 #### Changes during a scan
 
 Columbia's time-varying BRDF collection offers a complementary test of reflectance. The [sample list](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php) describes drying clay and cement, each with 30 scans spaced five minutes apart. The [instrument](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/doc.php) uses four cameras and three successive light sweeps totalling 36 seconds. A scan occupies 12% of that nominal interval. We cannot assume constant moisture during a scan.

@@ -80,6 +80,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does the mean survive shading? | [Material interpolation](penalties/Interpolation.md) | `python penalties/nonlinear.py` |
 | Did thickness and shading drift change together? | [Pair counts and sensitivity to omissions](penalties/Concentration.md) | `python penalties/influence.py` |
 | What if we also remove the storm from training? | [Paired scores before and after refitting](deletion/Results.md) | `python deletion/refit.py` |
+| Do individual examples coincide with influential omissions? | [Retrospective comparison plan](deletion/OverlapPlan.md) | `python deletion/overlap.py` checks invented sets |
 | Where did the drift increase start? | [From rime to shaded ice](penalties/Path.md) | `python penalties/stages.py` |
 | Does the result depend on knowing the ice coverage? | [Reference and predicted coverage](coverage/Results.md) | `python coverage/measure.py` |
 | Does surface detail stay attached when a camera moves? | [Planar reprojection and mask checks](materials/README.md) | `python materials/check.py` |
@@ -126,6 +127,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can separate angular checks require incompatible corrections? | [Joint measurement results](joint-shape/Results.md) | `python joint-shape/measure_joint.py` |
 | Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |
 | Would angular averaging change that conclusion? | [Finite detector sensitivity](receiver/Results.md) | `python receiver/study.py` |
+| Does the masking law explain the measured ratio? | [Height-correlated Smith masking](receiver/Smith.md) | `python receiver/test_smith.py` |
 | Could one common tilted normal change the snow comparison? | [Tilt sensitivity](normal-tilt/Results.md) | `python normal-tilt/report_tilt.py` |
 | How much does weighting opposite rays equally matter? | [Sensitivity to angular weighting](aperture-balance/Results.md) | `python aperture-balance/measure.py` |
 | Can moisture alone specify soil colour up to brightness? | [Three measured bands at matching moisture readings](soil-colour/Results.md) | `python soil-colour/report.py` |
