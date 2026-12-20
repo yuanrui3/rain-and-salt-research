@@ -135,6 +135,8 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can the same overflow leave a pond empty or full? | [Storage and transfer](spill/Storage.md) and [action timing](spill/Queries.md) | `python spill/test_transfer.py` |
 | What does a wet bank remember after a skip? | [Shoreline results](spill/ShoreResults.md) | `python spill/report_shore.py` |
 | Can an opening change which wet marks survive? | [Passage timing](spill/GateResults.md) and [drying clocks](spill/PassageLemma.md) | `python spill/report_gate.py` |
+| Can an exact total hide a poor drying clock? | [Geometric fit](spill/ClockBound.md) | `python spill/audit_clock_fit.py` |
+| When does a state error constrain a material? | [Response bounds](spill/ResponsePlan.md) | Plan and synthetic controls |
 | Which reference helps the two ice materials? | [Readout results](trampling/Readout.md) | `python trampling/check_readout.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
