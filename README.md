@@ -140,7 +140,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | When does a state error constrain a material? | [Response bounds](spill/ResponseResults.md) | `python spill/report_response.py` |
 | Can slope geometry improve the normal bound? | [Product and chord](spill/ChordResults.md) | `python spill/report_chord.py` |
 | Does the drift ranking hold for a family of roughness laws? | [Quadratic laws](spill/RankingResults.md) | `python spill/report_ranking.py` |
-| What if the position of a slope change can vary? | [Single bend](spill/HingePlan.md) | Follow-up design |
+| Can moving one bend reverse the ranking? | [Single change of slope](spill/HingeResults.md) | `python spill/report_hinge.py` |
 | Which reference helps the two ice materials? | [Readout results](trampling/Readout.md) | `python trampling/check_readout.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |

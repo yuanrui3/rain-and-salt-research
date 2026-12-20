@@ -135,7 +135,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name == 'visibility/results.txt':
         atol, rtol = 1e-12, 0.
-    if name == 'spill/ranking.txt':
+    if name in ('spill/ranking.txt','spill/hinge.txt'):
         atol, rtol = 1e-14, 1e-10
     if name in ('spill/shore.txt','spill/gate.txt','spill/response.txt','spill/chord.txt'):
         atol, rtol = 1e-12, 0.
@@ -556,6 +556,12 @@ def main():
         execute(work, 'spill/audit_ranking.py')
         execute(work, 'spill/test_ranking_text.py')
         execute(work, 'spill/ranking_figure.py', report='spill/ranking.svg')
+        execute(work, 'spill/test_triangle.py')
+        execute(work, 'spill/test_hinge.py')
+        execute(work, 'spill/test_hinge_report.py')
+        execute(work, 'spill/report_hinge.py', report='spill/hinge.txt')
+        execute(work, 'spill/audit_hinge.py')
+        execute(work, 'spill/test_hinge_text.py')
         execute(work, 'trampling/test_readout.py')
         execute(work, 'trampling/report_readout.py', report='trampling/readout.txt')
         execute(work, 'trampling/check_readout.py')
