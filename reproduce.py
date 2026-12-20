@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('dune/recount.txt', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
+    if name in ('dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
                 'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
@@ -134,7 +134,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name in ('acquisition/trailing.txt','acquisition/window.txt'):
         atol, rtol = 1e-14, 0.
-    if name in ('visibility/results.txt', 'observability/traces.txt'):
+    if name in ('visibility/results.txt', 'observability/traces.txt', 'observability/rates.txt'):
         atol, rtol = 1e-12, 0.
     if name in ('spill/ranking.txt','spill/hinge.txt'):
         atol, rtol = 1e-14, 1e-10
@@ -356,6 +356,13 @@ def main():
         execute(work, 'observability/test_rate.py')
         execute(work, 'observability/test_rate_site.py')
         execute(work, 'observability/trace_sensitivity.py', report='observability/traces.txt')
+        execute(work, 'observability/test_rate_comparison.py')
+        execute(work, 'observability/rate_comparison.py', report='observability/rates.txt')
+        execute(work, 'observability/audit_rates.py')
+        execute(work, 'observability/check_rate_report.py')
+        execute(work, 'observability/test_tangent_bound.py')
+        execute(work, 'observability/turn_figure.py', report='observability/turn.svg')
+        execute(work, 'observability/test_turn_figure.py')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
@@ -741,6 +748,7 @@ def main():
         execute(work, 'article/test_decisions.py')
         execute(work, 'article/test_units.py')
         execute(work, 'article/test_action.py')
+        execute(work, 'article/test_traces.py')
     print('All CPU checks passed.')
 
 

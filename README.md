@@ -205,6 +205,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does repeated state constrain a missing material trace? | [Prospective sensitivity check](observability/TracePlan.md) | `python observability/test_trace.py` on invented examples |
 | How much does linking equal inputs protect the ranking? | [Normal and roughness sensitivity](observability/TraceResults.md) | `python observability/trace_sensitivity.py` |
 | What if material changes are rate limited? | [Frost response bounds and design](observability/RatePlan.md) | `python observability/test_rate.py` and `python observability/test_rate_site.py` |
+| Did the rate limit keep the same winner? | [Rate results](observability/RateResults.md) and [a geometric limit](observability/Tangent.md) | `python observability/rate_comparison.py` and `python observability/audit_rates.py` |
 | Can two views aimed at the same spot sample different soil? | [Probe geometry](observability/Cone.md) | `python observability/cone.py` |
 | Does one camera pose support the comparison? | [Shared registration bounds](observability/Bounds.md) | `python observability/shared.py` |
 | Can switching site labels reverse a ranking? | [Arrival frost and material sensitivity](sensitivity/Sites.md) | `python sensitivity/identity.py` |
