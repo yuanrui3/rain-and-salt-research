@@ -71,6 +71,7 @@ def compare_lines(actual, expected, name):
                 'contact/slope.txt', 'contact/cover.txt',
                 'contact/admissible_summary.txt', 'contact/admissible.svg',
                 'contact/continuation.txt', 'contact/continuation_summary.txt',
+                'contact/transfer_summary.txt', 'contact/transfer.svg',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -369,6 +370,14 @@ def main():
         execute(work, 'contact/test_continuation_report.py')
         execute(work, 'contact/test_continuation_text.py')
         execute(work, 'contact/test_transfer_bound.py')
+        execute(work, 'contact/test_transfer_geometry.py')
+        # Regenerate fitted bounds, allowing numerical differences in the
+        # table fit while requiring the same decisions and certificates.
+        execute(work, 'contact/verify_transfer.py')
+        execute(work, 'contact/test_transfer_report.py')
+        execute(work, 'contact/transfer_summary.py', report='contact/transfer_summary.txt')
+        execute(work, 'contact/plot_transfer.py', report='contact/transfer.svg')
+        execute(work, 'contact/test_transfer_text.py')
         execute(work, 'contact/common_loss.py', report='contact/common_loss.txt')
         execute(work, 'contact/check_common_loss.py')
         execute(work, 'contact/test_common_report.py')

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="442" viewBox="0 0 900 442" role="img" aria-labelledby="title desc">
+<title id="title">Change in worst-case normal error after saving two drying histories</title>
+<desc id="desc">All four sets improve with the analytic map. The network gets worse on all four. The table improves on two.</desc>
+<rect width="900" height="442" fill="#fafbf8"/>
+<text x="28" y="36" fill="#142e3c" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" font-size="24">What changed when we saved two histories?</text>
+<text x="28" y="64" fill="#445c69" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Worst-case error with two histories minus error with one, in millionths of RMS</text>
+<text x="28" y="115" fill="#445c69" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" font-size="14">Probe position</text>
+<text x="215" y="115" fill="#006957" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" font-size="14">Lower error</text>
+<text x="855" y="115" fill="#9a421f" font-family="Arial,sans-serif" font-weight="700" text-anchor="end" font-size="14">Higher error</text>
+<path d="M215 127 V356" stroke="#dae1e2" stroke-width="1.3"/>
+<text x="215" y="378" fill="#445c69" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">−1</text>
+<path d="M375 127 V356" stroke="#dae1e2" stroke-width="1.3"/>
+<text x="375" y="378" fill="#445c69" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">−0.5</text>
+<path d="M535 127 V356" stroke="#617785" stroke-width="1.3"/>
+<text x="535" y="378" fill="#445c69" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">0</text>
+<path d="M695 127 V356" stroke="#dae1e2" stroke-width="1.3"/>
+<text x="695" y="378" fill="#445c69" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">0.5</text>
+<path d="M855 127 V356" stroke="#dae1e2" stroke-width="1.3"/>
+<text x="855" y="378" fill="#445c69" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">1</text>
+<circle cx="282" cy="411" r="5" fill="#007e76"/>
+<text x="296" y="416" fill="#007e76" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" font-size="15">Analytic</text>
+<text x="28" y="160" fill="#142e3c" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">−6 to −2 cm</text>
+<path d="M535 140 H529.2" stroke="#007e76" stroke-width="2"/>
+<circle cx="529.2" cy="140" r="5" fill="#007e76"/>
+<text x="28" y="217" fill="#142e3c" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">−1 to +1 cm</text>
+<path d="M535 197 H463.6" stroke="#007e76" stroke-width="2"/>
+<circle cx="463.6" cy="197" r="5" fill="#007e76"/>
+<text x="28" y="274" fill="#142e3c" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">+2 cm</text>
+<path d="M535 254 H500.44" stroke="#007e76" stroke-width="2"/>
+<circle cx="500.44" cy="254" r="5" fill="#007e76"/>
+<text x="28" y="331" fill="#142e3c" font-family="Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">+3 to +6 cm</text>
+<path d="M535 311 H530.43" stroke="#007e76" stroke-width="2"/>
+<circle cx="530.43" cy="311" r="5" fill="#007e76"/>
+<rect x="463" y="406" width="10" height="10" fill="#b6441d"/>
+<text x="482" y="416" fill="#b6441d" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" font-size="15">Network</text>
+<path d="M535 155 H568.22" stroke="#b6441d" stroke-width="2"/>
+<rect x="563.22" y="150" width="10" height="10" fill="#b6441d"/>
+<path d="M535 212 H823.37" stroke="#b6441d" stroke-width="2"/>
+<rect x="818.37" y="207" width="10" height="10" fill="#b6441d"/>
+<path d="M535 269 H698.02" stroke="#b6441d" stroke-width="2"/>
+<rect x="693.02" y="264" width="10" height="10" fill="#b6441d"/>
+<path d="M535 326 H561.53" stroke="#b6441d" stroke-width="2"/>
+<rect x="556.53" y="321" width="10" height="10" fill="#b6441d"/>
+<path d="M654 405 l6 6 -6 6 -6 -6 Z" fill="#47479b"/>
+<text x="668" y="416" fill="#47479b" font-family="Arial,sans-serif" font-weight="700" text-anchor="start" font-size="15">Table</text>
+<path d="M535 170 H621.48" stroke="#47479b" stroke-width="2"/>
+<path d="M621.48 164 l6 6 -6 6 -6 -6 Z" fill="#47479b"/>
+<path d="M535 227 H284.98" stroke="#47479b" stroke-width="2"/>
+<path d="M284.98 221 l6 6 -6 6 -6 -6 Z" fill="#47479b"/>
+<path d="M535 284 H391.44" stroke="#47479b" stroke-width="2"/>
+<path d="M391.44 278 l6 6 -6 6 -6 -6 Z" fill="#47479b"/>
+<path d="M535 341 H629.2" stroke="#47479b" stroke-width="2"/>
+<path d="M629.2 335 l6 6 -6 6 -6 -6 Z" fill="#47479b"/>
+</svg>
