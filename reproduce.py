@@ -125,7 +125,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name in ('acquisition/finite.txt','acquisition/shutter.svg'):
         atol, rtol = 1e-10, 0.
-    if name == 'acquisition/trailing.txt':
+    if name in ('acquisition/trailing.txt','acquisition/window.txt'):
         atol, rtol = 1e-14, 0.
     if name == 'visibility/results.txt':
         atol, rtol = 1e-12, 0.
@@ -430,6 +430,11 @@ def main():
         execute(work, 'acquisition/trailing.py', report='acquisition/trailing.txt')
         execute(work, 'acquisition/report_trailing.py')
         execute(work, 'acquisition/test_window_scores.py')
+        execute(work, 'acquisition/test_window_check.py')
+        execute(work, 'acquisition/test_window_report.py')
+        execute(work, 'acquisition/window_grid.py', report='acquisition/window.txt')
+        execute(work, 'acquisition/window_report.py')
+        execute(work, 'acquisition/window_figure.py', report='acquisition/window.svg')
         execute(work, 'acquisition/speed.py', report='acquisition/speed.txt')
         execute(work, 'acquisition/spatial.py', report='acquisition/spatial.txt')
         execute(work, 'acquisition/inverse.py', report='acquisition/inverse.txt')

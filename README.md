@@ -150,6 +150,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | When does extrapolation add timing error? | [Byte thresholds](acquisition/Threshold.md) | `python acquisition/speed.py` |
 | Does a longer exposure hide frost rounding error? | [Averaging after shading](acquisition/ShutterResults.md) | `python acquisition/finite.py` |
 | Can the more accurate snapshot reproduce its own exposure less faithfully? | [Two targets at the same closing time](acquisition/TrailingResults.md) | `python acquisition/trailing.py` |
+| Can pooled image error pick the wrong exposure for the weather effect? | [Twelve weather pairs](acquisition/WindowResults.md) | `python acquisition/window_grid.py` |
 | Can a wrong normal predict every excluded light? | [Timing confound](contact/Withheld.md) | `python contact/test_missing.py` |
 | Can a save preserve the wrong state? | [Early eviction and restart](restart/README.md) | `python restart/check.py` and `python restart/audit.py` |
 | Can scoring miss stale predictions? | [Constructed heater pair](intervention/README.md) | `python intervention/test_pair.py` |
