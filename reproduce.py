@@ -305,6 +305,7 @@ def main():
         execute(work, 'contact/figure.py', report='contact/support.svg')
         execute(work, 'contact/test_witness.py', report='contact/witness.txt')
         execute(work, 'contact/test_class_risk.py')
+        execute(work, 'contact/test_zone_box.py')
         execute(work, 'contact/test_class_oracle.py')
         execute(work, 'contact/return_loss.py', report='contact/return_loss.txt')
         execute(work, 'contact/check_loss.py')
