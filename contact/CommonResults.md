@@ -12,6 +12,10 @@ Every upper site remained wet in both branches. A loss subtracted equally from b
 
 Across 17 equally spaced histories the unstamped and stamped depth sums stayed at 637/32 and 1477/32 mm respectively. The 24 upper left contact sites all showed the predicted decrease on each of 16 increments. The smallest of those 384 decreases was 1.579868e-06, above the numerical tolerance of 1e−12. The 19 upper right contact sites had no predicted direction. Outside the upper contact sites the signed responses stayed fixed.
 
+![Moving equal total loss from the upper right to the upper left changed the stamp's roughness effect at 43 sites while its depth effect stayed fixed everywhere.](common.svg)
+
+The maps compare the final history with the first. The left panel shows the depth change common to both branches. The other panels show how the **effect of the stamp** changed. The 19 increases on the right are descriptive. Only the direction on the left was predicted in advance.
+
 ## Endpoint separation
 
 We computed the stamped response minus the unstamped response in each history, then measured the RMS distance between those fields across all sites. Each normal difference contributes its squared vector length. Half the distance is a lower bound on the worse error of any one answer shared by the two histories.
@@ -45,4 +49,4 @@ All 40 decisions about signed depth agreed with those about signed roughness. In
 
 From the repository root run `python -B contact/common_loss.py` and compare with [common_loss.txt](common_loss.txt). The [calculation](common_loss.py) checks masks, totals and depth differences as exact fractions. Original rows list decisions on the three targets in table order. Step rows give the smallest decrease and unresolved count. Gap rows report distance, half distance and whether distance exceeds 1e−12.
 
-Run `python -B contact/check_common_loss.py` for [independent event replay and null directions](check_common_loss.py), `python -B contact/test_common_report.py` for the reported claims and `python -B contact/test_probe_count.py` for the minimum-reading construction.
+Run `python -B contact/check_common_loss.py` for [independent event replay and null directions](check_common_loss.py), `python -B contact/test_common_report.py` for the reported claims and `python -B contact/test_probe_count.py` for the minimum-reading construction. Regenerate the figure with `python -B contact/plot_common.py` and check its colours and locations with `python -B contact/test_plot_common.py`.
