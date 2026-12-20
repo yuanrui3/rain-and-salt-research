@@ -48,6 +48,7 @@ def compare_lines(actual, expected, name):
                 'cross-view/counts.txt', 'receiver/results.txt',
                 'aperture-balance/results.txt', 'aperture-balance/sensitivity.svg',
                 'centroid/results.txt',
+                'site-link/results.txt',
                 'drift-terms/allocation.svg',
                 'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
@@ -317,6 +318,9 @@ def main():
         execute(work, 'aperture-balance/measure.py', report='aperture-balance/results.txt')
         execute(work, 'aperture-balance/audit.py')
         execute(work, 'aperture-balance/figure.py', report='aperture-balance/sensitivity.svg')
+        execute(work, 'site-link/records.py')
+        execute(work, 'site-link/measure.py', report='site-link/results.txt')
+        execute(work, 'site-link/audit.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')

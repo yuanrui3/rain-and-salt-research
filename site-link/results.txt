@@ -1,0 +1,9 @@
+mode records multi_code_records multi_code_histories status3_histories max_codes
+labelled 825 0 0 0 1
+sorted 505 94 230 140 2
+anchor2 548 51 110 80 2
+sum 144 91 748 562 4
+sparse 78 26 501 430 3
+histories 825
+witness 2 321 220 120 010 000
+witness 3 321 220 210 100 000
