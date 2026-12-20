@@ -166,6 +166,8 @@ With [independent drying on the two sides](contact/ZoneResults.md), a single dep
 
 ![Moving equal total loss from the upper right to the upper left changed the stamp's roughness effect at 43 sites while its depth effect stayed fixed everywhere.](contact/common.svg)
 
+**Should a probe save both depths?** On that same surface, a [nine-site probe](contact/PositionResults.md) could be off by one centimetre horizontally. With errors up to 1/256 mm per reading, saving just the change in depth instead of the final depth reduced worst-case uncertainty about where drying occurred at five of 13 positions, tied at one and increased it at seven. Retaining both depths reduced that uncertainty relative to the change alone at all 13 positions. These are exact bounds under assumed errors on a synthetic film.
+
 The distinction matters for evaluation. On a fixed surface, reconnect observations across gaps and check the reference detail. On a changing surface, first establish what the measurements identify about the intervening change. We cannot infer a material error from a discrepancy the supplied observations leave unresolved.
 
 ## 4. Interpretation and limits

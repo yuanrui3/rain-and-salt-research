@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 502" width="1040" height="502" font-family="Arial, sans-serif">
+<title>Ambiguity of the drying history at thirteen probe positions</title>
+<rect x="0" y="0" width="1040" height="502" fill="#FFFFFF"/>
+<text x="39" y="42" text-anchor="start" font-size="28" font-weight="700" fill="#183145">What survives when we keep only the change?</text>
+<text x="39" y="73" text-anchor="start" font-size="19" font-weight="400" fill="#183145">Largest separation between histories that can give the same reading. Lower is better.</text>
+<rect x="41" y="99" width="16" height="16" fill="#3D6086"/>
+<text x="65" y="113" text-anchor="start" font-size="18" font-weight="600" fill="#183145">Final depth</text>
+<rect x="233" y="99" width="16" height="16" fill="#C3592A"/>
+<text x="257" y="113" text-anchor="start" font-size="18" font-weight="600" fill="#183145">Change alone</text>
+<rect x="425" y="99" width="16" height="16" fill="#087A70"/>
+<text x="449" y="113" text-anchor="start" font-size="18" font-weight="600" fill="#183145">Both readings</text>
+<text x="1000" y="113" text-anchor="end" font-size="17" font-weight="400" fill="#183145">Per reading error up to 1/256 mm</text>
+<rect x="73" y="152" width="923" height="1" fill="#B7C7CF"/>
+<text x="58" y="158" text-anchor="end" font-size="17" font-weight="400" fill="#183145">1</text>
+<rect x="73" y="215" width="923" height="1" fill="#B7C7CF"/>
+<text x="58" y="221" text-anchor="end" font-size="17" font-weight="400" fill="#183145">0.75</text>
+<rect x="73" y="278" width="923" height="1" fill="#B7C7CF"/>
+<text x="58" y="284" text-anchor="end" font-size="17" font-weight="400" fill="#183145">0.5</text>
+<rect x="73" y="341" width="923" height="1" fill="#B7C7CF"/>
+<text x="58" y="347" text-anchor="end" font-size="17" font-weight="400" fill="#183145">0.25</text>
+<rect x="73" y="404" width="923" height="1" fill="#B7C7CF"/>
+<text x="58" y="410" text-anchor="end" font-size="17" font-weight="400" fill="#183145">0</text>
+<rect x="83" y="152.0" width="15" height="252.0" fill="#3D6086" id="final_-6"/>
+<rect x="100" y="278.0" width="15" height="126.0" fill="#C3592A" id="change_-6"/>
+<rect x="117" y="341.0" width="15" height="63.0" fill="#087A70" id="levels_-6"/>
+<text x="108" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">−6</text>
+<rect x="154" y="152.0" width="15" height="252.0" fill="#3D6086" id="final_-5"/>
+<rect x="171" y="278.0" width="15" height="126.0" fill="#C3592A" id="change_-5"/>
+<rect x="188" y="341.0" width="15" height="63.0" fill="#087A70" id="levels_-5"/>
+<text x="179" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">−5</text>
+<rect x="225" y="152.0" width="15" height="252.0" fill="#3D6086" id="final_-4"/>
+<rect x="242" y="278.0" width="15" height="126.0" fill="#C3592A" id="change_-4"/>
+<rect x="259" y="341.0" width="15" height="63.0" fill="#087A70" id="levels_-4"/>
+<text x="250" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">−4</text>
+<rect x="296" y="152.0" width="15" height="252.0" fill="#3D6086" id="final_-3"/>
+<rect x="313" y="278.0" width="15" height="126.0" fill="#C3592A" id="change_-3"/>
+<rect x="330" y="341.0" width="15" height="63.0" fill="#087A70" id="levels_-3"/>
+<text x="321" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">−3</text>
+<rect x="367" y="152.0" width="15" height="252.0" fill="#3D6086" id="final_-2"/>
+<rect x="384" y="278.0" width="15" height="126.0" fill="#C3592A" id="change_-2"/>
+<rect x="401" y="341.0" width="15" height="63.0" fill="#087A70" id="levels_-2"/>
+<text x="392" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">−2</text>
+<rect x="438" y="152.0" width="15" height="252.0" fill="#3D6086" id="final_-1"/>
+<rect x="455" y="152.0" width="15" height="252.0" fill="#C3592A" id="change_-1"/>
+<rect x="472" y="188.0" width="15" height="216.0" fill="#087A70" id="levels_-1"/>
+<text x="463" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">−1</text>
+<rect x="509" y="188.0" width="15" height="216.0" fill="#3D6086" id="final_0"/>
+<rect x="526" y="152.0" width="15" height="252.0" fill="#C3592A" id="change_0"/>
+<rect x="543" y="188.0" width="15" height="216.0" fill="#087A70" id="levels_0"/>
+<text x="534" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">0</text>
+<rect x="580" y="188.0" width="15" height="216.0" fill="#3D6086" id="final_1"/>
+<rect x="597" y="152.0" width="15" height="252.0" fill="#C3592A" id="change_1"/>
+<rect x="614" y="188.0" width="15" height="216.0" fill="#087A70" id="levels_1"/>
+<text x="605" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">1</text>
+<rect x="651" y="173.77778" width="15" height="230.22222" fill="#3D6086" id="final_2"/>
+<rect x="668" y="152.0" width="15" height="252.0" fill="#C3592A" id="change_2"/>
+<rect x="685" y="252.8" width="15" height="151.2" fill="#087A70" id="levels_2"/>
+<text x="676" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">2</text>
+<rect x="722" y="348.0" width="15" height="56.0" fill="#3D6086" id="final_3"/>
+<rect x="739" y="292.0" width="15" height="112.0" fill="#C3592A" id="change_3"/>
+<rect x="756" y="348.0" width="15" height="56.0" fill="#087A70" id="levels_3"/>
+<text x="747" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">3</text>
+<rect x="793" y="348.0" width="15" height="56.0" fill="#3D6086" id="final_4"/>
+<rect x="810" y="292.0" width="15" height="112.0" fill="#C3592A" id="change_4"/>
+<rect x="827" y="348.0" width="15" height="56.0" fill="#087A70" id="levels_4"/>
+<text x="818" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">4</text>
+<rect x="864" y="348.0" width="15" height="56.0" fill="#3D6086" id="final_5"/>
+<rect x="881" y="292.0" width="15" height="112.0" fill="#C3592A" id="change_5"/>
+<rect x="898" y="348.0" width="15" height="56.0" fill="#087A70" id="levels_5"/>
+<text x="889" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">5</text>
+<rect x="935" y="348.0" width="15" height="56.0" fill="#3D6086" id="final_6"/>
+<rect x="952" y="292.0" width="15" height="112.0" fill="#C3592A" id="change_6"/>
+<rect x="969" y="348.0" width="15" height="56.0" fill="#087A70" id="levels_6"/>
+<text x="960" y="433" text-anchor="middle" font-size="18" font-weight="500" fill="#183145">6</text>
+<text x="535" y="476" text-anchor="middle" font-size="18" font-weight="600" fill="#183145">Nominal horizontal position of the probe centre (cm)</text>
+</svg>

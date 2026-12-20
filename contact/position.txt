@@ -1,0 +1,284 @@
+case 0 -6 located 0 0 0 0 0 1 1 280/9
+case 0 -6 final 8/9 -1 -1 0 0 0 8/9 32
+case 0 -6 change 0 -1 -1 -1 -1 1 1 8
+case 0 -6 levels 0 -1 -1 -1 -1 1 1 32 24
+case 0 -6 moved 8/9 -1 -1 -1 0 0 8/9 0
+case 0 -5 located 0 0 0 0 0 1 1 344/9
+case 0 -5 final 8/9 -1 -1 0 0 0 8/9 352/9
+case 0 -5 change 0 -1 -1 -1 -1 1 1 8
+case 0 -5 levels 0 -1 -1 -1 -1 1 1 352/9 280/9
+case 0 -5 moved 8/9 -1 -1 -1 0 0 8/9 0
+case 0 -4 located 0 0 0 0 0 1 1 472/9
+case 0 -4 final 8/9 0 0 1 1 0 8/9 544/9
+case 0 -4 change 0 -1 -1 -1 -1 1 1 8
+case 0 -4 levels 0 -1 -1 -1 -1 1 1 416/9 344/9
+case 0 -4 moved 8/9 -1 -1 0 1 0 8/9 0
+case 0 -3 located 0 0 0 0 0 1 1 536/9
+case 0 -3 final 8/9 -1 -1 0 0 0 8/9 544/9
+case 0 -3 change 0 -1 -1 -1 -1 1 1 8
+case 0 -3 levels 0 -1 -1 -1 -1 1 1 544/9 472/9
+case 0 -3 moved 8/9 -1 -1 -1 0 0 8/9 0
+case 0 -2 located 0 0 0 0 0 1 1 200/3
+case 0 -2 final 8/9 -1 -1 0 0 0 8/9 608/9
+case 0 -2 change 0 -1 -1 -1 -1 1 1 8
+case 0 -2 levels 0 -1 -1 -1 -1 1 1 608/9 536/9
+case 0 -2 moved 8/9 -1 -1 -1 0 0 8/9 0
+case 0 -1 located 0 0 0 0 0 1 1 664/9
+case 0 -1 final 8/9 -1 -1 0 0 0 8/9 224/3
+case 0 -1 change 3/8 -1 -1 1 1 3/8 0 3
+case 0 -1 levels 0 -1 -1 -1 -1 1 1 224/3 200/3
+case 0 -1 moved 8/9 -1 -1 -1 0 0 8/9 0
+case 0 0 located 0 0 0 0 0 1 1 304/3
+case 0 0 final 0 -1 -1 -1 -1 1 1 664/9
+case 0 0 change 9/10 0 0 1 1 0 9/10 3
+case 0 0 levels 0 -1 -1 -1 -1 1 1 736/9 664/9
+case 0 0 moved 9/10 -1 0 0 1 0 9/10 -197/9
+case 0 1 located 0 0 0 0 0 1 1 1160/9
+case 0 1 final 0 -1 -1 -1 -1 1 1 304/3
+case 0 1 change 9/10 -1 -1 0 0 0 9/10 3
+case 0 1 levels 0 -1 -1 -1 -1 1 1 320/3 304/3
+case 0 1 moved 9/10 -1 -1 0 0 0 9/10 3
+case 0 2 located 0 0 0 0 0 1 1 448/3
+case 0 2 final 56/81 -1 -1 1 1 1 25/81 1160/9
+case 0 2 change 1/3 -1 -1 0 0 0 1/3 6
+case 0 2 levels 0 -1 -1 -1 -1 1 1 1184/9 1160/9
+case 0 2 moved 56/81 -1 -1 -1 1 1 25/81 8/3
+case 0 3 located 0 0 0 0 0 1 1 1216/9
+case 0 3 final 0 -1 -1 -1 -1 1 1 448/3
+case 0 3 change 0 -1 -1 -1 -1 1 1 0
+case 0 3 levels 0 -1 -1 -1 -1 1 1 448/3 448/3
+case 0 3 moved 0 -1 -1 -1 -1 1 1 0
+case 0 4 located 0 0 0 0 0 1 1 1088/9
+case 0 4 final 0 -1 -1 -1 -1 1 1 1216/9
+case 0 4 change 0 -1 -1 -1 -1 1 1 0
+case 0 4 levels 0 -1 -1 -1 -1 1 1 1216/9 1216/9
+case 0 4 moved 0 -1 -1 -1 -1 1 1 0
+case 0 5 located 0 0 0 0 0 1 1 832/9
+case 0 5 final 0 -1 -1 -1 -1 1 1 1088/9
+case 0 5 change 0 -1 -1 -1 -1 1 1 0
+case 0 5 levels 0 -1 -1 -1 -1 1 1 1088/9 1088/9
+case 0 5 moved 0 -1 -1 -1 -1 1 1 0
+case 0 6 located 0 0 0 0 0 1 1 704/9
+case 0 6 final 0 -1 -1 -1 -1 1 1 832/9
+case 0 6 change 0 -1 -1 -1 -1 1 1 0
+case 0 6 levels 0 -1 -1 -1 -1 1 1 832/9 832/9
+case 0 6 moved 0 -1 -1 -1 -1 1 1 0
+case 1/4 -6 located 1/16 0 0 0 0 1 15/16 1129/36
+case 1/4 -6 final 137/144 -1 -1 0 0 0 137/144 127/4
+case 1/4 -6 change 1/8 -1 -1 -1 -1 1 7/8 15/2
+case 1/4 -6 levels 1/16 -1 -1 -1 -1 1 15/16 127/4 97/4
+case 1/4 -6 moved 1 -1 -1 -1 0 0 1 7/18
+case 1/4 -5 located 1/16 0 0 0 0 1 15/16 1385/36
+case 1/4 -5 final 137/144 -1 -1 0 0 0 137/144 1399/36
+case 1/4 -5 change 1/8 -1 -1 -1 -1 1 7/8 15/2
+case 1/4 -5 levels 1/16 -1 -1 -1 -1 1 15/16 1399/36 1129/36
+case 1/4 -5 moved 1 -1 -1 -1 0 0 1 7/18
+case 1/4 -4 located 1/16 0 0 0 0 1 15/16 1897/36
+case 1/4 -4 final 137/144 0 0 1 1 0 137/144 2167/36
+case 1/4 -4 change 1/8 -1 -1 -1 -1 1 7/8 15/2
+case 1/4 -4 levels 1/16 -1 -1 -1 -1 1 15/16 1655/36 1385/36
+case 1/4 -4 moved 1 -1 -1 0 1 0 1 7/18
+case 1/4 -3 located 1/16 0 0 0 0 1 15/16 2153/36
+case 1/4 -3 final 137/144 -1 -1 0 0 0 137/144 2167/36
+case 1/4 -3 change 1/8 -1 -1 -1 -1 1 7/8 15/2
+case 1/4 -3 levels 1/16 -1 -1 -1 -1 1 15/16 2167/36 1897/36
+case 1/4 -3 moved 1 -1 -1 -1 0 0 1 7/18
+case 1/4 -2 located 1/16 0 0 0 0 1 15/16 803/12
+case 1/4 -2 final 137/144 -1 -1 0 0 0 137/144 2423/36
+case 1/4 -2 change 1/8 -1 -1 -1 -1 1 7/8 15/2
+case 1/4 -2 levels 1/16 -1 -1 -1 -1 1 15/16 2423/36 2153/36
+case 1/4 -2 moved 1 -1 -1 -1 0 0 1 7/18
+case 1/4 -1 located 1/16 0 0 0 0 1 15/16 2665/36
+case 1/4 -1 final 137/144 -1 -1 0 0 0 137/144 893/12
+case 1/4 -1 change 1/2 -1 -1 1 1 1/2 0 7/2
+case 1/4 -1 levels 3/14 1 1 1 1 1 11/14 1277/12 1219/12
+case 1/4 -1 moved 1 -1 -1 -1 0 0 1 7/18
+case 1/4 0 located 3/14 0 0 0 0 1 11/14 1219/12
+case 1/4 0 final 3/14 0 0 0 0 1 11/14 1219/12
+case 1/4 0 change 1 0 0 1 1 1 0 11/2
+case 1/4 0 levels 3/14 0 0 0 0 1 11/14 1277/12 1219/12
+case 1/4 0 moved 1 -1 0 0 1 1 0 -349/18
+case 1/4 1 located 3/20 0 0 0 0 1 17/20 4631/36
+case 1/4 1 final 3/14 -1 -1 -1 -1 1 11/14 1219/12
+case 1/4 1 change 1 -1 -1 0 0 1 0 11/2
+case 1/4 1 levels 3/14 -1 -1 -1 -1 1 11/14 1277/12 1219/12
+case 1/4 1 moved 1 -1 -1 0 0 1 0 11/2
+case 1/4 2 located 1/18 0 0 0 0 1 17/18 1789/12
+case 1/4 2 final 121/162 -1 -1 1 1 1 41/162 4631/36
+case 1/4 2 change 4/9 -1 -1 0 0 0 4/9 11/2
+case 1/4 2 levels 3/20 -1 -1 -1 -1 1 17/20 4727/36 4631/36
+case 1/4 2 moved 1 -1 -1 1 -1 0 1 103/18
+case 1/4 3 located 1/18 0 0 0 0 1 17/18 4855/36
+case 1/4 3 final 1/18 -1 -1 -1 -1 1 17/18 1789/12
+case 1/4 3 change 1/9 -1 -1 -1 -1 1 8/9 1/2
+case 1/4 3 levels 1/18 -1 -1 -1 -1 1 17/18 1789/12 1789/12
+case 1/4 3 moved 1/9 -1 -1 -1 -1 1 8/9 1/2
+case 1/4 4 located 1/18 0 0 0 0 1 17/18 4343/36
+case 1/4 4 final 1/18 -1 -1 -1 -1 1 17/18 4855/36
+case 1/4 4 change 1/9 -1 -1 -1 -1 1 8/9 1/2
+case 1/4 4 levels 1/18 -1 -1 -1 -1 1 17/18 4855/36 4855/36
+case 1/4 4 moved 1/9 -1 -1 -1 -1 1 8/9 1/2
+case 1/4 5 located 1/18 0 0 0 0 1 17/18 3319/36
+case 1/4 5 final 1/18 -1 -1 -1 -1 1 17/18 4343/36
+case 1/4 5 change 1/9 -1 -1 -1 -1 1 8/9 1/2
+case 1/4 5 levels 1/18 -1 -1 -1 -1 1 17/18 4343/36 4343/36
+case 1/4 5 moved 1/9 -1 -1 -1 -1 1 8/9 1/2
+case 1/4 6 located 1/18 0 0 0 0 1 17/18 2807/36
+case 1/4 6 final 1/18 -1 -1 -1 -1 1 17/18 3319/36
+case 1/4 6 change 1/9 -1 -1 -1 -1 1 8/9 1/2
+case 1/4 6 levels 1/18 -1 -1 -1 -1 1 17/18 3319/36 3319/36
+case 1/4 6 moved 1/9 -1 -1 -1 -1 1 8/9 1/2
+case 1 -6 located 1/4 0 0 0 0 1 3/4 289/9
+case 1 -6 final 1 -1 -1 0 0 0 1 31
+case 1 -6 change 1/2 -1 -1 -1 -1 1 1/2 6
+case 1 -6 levels 1/4 -1 -1 -1 -1 1 3/4 31 25
+case 1 -6 moved 1 -1 -1 -1 0 0 1 -10/9
+case 1 -5 located 1/4 0 0 0 0 1 3/4 353/9
+case 1 -5 final 1 -1 -1 0 0 0 1 343/9
+case 1 -5 change 1/2 -1 -1 -1 -1 1 1/2 6
+case 1 -5 levels 1/4 -1 -1 -1 -1 1 3/4 343/9 289/9
+case 1 -5 moved 1 -1 -1 -1 0 0 1 -10/9
+case 1 -4 located 1/4 0 0 0 0 1 3/4 481/9
+case 1 -4 final 1 0 0 1 1 0 1 535/9
+case 1 -4 change 1/2 -1 -1 -1 -1 1 1/2 6
+case 1 -4 levels 1/4 -1 -1 -1 -1 1 3/4 407/9 353/9
+case 1 -4 moved 1 -1 -1 0 1 0 1 -10/9
+case 1 -3 located 1/4 0 0 0 0 1 3/4 545/9
+case 1 -3 final 1 -1 -1 0 0 0 1 535/9
+case 1 -3 change 1/2 -1 -1 -1 -1 1 1/2 6
+case 1 -3 levels 1/4 -1 -1 -1 -1 1 3/4 535/9 481/9
+case 1 -3 moved 1 -1 -1 -1 0 0 1 -10/9
+case 1 -2 located 1/4 0 0 0 0 1 3/4 203/3
+case 1 -2 final 1 -1 -1 0 0 0 1 599/9
+case 1 -2 change 1/2 -1 -1 -1 -1 1 1/2 6
+case 1 -2 levels 1/4 -1 -1 -1 -1 1 3/4 599/9 545/9
+case 1 -2 moved 1 -1 -1 -1 0 0 1 -10/9
+case 1 -1 located 1/4 0 0 0 0 1 3/4 673/9
+case 1 -1 final 1 -1 -1 0 0 0 1 221/3
+case 1 -1 change 1 1 1 1 1 1 0 10/3
+case 1 -1 levels 6/7 1 1 1 1 1 1/7 317/3 307/3
+case 1 -1 moved 1 -1 -1 -1 0 0 1 -10/9
+case 1 0 located 6/7 0 0 0 0 1 1/7 307/3
+case 1 0 final 6/7 0 0 0 0 1 1/7 307/3
+case 1 0 change 1 -1 -1 1 1 1 0 6
+case 1 0 levels 6/7 0 0 0 0 1 1/7 317/3 307/3
+case 1 0 moved 1 -1 -1 1 1 1 0 6
+case 1 1 located 3/5 0 0 0 0 1 2/5 1151/9
+case 1 1 final 6/7 -1 -1 -1 -1 1 1/7 307/3
+case 1 1 change 1 -1 -1 -1 -1 1 0 10/3
+case 1 1 levels 6/7 -1 -1 -1 -1 1 1/7 317/3 307/3
+case 1 1 moved 1 -1 -1 -1 -1 1 0 10/3
+case 1 2 located 2/9 0 0 0 0 1 7/9 445/3
+case 1 2 final 74/81 -1 -1 1 1 1 7/81 1151/9
+case 1 2 change 1 -1 -1 -1 -1 1 0 4
+case 1 2 levels 3/5 -1 -1 -1 -1 1 2/5 1175/9 1151/9
+case 1 2 moved 1 -1 -1 -1 -1 1 0 4
+case 1 3 located 2/9 0 0 0 0 1 7/9 1207/9
+case 1 3 final 2/9 -1 -1 -1 -1 1 7/9 445/3
+case 1 3 change 4/9 -1 -1 -1 -1 1 5/9 2
+case 1 3 levels 2/9 -1 -1 -1 -1 1 7/9 445/3 445/3
+case 1 3 moved 4/9 -1 -1 -1 -1 1 5/9 2
+case 1 4 located 2/9 0 0 0 0 1 7/9 1079/9
+case 1 4 final 2/9 -1 -1 -1 -1 1 7/9 1207/9
+case 1 4 change 4/9 -1 -1 -1 -1 1 5/9 2
+case 1 4 levels 2/9 -1 -1 -1 -1 1 7/9 1207/9 1207/9
+case 1 4 moved 4/9 -1 -1 -1 -1 1 5/9 2
+case 1 5 located 2/9 0 0 0 0 1 7/9 823/9
+case 1 5 final 2/9 -1 -1 -1 -1 1 7/9 1079/9
+case 1 5 change 4/9 -1 -1 -1 -1 1 5/9 2
+case 1 5 levels 2/9 -1 -1 -1 -1 1 7/9 1079/9 1079/9
+case 1 5 moved 4/9 -1 -1 -1 -1 1 5/9 2
+case 1 6 located 2/9 0 0 0 0 1 7/9 695/9
+case 1 6 final 2/9 -1 -1 -1 -1 1 7/9 823/9
+case 1 6 change 4/9 -1 -1 -1 -1 1 5/9 2
+case 1 6 levels 2/9 -1 -1 -1 -1 1 7/9 823/9 823/9
+case 1 6 moved 4/9 -1 -1 -1 -1 1 5/9 2
+case 4 -6 located 1 0 0 0 0 1 0 316/9
+case 4 -6 final 1 -1 -1 -1 -1 1 0 28
+case 4 -6 change 1 -1 -1 -1 -1 1 0 0
+case 4 -6 levels 1 -1 -1 -1 -1 1 0 28 28
+case 4 -6 moved 1 -1 -1 -1 -1 1 0 0
+case 4 -5 located 1 0 0 0 0 1 0 380/9
+case 4 -5 final 1 -1 -1 -1 -1 1 0 316/9
+case 4 -5 change 1 -1 -1 -1 -1 1 0 0
+case 4 -5 levels 1 -1 -1 -1 -1 1 0 316/9 316/9
+case 4 -5 moved 1 -1 -1 -1 -1 1 0 0
+case 4 -4 located 1 0 0 0 0 1 0 508/9
+case 4 -4 final 1 -1 -1 -1 -1 1 0 380/9
+case 4 -4 change 1 -1 -1 -1 -1 1 0 0
+case 4 -4 levels 1 -1 -1 -1 -1 1 0 380/9 380/9
+case 4 -4 moved 1 -1 -1 -1 -1 1 0 0
+case 4 -3 located 1 0 0 0 0 1 0 572/9
+case 4 -3 final 1 -1 -1 -1 -1 1 0 508/9
+case 4 -3 change 1 -1 -1 -1 -1 1 0 0
+case 4 -3 levels 1 -1 -1 -1 -1 1 0 508/9 508/9
+case 4 -3 moved 1 -1 -1 -1 -1 1 0 0
+case 4 -2 located 1 0 0 0 0 1 0 212/3
+case 4 -2 final 1 -1 -1 -1 -1 1 0 572/9
+case 4 -2 change 1 -1 -1 -1 -1 1 0 0
+case 4 -2 levels 1 -1 -1 -1 -1 1 0 572/9 572/9
+case 4 -2 moved 1 -1 -1 -1 -1 1 0 0
+case 4 -1 located 1 0 0 0 0 1 0 700/9
+case 4 -1 final 1 -1 -1 -1 -1 1 0 212/3
+case 4 -1 change 1 -1 -1 -1 -1 1 0 0
+case 4 -1 levels 1 -1 -1 -1 -1 1 0 212/3 212/3
+case 4 -1 moved 1 -1 -1 -1 -1 1 0 0
+case 4 0 located 1 0 0 0 0 1 0 299/3
+case 4 0 final 1 -1 -1 -1 -1 1 0 700/9
+case 4 0 change 1 -1 -1 -1 -1 1 0 0
+case 4 0 levels 1 -1 -1 -1 -1 1 0 700/9 700/9
+case 4 0 moved 1 -1 -1 -1 -1 1 0 0
+case 4 1 located 1 0 0 0 0 1 0 1124/9
+case 4 1 final 1 -1 -1 -1 -1 1 0 299/3
+case 4 1 change 1 -1 -1 -1 -1 1 0 -8/3
+case 4 1 levels 1 -1 -1 -1 -1 1 0 308/3 299/3
+case 4 1 moved 1 -1 -1 -1 -1 1 0 -8/3
+case 4 2 located 8/9 0 0 0 0 1 1/9 436/3
+case 4 2 final 1 -1 -1 -1 -1 1 0 1124/9
+case 4 2 change 1 -1 -1 -1 -1 1 0 -2
+case 4 2 levels 1 -1 -1 -1 -1 1 0 1148/9 1124/9
+case 4 2 moved 1 -1 -1 -1 -1 1 0 -2
+case 4 3 located 8/9 0 0 0 0 1 1/9 1180/9
+case 4 3 final 1 -1 -1 0 0 0 1 409/3
+case 4 3 change 1 -1 -1 -1 -1 1 0 1
+case 4 3 levels 8/9 -1 -1 -1 -1 1 1/9 436/3 436/3
+case 4 3 moved 1 -1 -1 -1 -1 1 0 1
+case 4 4 located 8/9 0 0 0 0 1 1/9 1052/9
+case 4 4 final 1 -1 -1 0 0 0 1 1099/9
+case 4 4 change 1 -1 -1 -1 -1 1 0 1
+case 4 4 levels 8/9 -1 -1 -1 -1 1 1/9 1180/9 1180/9
+case 4 4 moved 1 -1 -1 -1 -1 1 0 1
+case 4 5 located 8/9 0 0 0 0 1 1/9 796/9
+case 4 5 final 1 0 0 1 1 0 1 715/9
+case 4 5 change 1 -1 -1 -1 -1 1 0 1
+case 4 5 levels 8/9 -1 -1 -1 -1 1 1/9 1052/9 1052/9
+case 4 5 moved 1 -1 -1 -1 -1 1 0 1
+case 4 6 located 8/9 0 0 0 0 1 1/9 668/9
+case 4 6 final 1 -1 -1 0 0 0 1 715/9
+case 4 6 change 1 -1 -1 -1 -1 1 0 1
+case 4 6 levels 8/9 -1 -1 -1 -1 1 1/9 796/9 796/9
+case 4 6 moved 1 -1 -1 -1 -1 1 0 1
+counts 0 change final 7 4 2
+counts 0 levels change 4 9 0
+counts 0 levels final 7 6 0
+counts 0 moved change 0 6 7
+counts 0 moved final 0 11 2
+counts 0 located final 7 6 0
+counts 1/4 change final 7 0 6
+counts 1/4 levels change 13 0 0
+counts 1/4 levels final 7 6 0
+counts 1/4 moved change 0 6 7
+counts 1/4 moved final 0 0 13
+counts 1/4 located final 8 5 0
+counts 1 change final 5 1 7
+counts 1 levels change 13 0 0
+counts 1 levels final 7 6 0
+counts 1 moved change 0 8 5
+counts 1 moved final 0 6 7
+counts 1 located final 8 5 0
+counts 4 change final 0 13 0
+counts 4 levels change 4 9 0
+counts 4 levels final 4 9 0
+counts 4 moved change 0 13 0
+counts 4 moved final 0 13 0
+counts 4 located final 5 8 0
