@@ -132,6 +132,8 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Do extra recovery rates always identify a trail history? | [Cancellation across sites](trampling/Patch.md) | `python trampling/test_patch.py` |
 | Can a reference resolve the ambiguity? | [Exact calibration bound](trampling/Calibration.md) and [material test plan](trampling/ReadoutPlan.md) | `python trampling/test_calibration.py` |
 | Can equal patch averages conceal a later difference? | [Return during a skip](trampling/Return.md) | `python trampling/test_return.py` |
+| Can the same overflow leave a pond empty or full? | [Storage and transfer](spill/Storage.md) and [action timing](spill/Queries.md) | `python spill/test_transfer.py` |
+| What does a wet bank remember after a skip? | [Shoreline test plan](spill/ShorePlan.md) | Design before scoring |
 | Which reference helps the two ice materials? | [Readout results](trampling/Readout.md) | `python trampling/check_readout.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |

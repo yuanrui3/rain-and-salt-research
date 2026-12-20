@@ -35,7 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
-                'normal-tilt/results.txt', 'penalties/design.svg'):
+                'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -515,6 +515,10 @@ def main():
         execute(work, 'trampling/patch_figure.py', report='trampling/patch.svg')
         execute(work, 'trampling/test_calibration.py')
         execute(work, 'trampling/test_return.py')
+        execute(work, 'spill/test_storage.py')
+        execute(work, 'spill/test_transfer.py')
+        execute(work, 'spill/test_queries.py')
+        execute(work, 'spill/figure.py', report='spill/transfer.svg')
         execute(work, 'trampling/test_readout.py')
         execute(work, 'trampling/report_readout.py', report='trampling/readout.txt')
         execute(work, 'trampling/check_readout.py')
