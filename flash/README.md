@@ -24,6 +24,8 @@ For each method, average absolute errors over pixels and then over frames. Subtr
 
 Run `python -B flash/test_interpolation.py`. Ten [offline tests](test_interpolation.py) include an independent rational calculation on 657 synthetic windows with irregular clocks. They also check time ties, the exclusion of buffered samples, unchanged signals, and sequences where either control beats interpolation. The example windows are synthetic. The scorer cannot certify that pixels correspond, clocks reflect capture order or intensities are linear. It provides no evidence yet about the ice images.
 
+A [five-frame example](Highlights.md) shows why the secondary highlight comparison reports both empty unions and scores on common frames. Changing the denominator alone can reverse the ranking of the nearest frame and linear interpolation.
+
 ## Reproduction
 
 Run `python -B flash/offline.py` from the repository root. Three ZIP directory tests and six camera tests use constructed inputs and mocked range requests. They cover large offsets, inconsistent records, missing clocks, duplicate content identifiers and clock conflicts. They do not inspect real camera tags.

@@ -339,6 +339,7 @@ def main():
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
         execute(work, 'flash/test_interpolation.py')
+        execute(work, 'flash/test_highlight.py')
         execute(work, 'highlights/study.py', report='highlights/results.txt')
         execute(work, 'relighting/study.py', report='relighting/results.txt')
         execute(work, 'relighting/verify.py')
