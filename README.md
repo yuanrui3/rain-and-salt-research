@@ -60,6 +60,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can a compact memory survive different time steps? | [Exponential memory and a shared learned readout](dynamics/README.md) | `python dynamics/stream.py` |
 | Do the two training penalties overlap? | [Exact loss decomposition](scope/README.md) | `python scope/check.py` |
 | Can eight error summaries still miss drift? | [Sharp bounds and a matched example](scope/Margins.md) | `python scope/test_margins.py` |
+| Which drift rankings survive reduced reporting? | [Archive audit](scope/ArchiveResults.md) | `python scope/reduced.py` |
 | Does stabilizing thickness also stabilize shading? | [Six matched losses](penalties/README.md) | `python penalties/study.py` |
 | Where does an ice change disappear? | [Update order, coverage and frost precision](visibility/Results.md) | `python visibility/measure.py` |
 | What if the two histories update at different times? | [A reversal with fixed checkpoint frequencies](schedule-pairs/Results.md) | `python schedule-pairs/score.py` |
