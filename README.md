@@ -94,6 +94,7 @@ The [article checks](article/check.py) compare 28 main article table values, the
 | Does the frost reading still help after temporal filtering? | [Balanced windshield lighting](display/Order.md) | `python display/balanced.py` |
 | How much does a common light history matter? | [Site-specific illumination](display/Local.md) | `python display/mixtures.py` |
 | Can choosing one direction per night reverse a ranking? | [How widely lighting is shared](display/Scope.md) | `python display/sharing.py` |
+| Does a random light preserve the ranking? | [Assignment probabilities and bounds](sampling/README.md) | `python sampling/evaluate.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |
 | Did the object lift, the trace expire or the effect disappear? | [Contact evidence checks](contact/Evidence.md) | `python contact/test_witness.py` |

@@ -18,6 +18,10 @@ def run():
     paper = (check.ROOT/'PAPER.md').read_text(encoding='utf8')
     check.check(paper)
     changes = [
+        ('43.75%', '43.76%', 'claim'),
+        ('759,852', '759,853', 'claim'),
+        ('bounded above by 10⁻⁹⁹', 'bounded below by 10⁻⁹⁹', 'claim'),
+        ('nightly material bound was inconclusive', 'nightly material bound was conclusive', 'claim'),
         ('Its error against a common reference rose', 'Its error against a common reference fell', 'claim'),
         ('a network better reproduced normal vector changes', 'a table better reproduced normal vector changes', 'claim'),
         ('two groups of 128 nights each', 'two groups of 64 nights each', 'claim'),
@@ -107,6 +111,10 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('sampling/results.txt','family forecast 512',4,'-98','forecast probability'),
+        ('sampling/results.txt','family material 4',8,'759853','sampling union'),
+        ('sampling/results.txt','family material 512',8,'0','unobserved tail'),
+        ('sampling/results.txt','10 outside material Combined 4',11,'1','sampling ties'),
         ('lookup/results.txt', 'longer:', 1, '129', 'windshield groups'),
         ('lookup/results.txt', 'finer lookup +0.00005079', 3, '1', 'reference comparisons'),
         ('lookup/results.txt', 'finer neural +0.00084429', 4, '0', 'reference comparisons'),

@@ -432,6 +432,36 @@ def light_history(action):
           'one fixed direction for the whole study could reverse the ranking in each of eight comparisons')
 
 
+def random_lights(action):
+    records = rows('sampling/results.txt')
+    need(len(records)==79, 'sampling count')
+    for family in ('forecast','material'):
+        for n in (1,4,512):
+            bound, p, test, below, count, fail, total = one(records,'family',family,str(n))
+            need((bound,test,count)==('log10_upper','below_0.05','fail_total'), 'sampling labels')
+            cells = [r for r in records if r[2:3]==[family] and r[4]==str(n)]
+            need(len(cells)==12 and all(D(r[5])<0 for r in cells if family=='forecast'),
+                 'sampling signs')
+            if family=='forecast':
+                need(D(p)<-99 and below=='1', 'forecast probability')
+            else:
+                need(D(p)==0 and below=='0', 'material probability')
+            if n==512:
+                need((fail,total)==('-','-'), 'unobserved tail')
+                continue
+            expected = 0 if family=='forecast' else {1:14,4:759852}[n]
+            need(int(fail)==expected and int(total)==32**n, 'sampling union')
+            need(all(r[9]==r[10] and r[11]=='0' for r in cells), 'sampling ties')
+            if family=='material':
+                pct = 100*D(fail)/D(total)
+                design = 'global' if n==1 else 'fold'
+                claim(action, f'{int(fail):,} of {int(total):,} {design} assignments ({pct:.2f}%)')
+    claim(action, 'won all 12 comparisons under every global and four-fold assignment',
+          'probability of losing any of these strict wins was bounded above by 10⁻⁹⁹',
+          'At least one table versus network ranking reversed',
+          'The nightly material bound was inconclusive.')
+
+
 def assignment(action):
     data = rows('availability/assignment.txt')
     need(one(data, 'calibration', 'matching_rows') == ['24576', 'seeds', '16', 'overlap', '0'],
@@ -527,6 +557,7 @@ def check(text):
     assignment(action)
     site_identity(action)
     light_history(action)
+    random_lights(action)
     acquisition(section('## 4. Interpretation and limits', '## Reproducibility'))
     windshield(abstract, section('## 4. Interpretation and limits', '## Reproducibility'))
 

@@ -400,7 +400,7 @@ The [scope comparison](display/Scope.md) found that any fixed mixture within a l
 
 #### 5.3.6 Would random light selection preserve the full comparison?
 
-An assignment chosen from the errors can produce a reversal without showing how often a randomly chosen direction would do so. The [sampling design](sampling/Plan.md) compares one draw for the entire study, one per forecast fold and one per night. It conditions on the same responses and measures uncertainty from selecting lights alone.
+An assignment chosen from the errors can produce a reversal without showing how often a randomly chosen direction would do so. The [sampling design](sampling/Plan.md) compares one draw for the entire study, one per forecast fold and one per night. It conditions on the same responses and measures uncertainty from selecting lights alone. The [random light comparison](sampling/README.md) found no forecast reversals in either enumerated design. At least one material ranking reversed in 43.75% of global and 72.47% of fold assignments.
 
 ### 5.4 A candidate for a fixed-view lighting test
 
