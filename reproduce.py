@@ -353,6 +353,8 @@ def main():
         execute(work, 'observability/hidden.py')
         execute(work, 'observability/test_trace.py')
         execute(work, 'observability/test_trace_sensitivity.py')
+        execute(work, 'observability/test_rate.py')
+        execute(work, 'observability/test_rate_site.py')
         execute(work, 'observability/trace_sensitivity.py', report='observability/traces.txt')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
