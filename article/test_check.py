@@ -81,7 +81,7 @@ def run():
         ('21.58% after rounding', '21.58% before rounding', 'claim'),
         ('rime drift rose', 'rime drift fell', 'claim'),
         ('Omitting pair 30', 'Omitting pair 31', 'claim'),
-        ('26 of 164', '26 of 67', 'claim'),
+        ('26 of 164 with continuous frost', '26 of 67 with continuous frost', 'claim'),
         ('the same single pair', 'two different pairs', 'claim'),
         ('47 tied on both', '46 tied on both', 'claim'),
         ('fell in 28 pairs', 'fell in 26 pairs', 'claim'),

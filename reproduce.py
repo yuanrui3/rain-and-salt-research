@@ -93,6 +93,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 1e-12
     if name == 'penalties/nonlinear.txt':
         atol, rtol = 1e-12, 0.
+    if name in ('deletion/scores.txt', 'deletion/summary.txt'):
+        atol, rtol = 1.01e-9, 0.
     if name == 'penalties/influence.txt':
         atol, rtol = 1e-14, 1e-9
     if name == 'penalties/stages.txt':
@@ -184,6 +186,10 @@ def main():
         execute(work, 'penalties/packing.py', report='penalties/packing.txt')
         execute(work, 'penalties/influence.py', report='penalties/influence.txt')
         execute(work, 'penalties/verify_influence.py', report='penalties/exclusions.txt')
+        execute(work, 'deletion/refit.py', report='deletion/scores.txt')
+        execute(work, 'deletion/summarize.py', report='deletion/summary.txt')
+        execute(work, 'deletion/rebuild.py')
+        execute(work, 'deletion/test_report.py')
         execute(work, 'penalties/paired_figure.py', report='penalties/paired.svg')
         execute(work, 'penalties/test_scores.py')
         execute(work, 'penalties/stages.py', report='penalties/stages.txt')
