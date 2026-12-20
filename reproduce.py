@@ -681,6 +681,7 @@ def main():
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
+        execute(work, 'dune/test_directory.py')
         execute(work, 'pass-direction/test_offset.py')
         execute(work, 'pass-direction/test_report.py')
         execute(work, 'pass-direction/study.py', report='pass-direction/results.txt')

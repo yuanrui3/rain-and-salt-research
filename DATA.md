@@ -20,6 +20,8 @@ The [drying-rock review](staf/README.md) uses documentation, a ZIP directory cou
 
 The [survey allocation check](surveys/README.md) uses aggregate counts derived from [Epple et al. (2026), Table 2](https://doi.org/10.5194/essd-18-1275-2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The optional source check reads a separately supplied workbook. The repository contains no original table, location list, imagery or point clouds. The runner requires exact integer counts.
 
+The [dune inventory](dune/Directory.md) reports counts derived from the profile ZIP directory in [Conti, Splinter and Turner, Zenodo 15718380 v1](https://doi.org/10.5281/zenodo.15718380), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The archive is external. No profile values were used.
+
 The [drying surface check](drying/README.md) uses invented geometry and clocks in the offline runner. A separate optional metadata check reports aggregate counts for Columbia’s [clay archive](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php). The reader ignores sample intensity values and fitted parameters. The original files are excluded. The offline runner tests parsing and checks the synthetic rank and allocation report exactly.
 
 ## What counts as a separate example?
