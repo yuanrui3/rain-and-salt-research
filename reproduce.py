@@ -135,7 +135,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name == 'visibility/results.txt':
         atol, rtol = 1e-12, 0.
-    if name in ('spill/shore.txt','spill/gate.txt'):
+    if name in ('spill/shore.txt','spill/gate.txt','spill/response.txt'):
         atol, rtol = 1e-12, 0.
     if name == 'trampling/readout.txt':
         atol, rtol = 2e-14, 6e-12
@@ -536,6 +536,12 @@ def main():
         execute(work, 'spill/audit_clock_fit.py')
         execute(work, 'spill/clock_figure.py', report='spill/clock.svg')
         execute(work, 'spill/test_paths.py')
+        execute(work, 'spill/test_reachable_clock.py')
+        execute(work, 'spill/test_chains.py')
+        execute(work, 'spill/test_response_audit.py')
+        execute(work, 'spill/report_response.py', report='spill/response.txt')
+        execute(work, 'spill/audit_response.py')
+        execute(work, 'spill/test_response_text.py')
         execute(work, 'trampling/test_readout.py')
         execute(work, 'trampling/report_readout.py', report='trampling/readout.txt')
         execute(work, 'trampling/check_readout.py')
