@@ -321,6 +321,7 @@ def main():
         execute(work, 'site-link/records.py')
         execute(work, 'site-link/measure.py', report='site-link/results.txt')
         execute(work, 'site-link/audit.py')
+        execute(work, 'site-link/test_tables.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')

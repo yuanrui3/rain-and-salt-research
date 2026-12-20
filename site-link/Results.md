@@ -40,6 +40,8 @@ A registered measurement separates two questions. Did the surface as a whole rec
 
 The calculation assumes an exact reference, a known release, monotone decay and a fixed bound on change per tick. It deliberately sets aside [instrument lag](../contact/Recovery.md), [occluded visits](../contact/Intervals.md), lighting and physical rebound. There are no field observations in these counts. They do not show that any model or renderer makes this error.
 
+[How much registration uncertainty can the material comparison tolerate?](../shift/Plan.md) The next study keeps the grid and allows a bounded displacement of the measured field.
+
 ## Verification
 
 Run from the repository root.
@@ -48,6 +50,7 @@ Run from the repository root.
 python -B site-link/records.py
 python -B site-link/measure.py
 python -B site-link/audit.py
+python -B site-link/test_tables.py
 ```
 
 The [enumerator](measure.py) chooses the ticks at which each site loses a unit. There are 15 choices for A, 11 for B and 5 for C. A [second method](records.py) tracks only feasible current states and crossing times. A third follows the slots of A through all supported one-to-one matchings for the two full sorted schedules. A further check uses the level counts above. All methods agree on every applicable record. The [independent audit](audit.py) enumerates successive states with clipping at zero, reconstructs all counts and checks both witnesses. Scaling the unit and exchanging the other two site labels preserve the groupings and decisions.
