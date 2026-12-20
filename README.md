@@ -33,6 +33,8 @@ These are exploratory results on synthetic data. They do not establish improved 
 
 ## Reproduce on a CPU
 
+To check the [worst-case drift comparisons](penalties/Archive.md) using only the Python standard library, run `python -B penalties/archive.py` from the repository root. Compare the output with [these nine rows](penalties/archive.txt). This checks the arithmetic from stored scores. The full run below also verifies those scores against the fitted models.
+
 Use Python 3.12 with NumPy. The scripts need no game engine, GPU, remote service or additional datasets. Run from the repository root with assertions enabled.
 
 ```sh

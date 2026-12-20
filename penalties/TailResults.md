@@ -43,6 +43,8 @@ This result holds for the **same storm set**. [Omitting one particular storm](Co
 
 ## Verification
 
+For a quick check without fitting a model, run `python -B penalties/archive.py` from the repository root. The [pooled and omitted scores](Archive.md) suffice to confirm all 818 nonzero directions under the stated RMS tolerance. The two tied maxima require the original magnitudes.
+
 From the repository root run `python -B penalties/tail_report.py`. The [replay](tail_report.py) checks all pooled and fixed-fit omission scores against the archived deletion file and checks the original pair counts. Run `python -B penalties/verify_tails.py`. The [independent calculation](verify_tails.py) recovers each largest-k sum by minimizing excess plus k times the threshold, using exact integer representations of the binary magnitudes. It checks the witnesses on unsorted values. The zero decisions refer to these stored numerical inputs.
 
 Run `python -B penalties/test_tail_report.py` for invented controls, `python -B penalties/test_tail_claims.py` for both tables and `python -B penalties/plot_tails.py` for the diagram. In the full report, channel rows give the pooled gap and counts, tail rows give k and its mean gap, and witness rows identify the worse fit, k, threshold, signed mean excess gap and sign of the corresponding tail comparison.
