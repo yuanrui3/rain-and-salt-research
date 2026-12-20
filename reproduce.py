@@ -503,6 +503,7 @@ def main():
         execute(work, 'article/test_check.py')
         execute(work, 'article/test_appendices.py')
         execute(work, 'article/test_observations.py')
+        execute(work, 'article/test_revisit.py')
     print('All CPU checks passed.')
 
 

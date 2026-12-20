@@ -144,6 +144,16 @@ We then [shaded the sites before averaging](area-average/LitResults.md). The sam
 
 A lower mean error in all four comparisons need not imply a single offset at which a method wins all four together. [How the distribution of shifts affects the ranking](Appendices.md#d-registration)
 
+### 3.5 What should still be there when the viewer returns?
+
+**Unchanged surface.** A shading test that compares only adjacent frames can miss a change made while a point is out of view. We [followed 216 points through two turns](motion/ReturnResults.md) of a synthetic sphere. One control reversed the tangent components of each shading normal whenever the point re-entered the accepted viewing range. All 2,016 adjacent comparisons indicated stability. Across all 278 gaps the normals changed, by 11.09° on average. Checking only the same pose one turn later also had a blind spot. A sliding pattern passed all 216 return comparisons despite changing by 7.34° on average between adjacent views. Both directions of rotation gave the same summary. These angles refer to the object frame.
+
+**Changing surface.** We returned to the stamp at twelve seconds, this time withholding the amount of drying since eight seconds. We supplied both starting fields and both current wet-area maps over all 221 sites. The target was the remaining stamped minus unstamped film thickness at each site. The maps [uniquely determined the target in just 1 of 97 uniform drying cases](contact/ReturnResults.md). One exact depth measurement at the initially deepest stamped site resolved all 97 because it remained wet throughout the tested range.
+
+With [independent drying on the two sides](contact/ZoneResults.md), a single depth reading no longer sufficed. Even supplying both exact surface totals alongside the maps left two of eight mask regions ambiguous for continuous losses. The integer grid detected only one. The largest continuous separation between indistinguishable signed fields was 0.063469 mm RMS. Any deterministic answer must therefore miss by at least 0.031734 mm RMS in one of the two cases attaining that separation. One depth measurement in each zone resolved every case under this loss model.
+
+The distinction matters for evaluation. On a fixed surface, reconnect observations across gaps and check the reference detail. On a changing surface, first establish what the measurements identify about the intervening change. We cannot infer a material error from a discrepancy the supplied observations leave unresolved.
+
 ## 4. Interpretation and limits
 
 The most consequential distinction is between preserving the level of a quantity and preserving its response to a changed history. A smaller endpoint error can be useful even when most of it cancels in the contrast. A more stable contrast can coexist with a less accurate estimate of that contrast. Passing the state through a nonlinear material and a discrete interface adds another source of sensitivity.

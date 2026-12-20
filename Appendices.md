@@ -88,6 +88,18 @@ We compare the network and fitted table on roughness and normal vectors at simul
 
 ![Expected reductions in material error stay positive under all pairings with the specified uniform marginals.](registration-law/means.svg)
 
+### Which parts of a changing film do the measurements identify?
+
+For the [piecewise uniform drying experiment](contact/ZoneResults.md), the following criterion applies to any finite number of zones. Fix the two starting fields, the loss range in each zone and the final wet masks of both branches. Ignore any zone whose loss is already fixed. Within the remaining product of intervals, write the observations as c + Aℓ and the signed film response as d + Bℓ, where ℓ lists the losses. Here the readings are exact totals or depths. The masks are already fixed. At each site a wet branch contributes a slope of −1 in its zone and a dry branch contributes zero. Thus a row of B vanishes when both branches have the same wet status.
+
+**Criterion.** On continuous intervals of positive length, the observations determine the entire signed film response precisely when every vector annihilated by A is also annihilated by B. Equivalently, the rows of B lie in the row span of A. Neither full recovery of the loss vector nor a distinct measurement at each site is necessary.
+
+**Proof.** If two observations coincide, their loss difference h satisfies Ah = 0. If Bh = 0 as well, the signed fields agree. Conversely, suppose Ah = 0 but Bh differs from zero. Start inside every free interval and move a sufficiently small positive distance along h. The new point stays in the same mask region, the observations agree, and the response changes. This proves both directions, including intervals with open ends. The row statement follows by taking orthogonal complements.
+
+For integer loss values the exact test instead asks whether any feasible integer difference h satisfies Ah = 0 and Bh ≠ 0. A continuous direction can exist even when every nonzero integer step along it is too large. In the region with 41 and 32 wet sites on the stamped branch and none on the other, the shortest such step has absolute coordinates 32 and 41, while the available integer spans are only 31 and 32. This explains one discrepancy without assuming that the simulator's discrete grid represents all physically possible losses.
+
+The criterion concerns the signed thickness field. Where both branches stay wet, matching thickness differences can coexist with different absolute thicknesses. A nonlinear material can respond to those absolute levels. The criterion alone cannot certify the normal or roughness contrast.
+
 ## E. Measurement
 
 ### A moving target and a fixed target
