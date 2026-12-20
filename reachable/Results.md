@@ -48,6 +48,8 @@ The reference coverage weights were 0.75114 and 0.73374, held fixed across split
 
 This establishes a possibility in the released solver that the [finite grid](../penalties/Equal.md) alone could not establish. It does not explain the earlier [penalty comparison](../penalties/README.md). That experiment reflected the split, precisely the control giving zero here. This constructed example estimates neither frequency nor perceptual significance. It compares two deterministic materials without testing relative realism.
 
+The [reflected-step analysis](Reflection.md) explains why the uncorrected cell cannot exhibit this particular failure when the two steps are exchanged under the rate condition of the penalty experiment.
+
 ## Verification
 
 From the repository root run the following commands with Python and NumPy.

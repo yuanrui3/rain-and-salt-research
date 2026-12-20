@@ -237,6 +237,7 @@ def main():
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
         execute(work, 'penalties/verify_grid.py')
         execute(work, 'reachable/test_identity.py')
+        execute(work, 'reachable/test_reflection.py')
         execute(work, 'reachable/surface.py')
         execute(work, 'reachable/experiment.py', report='reachable/results.txt')
         execute(work, 'reachable/audit.py')
