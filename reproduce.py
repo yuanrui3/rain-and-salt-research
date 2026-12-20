@@ -93,7 +93,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name == 'penalties/packing.txt':
         atol, rtol = 1e-14, 0.
-    if name == 'contact/return_loss.txt':
+    if name in ('contact/return_loss.txt', 'contact/appearance.txt'):
         atol, rtol = 1e-12, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
@@ -310,6 +310,10 @@ def main():
         execute(work, 'contact/zones.py', report='contact/zones.txt')
         execute(work, 'contact/test_zone_table.py')
         execute(work, 'contact/test_appearance.py')
+        execute(work, 'contact/test_roughness_bound.py')
+        execute(work, 'contact/appearance.py', report='contact/appearance.txt')
+        execute(work, 'contact/check_appearance.py')
+        execute(work, 'contact/test_appearance_report.py')
         execute(work, 'contact/test_class_oracle.py')
         execute(work, 'contact/return_loss.py', report='contact/return_loss.txt')
         execute(work, 'contact/check_loss.py')
