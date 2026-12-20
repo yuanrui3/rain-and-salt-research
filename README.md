@@ -109,6 +109,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Which dune tests have paired profile names? | [Wave flume directory audit](dune/Directory.md) | `python dune/test_directory.py` |
 | Can a sand update reuse one profile across the flume? | [Calibration disagreement](dune/Registration.md) and [measurement plan](dune/Plan.md) | `python dune/test_strip.py` on invented coordinates |
 | Which named dune profiles are empty? | [Schema stop and amended replay](dune/Empty.md) | `python dune/test_empty.py` and `python dune/test_amended.py` |
+| Does one shared change fit the three measured lines? | [Dune results](dune/Results.md) and [nested grids](dune/Nesting.md) | `python dune/test_summary.py` and `python dune/summary.py` |
 | Does a held camera resolve tilt and width? | [Angular sensitivity and forecast tests](drying/README.md) | `python drying/test_screen.py` |
 | Is a full-rank signal strong enough? | [Noise and unknown brightness](sensitivity/README.md) | `python sensitivity/measure.py` and `python sensitivity/audit.py` |
 | Does the forecast gain reach the shaded surface? | [Defrost under twelve lights](sensitivity/Lighting.md) | `python sensitivity/transfer.py` |

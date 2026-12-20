@@ -685,6 +685,8 @@ def main():
         execute(work, 'dune/test_strip.py')
         execute(work, 'dune/test_empty.py')
         execute(work, 'dune/test_amended.py')
+        execute(work, 'dune/test_summary.py')
+        execute(work, 'dune/summary.py', report='dune/results.txt')
         execute(work, 'pass-direction/test_offset.py')
         execute(work, 'pass-direction/test_report.py')
         execute(work, 'pass-direction/study.py', report='pass-direction/results.txt')

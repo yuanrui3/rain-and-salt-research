@@ -1,0 +1,10 @@
+coverage runs original retained no_interval
+unflagged 21 68922 68597 0
+partial 6 15471 12397 0
+group bins runs scored supported unscored_slots positive above_005 above_01 above_02
+unflagged 64 21 21 1064 280 71 6 2 2
+unflagged 32 21 21 616 56 62 3 2 2
+unflagged 128 21 21 1944 744 347 11 4 2
+partial 64 6 6 254 130 34 1 0 0
+partial 32 6 6 156 36 26 3 0 0
+partial 128 6 6 470 298 170 4 2 1
