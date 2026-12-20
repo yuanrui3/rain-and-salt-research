@@ -192,6 +192,7 @@ def main():
         execute(work, 'drift-terms/measure.py', report='drift-terms/results.txt')
         execute(work, 'drift-terms/audit.py')
         execute(work, 'drift-terms/figure.py', report='drift-terms/allocation.svg')
+        execute(work, 'offset-sweep/test_offsets.py')
         execute(work, 'penalties/codes.py', report='penalties/codes.txt')
         execute(work, 'penalties/table.py', report='penalties/table.txt')
         execute(work, 'penalties/test_table.py')
