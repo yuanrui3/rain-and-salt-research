@@ -210,6 +210,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | How much detail survives in three maps of frost? | [Exploratory raw arrays](texture/Pilot.md) | `python texture/pilot.py` |
 | Does that comparison survive block compression? | [Frozen plan](texture/Plan.md) and [eight-phase results](texture/Results.md) | `python texture/measure.py` and `python texture/audit.py` |
 | Can a compact material capture the effect of defrost under different weather histories? | [Protocol](texture/InteractionPlan.md) and [four-branch results](texture/InteractionResults.md) | `python texture/replay.py` and `python texture/check_replay.py` |
+| Should each block be chosen for endpoint accuracy or for preserving changes? | [Mixed encoding protocol](selector/Plan.md) | Design only |
 | Does the block grid affect the result at an unchanged site? | [Protocol](texture/OffsetPlan.md) and [all sixteen positions](texture/OffsetResults.md) | `python texture/offset_scores.py` and `python texture/check_offsets.py` |
 | Which part of the result held across every alignment? | [Pooled error bounds and two unit-normal examples](texture/Averaging.md) | `python texture/test_ranges.py` and `python texture/test_averaging.py` |
 | Can two views aimed at the same spot sample different soil? | [Probe geometry](observability/Cone.md) | `python observability/cone.py` |
