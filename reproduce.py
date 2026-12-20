@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
+    if name in ('deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
                 'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
@@ -273,6 +273,9 @@ def main():
         execute(work, 'deletion/figure.py', report='deletion/deletion.svg')
         execute(work, 'deletion/test_figure.py')
         execute(work, 'deletion/overlap.py')
+        execute(work, 'deletion/test_link_overlap.py')
+        execute(work, 'deletion/link_overlap.py', report='deletion/overlap.txt')
+        execute(work, 'deletion/audit_overlap.py')
         execute(work, 'penalties/paired_figure.py', report='penalties/paired.svg')
         execute(work, 'penalties/test_scores.py')
         execute(work, 'schedule-pairs/test_budget.py')
