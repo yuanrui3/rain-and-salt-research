@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 646" role="img">
+<title>Matching the area restores the table lead at all four endpoints</title>
+<rect width="1040" height="646" fill="#fbfaf5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38" y="46" font-size="30" text-anchor="start" fill="#153445" font-weight="700">Which material better predicts the stamp effect?</text>
+<text x="38" y="79" font-size="19" text-anchor="start" fill="#425968" font-weight="400">Each strip shows the lower mean squared error as the reference square widens.</text>
+<rect x="40.000" y="104" width="26.000" height="18" fill="#116956"/>
+<text x="76" y="119" font-size="17" text-anchor="start" fill="#116956" font-weight="700">Fitted table</text>
+<rect x="228.000" y="104" width="26.000" height="18" fill="#6944a0"/>
+<text x="264" y="119" font-size="17" text-anchor="start" fill="#6944a0" font-weight="700">Neural material</text>
+<text x="488" y="119" font-size="16" text-anchor="start" fill="#425968" font-weight="400">White circle = tie</text>
+<text x="1000" y="119" font-size="16" text-anchor="end" fill="#425968" font-weight="400">165 synthetic sites</text>
+<path d="M266.0 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="266.0" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">0</text>
+<path d="M324.6 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="324.6" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">1</text>
+<path d="M383.2 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="383.2" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">2</text>
+<path d="M441.8 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="441.8" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">3</text>
+<path d="M500.4 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="500.4" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">4</text>
+<path d="M559.0 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="559.0" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="700">5</text>
+<path d="M617.6 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="617.6" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">6</text>
+<path d="M676.2 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="676.2" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">7</text>
+<path d="M734.8 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="734.8" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">8</text>
+<path d="M793.4 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="793.4" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">9</text>
+<path d="M852.0 177V553" stroke="#c4d0d0" stroke-width="1"/>
+<text x="852.0" y="170" font-size="16" text-anchor="middle" fill="#425968" font-weight="400">10</text>
+<text x="40" y="170" font-size="16" text-anchor="start" fill="#425968" font-weight="700">Time and channel</text>
+<text x="1000" y="170" font-size="16" text-anchor="end" fill="#425968" font-weight="700">Tie width</text>
+<text x="38" y="226" font-size="19" text-anchor="start" fill="#153445" font-weight="700">8 s</text>
+<text x="94" y="226" font-size="18" text-anchor="start" fill="#153445" font-weight="400">Roughness</text>
+<text x="256" y="209" font-size="15" text-anchor="end" fill="#425968" font-weight="700">A</text>
+<rect x="266.000" y="195" width="114.482" height="18" fill="#116956"/>
+<rect x="380.482" y="195" width="471.518" height="18" fill="#6944a0"/>
+<circle cx="380.482" cy="204" r="4" fill="white" stroke="#153445" stroke-width="1.3"/>
+<text x="1000" y="209" font-size="16" text-anchor="end" fill="#153445" font-weight="700">1.95362 mm</text>
+<text x="256" y="236" font-size="15" text-anchor="end" fill="#425968" font-weight="700">B</text>
+<rect x="266.000" y="222" width="586.000" height="18" fill="#116956"/>
+<text x="1000" y="236" font-size="15" text-anchor="end" fill="#425968" font-weight="400">No tie</text>
+<text x="38" y="319" font-size="19" text-anchor="start" fill="#153445" font-weight="700">8 s</text>
+<text x="94" y="319" font-size="18" text-anchor="start" fill="#153445" font-weight="400">Normal</text>
+<text x="256" y="302" font-size="15" text-anchor="end" fill="#425968" font-weight="700">A</text>
+<rect x="266.000" y="288" width="16.174" height="18" fill="#116956"/>
+<rect x="282.174" y="288" width="569.826" height="18" fill="#6944a0"/>
+<circle cx="282.174" cy="297" r="4" fill="white" stroke="#153445" stroke-width="1.3"/>
+<text x="1000" y="302" font-size="16" text-anchor="end" fill="#153445" font-weight="700">0.27601 mm</text>
+<text x="256" y="329" font-size="15" text-anchor="end" fill="#425968" font-weight="700">B</text>
+<rect x="266.000" y="315" width="586.000" height="18" fill="#116956"/>
+<text x="1000" y="329" font-size="15" text-anchor="end" fill="#425968" font-weight="400">No tie</text>
+<text x="38" y="412" font-size="19" text-anchor="start" fill="#153445" font-weight="700">12 s</text>
+<text x="94" y="412" font-size="18" text-anchor="start" fill="#153445" font-weight="400">Roughness</text>
+<text x="256" y="395" font-size="15" text-anchor="end" fill="#425968" font-weight="700">A</text>
+<rect x="266.000" y="381" width="41.269" height="18" fill="#116956"/>
+<rect x="307.269" y="381" width="544.731" height="18" fill="#6944a0"/>
+<circle cx="307.269" cy="390" r="4" fill="white" stroke="#153445" stroke-width="1.3"/>
+<text x="1000" y="395" font-size="16" text-anchor="end" fill="#153445" font-weight="700">0.70424 mm</text>
+<text x="256" y="422" font-size="15" text-anchor="end" fill="#425968" font-weight="700">B</text>
+<rect x="266.000" y="408" width="586.000" height="18" fill="#116956"/>
+<text x="1000" y="422" font-size="15" text-anchor="end" fill="#425968" font-weight="400">No tie</text>
+<text x="38" y="505" font-size="19" text-anchor="start" fill="#153445" font-weight="700">12 s</text>
+<text x="94" y="505" font-size="18" text-anchor="start" fill="#153445" font-weight="400">Normal</text>
+<text x="256" y="488" font-size="15" text-anchor="end" fill="#425968" font-weight="700">A</text>
+<rect x="266.000" y="474" width="2.517" height="18" fill="#116956"/>
+<rect x="268.517" y="474" width="583.483" height="18" fill="#6944a0"/>
+<circle cx="268.517" cy="483" r="4" fill="white" stroke="#153445" stroke-width="1.3"/>
+<text x="1000" y="488" font-size="16" text-anchor="end" fill="#153445" font-weight="700">0.04295 mm</text>
+<text x="256" y="515" font-size="15" text-anchor="end" fill="#425968" font-weight="700">B</text>
+<rect x="266.000" y="501" width="586.000" height="18" fill="#116956"/>
+<text x="1000" y="515" font-size="15" text-anchor="end" fill="#425968" font-weight="400">No tie</text>
+<path d="M559 178V532" stroke="#efa83c" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="559" y="568" font-size="16" text-anchor="middle" fill="#425968" font-weight="700">Reference square width (mm)  ·  Primary comparison at 5 mm</text>
+<text x="38" y="602" font-size="17" text-anchor="start" fill="#153445" font-weight="700">A    Point predictions against an area average</text>
+<text x="530" y="602" font-size="17" text-anchor="start" fill="#153445" font-weight="700">B    Same area for predictions and reference</text>
+<text x="38" y="630" font-size="16" text-anchor="start" fill="#425968" font-weight="400">The strips show the direction of the difference. The table below gives its size at 5 mm.</text>
+</g></svg>
