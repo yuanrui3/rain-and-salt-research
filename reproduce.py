@@ -266,6 +266,7 @@ def main():
         execute(work, 'angular-shape/test_exact.py')
         execute(work, 'angular-shape/report.py', report='angular-shape/counts.txt')
         execute(work, 'angular-shape/test_report.py')
+        execute(work, 'joint-shape/test_joint.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
