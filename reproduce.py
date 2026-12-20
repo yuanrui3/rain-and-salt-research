@@ -240,6 +240,7 @@ def main():
         execute(work, 'reachable/test_identity.py')
         execute(work, 'reachable/test_reflection.py')
         execute(work, 'reachable/test_nearby.py')
+        execute(work, 'reachable/test_threshold_band.py')
         execute(work, 'reachable/near_figure.py', report='reachable/threshold.svg')
         execute(work, 'reachable/test_transmission.py')
         execute(work, 'reachable/transmit.py', report='reachable/transmission.txt')
