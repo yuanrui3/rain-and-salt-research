@@ -194,6 +194,7 @@ def main():
             execute(work, script, report=report)
         execute(work, 'scope/check.py', report='scope/results.txt')
         execute(work, 'penalties/verify.py', report='penalties/results.txt')
+        execute(work, 'penalties/test_tails.py')
         execute(work, 'deletion/partition.py')
         execute(work, 'soil-colour/test_shape.py')
         execute(work, 'soil-colour/extract.py')
