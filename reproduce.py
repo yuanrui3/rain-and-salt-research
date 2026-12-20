@@ -269,6 +269,7 @@ def main():
         execute(work, 'joint-shape/test_joint.py')
         execute(work, 'joint-shape/measure_joint.py', report='joint-shape/counts.txt')
         execute(work, 'joint-shape/test_results.py')
+        execute(work, 'cross-view/test_bound.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
