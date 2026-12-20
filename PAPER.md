@@ -20,6 +20,8 @@ The timing of an action has a different role from the timing of a solver update.
 
 The [distinction can disappear on averaging](trampling/Patch.md). With two sites recovering at different times, the changes at the two sites cancel under one fixed footprint for every recovery rate in the specified family. Resolving the sites before squaring the first signal separates the two histories.
 
+In a [calibration example](trampling/Calibration.md), one history gives a larger patch reading for every fixed response in a quadratic family. A single observation can still fit either history when the response is unknown. With a shared half-loss reference, the two histories are distinguishable for all allowed errors exactly when the common absolute error bound is below 21/3844 (about 0.00546) in normalized units.
+
 These are distinct errors. To separate them, we hold the initial state and forcing fixed within each history, then change the update schedule. We evaluate the same contrast first in physical state and then in material properties. Our main question is whether a training objective that improves the stability of the first contrast also improves the second. A storm contributes to its own score and to the fits used for other storms. We test how much that second role matters by removing the storm from both scoring and training. We also ask when past observations help recover the contrast and whether its consequences extend to an action.
 
 ### Relation to prior work

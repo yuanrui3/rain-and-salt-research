@@ -41,6 +41,8 @@ In the batch all of that gap is spatial. Under spaced visits the first term is 7
 
 This diagnostic uses the specified two-rate law, matched weights and resolved sites. If the sites are still internally mixed, the same ambiguity can recur at a finer scale. A real material or neural renderer need not produce the required quadratic response. The construction establishes an information loss under one observation rule. It does not establish that such cancellation is frequent in real vegetation.
 
+[What if the local response is uncertain?](Calibration.md) A reading can separate the histories at each fixed setting and still admit two explanations if the setting is unknown.
+
 ## Reproduce
 
 Run `python -B trampling/patch.py` for the [site and patch calculation](patch.py) and [exact fractions](patch.txt). Run `python -B trampling/test_patch.py` for [direct event checks](test_patch.py). They cover four pass strengths, four recovery factors and eight powers of each factor. Across those 128 combinations, both schedules matched the analytic average before and after two further shared recovery intervals separated by another pass. The tests also verify that equal weights break the original tie. Run `python -B trampling/patch_figure.py` to regenerate the [diagram](patch_figure.py).

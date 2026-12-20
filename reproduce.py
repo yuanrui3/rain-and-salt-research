@@ -498,6 +498,7 @@ def main():
         execute(work, 'trampling/test_patch.py')
         execute(work, 'trampling/patch.py', report='trampling/patch.txt')
         execute(work, 'trampling/patch_figure.py', report='trampling/patch.svg')
+        execute(work, 'trampling/test_calibration.py')
         execute(work, 'snow-angle/test_order.py')
         execute(work, 'snow-angle/measure.py', report='snow-angle/counts.txt')
         execute(work, 'snow-angle/test_report.py')
