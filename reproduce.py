@@ -129,6 +129,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name == 'visibility/results.txt':
         atol, rtol = 1e-12, 0.
+    if name == 'trampling/readout.txt':
+        atol, rtol = 2e-14, 6e-12
     if name == 'reachable/origin.txt':
         atol, rtol = 1e-18, 1e-8
     if name in ('cancellation/results.txt', 'schedule-pairs/results.txt',
@@ -499,6 +501,10 @@ def main():
         execute(work, 'trampling/patch.py', report='trampling/patch.txt')
         execute(work, 'trampling/patch_figure.py', report='trampling/patch.svg')
         execute(work, 'trampling/test_calibration.py')
+        execute(work, 'trampling/test_return.py')
+        execute(work, 'trampling/test_readout.py')
+        execute(work, 'trampling/report_readout.py', report='trampling/readout.txt')
+        execute(work, 'trampling/check_readout.py')
         execute(work, 'snow-angle/test_order.py')
         execute(work, 'snow-angle/measure.py', report='snow-angle/counts.txt')
         execute(work, 'snow-angle/test_report.py')

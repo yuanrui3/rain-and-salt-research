@@ -128,6 +128,8 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can one batch reproduce five visits? | [Action timing and two recovery rates](trampling/Timing.md) | `python trampling/test_visits.py` |
 | Do extra recovery rates always identify a trail history? | [Cancellation across sites](trampling/Patch.md) | `python trampling/test_patch.py` |
 | Can a reference resolve the ambiguity? | [Exact calibration bound](trampling/Calibration.md) and [material test plan](trampling/ReadoutPlan.md) | `python trampling/test_calibration.py` |
+| Can equal patch averages conceal a later difference? | [Return during a skip](trampling/Return.md) | `python trampling/test_return.py` |
+| Which reference helps the two ice materials? | [Readout results](trampling/Readout.md) | `python trampling/check_readout.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
