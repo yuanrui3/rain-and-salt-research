@@ -36,6 +36,8 @@ Imagine both histories shift by the same amount under a later update. Their diff
 
 On a [finite grid](penalties/Equal.md), 2,774 quadruples had exactly zero drift in the full state contrast. Among them, 1,876 had nonzero drift in continuous frost. Rounding created 40 additional cases and erased none. These counts include combinations that the solver can exclude, such as rime on a fully melted surface. They establish a mechanism without estimating its frequency in weather data.
 
+The [pond solver itself](reachable/Results.md) produced this effect on one constructed weather pair. Changing the final 32 minutes from steps of 8 and 24 minutes to two equal steps shifted rime in both histories by exactly −529/703125. The heat and rime contrasts stayed fixed. Because the ice thicknesses differed, the continuous frost contrast changed by −5.99 × 10⁻⁶. Both material models registered a change with continuous frost. All readings rounded to the same byte, removing the drift. Reversing the two unequal steps also gave zero drift. That last comparison uses the reflected timing of our main experiment, so this example cannot explain its empirical results.
+
 ### Matched physical updates
 
 The [synthetic pond model](transition/cell.py) tracks signed heat H in millimetres of ice equivalent and a rime fraction between zero and one. Within a constant weather block, the continuous model obeys H′ = a − b max(H, 0). Ice thickness is max(−H, 0). Wind exposure, radiation, air and water temperature and precipitation enter the coefficients. While ice persists, rime relaxes toward a weather-dependent deposit level. Complete melt clears it. This model supplies a controlled numerical reference and has no field calibration.

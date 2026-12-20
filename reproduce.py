@@ -77,6 +77,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
+    if name == 'reachable/results.txt':
+        atol, rtol = 1e-12, 0.
     if name in ('sampling/results.txt','moments/results.txt'):
         atol, rtol = 1e-10, 1e-12
     if name == 'penalties/nonlinear.txt':
@@ -179,6 +181,9 @@ def main():
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
         execute(work, 'penalties/verify_grid.py')
         execute(work, 'reachable/test_identity.py')
+        execute(work, 'reachable/surface.py')
+        execute(work, 'reachable/experiment.py', report='reachable/results.txt')
+        execute(work, 'reachable/audit.py')
         execute(work, 'penalties/codes.py', report='penalties/codes.txt')
         execute(work, 'penalties/table.py', report='penalties/table.txt')
         execute(work, 'penalties/test_table.py')
