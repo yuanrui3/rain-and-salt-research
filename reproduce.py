@@ -184,6 +184,7 @@ def main():
         execute(work, 'reachable/surface.py')
         execute(work, 'reachable/experiment.py', report='reachable/results.txt')
         execute(work, 'reachable/audit.py')
+        execute(work, 'drift-terms/test_terms.py')
         execute(work, 'penalties/codes.py', report='penalties/codes.txt')
         execute(work, 'penalties/table.py', report='penalties/table.txt')
         execute(work, 'penalties/test_table.py')
