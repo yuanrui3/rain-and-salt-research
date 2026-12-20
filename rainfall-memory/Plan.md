@@ -1,5 +1,7 @@
 # Can the most recent rainfall dose account for the measured surface relief?
 
+**Input amendment.** After an identifier mismatch, the [version 1 spelling table](Identifiers.md) records the first failed check and the only change to the [original plan](https://github.com/yuanrui3/rain-and-salt-research/blob/a40397786ff9490194ae95df0c5c58e576d56160/rainfall-memory/Plan.md). The calculation and failure rules below remain in force.
+
 A landscape simulator could reset the relief of each patch to a fixed response after a rain event of a given size. We ask how well even a generous version of that rule could fit a laboratory archive where the **last five rain events all delivered 20 mm**. Each combination of texture and preparation gets up to three freely fitted predictions, one for each possible tray. A different prediction can be selected on every observation. There is no test of forecasting accuracy here.
 
 This is a retrospective descriptive analysis. The published trends, experiment design, dose file and header were known before this plan. Publish the plan and invented checks before examining the geometry columns. Keep the earlier pond, film and [soil colour](../soil-colour/Results.md) studies unchanged.

@@ -14,6 +14,8 @@ HEADER = ("textural_classification,rainfall_simulation,rep,wavelength,reflectanc
 TEXTURES = {"L":"L", "LS":"LS", "SL":"SL",
             "LOAM":"L", "LOAMY SAND":"LS", "SANDY LOAM":"SL"}
 CELLS = tuple(product(("L","LS","SL"), ("R1","R2","R3"), range(4,9)))
+V1_TEXTURES = {"Loam (L)":"L", "Loamy sand (LS)":"LS", "Sandy loam (SL)":"SL"}
+V1_STATES = {"1":"R1", "2":"R2", "3":"R3"}
 
 
 def number(text):
@@ -26,7 +28,7 @@ def number(text):
     return Fraction(value)
 
 
-def collect(lines):
+def collect(lines, *, version_one=False):
     cells = {key:set() for key in CELLS}
     count = 0
     records = reader(lines, strict=True)
@@ -42,7 +44,11 @@ def collect(lines):
             raise ValueError("event")
         if event < 4:
             continue
-        key = (TEXTURES.get(record[0].strip().upper()), record[5].strip().upper(), int(event))
+        if version_one:
+            # Only the two identifier spellings differ. No label guessing.
+            key = (V1_TEXTURES.get(record[0]), V1_STATES.get(record[5]), int(event))
+        else:
+            key = (TEXTURES.get(record[0].strip().upper()), record[5].strip().upper(), int(event))
         if key not in cells:
             raise ValueError("texture or preparation")
         h, t = number(record[8]), number(record[7])
@@ -64,18 +70,18 @@ def checked(stream, size, expected):
     return data
 
 
-def read_archive(folder):
+def read_archive(folder, *, version_one=True):
     with (folder/"rainfall_doses.csv").open("rb") as f:
         checked(f, 140, "db6dfdd6033bb64e3dd62f2a3dac5c74")
     with (folder/"soils_measurements.csv").open("rb") as f:
         data = checked(f, 108516576, "14034c926bd149aa94c6bdda3467a048")
     with TextIOWrapper(BytesIO(data), encoding="utf-8-sig", newline="") as f:
-        return collect(f)
+        return collect(f, version_one=version_one)
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("Supply the folder containing the two original CSV files.")
-    n, groups = read_archive(Path(sys.argv[1]))
+    if len(sys.argv) not in (2,3) or (len(sys.argv)==3 and sys.argv[2]!='--original'):
+        raise SystemExit("Usage: python archive.py DIRECTORY [--original]")
+    n, groups = read_archive(Path(sys.argv[1]), version_one=len(sys.argv)==2)
     print("selected rows", n)
     print("cell counts by number of distinct pairs", sorted(Counter(map(len,groups.values())).items()))
