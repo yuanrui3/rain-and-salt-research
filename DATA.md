@@ -32,6 +32,10 @@ The [support sensitivity analysis](dune/SupportResults.md) adds derived per-run 
 
 The [drying surface check](drying/README.md) uses invented geometry and clocks in the offline runner. A separate optional metadata check reports aggregate counts for Columbia’s [clay archive](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php). The reader ignores sample intensity values and fitted parameters. The original files are excluded. The offline runner tests parsing and checks the synthetic rank and allocation report exactly.
 
+## When are the snow measurements available?
+
+The [scan analysis](availability/Smoothing.md) and [capillary rise analysis](availability/Capillary.md) use published methods and catalogue descriptions. We did not use the experimental volumes, videos or hydraulic model files. In a forecast, count the time needed to register the scans and include every observation used to fit a parameter. A retention curve fitted to the final image is unavailable at the start of that column's experiment. For a transfer test, hold out entire specimens and report the acquisition times and sampled areas. The calculations here use invented labels and profiles. They test how missing information can affect a comparison.
+
 ## What counts as a separate example?
 
 The pond, stamp and frost experiments reuse inputs across comparisons. A score row counts a calculation. The number of rows can be much larger than the number of simulated histories or surfaces.
