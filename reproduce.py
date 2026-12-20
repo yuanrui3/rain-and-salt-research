@@ -134,7 +134,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name in ('acquisition/trailing.txt','acquisition/window.txt'):
         atol, rtol = 1e-14, 0.
-    if name in ('texture/replay.txt','texture/offsets.txt'):
+    if name in ('texture/replay.txt','texture/offsets.txt','selector/scores.txt'):
         atol, rtol = 1e-12, 0.
     if name == 'texture/results.txt':
         atol, rtol = 1e-10, 0.
@@ -385,6 +385,11 @@ def main():
         execute(work, 'texture/test_offset_scores.py')
         execute(work, 'texture/offset_scores.py', report='texture/offsets.txt')
         execute(work, 'texture/check_offsets.py')
+        execute(work, 'selector/test_stream.py')
+        execute(work, 'selector/test_study.py')
+        execute(work, 'selector/test_report.py')
+        execute(work, 'selector/study.py', report='selector/scores.txt')
+        execute(work, 'selector/audit_report.py')
         execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
         execute(work, 'texture/test_offset_report.py')
         execute(work, 'texture/test_ranges.py')
