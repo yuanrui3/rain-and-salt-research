@@ -294,6 +294,7 @@ def main():
         execute(work, 'development/interpretation.py', report='development/interpretation.txt')
         execute(work, 'development/figure.py', report='development/shared.svg')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
+        execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/shared.py', report='observability/shared.txt')
         execute(work, 'calibration/test_calibrate.py', report='calibration/results.txt')
         execute(work, 'calibration/clipping.py', report='calibration/clipping.txt')

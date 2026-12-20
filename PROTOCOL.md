@@ -18,6 +18,8 @@ Anchor paired labels to a converged physical replay, with an independent step-si
 
 Before comparing views, require [fixed-state metadata](observability/README.md), [independent channel controls](calibration/Plan.md) and consistent [depth sampling](ray/README.md). Record how geometry certifies visibility at the continuous anchor. A matching set of pixel-centre IDs alone is insufficient. If visibility cannot be verified, retain the physical comparison and report the missing visual evidence.
 
+For new patch measurements, [compare the joint weights over sites and acquisition times](observability/Sampling.md) before opening the labels. Record each instrument's calibrated interval, spatial response, source observation ID and group. Use one score per probe reading and group related runs together. If the measurements cover different sites or times, retain the discrepancy and withhold the direct score until the prediction can be evaluated on the same support.
+
 ## What information does each prediction use?
 
 Declare a [forecast, forced replay or endpoint rendering](availability/Plan.md) before comparing errors. A known weather path can test dynamics without testing the ability to forecast that path. A final coverage mask can isolate the appearance calculation while supplying part of the state a forecast would need to predict. Trace derived inputs back to their observations and release times. Compare methods with the same information.
