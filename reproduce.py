@@ -429,6 +429,7 @@ def main():
         execute(work, 'acquisition/test_trailing.py')
         execute(work, 'acquisition/trailing.py', report='acquisition/trailing.txt')
         execute(work, 'acquisition/report_trailing.py')
+        execute(work, 'acquisition/test_window_scores.py')
         execute(work, 'acquisition/speed.py', report='acquisition/speed.txt')
         execute(work, 'acquisition/spatial.py', report='acquisition/spatial.txt')
         execute(work, 'acquisition/inverse.py', report='acquisition/inverse.txt')

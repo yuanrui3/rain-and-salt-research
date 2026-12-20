@@ -22,6 +22,8 @@ Before comparing views, require [fixed-state metadata](observability/README.md),
 
 For new patch measurements, [compare the joint weights over sites and acquisition times](observability/Sampling.md) before opening the labels. Record each instrument's calibrated interval, spatial response, source observation ID and group. Use one score per probe reading and group related runs together. If the measurements cover different sites or times, retain the discrepancy and withhold the direct score until the prediction can be evaluated on the same support.
 
+For the [exposure sensitivity grid](acquisition/WindowPlan.md), compare agreement at the closing instant with agreement over the matching exposure. Keep the pooled image error separate from the error in the interaction between update timing and weather order.
+
 If the two clocks have an independently bounded constant offset, use [one shared delay](observability/Clock.md) across all readings and methods on the same clock. Report whether alignment is possible and whether it holds throughout the calibration interval. Keep the nominal decision and never fit a delay to evaluation outcomes.
 
 When independently calibrated rates of signal change are available, [bound the effect of finite exposure](observability/Exposure.md) separately for a linear scalar reading. Keep each registered site’s spatial weight fixed. Apply a single delay to the whole observation and compare fixed predictions against one common target interval.
