@@ -524,6 +524,8 @@ The table lists 21 dates in 2020 while §2.3 describes 13 simulations that year.
 
 ### 5.7 A directional test on a drying surface
 
+The [snow measurement design](snow-angle/README.md) tests whether a restricted reflection model can reproduce directional ordering before fitting its parameters. This concerns laboratory reflectance factors. No mapping from a measurement to a unique normal or roughness is assumed.
+
 Columbia's time-varying BRDF collection offers a complementary test of reflectance. The [sample list](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/download.php) describes drying clay and cement, each with 30 scans spaced five minutes apart. The [instrument](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/doc.php) uses four cameras and three successive light sweeps totalling 36 seconds. A scan occupies 12% of that nominal interval. We cannot assume constant moisture during a scan.
 
 The [measurement format](https://www1.cs.columbia.edu/CAVE/databases/tvbrdf/format.php) describes radiance averaged over a patch. This removes the spatial signal required to verify attached detail. A narrower question remains. Can a time-dependent material predict a direction excluded from fitting? Use clay to develop the procedure and reserve cement as a separate replication with refitting. Neither would count as an independent repetition on the same material.
