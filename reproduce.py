@@ -760,6 +760,7 @@ def main():
         execute(work, 'flag-reliability/check_surface.py')
         execute(work, 'chronology/weights.py', report='chronology/weights.txt')
         execute(work, 'availability/test_evidence.py', report='availability/results.txt')
+        execute(work, 'availability/smoothing.py')
         execute(work, 'availability/boundary.py', report='availability/boundary.txt')
         execute(work, 'availability/assignment.py', report='availability/assignment.txt')
         execute(work, 'availability/assignment_figure.py', report='availability/assignment.svg')
