@@ -16,6 +16,14 @@ Require consistent ordering evidence, strictly increasing capture times and cons
 
 A future diagnostic would reserve a contiguous interior interval and adjacent buffers before inspecting pixels. Compare interpolation against a constant per-pixel mean and a nearest available frame. Camera motion, unstable reference areas or clipping can invalidate a comparison. A single evolving view cannot identify the underlying geometry, reflectance, local weather response or effect of a player action.
 
+## A control for elapsed time
+
+We tested the [scoring code](interpolation.py) on invented sequences only. It takes registered intensity samples with a fixed common set of pixels. The caller supplies a contiguous evaluation window, equal buffers on either side and a strictly increasing clock. Each prediction uses only the fitting intensities outside the window and buffers. The three predictions are the mean of the fitting frames, the nearest fitting frame in time (earlier on a tie), and linear interpolation between the flanking fitting frames.
+
+For each method, average absolute errors over pixels and then over frames. Subtract the smaller of the two control averages from the interpolation average. A negative difference means interpolation beat both controls. Choosing the better control separately for each frame would use the evaluation answers. In a constructed example, both controls have mean absolute error 0.5 but choosing between them frame by frame gives zero.
+
+Run `python -B flash/test_interpolation.py`. Ten [offline tests](test_interpolation.py) include an independent rational calculation on 657 synthetic windows with irregular clocks. They also check time ties, the exclusion of buffered samples, unchanged signals, and sequences where either control beats interpolation. The example windows are synthetic. The scorer cannot certify that pixels correspond, clocks reflect capture order or intensities are linear. It provides no evidence yet about the ice images.
+
 ## Reproduction
 
 Run `python -B flash/offline.py` from the repository root. Three ZIP directory tests and six camera tests use constructed inputs and mocked range requests. They cover large offsets, inconsistent records, missing clocks, duplicate content identifiers and clock conflicts. They do not inspect real camera tags.
