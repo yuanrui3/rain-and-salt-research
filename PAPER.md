@@ -198,6 +198,8 @@ The pond, exposure, windshield and contact studies answer different questions. T
 
 The reference determines which changes count as errors. A material can faithfully render a change that the solver should never have introduced. Conversely, sequential lighting can make a changing surface look tilted even when it is flat. We examine both effects and the limits of the available field and laboratory observations in [the measurement checks](Appendices.md#e-measurement).
 
+The measurement window mattered even under simultaneous lighting. In [one synthetic ice comparison](acquisition/ShutterResults.md), a 120-second exposure reduced the measured error against an instantaneous continuous-frost target by about 8.1% with either material. It increased the error against the instantaneous eight-bit target. Averaging across frost code transitions changed the measurement while the solver and material stayed fixed.
+
 A decisive test needs independent material measurements, verified correspondence during camera motion and observations of real contact. The [prospective protocol](PROTOCOL.md) compares ordinary, fitted and learned shading at the same physical state before varying the state predictor. If ordinary shading matches the learned material on held-out lights, motion and blind comparisons, the neural component has no demonstrated benefit. The [supplement](SUPPLEMENT.md) records failures, coverage and contact checks, source limitations and the remaining measurements.
 
 ## Reproducibility

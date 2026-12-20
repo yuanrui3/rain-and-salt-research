@@ -123,6 +123,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-15, 1e-9
     if name in ('area-average/lit.txt','area-average/storm.txt'):
         atol, rtol = 1e-14, 0.
+    if name in ('acquisition/finite.txt','acquisition/shutter.svg'):
+        atol, rtol = 1e-10, 0.
     if name == 'visibility/results.txt':
         atol, rtol = 1e-12, 0.
     if name == 'reachable/origin.txt':
@@ -417,6 +419,9 @@ def main():
         execute(work, 'acquisition/study.py', report='acquisition/results.txt')
         execute(work, 'acquisition/verify.py')
         execute(work, 'acquisition/test_shutter.py')
+        execute(work, 'acquisition/test_finite.py')
+        execute(work, 'acquisition/finite.py', report='acquisition/finite.txt')
+        execute(work, 'acquisition/shutter_figure.py', report='acquisition/shutter.svg')
         execute(work, 'acquisition/speed.py', report='acquisition/speed.txt')
         execute(work, 'acquisition/spatial.py', report='acquisition/spatial.txt')
         execute(work, 'acquisition/inverse.py', report='acquisition/inverse.txt')
