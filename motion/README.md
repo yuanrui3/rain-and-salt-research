@@ -6,6 +6,8 @@
 
 [Plan fixed before running](Plan.md) · [Vector calculation](turn.py) · [Independent scalar replay](audit.py) · [All counts and scores](results.txt) · [Figure](figure.py)
 
+A [second experiment](ReturnResults.md) follows each point through gaps. The adjacent check missed all 278 changes on reappearance, while checking only the same pose missed a sliding pattern.
+
 ## A rotating sphere with known detail
 
 We turned a sphere through 20 successive 18° steps, including the return to its initial orientation. At each step we compared the same object points in both views. Geometry alone determined whether a point passed the visibility and angle test. Of 4,320 anchor pairs, 1,008 passed in both views, 216 entered, 216 left and 2,880 were outside the accepted region in both views. Each pair of views contributed equally after averaging its 50 or 51 retained sites. These are repeated observations of one invented object.

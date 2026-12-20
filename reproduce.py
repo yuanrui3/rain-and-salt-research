@@ -85,7 +85,7 @@ def compare_lines(actual, expected, name):
                        'forecast/results.txt', 'forecast/signs.txt', 'chronology/results.txt',
                        'sensitivity/results.txt', 'sensitivity/transfer.txt', 'sensitivity/omit.txt',
                        'sensitivity/identity.txt',
-                       'motion/results.txt')
+                       'motion/results.txt', 'motion/returns.txt')
     atol, rtol = (1.01e-9, 0.) if precise else (2e-6, 1e-5)
     if name in ('acquisition/results.txt', 'acquisition/speed.txt', 'acquisition/spatial.txt',
                 'acquisition/inverse.txt', 'penalties/codes.txt', 'penalties/table.txt'):
@@ -335,6 +335,8 @@ def main():
         execute(work, 'sensitivity/identity.py', report='sensitivity/identity.txt')
         execute(work, 'motion/turn.py', report='motion/results.txt')
         execute(work, 'motion/audit.py')
+        execute(work, 'motion/test_returns.py')
+        execute(work, 'motion/returns.py', report='motion/returns.txt')
         execute(work, 'motion/figure.py', report='motion/drift.svg')
         execute(work, 'support/compare.py', report='support/results.txt')
         execute(work, 'flash/offline.py', report='flash/results.txt')
