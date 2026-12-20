@@ -421,6 +421,7 @@ def main():
         execute(work, 'forecast/signs.py', report='forecast/signs.txt')
         execute(work, 'forecast/figure.py', report='forecast/forecast.svg')
         execute(work, 'chronology/study_controls.py', report='chronology/results.txt')
+        execute(work, 'flag-reliability/test_curves.py')
         execute(work, 'chronology/weights.py', report='chronology/weights.txt')
         execute(work, 'availability/test_evidence.py', report='availability/results.txt')
         execute(work, 'availability/boundary.py', report='availability/boundary.txt')
