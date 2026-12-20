@@ -30,7 +30,7 @@ If a fixed timing offset is uncertain, [test the allowed delays jointly](Clock.m
 
 With a calibrated limit on how fast the observable changes at each registered site, [bound the difference in the measured average](Exposure.md). The discrepancy in sampling weights alone cannot give that rate.
 
-The [Finse archive check](Finse.md) illustrates why counts alone cannot establish simultaneous coverage by three cameras.
+The [Finse archive check](Finse.md) illustrates why counts alone cannot establish simultaneous coverage by three cameras. The [Lake Tarfala catalogue](Tarfala.md) illustrates why several observations under one date heading need separate timestamps.
 
 ## Reproduction
 
