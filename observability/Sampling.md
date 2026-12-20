@@ -26,6 +26,8 @@ This rule covers linear averages of the same observable in registered coordinate
 
 If one calibrated probe averages a bounded scalar, [bound the desired average or contrast](Band.md) as a separate sensitivity calculation. The result preserves cancellation on overlapping supports. Keep the original direct comparison decision visible.
 
+The [Finse archive check](Finse.md) illustrates why counts alone cannot establish simultaneous coverage by three cameras.
+
 ## Reproduction
 
 From the repository root run `python -B observability/test_sampling.py`. The [tests](test_sampling.py) include the reversed schedule above, equivalent exposure partitions, split leakage, duplicated labels and an exact comparison with 500 independently expanded time grids. No images or probe data are required.

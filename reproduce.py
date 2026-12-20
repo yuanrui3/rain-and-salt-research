@@ -306,6 +306,7 @@ def main():
         execute(work, 'development/figure.py', report='development/shared.svg')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
         execute(work, 'observability/test_sampling.py')
+        execute(work, 'observability/finse.py')
         execute(work, 'observability/test_band.py')
         execute(work, 'observability/shared.py', report='observability/shared.txt')
         execute(work, 'calibration/test_calibrate.py', report='calibration/results.txt')
