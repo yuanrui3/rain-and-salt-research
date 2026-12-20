@@ -22,6 +22,8 @@ Before comparing views, require [fixed-state metadata](observability/README.md),
 
 For new patch measurements, [compare the joint weights over sites and acquisition times](observability/Sampling.md) before opening the labels. Record each instrument's calibrated interval, spatial response, source observation ID and group. Use one score per probe reading and group related runs together. If the measurements cover different sites or times, retain the discrepancy and withhold the direct score until the prediction can be evaluated on the same support.
 
+Check that the [footprint of a tilted probe](observability/Cone.md) stays on the sample. Record the optical origin, pose and calibrated angular response for each band. Aiming both views at the same point can leave different area weights.
+
 For the [exposure sensitivity grid](acquisition/WindowPlan.md), compare agreement at the closing instant with agreement over the matching exposure. Keep the pooled image error separate from the error in the interaction between update timing and weather order.
 
 For a squared interaction score, accumulate the squared signed difference of differences on matched samples within each independent group. Retain the total weight, support identifiers and directional errors. [Individual error summaries](scope/Margins.md) can conceal the interaction. Preserve the original branch data when location or sign is part of the evaluation. The [reporting audit](scope/ArchivePlan.md) asks which known comparisons could still be decided from three aggregate mean squares.

@@ -166,6 +166,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can the measurement separate state, material and image changes? | [Calibration controls](calibration/README.md) | `python calibration/test_calibrate.py` |
 | Can clipped highlights reveal a signed response? | [Saturation bounds](calibration/Signs.md) | `python calibration/clipping.py` |
 | Do both views observe the same ice? | [Synthetic visibility controls](observability/README.md) | `python observability/test_validate.py` |
+| Can two views aimed at the same spot sample different soil? | [Probe geometry](observability/Cone.md) | `python observability/cone.py` |
 | Does one camera pose support the comparison? | [Shared registration bounds](observability/Bounds.md) | `python observability/shared.py` |
 | Can switching site labels reverse a ranking? | [Arrival frost and material sensitivity](sensitivity/Sites.md) | `python sensitivity/identity.py` |
 | What could the predictor know at issue time? | [Evidence and timing checks](availability/README.md) | `python availability/test_evidence.py` |

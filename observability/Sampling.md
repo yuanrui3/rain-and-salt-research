@@ -8,6 +8,8 @@
 
 Suppose an instrument averages two equal contributions, site A in the first second and site B in the second. A second instrument reverses their order. Both sample each site equally and both spend one second in each time window. They share no site at the same time. A signal that equals one on the first instrument's samples and zero elsewhere produces readings of one and zero.
 
+The [soil probe calculation](Cone.md) shows why the same aim point can still give different readings of a static signal. The example assumes uniform area weights and a known cone.
+
 ## Required records
 
 Use calibrated integer ticks on a common timeline, registered site identifiers and one physical quantity with the same units and response convention. Record a positive integer weight for each site and time interval. It specifies the contribution over that **whole** interval. Weights are normalized within each reading. A positive duration means uniform sampling over the interval. A zero duration means an instantaneous sample. Splitting a uniform exposure requires weights proportional to the new durations. Where contributions overlap they add. Combine repeated copies of the exact same interval and site before entry.

@@ -1,0 +1,10 @@
+nadir diameter cm 4.433893
+full angle at 10 cm deg 47.498989
+distance at 25 degrees cm 19.847117
+degrees fixed_range_radius_cm fixed_height_radius_cm opposite_TV_unclipped
+0 2.216947 2.216947 0.000000
+10 2.342725 2.378866 0.049759
+20 2.566301 2.731000 0.102626
+30 2.935661 3.389809 0.162523
+40 3.555409 4.641257 0.235480
+50 4.687391 7.292285 0.332441
