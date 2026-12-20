@@ -81,7 +81,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name == 'offset-sweep/binary.txt':
         atol, rtol = 1e-8, 0.
-    if name == 'drift-terms/results.txt':
+    if name in ('drift-terms/results.txt', 'path-bounds/results.txt'):
         atol, rtol = 1e-14, 0.
     if name in ('reachable/results.txt','offset-sweep/results.txt'):
         atol, rtol = 1e-12, 0.
@@ -196,6 +196,9 @@ def main():
         execute(work, 'drift-terms/integral.py')
         execute(work, 'drift-terms/measure.py', report='drift-terms/results.txt')
         execute(work, 'drift-terms/audit.py')
+        execute(work, 'path-bounds/test_envelope.py')
+        execute(work, 'path-bounds/envelope.py', report='path-bounds/results.txt')
+        execute(work, 'path-bounds/audit.py')
         execute(work, 'drift-terms/figure.py', report='drift-terms/allocation.svg')
         execute(work, 'offset-sweep/test_offsets.py')
         execute(work, 'offset-sweep/test_scan.py')

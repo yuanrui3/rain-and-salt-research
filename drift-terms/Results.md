@@ -40,6 +40,8 @@ These are retrospective identities on previously inspected synthetic predictions
 
 [When is this decomposition unique?](Identification.md) The total drift is fixed. The minimum conditions on a symmetric discrete gradient determine both terms for a single pair exactly when its two physical shifts are collinear. Agreement between our two sensitivity rules is a narrower check.
 
+[A bound over all coordinatewise monotone paths](../path-bounds/Results.md) shows that the decrease in the sum of squares before coverage and the weaker cancellation both survive this wider class of rules.
+
 ## Verification
 
 Run the following from the repository root.
