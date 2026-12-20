@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
+    if name in ('rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
                 'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
@@ -249,6 +249,8 @@ def main():
         execute(work, 'rainfall-memory/test_updates.py')
         execute(work, 'rainfall-memory/test_forecast.py')
         execute(work, 'rainfall-memory/check_forecast.py')
+        execute(work, 'rainfall-memory/relief_normals.py')
+        execute(work, 'rainfall-memory/normal_figure.py', report='rainfall-memory/normals.svg')
         execute(work, 'repeat-support/test_matching.py')
         execute(work, 'repeat-support/test_ledger.py')
         execute(work, 'repeat-support/ledger.py', report='repeat-support/results.txt')

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" role="img" aria-labelledby="title desc">
+<title id="title">The same ridge can stay still or turn into a trough</title>
+<desc id="desc">Both normal distributions are unchanged. The trough reverses the tilt at both fixed positions, giving a squared change of 1.44.</desc>
+<rect width="920" height="460" fill="white"/>
+<text x="32" y="40" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#132f41" text-anchor="start">The same normals can move to different places</text>
+<text x="32" y="70" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#425e70" text-anchor="start">Arrows show the unit normals at fixed positions A and B. Each slope has magnitude 3/4.</text>
+<path d="M312 102 V428" stroke="#cad9dc"/>
+<path d="M608 102 V428" stroke="#cad9dc"/>
+<text x="164" y="125" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#132f41" text-anchor="middle">First visit</text>
+<path d="M 60 300 L 164 222 L 268 300 V 319 H 60 Z" fill="#132f41" opacity="0.09"/>
+<polyline points="60,300 164,222 268,300" fill="none" stroke="#132f41" stroke-width="3"/>
+<path d="M112 170 V320" stroke="#cad9dc" stroke-dasharray="4 5"/>
+<circle cx="112" cy="261" r="5" fill="#132f41"/>
+<path d="M112 261 l-36 -48" stroke="#132f41" stroke-width="3"/>
+<path d="M76 213 l2 13 l9 -8 Z" fill="#132f41"/>
+<text x="112" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#425e70" text-anchor="middle">A</text>
+<path d="M216 170 V320" stroke="#cad9dc" stroke-dasharray="4 5"/>
+<circle cx="216" cy="261" r="5" fill="#132f41"/>
+<path d="M216 261 l36 -48" stroke="#132f41" stroke-width="3"/>
+<path d="M252 213 l-13 6 l9 7 Z" fill="#132f41"/>
+<text x="216" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#425e70" text-anchor="middle">B</text>
+<text x="164" y="153" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#425e70" text-anchor="middle">Area ratio 1.25</text>
+<text x="164" y="387" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#425e70" text-anchor="middle">Reference</text>
+<text x="164" y="418" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#132f41" text-anchor="middle">Ridge</text>
+<text x="460" y="125" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#006c66" text-anchor="middle">Later · unchanged</text>
+<path d="M 356 300 L 460 222 L 564 300 V 319 H 356 Z" fill="#006c66" opacity="0.09"/>
+<polyline points="356,300 460,222 564,300" fill="none" stroke="#006c66" stroke-width="3"/>
+<path d="M408 170 V320" stroke="#cad9dc" stroke-dasharray="4 5"/>
+<circle cx="408" cy="261" r="5" fill="#006c66"/>
+<path d="M408 261 l-36 -48" stroke="#006c66" stroke-width="3"/>
+<path d="M372 213 l2 13 l9 -8 Z" fill="#006c66"/>
+<text x="408" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#425e70" text-anchor="middle">A</text>
+<path d="M512 170 V320" stroke="#cad9dc" stroke-dasharray="4 5"/>
+<circle cx="512" cy="261" r="5" fill="#006c66"/>
+<path d="M512 261 l36 -48" stroke="#006c66" stroke-width="3"/>
+<path d="M548 213 l-13 6 l9 7 Z" fill="#006c66"/>
+<text x="512" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#425e70" text-anchor="middle">B</text>
+<text x="460" y="153" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#425e70" text-anchor="middle">Area ratio 1.25</text>
+<text x="460" y="387" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#425e70" text-anchor="middle">Mean squared change</text>
+<text x="460" y="418" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#006c66" text-anchor="middle">0.00</text>
+<text x="756" y="125" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#a44917" text-anchor="middle">Later · reversed</text>
+<path d="M 652 222 L 756 300 L 860 222 V 319 H 652 Z" fill="#a44917" opacity="0.09"/>
+<polyline points="652,222 756,300 860,222" fill="none" stroke="#a44917" stroke-width="3"/>
+<path d="M704 170 V320" stroke="#cad9dc" stroke-dasharray="4 5"/>
+<circle cx="704" cy="261" r="5" fill="#a44917"/>
+<path d="M704 261 l36 -48" stroke="#a44917" stroke-width="3"/>
+<path d="M740 213 l-13 6 l9 7 Z" fill="#a44917"/>
+<text x="704" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#425e70" text-anchor="middle">A</text>
+<path d="M808 170 V320" stroke="#cad9dc" stroke-dasharray="4 5"/>
+<circle cx="808" cy="261" r="5" fill="#a44917"/>
+<path d="M808 261 l-36 -48" stroke="#a44917" stroke-width="3"/>
+<path d="M772 213 l2 13 l9 -8 Z" fill="#a44917"/>
+<text x="808" y="343" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#425e70" text-anchor="middle">B</text>
+<text x="756" y="153" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#425e70" text-anchor="middle">Area ratio 1.25</text>
+<text x="756" y="387" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#425e70" text-anchor="middle">Mean squared change</text>
+<text x="756" y="418" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#a44917" text-anchor="middle">1.44</text>
+</svg>

@@ -138,6 +138,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | How much does weighting opposite rays equally matter? | [Sensitivity to angular weighting](aperture-balance/Results.md) | `python aperture-balance/measure.py` |
 | Can moisture alone specify soil colour up to brightness? | [Three measured bands at matching moisture readings](soil-colour/Results.md) | `python soil-colour/report.py` |
 | How much relief can a fixed response to rain explain? | [Repeated doses and uncertain tray identities](rainfall-memory/README.md) | `python rainfall-memory/test_triplets.py` |
+| What does the measured surface area say about normal compression? | [The cost of flattening a patch and the missing change](rainfall-memory/Normals.md) | `python rainfall-memory/relief_normals.py` |
 | How much choice remains after matching temperature? | [Five soil pairs and the effect of fixing the moisture groups](repeat-support/Results.md) | `python repeat-support/ledger.py` |
 | Is the mean detector direction enough? | [Bounds without symmetry](centroid/Results.md) | `python centroid/measure.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
