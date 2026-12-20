@@ -56,7 +56,7 @@ The [article checks](article/check.py) compare 28 main article table values, the
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
 | Can equal state shifts change the material contrast? | [Finite grid](penalties/Equal.md) | `python penalties/grid.py` and `python penalties/verify_grid.py` |
 | Can two orders of the same weather actually produce such shifts? | [Two orders of a clear night](reachable/Results.md) | `python reachable/experiment.py` |
-| How much does shared motion contribute to frost drift? | [Proposed decomposition](drift-terms/Plan.md) | `python drift-terms/test_terms.py` |
+| How much does shared motion contribute to frost drift? | [Cancellation between contributions](drift-terms/Results.md) | `python drift-terms/measure.py` |
 | Can the most stable material miss the target response? | [Fixed input contrasts](penalties/Conditional.md) | `python penalties/codes.py` |
 | Does the network also beat a fitted table? | [Accuracy and stability by channel](penalties/Choice.md) | `python penalties/table.py` and `python penalties/test_table.py` |
 | How many changed codes must cancel? | [Integer bounds](penalties/Cancellation.md) | `python penalties/counts.py` |

@@ -75,6 +75,8 @@ The higher weight reduced thickness drift relative to both weighting controls. I
 
 **Where did the drift increase start?** The [material inputs](penalties/Path.md) already carried it. Although thickness drift fell, rime drift rose by 0.30%. With all pairs included, drift in the frost signal rose by 0.82% before rounding and 21.58% after rounding. Omitting pair 30 reversed the continuous change at the input to the network. Both shading measures followed the direction of the frost input in all four comparisons. This limits what we can attribute to the neural material.
 
+**Why did continuous frost drift rise?** A [decomposition of the same predictions](drift-terms/Results.md) separates changes in the physical contrast from shifts shared by the two histories. Before coverage, the two squared contributions together fell by 9.25 × 10⁻⁹. They also cancelled each other less. The cross term rose by 17.82 × 10⁻⁹, leaving a net increase of 8.58 × 10⁻⁹ in mean squared drift. With reference coverage, the squares alone already increased. Both overall increases reversed when pair 30 was omitted from scoring.
+
 **Which storms accounted for the increase in frost input drift?** With continuous frost, one pair contributed more than the net increase. With eight-bit frost, that pair contributed nothing to the increase. Before applying the coverage mask, we [reconstructed its contribution](penalties/Cancellation.md) by subtracting the sum over the remaining 163 pairs from the full sum. The table shows changes from the lower to the higher interaction weight in summed squared drift. We multiply frost by 255 before squaring so both columns use squared code units.
 
 | Storm pairs | Continuous frost | Eight-bit frost |

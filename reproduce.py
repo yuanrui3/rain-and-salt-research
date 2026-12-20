@@ -47,6 +47,7 @@ def compare_lines(actual, expected, name):
                 'snow-angle/counts.txt', 'angular-shape/counts.txt', 'joint-shape/counts.txt',
                 'cross-view/counts.txt', 'receiver/results.txt',
                 'aperture-balance/results.txt', 'aperture-balance/sensitivity.svg',
+                'drift-terms/allocation.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
                 'pass-direction/results.txt', 'pass-direction/offset.svg',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
@@ -77,6 +78,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
+    if name == 'drift-terms/results.txt':
+        atol, rtol = 1e-14, 0.
     if name == 'reachable/results.txt':
         atol, rtol = 1e-12, 0.
     if name in ('sampling/results.txt','moments/results.txt'):
@@ -185,6 +188,10 @@ def main():
         execute(work, 'reachable/experiment.py', report='reachable/results.txt')
         execute(work, 'reachable/audit.py')
         execute(work, 'drift-terms/test_terms.py')
+        execute(work, 'drift-terms/integral.py')
+        execute(work, 'drift-terms/measure.py', report='drift-terms/results.txt')
+        execute(work, 'drift-terms/audit.py')
+        execute(work, 'drift-terms/figure.py', report='drift-terms/allocation.svg')
         execute(work, 'penalties/codes.py', report='penalties/codes.txt')
         execute(work, 'penalties/table.py', report='penalties/table.txt')
         execute(work, 'penalties/test_table.py')
