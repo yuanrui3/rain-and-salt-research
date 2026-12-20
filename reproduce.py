@@ -372,6 +372,7 @@ def main():
         execute(work, 'texture/test_storage.py')
         execute(work, 'texture/measure.py', report='texture/results.txt')
         execute(work, 'texture/audit.py')
+        execute(work, 'texture/test_contrast.py')
         execute(work, 'observability/test_sampling.py')
         execute(work, 'observability/cone.py', report='observability/cone.txt')
         execute(work, 'observability/test_cone.py')
