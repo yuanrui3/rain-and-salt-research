@@ -21,7 +21,9 @@ def run():
         ('43.75%', '43.76%', 'claim'),
         ('759,852', '759,853', 'claim'),
         ('bounded above by 10⁻⁹⁹', 'bounded below by 10⁻⁹⁹', 'claim'),
-        ('nightly material bound was inconclusive', 'nightly material bound was conclusive', 'claim'),
+        ('15.18% or more','15.19% or more','claim'),
+        ('at least one strict material reversal','every material reversal','claim'),
+        ('Its exact value remains unknown.', 'Its exact value is known.', 'claim'),
         ('Its error against a common reference rose', 'Its error against a common reference fell', 'claim'),
         ('a network better reproduced normal vector changes', 'a table better reproduced normal vector changes', 'claim'),
         ('two groups of 128 nights each', 'two groups of 64 nights each', 'claim'),
@@ -111,6 +113,10 @@ def run():
     # Ensure agreement is checked with the records, not just the other prose.
     original = check.rows
     faults = [
+        ('moments/results.txt','family material 512',8,'0.151','moment union'),
+        ('moments/results.txt','family material 512',7,'0.151','group maximum'),
+        ('moments/results.txt','10 outside material Combined 512',13,'0','moment polynomial'),
+        ('moments/results.txt','family material 512',10,'0','moment threshold'),
         ('sampling/results.txt','family forecast 512',4,'-98','forecast probability'),
         ('sampling/results.txt','family material 4',8,'759853','sampling union'),
         ('sampling/results.txt','family material 512',8,'0','unobserved tail'),

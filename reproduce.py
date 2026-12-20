@@ -43,6 +43,7 @@ def compare_lines(actual, expected, name):
                 'contact/track.txt',
                 'contact/lag.txt',
                 'display/results.txt',
+                'moments/risk.svg',
                 'contact/timing.txt', 'contact/missing.txt', 'penalties/trace.txt', 'penalties/grid.txt',
                 'calibration/clipping.txt',
                 'availability/stopping.txt',
@@ -71,7 +72,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
-    if name == 'sampling/results.txt':
+    if name in ('sampling/results.txt','moments/results.txt'):
         atol, rtol = 1e-10, 1e-12
     if name == 'penalties/nonlinear.txt':
         atol, rtol = 1e-12, 0.
@@ -255,6 +256,10 @@ def main():
         execute(work, 'sampling/evaluate.py', report='sampling/results.txt')
         execute(work, 'sampling/verify.py')
         execute(work, 'moments/witness.py')
+        execute(work, 'moments/test_kernel.py')
+        execute(work, 'moments/measure.py', report='moments/results.txt')
+        execute(work, 'moments/verify_moments.py')
+        execute(work, 'moments/figure.py', report='moments/risk.svg')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
         execute(work, 'memory/bound.py', report='memory/results.txt')
         execute(work, 'memory/audit.py')

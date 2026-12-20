@@ -45,6 +45,8 @@ The [lighting transfer](sensitivity/Lighting.md) reuses the 512 training pairs, 
 
 The [noise sensitivity experiment](sensitivity/README.md) reuses a single synthetic view from the drying tests. It computes deterministic contrasts under declared noise scales. No observations or calibration records go into those scales.
 
+The [random lighting study](sampling/README.md) and [moment bounds](moments/README.md) reuse the 512 synthetic training nights, 64 registered sites and twelve directions from the [lighting comparison](sensitivity/Lighting.md). The only random quantity in the probability calculations is the assignment of lights. No new storms or measured viewing frequencies enter the bounds.
+
 The [cancellation check](cancellation/README.md) reuses the WeatherFlag and Combined forecasts on the training pairs. Analytic, table and neural materials receive the same predicted states. The figure and both replay summaries derive from the signed interactions in the [report](cancellation/results.txt).
 
 The [input controls](chronology/README.md) use the same forecast folds, exports, direction groups and registered material samples. Reversing the order flag during prediction leaves the observed state and all targets fixed. No additional weather trajectories were generated.

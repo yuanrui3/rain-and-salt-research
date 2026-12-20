@@ -14,6 +14,8 @@ Each entry concerns one or more failures among the 12 comparisons in that column
 | Each of four forecast folds | 0 / 1,048,576 | 759,852 / 1,048,576 (72.47%) |
 | Each night | Less than 10⁻⁹⁹ | Bound of 1, unresolved |
 
+A [subsequent lower bound](../moments/README.md) puts the chance of at least one strict nightly material reversal above 15%. The upper bound alone left this question open.
+
 The calculation draws one of eight in-plane lights and one of four off-plane lights independently and uniformly for each block. All comparisons share each choice within the group. This gives 32 possible pairs per block and 32⁴ schedules across folds. Every individual forecast comparison favored the four-bit arrival reading in the full average. The table retained its lead with replay states for every possible assignment, even nightly. Only the eight material comparisons using forecast states contributed to the observed reversals.
 
 For example, with ten-second replay, the combined forecast and off-plane lights, the full table error exceeded the neural error by just 0.00000226. Sharing one direction gave an assignment standard deviation of 0.00003837 and reversed the ranking for one of four lights. Drawing a direction per fold reduced this deviation to 0.00002305, yet reversed the ranking in 110 of 256 assignments. A smaller spread need not reduce the probability of crossing zero. Neither difference measures what a viewer notices.

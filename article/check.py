@@ -459,7 +459,25 @@ def random_lights(action):
     claim(action, 'won all 12 comparisons under every global and four-fold assignment',
           'probability of losing any of these strict wins was bounded above by 10⁻⁹⁹',
           'At least one table versus network ranking reversed',
-          'The nightly material bound was inconclusive.')
+          'the probability of at least one strict material reversal under nightly draws',
+          'Its exact value remains unknown.')
+    moments = rows('moments/results.txt')
+    need(len(moments)==79, 'moment records')
+    nightly = one(moments,'family','material','512')
+    need(nightly[:3]==['plane','outside','union'] and nightly[-2:]==['above_0.05','1'],
+         'moment threshold')
+    a,b,p = map(D,nightly[3:6])
+    for group,lower in [('plane',a),('outside',b)]:
+        bounds = []
+        for step,arm in product(('2','10'),('Replay','WeatherFlag','Combined')):
+            row = one(moments,step,group,'material',arm,'512')
+            first,second,value = map(D,row[-3:])
+            need(second>0 and abs(max(D(0),first)**2/second-value)<D('1e-10'),
+                 'moment polynomial')
+            bounds.append(value)
+        need(max(bounds)==lower, 'group maximum')
+    need(abs(p-(a+b-a*b))<D('1e-10') and p>D('.05'), 'moment union')
+    claim(action, f'**{D(int(p*10000))/100:.2f}% or more**')
 
 
 def assignment(action):

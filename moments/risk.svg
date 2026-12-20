@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="362" viewBox="0 0 940 362" role="img" aria-labelledby="title desc">
+<title id="title">Probability of at least one material ranking reversal</title>
+<desc id="desc">Global 43.75%. Per fold 72.47%. Nightly ≥ 15.18%, upper end unknown.</desc>
+<rect width="940" height="362" fill="#f6f8fa" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#162938">
+<text x="26" y="38" font-size="24" font-weight="bold">Chance of reversing at least one material ranking</text>
+<text x="26" y="67" font-size="17" >12 table versus network comparisons on 512 synthetic nights</text>
+<path d="M238 96V273" stroke="#c8d2da"/>
+<text x="238" y="295" font-size="15" text-anchor="middle">0%</text>
+<path d="M375 96V273" stroke="#c8d2da"/>
+<text x="375" y="295" font-size="15" text-anchor="middle">25%</text>
+<path d="M512 96V273" stroke="#c8d2da"/>
+<text x="512" y="295" font-size="15" text-anchor="middle">50%</text>
+<path d="M649 96V273" stroke="#c8d2da"/>
+<text x="649" y="295" font-size="15" text-anchor="middle">75%</text>
+<path d="M786 96V273" stroke="#c8d2da"/>
+<text x="786" y="295" font-size="15" text-anchor="middle">100%</text>
+<text x="26" y="125" font-size="18" >One study draw</text>
+<text x="912" y="125" font-size="19" text-anchor="end" font-weight="bold">43.75%</text>
+<circle cx="477.75" cy="119" r="8" fill="#006959"/>
+<text x="26" y="188" font-size="18" >One draw per fold</text>
+<text x="912" y="188" font-size="19" text-anchor="end" font-weight="bold">72.47%</text>
+<circle cx="635.11" cy="182" r="8" fill="#006959"/>
+<text x="26" y="251" font-size="18" >One draw per night</text>
+<text x="912" y="251" font-size="19" text-anchor="end" font-weight="bold">≥ 15.18%</text>
+<path d="M321.22 245H786" stroke="#a45014" stroke-width="4" stroke-dasharray="7 5"/>
+<path d="M321.22 235v20" stroke="#a45014" stroke-width="5"/>
+<text x="553" y="233" font-size="15" fill="#873d0e" text-anchor="middle">Lower bound only</text>
+<text x="26" y="336" font-size="16" >Dots show exact probabilities. The dashed line shows the range left open by the bound.</text>
+</g>
+</svg>

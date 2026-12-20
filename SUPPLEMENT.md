@@ -404,7 +404,7 @@ An assignment chosen from the errors can produce a reversal without showing how 
 
 #### 5.3.7 Can we show that nightly material reversal risk exceeds 5%?
 
-The [moment calculation](moments/Plan.md) specifies a lower bound for a strict reversal, complementing the upper bound on a reversal or tie. The test uses the same random lighting design. Its [arithmetic fixtures](moments/witness.py) use small artificial distributions alone.
+The [moment calculation](moments/Plan.md) specifies a lower bound for a strict reversal, complementing the upper bound on a reversal or tie. The test uses the same random lighting design. Its [arithmetic fixtures](moments/witness.py) use small artificial distributions alone. The [nightly material lower bound](moments/README.md) exceeds 15%. A fresh random light each night cannot preserve all 12 material rankings with 95% probability here.
 
 ### 5.4 A candidate for a fixed-view lighting test
 
