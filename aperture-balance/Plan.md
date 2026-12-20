@@ -1,0 +1,23 @@
+# How much does detector symmetry matter for the snow comparison?
+
+The [finite receiver analysis](../receiver/Results.md) allowed each reading to put all its weight on one ray near the rim. Under that relaxation the three red ratios are compatible at 5%. A centred aperture that weights opposite offsets equally cannot make that choice. We ask whether the exclusion returns under that restriction, and how gradually relaxing symmetry changes the answer.
+
+This is a retrospective sensitivity check motivated by the previous result. There are no new measurements, held-out specimens or measured detector kernels. Keep the [original pair and reflection family](../receiver/Plan.md), radius 2.05°, common scale, ray and cell sets, integer intervals and 2,048 squared-width intervals. Use the same [data and attribution](../receiver/Results.md#verification). The 0° and 1.025° radii are controls. Do not revisit the pair search.
+
+## Restriction on the weights
+
+Within a cone let J send (x,y) in its tangent disk to (−x,−y). The nominal ray is fixed. Let μ be any probability measure over rays, Jμ its reflected measure, and η a bound on the total variation distance between them. We use total variation on probabilities equal to half the integral of the absolute density difference. Apply the cap separately to each view. Do not assume that the two views have the same weights.
+
+This restriction is equivalent to allowing a mixture of fraction 1−η with central symmetry and fraction η with arbitrary weights. To see this, take densities of μ and Jμ relative to their sum. The smaller density at each point defines a symmetric submeasure of mass one minus the total variation distance. Scale this common part down to mass 1−η. The residual is nonnegative and has mass η. Conversely the symmetric part cancels from the difference, leaving distance at most η. Zero weights can be omitted. This argument covers atoms at the centre and on the rim.
+
+For a bounded response g, a symmetric measure integrates g exactly as it integrates the pair average (g(w)+g(Jw))/2. The maximum symmetric average is thus the largest pair average, attained for a continuous response on the closed cap. The corresponding minimum follows by negation. For each view combine the symmetric extremum and the free single-ray extremum with weights 1−η and η.
+
+## Ratio calculation
+
+As in the [receiver test](../receiver/Plan.md), the Fresnel factor on A is bounded above by every corresponding factor on B. It suffices to bound response 1/P, and the constructive rays use normal-incidence reflectance one. For a lower witness at each of the 2,049 width endpoints, use a lower response on A and an upper response on B on the centre and 16 fixed rays. For an upper bound on each interval, use upper responses in the A cells at the left and lower responses in the B cells at the right. Pair each cell with its exact reflection. Take the largest combined numerator over A and smallest combined denominator over B. Maximize their ratio across widths and include one for diffuse. Use exact rational arithmetic or integer intervals with at least 30 decimal places, rounding outwards. Retain all uncertainty in the enclosure.
+
+The comparison set is η = 0, 1/10, 1/4, 1/2, 3/4, 1 at every radius. The primary question is whether **all three samples exclude the family at 5% for symmetric weights at 2.05°**. Report every ratio enclosure, minimum relative error interval, and strict classification at 1%, 2% and 5% for every setting. The classes are excluded, compatible for this pair alone and unresolved. Require a strict lower witness for nonconstant compatibility as in the earlier design. No threshold, grid or detector adjustments after scoring. No interpolation to find an empirical cutoff. A total variation cap describes a mathematical sensitivity, not the fraction of actual light near a detector edge.
+
+## Checks before interpretation
+
+Verify the decomposition by enumerating all allocations of eight equal units over two reflected pairs and a fixed centre, including ties, asymmetric responses and sign reversal. When the exact extremum is not on the allocation grid use the enumeration as a one-sided check and verify the explicit mixture separately. Check reflection closure, fixed centre, all retained cell partners, monotonicity in η, exact unit control at zero radius and recovery of the earlier free bounds at η = 1 to 10⁻¹⁵. Compare with an independent floating point evaluation of all extrema to absolute tolerance 10⁻⁹, including the orientation of the numerator and denominator. Verify threshold decisions independently. Stop interpretation on disagreement. Publish the design before combining balanced bounds with the fixed measured ratios.

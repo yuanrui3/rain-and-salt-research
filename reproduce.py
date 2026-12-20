@@ -277,6 +277,7 @@ def main():
         execute(work, 'receiver/test_study.py')
         execute(work, 'receiver/study.py', report='receiver/results.txt')
         execute(work, 'receiver/check_results.py')
+        execute(work, 'aperture-balance/test_symmetry.py')
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
