@@ -73,6 +73,15 @@ class Tests(unittest.TestCase):
         self.assertRaises(ValueError, distance, a, sample())
         self.assertRaises(ValueError, distance, a, replace(a, taps=a.taps*2))
 
+    def test_paired_runs(self):
+        # Two different histories of one specimen must remain in a single split.
+        second = replace(self.ref, run="run2")
+        branch = Match("ob2", "pair", "test", second, (("x", second), ("y", second)))
+        self.assertEqual(len(audit([self.row, branch])), 2)
+        self.assertRaises(ValueError, audit, [self.row, replace(branch, split="fit")])
+        self.assertRaises(ValueError, audit, [replace(branch, predictions=(("x", self.ref),))])
+        self.assertRaises(ValueError, audit, [replace(branch, source_id="")])
+
     def test_grouping(self):
         row = self.row
         later = replace(row, source_id="ob2", predictions=(("y", self.ref),

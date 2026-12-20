@@ -55,6 +55,18 @@ def timing(abstract, methods, results):
     trace = rows('penalties/trace.txt')
     branches = int(one(trace, 'pairs', str(n), 'branches')[0])
     samples = one(trace, 'method', 'cells')
+    durations = one(rows('observations/results.txt'), 'By', 'common', 'minutes')
+    by_minutes = dict(tuple(map(int, row.split('='))) for row in durations)
+    need(sum(by_minutes.values()) == n and sorted(by_minutes) == [24, 32, 40, 48, 56],
+         'common block durations')
+    cells = int(one(trace, 'pairs', str(n), 'branches')[-1])
+    need(cells == 4*n, 'schedule cells')
+    claim(methods, f'Take the {by_minutes[40]} pairs with a 40-minute common block.',
+          'advances 8 minutes, saves its state and advances another 32 minutes',
+          'advances 32 minutes and then 8 minutes',
+          f'{n} pairs gave {cells} combinations of order and schedule',
+          'two state values after the first step, eleven fields describing the remaining block',
+          f'folds contained {info[2]}, {info[3]}, {info[4]} and {info[5]} pairs')
     sites, remainder = divmod(int(samples[-1]), int(samples[0])+branches)
     need(branches == n*2 and remainder == 0 and sites == 16, 'registered sites')
     claim(methods, f'used {n} eligible pairs from {pool} previously examined synthetic pond pairs',

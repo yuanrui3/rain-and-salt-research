@@ -53,31 +53,41 @@ def validate(reading):
     return identity
 
 
-def distance(a, b):
-    """Exact total variation. A zero duration is a point mass."""
-    if validate(a) != validate(b):
-        raise ValueError("different acquisition, surface, clock or quantity")
-    points = defaultdict(Q)
-    changes = defaultdict(lambda: defaultdict(Q))
-    for sign, reading in ((1, a), (-1, b)):
+def partition(*readings):
+    """Joint masses on points and constant-density pieces, one column per reading."""
+    if not readings or len({validate(r) for r in readings}) != 1:
+        raise ValueError("expected the same acquisition, surface, clock and quantity")
+    def zeros():
+        return [Q(0)]*len(readings)
+    points = defaultdict(zeros)
+    changes = defaultdict(lambda: defaultdict(zeros))
+    for j, reading in enumerate(readings):
         total = sum(t.weight for t in reading.taps)
         for t in reading.taps:
-            mass = Q(sign*t.weight, total)
+            mass = Q(t.weight, total)
             if t.start == t.stop:
-                points[t.site, t.start] += mass
+                points[t.site, t.start][j] += mass
             else:
                 density = mass/(t.stop-t.start)
-                changes[t.site][t.start] += density
-                changes[t.site][t.stop] -= density
-    variation = sum(map(abs, points.values()), Q(0))
+                changes[t.site][t.start][j] += density
+                changes[t.site][t.stop][j] -= density
+    for point in points.values():
+        yield tuple(point)
     for events in changes.values():
         last = min(events)
-        density = Q(0)
+        rates = zeros()
         for tick in sorted(events):
-            variation += abs(density)*(tick-last)
-            density += events[tick]
+            if any(rates):
+                yield tuple(rate*(tick-last) for rate in rates)
+            rates = [x+y for x, y in zip(rates, events[tick], strict=True)]
+            assert min(rates) >= 0
             last = tick
-        assert density == 0
+        assert not any(rates)
+
+
+def distance(a, b):
+    """Exact total variation. A zero duration is a point mass."""
+    variation = sum((abs(x-y) for x, y in partition(a, b)), Q(0))
     assert 0 <= variation <= 2
     return variation/2
 

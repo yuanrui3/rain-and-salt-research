@@ -24,6 +24,8 @@ The discrepancy is total variation between the normalized joint weights over sit
 
 This rule covers linear averages of the same observable in registered coordinates. For an intensity measurement, shade before averaging. A coarse water reading cannot validate a local normal. Timing uncertainty, depth sensitivity, calibration error, motion and within-site variation require separate bounds. Zero discrepancy checks declared weights only.
 
+If one calibrated probe averages a bounded scalar, [bound the desired average or contrast](Band.md) as a separate sensitivity calculation. The result preserves cancellation on overlapping supports. Keep the original direct comparison decision visible.
+
 ## Reproduction
 
 From the repository root run `python -B observability/test_sampling.py`. The [tests](test_sampling.py) include the reversed schedule above, equivalent exposure partitions, split leakage, duplicated labels and an exact comparison with 500 independently expanded time grids. No images or probe data are required.
