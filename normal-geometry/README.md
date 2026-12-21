@@ -1,0 +1,46 @@
+# A change in the angle and a change in its frame
+
+When two weather histories tilt the shading normal in different directions, a change of update time can rotate both normals together. A fixed lamp can respond to that rotation. A comparison that moves with the two normals can give a different answer. The [study plan](Plan.md) keeps the two questions separate.
+
+## A reversal with small tilts
+
+The midpoint p of two unit normals and their signed chord x determine the two normals exactly when x is perpendicular to p and shorter than two. They are
+
+    √(1−‖x‖²/4) p ± x/2.
+
+Let p = (0,0,1) and x = (0.1,0,0). Compare two invented responses to a schedule change.
+
+* **Rotate both normals together.** Take the new midpoint q = (40,0,399)/401 and chord y = 0.1 (399,0,−40)/401. The two chords differ by 0.2/√401 in the fixed frame, about 0.00999. Moving along the short great circle from p to q carries x to y exactly. The transported arc difference is zero.
+* **Shorten the chord.** Keep p and reduce x to (0.095,0,0). The difference in the fixed frame is 0.005. The transported arc difference is 2(asin(0.05)−asin(0.0475)), strictly positive.
+
+The first response has greater fixed-frame drift and smaller transported drift. All the normals point upward. These constructed normals need not occur in the fitted material. Reversing the direction of a tilt without changing its magnitude also illustrates why comparing just two angle magnitudes can fail.
+
+## What the alignment changes
+
+Write x and y for the early and late wet-minus-dry chords and p,q for their respective unit midpoints. Each chord is tangent at its midpoint since (u−v)·(u+v) = 0 for unit normals. On the tangent plane at p the map
+
+    T(x) = x − (x·q)(p+q)/(1+p·q)
+
+is parallel transport along the shorter great circle. It fixes the direction perpendicular to the plane through p and q. In that plane it sends the unit tangent toward q to the tangent continuing along the circle at q, as substitution shows. If p = q it is the identity. Antipodal midpoints have no unique shorter path.
+
+The original distance E = ‖x−y‖ and the transported chord distance C = ‖T(x)−y‖ satisfy
+
+    E² − C² = −2 (x·q)(y·p)/(1+p·q).
+
+To see this, subtract the squares using ‖T(x)‖ = ‖x‖ and y·q = 0. The sign can go either way. The absolute value of the right side is the alignment allowance B in the plan.
+
+## What the length changes
+
+In one tangent plane the conversion from chord to arc is radial with length function f(r) = 2 asin(r/2) on 0 ≤ r < 2. Put h = max(‖x‖,‖y‖). For r ≤ h,
+
+    1 ≤ f′(r) = 1/√(1−r²/4) ≤ 1/√(1−h²/4) = M.
+
+The same factor bounds both the change in a radius and the distance between two vectors. For lengths r,s and angle α the squared distance is (r−s)² + 2rs(1−cos α). Replacing each length by f of that length multiplies each nonnegative term by a factor between 1 and M² whenever the term is nonzero. A zero term stays zero. This argument also covers a zero vector by dropping the angular term. The radial map commutes with transport.
+
+Thus the transported arc distance A satisfies C ≤ A ≤ M C. Together with the signed identity this gives
+
+    max(0,E²−B) ≤ A² ≤ M²(E²+B).
+
+These inequalities do not guarantee agreement of the two rankings. In particular a large allowance for one predictor can dominate the gap between two fixed-frame scores.
+
+Run `python normal-geometry/test_bounds.py` for constructed cases only. No prediction files are read. This is a geometric sensitivity check and makes no claim to a new transport algorithm.

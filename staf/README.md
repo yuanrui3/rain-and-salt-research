@@ -4,7 +4,7 @@
 
 The [geometric audit](Geometry.md) now tests all six lamp exclusions using the specification. It yields a conditional bound on directional span. No sample image entered that calculation.
 
-A separate [site uncertainty protocol](SitePlan.md) tests whether the incident rays can lie on a conic as the surface position varies. This matters for [two observations under unknown gains](TwoVisits.md). It also checks four-lamp layouts for [three independent visits](ThreeVisits.md). These are conditional geometry tests. They do not determine the unknown camera calibration.
+A separate [site uncertainty protocol](SitePlan.md) tests whether the incident rays can lie on a conic as the surface position varies. This matters for [two observations under unknown gains](TwoVisits.md). It also checks four-lamp layouts for [three independent visits](ThreeVisits.md). These are conditional geometry tests. They do not determine the unknown camera calibration. The [aggregate geometry check](SiteResults.md) found opposite determinant signs inside the proposed domain. It leaves the real site's status open.
 
 ## Calibration directory
 

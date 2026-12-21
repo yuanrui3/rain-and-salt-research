@@ -69,6 +69,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Where does an ice change disappear? | [Update order, coverage and frost precision](visibility/Results.md) | `python visibility/measure.py` |
 | What if the two histories update at different times? | [A reversal with fixed checkpoint frequencies](schedule-pairs/Results.md) | `python schedule-pairs/score.py` |
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
+| Does the normal comparison depend on the frame? | [Transport bounds](normal-geometry/README.md) and [comparison plan](normal-geometry/Plan.md) | `python normal-geometry/test_bounds.py` |
 | Can equal state shifts change the material contrast? | [Finite grid](penalties/Equal.md) | `python penalties/grid.py` and `python penalties/verify_grid.py` |
 | Can two orders of the same weather actually produce such shifts? | [Two orders of a clear night](reachable/Results.md) | `python reachable/experiment.py` |
 | How much does shared motion contribute to frost drift? | [Cancellation between contributions](drift-terms/Results.md) | `python drift-terms/measure.py` |
@@ -263,6 +264,6 @@ For a possible independent lighting test, see [what Columbia’s drying-rock rel
 
 A [two-visit lighting example](staf/TwoVisits.md) shows how six lamps can give identical readings for two different changes in normal direction. Run `python staf/test_two_visits.py` for the constructed cases. A [third state](staf/ThreeVisits.md) can break the ambiguity. Run `python staf/test_three_visits.py` to check the conditions.
 
-The [site uncertainty protocol](staf/SitePlan.md) asks where a change of position could invalidate the lighting test. Run `python staf/test_site_quartic.py` for the synthetic checks.
+The [site uncertainty protocol](staf/SitePlan.md) asks where a change of position could invalidate the lighting test. Run `python staf/test_site_quartic.py` for the synthetic checks. The [recorded geometry](staf/SiteResults.md) loses the six-lamp guarantee somewhere within the 1% ball.
 
 This repository contains the public research package, including synthetic data exports, fitted arrays, code, reports and a working paper. The original windshield simulator, game project, assets and recordings are excluded. The [pond cell equations](transition/cell.py) run independently in NumPy. The study has no external validation on real ice or moving game footage.

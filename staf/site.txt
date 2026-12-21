@@ -1,0 +1,5 @@
+Affinely independent quartets 15/15
+relative_radius six_lamp_test safe_quartets
+0 certified 15/15
+0.01 bracket 15/15
+0.05 bracket 15/15
