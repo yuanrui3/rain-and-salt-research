@@ -119,6 +119,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
+    if name in ('hodge/pair_light.txt','hodge/pair_light_decisions.txt'):
+        atol, rtol = 3e-14, 0.
     if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt','hodge/decoder.txt'):
         atol, rtol = 2e-14, 0.
     if name in ('hodge/rank.txt','hodge/swap.txt'):
@@ -442,6 +444,13 @@ def main():
         execute(work, 'hodge/decoder_figure.py', report='hodge/decoder.svg')
         execute(work, 'hodge/test_decoder_report.py')
         execute(work, 'hodge/test_pair_light_controls.py')
+        execute(work, 'hodge/test_diffuse_control.py')
+        execute(work, 'hodge/test_pair_light_score.py')
+        execute(work, 'hodge/pair_light_score.py', report='hodge/pair_light.txt')
+        execute(work, 'hodge/pair_light_decisions.py', report='hodge/pair_light_decisions.txt')
+        execute(work, 'hodge/pair_light_audit.py')
+        execute(work, 'hodge/pair_light_figure.py', report='hodge/pair_light.svg')
+        execute(work, 'hodge/test_pair_light_report.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')

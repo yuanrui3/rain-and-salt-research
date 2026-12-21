@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<title>Eight seconds after the start of the drying film replay</title>
+<desc>Left, absolute errors in the change in synthetic intensity averaged over lamp groups. Right, Linear minus Chart for each lamp and sampling width.</desc>
+<rect width="1200" height="650" fill="#faf9f3"/>
+<g font-family="Arial,sans-serif">
+<text x="45" y="50" font-size="29" font-weight="700" fill="#173443" text-anchor="start">How much of the stamp’s light response survives compression?</text>
+<text x="45" y="84" font-size="18" font-weight="400" fill="#173443" text-anchor="start">Analytic film at 8 s   /   Two normal maps in 476 bytes   /   RMS error in the signed intensity change × 1,000</text>
+<path d="M45.000 110L1155.000 110" stroke="#657e83" stroke-width="1"/>
+<text x="45" y="148" font-size="22" font-weight="700" fill="#173443" text-anchor="start">Error by lamp group</text>
+<text x="45" y="179" font-size="16" font-weight="400" fill="#173443" text-anchor="start">Smaller bars mean a closer match.</text>
+<text x="633" y="148" font-size="22" font-weight="700" fill="#173443" text-anchor="start">Difference for each lamp</text>
+<text x="633" y="179" font-size="16" font-weight="400" fill="#173443" text-anchor="start">Left of zero favours Linear. Right favours Chart.</text>
+<path d="M203.000 215L203.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="203" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">0</text>
+<path d="M755.000 215L755.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="755" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">-5</text>
+<path d="M289.000 215L289.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="289" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">1.25</text>
+<path d="M846.000 215L846.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="846" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">-2.5</text>
+<path d="M375.000 215L375.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="375" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">2.5</text>
+<path d="M937.000 215L937.000 506" stroke="#657e83" stroke-width="1.5"/>
+<text x="937" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">0</text>
+<path d="M461.000 215L461.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="461" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">3.75</text>
+<path d="M1028.000 215L1028.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="1028" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">2.5</text>
+<path d="M547.000 215L547.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="547" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">5</text>
+<path d="M1119.000 215L1119.000 506" stroke="#d9e1de" stroke-width="1"/>
+<text x="1119" y="531" font-size="14" font-weight="400" fill="#657e83" text-anchor="middle">5</text>
+<text x="45" y="244" font-size="17" font-weight="700" fill="#173443" text-anchor="start">Planar</text>
+<text x="45" y="265" font-size="15" font-weight="400" fill="#657e83" text-anchor="start">Point</text>
+<rect x="203" y="228" width="326.018" height="16" fill="#aa5228"/>
+<rect x="203" y="249" width="192.085" height="16" fill="#137667"/>
+<text x="45" y="320" font-size="17" font-weight="700" fill="#173443" text-anchor="start">Planar</text>
+<text x="45" y="341" font-size="15" font-weight="400" fill="#657e83" text-anchor="start">5 mm square</text>
+<rect x="203" y="304" width="247.421" height="16" fill="#aa5228"/>
+<rect x="203" y="325" width="147.329" height="16" fill="#137667"/>
+<text x="45" y="396" font-size="17" font-weight="700" fill="#173443" text-anchor="start">Off-plane</text>
+<text x="45" y="417" font-size="15" font-weight="400" fill="#657e83" text-anchor="start">Point</text>
+<rect x="203" y="380" width="208.717" height="16" fill="#aa5228"/>
+<rect x="203" y="401" width="118.538" height="16" fill="#137667"/>
+<text x="45" y="472" font-size="17" font-weight="700" fill="#173443" text-anchor="start">Off-plane</text>
+<text x="45" y="493" font-size="15" font-weight="400" fill="#657e83" text-anchor="start">5 mm square</text>
+<rect x="203" y="456" width="161.484" height="16" fill="#aa5228"/>
+<rect x="203" y="477" width="92.897" height="16" fill="#137667"/>
+<text x="634" y="231" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Plane 1</text>
+<path d="M920.378 222L925.353 230" stroke="#657e83" stroke-width="1"/>
+<circle cx="920.378" cy="222" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="925.353" cy="230" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="254" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Plane 2</text>
+<path d="M916.839 245L924.268 253" stroke="#657e83" stroke-width="1"/>
+<circle cx="916.839" cy="245" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="924.268" cy="253" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="277" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Plane 3</text>
+<path d="M894.368 268L908.444 276" stroke="#657e83" stroke-width="1"/>
+<circle cx="894.368" cy="268" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="908.444" cy="276" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="300" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Plane 4</text>
+<path d="M778.992 291L814.069 299" stroke="#657e83" stroke-width="1"/>
+<circle cx="778.992" cy="291" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="814.069" cy="299" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="323" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Plane 5</text>
+<path d="M841.636 314L867.790 322" stroke="#657e83" stroke-width="1"/>
+<circle cx="841.636" cy="314" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="867.790" cy="322" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="346" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Plane 6</text>
+<path d="M887.242 337L903.740 345" stroke="#657e83" stroke-width="1"/>
+<circle cx="887.242" cy="337" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="903.740" cy="345" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="369" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Plane 7</text>
+<path d="M906.781 360L916.655 368" stroke="#657e83" stroke-width="1"/>
+<circle cx="906.781" cy="360" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="916.655" cy="368" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="392" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Plane 8</text>
+<path d="M918.596 383L925.091 391" stroke="#657e83" stroke-width="1"/>
+<circle cx="918.596" cy="383" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="925.091" cy="391" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="429" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Other 9</text>
+<path d="M851.402 420L871.761 428" stroke="#657e83" stroke-width="1"/>
+<circle cx="851.402" cy="420" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="871.761" cy="428" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="452" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Other 10</text>
+<path d="M904.953 443L911.842 451" stroke="#657e83" stroke-width="1"/>
+<circle cx="904.953" cy="443" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="911.842" cy="451" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="475" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Other 11</text>
+<path d="M916.665 466L923.280 474" stroke="#657e83" stroke-width="1"/>
+<circle cx="916.665" cy="466" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="923.280" cy="474" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="634" y="498" font-size="15" font-weight="400" fill="#173443" text-anchor="start">Other 12</text>
+<path d="M917.998 489L922.723 497" stroke="#657e83" stroke-width="1"/>
+<circle cx="917.998" cy="489" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<circle cx="922.723" cy="497" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<circle cx="51.000" cy="571" r="5.7" fill="#aa5228" stroke="#aa5228" stroke-width="2.1"/>
+<text x="65" y="577" font-size="16" font-weight="400" fill="#173443" text-anchor="start">Chart, separate branches</text>
+<circle cx="313.000" cy="571" r="5.7" fill="#137667" stroke="#137667" stroke-width="2.1"/>
+<text x="327" y="577" font-size="16" font-weight="400" fill="#173443" text-anchor="start">Linear, mean and change</text>
+<circle cx="640.000" cy="571" r="5.7" fill="#173443" stroke="#173443" stroke-width="2.1"/>
+<text x="654" y="577" font-size="16" font-weight="400" fill="#173443" text-anchor="start">Point sample</text>
+<circle cx="843.000" cy="571" r="5.7" fill="#faf9f3" stroke="#173443" stroke-width="2.1"/>
+<text x="857" y="577" font-size="16" font-weight="400" fill="#173443" text-anchor="start">5 mm square</text>
+<text x="45" y="624" font-size="16" font-weight="400" fill="#657e83" text-anchor="start">Both methods use the same roughness and the same 165 sites. These synthetic light probes do not measure human visibility.</text>
+</g>
+</svg>
