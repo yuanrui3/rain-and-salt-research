@@ -263,4 +263,6 @@ For a possible independent lighting test, see [what Columbia’s drying-rock rel
 
 A [two-visit lighting example](staf/TwoVisits.md) shows how six lamps can give identical readings for two different changes in normal direction. Run `python staf/test_two_visits.py` for the constructed cases. A [third state](staf/ThreeVisits.md) can break the ambiguity. Run `python staf/test_three_visits.py` to check the conditions.
 
+The [site uncertainty protocol](staf/SitePlan.md) asks where a change of position could invalidate the lighting test. Run `python staf/test_site_quartic.py` for the synthetic checks.
+
 This repository contains the public research package, including synthetic data exports, fitted arrays, code, reports and a working paper. The original windshield simulator, game project, assets and recordings are excluded. The [pond cell equations](transition/cell.py) run independently in NumPy. The study has no external validation on real ice or moving game footage.

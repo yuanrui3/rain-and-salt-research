@@ -4,6 +4,8 @@
 
 The [geometric audit](Geometry.md) now tests all six lamp exclusions using the specification. It yields a conditional bound on directional span. No sample image entered that calculation.
 
+A separate [site uncertainty protocol](SitePlan.md) tests whether the incident rays can lie on a conic as the surface position varies. This matters for [two observations under unknown gains](TwoVisits.md). It also checks four-lamp layouts for [three independent visits](ThreeVisits.md). These are conditional geometry tests. They do not determine the unknown camera calibration.
+
 ## Calibration directory
 
 The [dome specification](https://www.cs.columbia.edu/CAVE/databases/staf/STAF_doc.html) lists multiple calibrations. Its ZIP directory contains 641 entries. We found 13 camera 7 file paths under 12 distinct calibration labels, including both a direct and a nested path under one label. No path contains the rock identifier tvBTF20. These counts cannot establish how many calibrations differ numerically or which applies to the rock. Resolve the mapping from independent documentation before estimating directions. Never choose a calibration by minimizing withheld image error.
