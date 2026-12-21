@@ -241,6 +241,8 @@ A simple example shows why we need the same sites on both visits. Two [construct
 
 In the stamp replay, [exchanging two neighbouring reference records](hodge/Swap.md) could change which 214-byte code won even when the film readings matched on both branches at all nine visits. We tested 145 exchanges within two-by-two tiles, keeping both slope components together. On the analytic material at twelve seconds with outgoing edges, Direct overtook Split in seven cases and Cosine in one. No single exchange reversed both decisions. Checking the film readings alone would miss all eight changes of winner.
 
+When the recorded reference is the exact input to a deterministic compressor, we can [check whether it reproduces the stored bytes](hodge/Replay.md). At twelve seconds, requiring all three streams to match ruled out all eight changes of winner. It left 102 exchanges unresolved because the input slopes were identical. An independent measurement has no obligation to reproduce the prediction. Screening such measurements by agreement would risk excluding genuine errors.
+
 ## 4. Interpretation and limits
 
 Two stages pulled in different directions. The higher weight reduced drift in thickness and increased it slightly in rime. Applying reference coverage to the resulting frost signal amplified the relative increase in drift for continuous frost (from 0.82% to 2.94%) and reduced it for eight-bit frost (from 21.58% to 17.11%). Each percentage uses its own lower-weight baseline. Even after fixing each predictor’s frost values and coverage, [changing where the roughness curve steepens](spill/HingeResults.md) can reverse the ranking.

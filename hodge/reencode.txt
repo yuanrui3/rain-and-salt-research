@@ -1,0 +1,222 @@
+pairs 145 record_bytes 214
+field seconds material direction unchanged changed Direct Cosine Split all
+field 2 analytic out 145 0 0 0 0 0
+field 2 analytic in 145 0 0 0 0 0
+field 2 table out 145 0 0 0 0 0
+field 2 table in 145 0 0 0 0 0
+field 2 neural out 145 0 0 0 0 0
+field 2 neural in 145 0 0 0 0 0
+field 3 analytic out 90 55 0 0 0 0
+field 3 analytic in 90 55 0 0 0 0
+field 3 table out 90 55 0 0 0 0
+field 3 table in 90 55 0 0 0 0
+field 3 neural out 90 55 1 0 0 0
+field 3 neural in 90 55 1 0 0 0
+field 7 analytic out 90 55 3 0 0 0
+field 7 analytic in 90 55 3 0 0 0
+field 7 table out 90 55 2 0 0 0
+field 7 table in 90 55 2 0 0 0
+field 7 neural out 90 55 3 0 0 0
+field 7 neural in 90 55 3 0 0 0
+field 8 analytic out 90 55 3 0 0 0
+field 8 analytic in 90 55 3 0 0 0
+field 8 table out 90 55 2 0 0 0
+field 8 table in 90 55 2 0 0 0
+field 8 neural out 90 55 3 0 0 0
+field 8 neural in 90 55 3 0 0 0
+field 10 analytic out 90 55 3 0 0 0
+field 10 analytic in 90 55 3 0 0 0
+field 10 table out 90 55 3 0 0 0
+field 10 table in 90 55 3 0 0 0
+field 10 neural out 90 55 3 0 0 0
+field 10 neural in 90 55 3 0 0 0
+field 12 analytic out 102 43 5 0 0 0
+field 12 analytic in 102 43 5 0 0 0
+field 12 table out 102 43 5 0 0 0
+field 12 table in 102 43 5 0 0 0
+field 12 neural out 102 43 5 0 0 0
+field 12 neural in 102 43 5 0 0 0
+field 13 analytic out 102 43 10 0 0 0
+field 13 analytic in 102 43 10 0 0 0
+field 13 table out 102 43 10 0 0 0
+field 13 table in 102 43 10 0 0 0
+field 13 neural out 102 43 10 0 0 0
+field 13 neural in 102 43 10 0 0 0
+field 14 analytic out 145 0 0 0 0 0
+field 14 analytic in 145 0 0 0 0 0
+field 14 table out 145 0 0 0 0 0
+field 14 table in 145 0 0 0 0 0
+field 14 neural out 145 0 0 0 0 0
+field 14 neural in 145 0 0 0 0 0
+field 16 analytic out 145 0 0 0 0 0
+field 16 analytic in 145 0 0 0 0 0
+field 16 table out 145 0 0 0 0 0
+field 16 table in 145 0 0 0 0 0
+field 16 neural out 145 0 0 0 0 0
+field 16 neural in 145 0 0 0 0 0
+pair seconds material direction first second raw_flips both_changed both_flips third third_changed third_flips
+pair 2 analytic out Split Direct 0 0 0 Cosine 0 0
+pair 2 analytic out Split Cosine 0 0 0 Direct 0 0
+pair 2 analytic out Cosine Direct 0 0 0 Split 0 0
+pair 2 analytic in Split Direct 0 0 0 Cosine 0 0
+pair 2 analytic in Split Cosine 0 0 0 Direct 0 0
+pair 2 analytic in Cosine Direct 0 0 0 Split 0 0
+pair 2 table out Split Direct 0 0 0 Cosine 0 0
+pair 2 table out Split Cosine 0 0 0 Direct 0 0
+pair 2 table out Cosine Direct 0 0 0 Split 0 0
+pair 2 table in Split Direct 0 0 0 Cosine 0 0
+pair 2 table in Split Cosine 0 0 0 Direct 0 0
+pair 2 table in Cosine Direct 0 0 0 Split 0 0
+pair 2 neural out Split Direct 0 0 0 Cosine 0 0
+pair 2 neural out Split Cosine 0 0 0 Direct 0 0
+pair 2 neural out Cosine Direct 0 0 0 Split 0 0
+pair 2 neural in Split Direct 0 0 0 Cosine 0 0
+pair 2 neural in Split Cosine 0 0 0 Direct 0 0
+pair 2 neural in Cosine Direct 0 0 0 Split 0 0
+pair 3 analytic out Split Direct 7 0 0 Cosine 0 0
+pair 3 analytic out Split Cosine 0 0 0 Direct 0 0
+pair 3 analytic out Cosine Direct 0 0 0 Split 0 0
+pair 3 analytic in Split Direct 1 0 0 Cosine 0 0
+pair 3 analytic in Split Cosine 5 0 0 Direct 0 0
+pair 3 analytic in Cosine Direct 0 0 0 Split 0 0
+pair 3 table out Split Direct 3 0 0 Cosine 0 0
+pair 3 table out Split Cosine 0 0 0 Direct 0 0
+pair 3 table out Cosine Direct 0 0 0 Split 0 0
+pair 3 table in Split Direct 0 0 0 Cosine 0 0
+pair 3 table in Split Cosine 11 0 0 Direct 0 0
+pair 3 table in Cosine Direct 0 0 0 Split 0 0
+pair 3 neural out Split Direct 4 0 0 Cosine 0 0
+pair 3 neural out Split Cosine 0 0 0 Direct 1 0
+pair 3 neural out Cosine Direct 0 0 0 Split 0 0
+pair 3 neural in Split Direct 0 0 0 Cosine 0 0
+pair 3 neural in Split Cosine 3 0 0 Direct 1 0
+pair 3 neural in Cosine Direct 0 0 0 Split 0 0
+pair 7 analytic out Split Direct 7 0 0 Cosine 0 0
+pair 7 analytic out Split Cosine 0 0 0 Direct 3 0
+pair 7 analytic out Cosine Direct 0 0 0 Split 0 0
+pair 7 analytic in Split Direct 2 0 0 Cosine 0 0
+pair 7 analytic in Split Cosine 14 0 0 Direct 3 0
+pair 7 analytic in Cosine Direct 0 0 0 Split 0 0
+pair 7 table out Split Direct 4 0 0 Cosine 0 0
+pair 7 table out Split Cosine 0 0 0 Direct 2 0
+pair 7 table out Cosine Direct 0 0 0 Split 0 0
+pair 7 table in Split Direct 0 0 0 Cosine 0 0
+pair 7 table in Split Cosine 8 0 0 Direct 2 0
+pair 7 table in Cosine Direct 0 0 0 Split 0 0
+pair 7 neural out Split Direct 6 0 0 Cosine 0 0
+pair 7 neural out Split Cosine 2 0 0 Direct 3 0
+pair 7 neural out Cosine Direct 0 0 0 Split 0 0
+pair 7 neural in Split Direct 1 0 0 Cosine 0 0
+pair 7 neural in Split Cosine 13 0 0 Direct 3 0
+pair 7 neural in Cosine Direct 0 0 0 Split 0 0
+pair 8 analytic out Split Direct 7 0 0 Cosine 0 0
+pair 8 analytic out Split Cosine 0 0 0 Direct 3 0
+pair 8 analytic out Cosine Direct 0 0 0 Split 0 0
+pair 8 analytic in Split Direct 2 0 0 Cosine 0 0
+pair 8 analytic in Split Cosine 14 0 0 Direct 3 0
+pair 8 analytic in Cosine Direct 0 0 0 Split 0 0
+pair 8 table out Split Direct 4 0 0 Cosine 0 0
+pair 8 table out Split Cosine 0 0 0 Direct 2 0
+pair 8 table out Cosine Direct 0 0 0 Split 0 0
+pair 8 table in Split Direct 0 0 0 Cosine 0 0
+pair 8 table in Split Cosine 8 0 0 Direct 2 0
+pair 8 table in Cosine Direct 0 0 0 Split 0 0
+pair 8 neural out Split Direct 6 0 0 Cosine 0 0
+pair 8 neural out Split Cosine 2 0 0 Direct 3 0
+pair 8 neural out Cosine Direct 0 0 0 Split 0 0
+pair 8 neural in Split Direct 1 0 0 Cosine 0 0
+pair 8 neural in Split Cosine 13 0 0 Direct 3 0
+pair 8 neural in Cosine Direct 0 0 0 Split 0 0
+pair 10 analytic out Split Direct 19 0 0 Cosine 0 0
+pair 10 analytic out Split Cosine 6 0 0 Direct 3 0
+pair 10 analytic out Cosine Direct 11 0 0 Split 0 0
+pair 10 analytic in Split Direct 9 0 0 Cosine 0 0
+pair 10 analytic in Split Cosine 5 0 0 Direct 3 0
+pair 10 analytic in Cosine Direct 1 0 0 Split 0 0
+pair 10 table out Split Direct 18 0 0 Cosine 0 0
+pair 10 table out Split Cosine 4 0 0 Direct 3 0
+pair 10 table out Cosine Direct 10 0 0 Split 0 0
+pair 10 table in Split Direct 9 0 0 Cosine 0 0
+pair 10 table in Split Cosine 5 0 0 Direct 3 0
+pair 10 table in Cosine Direct 1 0 0 Split 0 0
+pair 10 neural out Split Direct 16 0 0 Cosine 0 0
+pair 10 neural out Split Cosine 3 0 0 Direct 3 0
+pair 10 neural out Cosine Direct 11 0 0 Split 0 0
+pair 10 neural in Split Direct 9 0 0 Cosine 0 0
+pair 10 neural in Split Cosine 3 0 0 Direct 3 0
+pair 10 neural in Cosine Direct 4 0 0 Split 0 0
+pair 12 analytic out Split Direct 7 0 0 Cosine 0 0
+pair 12 analytic out Split Cosine 1 0 0 Direct 5 0
+pair 12 analytic out Cosine Direct 16 0 0 Split 0 0
+pair 12 analytic in Split Direct 20 0 0 Cosine 0 0
+pair 12 analytic in Split Cosine 20 0 0 Direct 5 1
+pair 12 analytic in Cosine Direct 16 0 0 Split 0 0
+pair 12 table out Split Direct 7 0 0 Cosine 0 0
+pair 12 table out Split Cosine 0 0 0 Direct 5 0
+pair 12 table out Cosine Direct 14 0 0 Split 0 0
+pair 12 table in Split Direct 18 0 0 Cosine 0 0
+pair 12 table in Split Cosine 19 0 0 Direct 5 2
+pair 12 table in Cosine Direct 19 0 0 Split 0 0
+pair 12 neural out Split Direct 8 0 0 Cosine 0 0
+pair 12 neural out Split Cosine 3 0 0 Direct 5 0
+pair 12 neural out Cosine Direct 21 0 0 Split 0 0
+pair 12 neural in Split Direct 16 0 0 Cosine 0 0
+pair 12 neural in Split Cosine 19 0 0 Direct 5 1
+pair 12 neural in Cosine Direct 19 0 0 Split 0 0
+pair 13 analytic out Split Direct 8 0 0 Cosine 0 0
+pair 13 analytic out Split Cosine 4 0 0 Direct 10 0
+pair 13 analytic out Cosine Direct 11 0 0 Split 0 0
+pair 13 analytic in Split Direct 7 0 0 Cosine 0 0
+pair 13 analytic in Split Cosine 7 0 0 Direct 10 0
+pair 13 analytic in Cosine Direct 17 0 0 Split 0 0
+pair 13 table out Split Direct 7 0 0 Cosine 0 0
+pair 13 table out Split Cosine 3 0 0 Direct 10 0
+pair 13 table out Cosine Direct 19 0 0 Split 0 0
+pair 13 table in Split Direct 6 0 0 Cosine 0 0
+pair 13 table in Split Cosine 3 0 0 Direct 10 0
+pair 13 table in Cosine Direct 21 0 0 Split 0 0
+pair 13 neural out Split Direct 8 0 0 Cosine 0 0
+pair 13 neural out Split Cosine 3 0 0 Direct 10 0
+pair 13 neural out Cosine Direct 11 0 0 Split 0 0
+pair 13 neural in Split Direct 9 0 0 Cosine 0 0
+pair 13 neural in Split Cosine 6 0 0 Direct 10 0
+pair 13 neural in Cosine Direct 14 0 0 Split 0 0
+pair 14 analytic out Split Direct 0 0 0 Cosine 0 0
+pair 14 analytic out Split Cosine 0 0 0 Direct 0 0
+pair 14 analytic out Cosine Direct 0 0 0 Split 0 0
+pair 14 analytic in Split Direct 0 0 0 Cosine 0 0
+pair 14 analytic in Split Cosine 0 0 0 Direct 0 0
+pair 14 analytic in Cosine Direct 0 0 0 Split 0 0
+pair 14 table out Split Direct 0 0 0 Cosine 0 0
+pair 14 table out Split Cosine 0 0 0 Direct 0 0
+pair 14 table out Cosine Direct 0 0 0 Split 0 0
+pair 14 table in Split Direct 0 0 0 Cosine 0 0
+pair 14 table in Split Cosine 0 0 0 Direct 0 0
+pair 14 table in Cosine Direct 0 0 0 Split 0 0
+pair 14 neural out Split Direct 0 0 0 Cosine 0 0
+pair 14 neural out Split Cosine 0 0 0 Direct 0 0
+pair 14 neural out Cosine Direct 0 0 0 Split 0 0
+pair 14 neural in Split Direct 0 0 0 Cosine 0 0
+pair 14 neural in Split Cosine 0 0 0 Direct 0 0
+pair 14 neural in Cosine Direct 0 0 0 Split 0 0
+pair 16 analytic out Split Direct 0 0 0 Cosine 0 0
+pair 16 analytic out Split Cosine 0 0 0 Direct 0 0
+pair 16 analytic out Cosine Direct 0 0 0 Split 0 0
+pair 16 analytic in Split Direct 0 0 0 Cosine 0 0
+pair 16 analytic in Split Cosine 0 0 0 Direct 0 0
+pair 16 analytic in Cosine Direct 0 0 0 Split 0 0
+pair 16 table out Split Direct 0 0 0 Cosine 0 0
+pair 16 table out Split Cosine 0 0 0 Direct 0 0
+pair 16 table out Cosine Direct 0 0 0 Split 0 0
+pair 16 table in Split Direct 0 0 0 Cosine 0 0
+pair 16 table in Split Cosine 0 0 0 Direct 0 0
+pair 16 table in Cosine Direct 0 0 0 Split 0 0
+pair 16 neural out Split Direct 0 0 0 Cosine 0 0
+pair 16 neural out Split Cosine 0 0 0 Direct 0 0
+pair 16 neural out Cosine Direct 0 0 0 Split 0 0
+pair 16 neural in Split Direct 0 0 0 Cosine 0 0
+pair 16 neural in Split Cosine 0 0 0 Direct 0 0
+pair 16 neural in Cosine Direct 0 0 0 Split 0 0
+scope visits same_input changed_input retained_identical retained_changed raw_losses retained_losses
+scope 1 102 43 102 0 8 0
+scope 9 90 55 90 0 8 0

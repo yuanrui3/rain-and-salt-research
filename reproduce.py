@@ -36,6 +36,7 @@ def check_files():
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt',
                 'hodge/profile.txt', 'hodge/offsets.txt', 'hodge/offsets.svg', 'hodge/swaps.svg',
+                'hodge/reencode.txt',
                 'split/inventory.txt', 'split/counts.txt', 'split/design.svg', 'split/resolution.txt',
                 'article/schedule.txt',
                 'transport/sheet.txt', 'transport/site.svg', 'transport/offsets.txt',
@@ -427,6 +428,10 @@ def main():
         execute(work, 'hodge/audit_swap.py')
         execute(work, 'hodge/swap_figure.py', report='hodge/swaps.svg')
         execute(work, 'hodge/test_swap_text.py')
+        execute(work, 'hodge/test_reencode.py')
+        execute(work, 'hodge/reencode.py', report='hodge/reencode.txt')
+        execute(work, 'hodge/audit_reencode.py')
+        execute(work, 'hodge/test_reencode_text.py')
         execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
         execute(work, 'texture/test_offset_report.py')
         execute(work, 'texture/test_ranges.py')
