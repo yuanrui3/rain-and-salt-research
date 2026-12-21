@@ -485,6 +485,7 @@ def main():
         execute(work, 'hodge/circle_score.py', report='hodge/circle.txt')
         execute(work, 'hodge/circle_verify.py')
         execute(work, 'hodge/test_circle_report.py')
+        execute(work, 'hodge/test_projection.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')

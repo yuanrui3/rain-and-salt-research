@@ -231,6 +231,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | What changed across the stamp? | [Local reversals](hodge/PoleResults.md) and [uncertainty on an arc](hodge/PoleRadius.md) | `python hodge/pole_score.py` and `python hodge/pole_verify.py` |
 | Do error lengths determine whether a correction helps? | [Equal lengths and opposite effects](hodge/ErrorCircle.md) and [field protocol](hodge/CirclePlan.md) | `python hodge/test_error_circle.py` and `python hodge/test_circle_field.py` |
 | Which bound could establish the overall gain? | [Field results](hodge/CircleResults.md) and [limit near the pole](hodge/CircleGain.md) | `python hodge/circle_score.py` and `python hodge/circle_verify.py` |
+| What extra information can resolve the local sign? | [One adaptive diffuse measurement under a known angle](hodge/Projection.md) | `python hodge/test_projection.py` |
 | Can slope histograms at every spacing detect a changed surface? | [Bounds from profile deviation](hodge/Profile.md), [registered shading](hodge/Offsets.md) and a [comparison with incomplete location data](hodge/Rank.md) | `python hodge/test_profile.py` and `python hodge/test_offsets.py` |
 | Can one misplaced pair change the winning code? | [Correspondence across nine visits](hodge/Swap.md) and [eligible neighbours](hodge/swaps.svg) | `python hodge/audit_swap.py` |
 | What can reproducing a compressed map rule out? | [Exact inputs and independent observations](hodge/Replay.md) | `python hodge/reencode.py` and `python hodge/audit_reencode.py` |
