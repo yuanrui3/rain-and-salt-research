@@ -1,0 +1,13 @@
+components 563 53 1024
+nights 512 1 1 2 510
+stable 27 28 5 0
+within 2 27
+within 10 27
+union 28
+control constant 0 0 512 512
+control uniform5 17 17 252 251
+control uniform8 108 108 121 121
+control union 26 26 0 0
+control stable 0 0 2 2
+floor 2 0.000099047213 0.000840453622 0.000939500835
+floor 10 0.000128491275 0.000800550255 0.000929041529
