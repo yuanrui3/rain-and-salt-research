@@ -1,0 +1,638 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="828" viewBox="0 0 1150 828">
+<title>Which texture gives less lighting error as footprint width changes?</title>
+<desc>Each panel has sixteen rows for the different placements. Teal favours Area and orange favours Original. Dashed lines mark the 4 and 6 mm limits.</desc>
+<rect width="1150" height="828" fill="#fcfbf6"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#18323b">
+<text x="30" y="37" font-size="24" text-anchor="start" font-weight="700" fill="#18323b">Which texture gives less lighting error as the footprint changes?</text>
+<text x="30" y="72" font-size="17" text-anchor="start" font-weight="700" fill="#007265">Area wins</text>
+<text x="163" y="72" font-size="17" text-anchor="start" font-weight="700" fill="#c15a2d">Original wins</text>
+<text x="327" y="72" font-size="16" text-anchor="start" font-weight="400" fill="#18323b">Grey indicates a tie. Dashed lines mark 4 and 6 mm. The encoder targets 5 mm.</text>
+<text x="225" y="112" font-size="21" text-anchor="middle" font-weight="700" fill="#18323b">Analytic</text>
+<text x="82" y="141" font-size="16" text-anchor="start" font-weight="700" fill="#18323b">In-plane lights</text>
+<text x="71" y="167" font-size="12" text-anchor="end" font-weight="700" fill="#18323b">0, 0</text>
+<g id="analytic-plane-00">
+<rect x="82.0000000" y="156" width="2.9443255" height="12" fill="#c15a2d"/>
+<rect x="84.9443255" y="156" width="281.7506373" height="12" fill="#007265"/>
+<rect x="366.6949628" y="156" width="5.3050372" height="12" fill="#c15a2d"/>
+<path d="M84.9443255 156 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M366.6949628 156 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="182" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 1</text>
+<g id="analytic-plane-01">
+<rect x="82.0000000" y="171" width="137.8046891" height="12" fill="#c15a2d"/>
+<rect x="219.8046891" y="171" width="152.1953109" height="12" fill="#007265"/>
+<path d="M219.8046891 171 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="197" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 2</text>
+<g id="analytic-plane-02">
+<rect x="82.0000000" y="186" width="91.3457730" height="12" fill="#c15a2d"/>
+<rect x="173.3457730" y="186" width="198.6542270" height="12" fill="#007265"/>
+<path d="M173.3457730 186 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="212" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 3</text>
+<g id="analytic-plane-03">
+<rect x="82.0000000" y="201" width="40.1409402" height="12" fill="#c15a2d"/>
+<rect x="122.1409402" y="201" width="249.8590598" height="12" fill="#007265"/>
+<path d="M122.1409402 201 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="227" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 0</text>
+<g id="analytic-plane-10">
+<rect x="82.0000000" y="216" width="144.3805364" height="12" fill="#c15a2d"/>
+<rect x="226.3805364" y="216" width="145.6194636" height="12" fill="#007265"/>
+<path d="M226.3805364 216 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="242" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 1</text>
+<g id="analytic-plane-11">
+<rect x="82.0000000" y="231" width="92.5540534" height="12" fill="#c15a2d"/>
+<rect x="174.5540534" y="231" width="197.4459466" height="12" fill="#007265"/>
+<path d="M174.5540534 231 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="257" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 2</text>
+<g id="analytic-plane-12">
+<rect x="82.0000000" y="246" width="67.1945652" height="12" fill="#c15a2d"/>
+<rect x="149.1945652" y="246" width="222.8054348" height="12" fill="#007265"/>
+<path d="M149.1945652 246 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="272" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 3</text>
+<g id="analytic-plane-13">
+<rect x="82.0000000" y="261" width="83.5465553" height="12" fill="#c15a2d"/>
+<rect x="165.5465553" y="261" width="206.4534447" height="12" fill="#007265"/>
+<path d="M165.5465553 261 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="287" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 0</text>
+<g id="analytic-plane-20">
+<rect x="82.0000000" y="276" width="68.2833865" height="12" fill="#c15a2d"/>
+<rect x="150.2833865" y="276" width="221.7166135" height="12" fill="#007265"/>
+<path d="M150.2833865 276 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="302" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 1</text>
+<g id="analytic-plane-21">
+<rect x="82.0000000" y="291" width="171.0841158" height="12" fill="#c15a2d"/>
+<rect x="253.0841158" y="291" width="118.9158842" height="12" fill="#007265"/>
+<path d="M253.0841158 291 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="317" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 2</text>
+<g id="analytic-plane-22">
+<rect x="82.0000000" y="306" width="111.0000423" height="12" fill="#c15a2d"/>
+<rect x="193.0000423" y="306" width="178.9999577" height="12" fill="#007265"/>
+<path d="M193.0000423 306 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="332" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 3</text>
+<g id="analytic-plane-23">
+<rect x="82.0000000" y="321" width="175.3907600" height="12" fill="#c15a2d"/>
+<rect x="257.3907600" y="321" width="114.6092400" height="12" fill="#007265"/>
+<path d="M257.3907600 321 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="347" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 0</text>
+<g id="analytic-plane-30">
+<rect x="82.0000000" y="336" width="37.5497285" height="12" fill="#c15a2d"/>
+<rect x="119.5497285" y="336" width="252.4502715" height="12" fill="#007265"/>
+<path d="M119.5497285 336 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="362" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 1</text>
+<g id="analytic-plane-31">
+<rect x="82.0000000" y="351" width="74.5748207" height="12" fill="#c15a2d"/>
+<rect x="156.5748207" y="351" width="215.4251793" height="12" fill="#007265"/>
+<path d="M156.5748207 351 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="377" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 2</text>
+<g id="analytic-plane-32">
+<rect x="82.0000000" y="366" width="260.8205625" height="12" fill="#c15a2d"/>
+<rect x="342.8205625" y="366" width="29.1794375" height="12" fill="#007265"/>
+<path d="M342.8205625 366 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="392" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 3</text>
+<g id="analytic-plane-33">
+<rect x="82.0000000" y="381" width="50.4755035" height="12" fill="#c15a2d"/>
+<rect x="132.4755035" y="381" width="239.5244965" height="12" fill="#007265"/>
+<path d="M132.4755035 381 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="82" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">0</text>
+<text x="140" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">2</text>
+<text x="198" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">4</text>
+<path d="M198 152 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="227" y="412" font-size="13" text-anchor="middle" font-weight="700" fill="#18323b">5</text>
+<text x="256" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">6</text>
+<path d="M256 152 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="314" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">8</text>
+<text x="372" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">10</text>
+<text x="82" y="458" font-size="16" text-anchor="start" font-weight="700" fill="#18323b">Off-plane lights</text>
+<text x="71" y="484" font-size="12" text-anchor="end" font-weight="700" fill="#18323b">0, 0</text>
+<g id="analytic-outside-00">
+<rect x="82.0000000" y="473" width="56.7169657" height="12" fill="#c15a2d"/>
+<rect x="138.7169657" y="473" width="233.2830343" height="12" fill="#007265"/>
+<path d="M138.7169657 473 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="499" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 1</text>
+<g id="analytic-outside-01">
+<rect x="82.0000000" y="488" width="141.7526105" height="12" fill="#c15a2d"/>
+<rect x="223.7526105" y="488" width="148.2473895" height="12" fill="#007265"/>
+<path d="M223.7526105 488 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="514" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 2</text>
+<g id="analytic-outside-02">
+<rect x="82.0000000" y="503" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="71" y="529" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 3</text>
+<g id="analytic-outside-03">
+<rect x="82.0000000" y="518" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="71" y="544" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 0</text>
+<g id="analytic-outside-10">
+<rect x="82.0000000" y="533" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="71" y="559" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 1</text>
+<g id="analytic-outside-11">
+<rect x="82.0000000" y="548" width="47.2445437" height="12" fill="#c15a2d"/>
+<rect x="129.2445437" y="548" width="242.7554563" height="12" fill="#007265"/>
+<path d="M129.2445437 548 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="574" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 2</text>
+<g id="analytic-outside-12">
+<rect x="82.0000000" y="563" width="57.8335819" height="12" fill="#c15a2d"/>
+<rect x="139.8335819" y="563" width="232.1664181" height="12" fill="#007265"/>
+<path d="M139.8335819 563 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="589" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 3</text>
+<g id="analytic-outside-13">
+<rect x="82.0000000" y="578" width="66.7205665" height="12" fill="#c15a2d"/>
+<rect x="148.7205665" y="578" width="223.2794335" height="12" fill="#007265"/>
+<path d="M148.7205665 578 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="604" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 0</text>
+<g id="analytic-outside-20">
+<rect x="82.0000000" y="593" width="42.4708149" height="12" fill="#c15a2d"/>
+<rect x="124.4708149" y="593" width="247.5291851" height="12" fill="#007265"/>
+<path d="M124.4708149 593 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="619" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 1</text>
+<g id="analytic-outside-21">
+<rect x="82.0000000" y="608" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="71" y="634" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 2</text>
+<g id="analytic-outside-22">
+<rect x="82.0000000" y="623" width="83.5520521" height="12" fill="#c15a2d"/>
+<rect x="165.5520521" y="623" width="206.4479479" height="12" fill="#007265"/>
+<path d="M165.5520521 623 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="649" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 3</text>
+<g id="analytic-outside-23">
+<rect x="82.0000000" y="638" width="43.8008359" height="12" fill="#c15a2d"/>
+<rect x="125.8008359" y="638" width="246.1991641" height="12" fill="#007265"/>
+<path d="M125.8008359 638 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="664" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 0</text>
+<g id="analytic-outside-30">
+<rect x="82.0000000" y="653" width="54.3150976" height="12" fill="#c15a2d"/>
+<rect x="136.3150976" y="653" width="235.6849024" height="12" fill="#007265"/>
+<path d="M136.3150976 653 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="679" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 1</text>
+<g id="analytic-outside-31">
+<rect x="82.0000000" y="668" width="78.2030496" height="12" fill="#c15a2d"/>
+<rect x="160.2030496" y="668" width="211.7969504" height="12" fill="#007265"/>
+<path d="M160.2030496 668 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="694" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 2</text>
+<g id="analytic-outside-32">
+<rect x="82.0000000" y="683" width="172.2238770" height="12" fill="#c15a2d"/>
+<rect x="254.2238770" y="683" width="117.7761230" height="12" fill="#007265"/>
+<path d="M254.2238770 683 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="71" y="709" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 3</text>
+<g id="analytic-outside-33">
+<rect x="82.0000000" y="698" width="125.3432676" height="12" fill="#c15a2d"/>
+<rect x="207.3432676" y="698" width="164.6567324" height="12" fill="#007265"/>
+<path d="M207.3432676 698 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="82" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">0</text>
+<text x="140" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">2</text>
+<text x="198" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">4</text>
+<path d="M198 469 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="227" y="729" font-size="13" text-anchor="middle" font-weight="700" fill="#18323b">5</text>
+<text x="256" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">6</text>
+<path d="M256 469 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="314" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">8</text>
+<text x="372" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">10</text>
+<text x="595" y="112" font-size="21" text-anchor="middle" font-weight="700" fill="#18323b">Table</text>
+<text x="452" y="141" font-size="16" text-anchor="start" font-weight="700" fill="#18323b">In-plane lights</text>
+<text x="441" y="167" font-size="12" text-anchor="end" font-weight="700" fill="#18323b">0, 0</text>
+<g id="table-plane-00">
+<rect x="452.0000000" y="156" width="27.3222825" height="12" fill="#c15a2d"/>
+<rect x="479.3222825" y="156" width="262.6777175" height="12" fill="#007265"/>
+<path d="M479.3222825 156 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="182" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 1</text>
+<g id="table-plane-01">
+<rect x="452.0000000" y="171" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="441" y="197" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 2</text>
+<g id="table-plane-02">
+<rect x="452.0000000" y="186" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="441" y="212" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 3</text>
+<g id="table-plane-03">
+<rect x="452.0000000" y="201" width="103.1433681" height="12" fill="#c15a2d"/>
+<rect x="555.1433681" y="201" width="186.8566319" height="12" fill="#007265"/>
+<path d="M555.1433681 201 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="227" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 0</text>
+<g id="table-plane-10">
+<rect x="452.0000000" y="216" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="441" y="242" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 1</text>
+<g id="table-plane-11">
+<rect x="452.0000000" y="231" width="104.3753639" height="12" fill="#c15a2d"/>
+<rect x="556.3753639" y="231" width="185.6246361" height="12" fill="#007265"/>
+<path d="M556.3753639 231 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="257" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 2</text>
+<g id="table-plane-12">
+<rect x="452.0000000" y="246" width="105.9648553" height="12" fill="#c15a2d"/>
+<rect x="557.9648553" y="246" width="184.0351447" height="12" fill="#007265"/>
+<path d="M557.9648553 246 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="272" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 3</text>
+<g id="table-plane-13">
+<rect x="452.0000000" y="261" width="57.9873350" height="12" fill="#c15a2d"/>
+<rect x="509.9873350" y="261" width="232.0126650" height="12" fill="#007265"/>
+<path d="M509.9873350 261 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="287" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 0</text>
+<g id="table-plane-20">
+<rect x="452.0000000" y="276" width="59.5122483" height="12" fill="#c15a2d"/>
+<rect x="511.5122483" y="276" width="230.4877517" height="12" fill="#007265"/>
+<path d="M511.5122483 276 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="302" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 1</text>
+<g id="table-plane-21">
+<rect x="452.0000000" y="291" width="94.0393487" height="12" fill="#c15a2d"/>
+<rect x="546.0393487" y="291" width="195.9606513" height="12" fill="#007265"/>
+<path d="M546.0393487 291 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="317" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 2</text>
+<g id="table-plane-22">
+<rect x="452.0000000" y="306" width="44.6086320" height="12" fill="#c15a2d"/>
+<rect x="496.6086320" y="306" width="245.3913680" height="12" fill="#007265"/>
+<path d="M496.6086320 306 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="332" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 3</text>
+<g id="table-plane-23">
+<rect x="452.0000000" y="321" width="111.1467257" height="12" fill="#c15a2d"/>
+<rect x="563.1467257" y="321" width="178.8532743" height="12" fill="#007265"/>
+<path d="M563.1467257 321 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="347" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 0</text>
+<g id="table-plane-30">
+<rect x="452.0000000" y="336" width="41.7600933" height="12" fill="#c15a2d"/>
+<rect x="493.7600933" y="336" width="248.2399067" height="12" fill="#007265"/>
+<path d="M493.7600933 336 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="362" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 1</text>
+<g id="table-plane-31">
+<rect x="452.0000000" y="351" width="51.4499304" height="12" fill="#c15a2d"/>
+<rect x="503.4499304" y="351" width="238.5500696" height="12" fill="#007265"/>
+<path d="M503.4499304 351 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="377" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 2</text>
+<g id="table-plane-32">
+<rect x="452.0000000" y="366" width="53.3717671" height="12" fill="#c15a2d"/>
+<rect x="505.3717671" y="366" width="236.6282329" height="12" fill="#007265"/>
+<path d="M505.3717671 366 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="392" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 3</text>
+<g id="table-plane-33">
+<rect x="452.0000000" y="381" width="115.9410414" height="12" fill="#c15a2d"/>
+<rect x="567.9410414" y="381" width="174.0589586" height="12" fill="#007265"/>
+<path d="M567.9410414 381 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="452" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">0</text>
+<text x="510" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">2</text>
+<text x="568" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">4</text>
+<path d="M568 152 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="597" y="412" font-size="13" text-anchor="middle" font-weight="700" fill="#18323b">5</text>
+<text x="626" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">6</text>
+<path d="M626 152 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="684" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">8</text>
+<text x="742" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">10</text>
+<text x="452" y="458" font-size="16" text-anchor="start" font-weight="700" fill="#18323b">Off-plane lights</text>
+<text x="441" y="484" font-size="12" text-anchor="end" font-weight="700" fill="#18323b">0, 0</text>
+<g id="table-outside-00">
+<rect x="452.0000000" y="473" width="53.1074050" height="12" fill="#c15a2d"/>
+<rect x="505.1074050" y="473" width="236.8925950" height="12" fill="#007265"/>
+<path d="M505.1074050 473 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="499" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 1</text>
+<g id="table-outside-01">
+<rect x="452.0000000" y="488" width="146.0967639" height="12" fill="#c15a2d"/>
+<rect x="598.0967639" y="488" width="143.9032361" height="12" fill="#007265"/>
+<path d="M598.0967639 488 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="514" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 2</text>
+<g id="table-outside-02">
+<rect x="452.0000000" y="503" width="5.4130706" height="12" fill="#c15a2d"/>
+<rect x="457.4130706" y="503" width="264.6290863" height="12" fill="#007265"/>
+<rect x="722.0421569" y="503" width="19.9578431" height="12" fill="#c15a2d"/>
+<path d="M457.4130706 503 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M722.0421569 503 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="529" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 3</text>
+<g id="table-outside-03">
+<rect x="452.0000000" y="518" width="39.4820228" height="12" fill="#c15a2d"/>
+<rect x="491.4820228" y="518" width="164.6541482" height="12" fill="#007265"/>
+<rect x="656.1361710" y="518" width="85.8638290" height="12" fill="#c15a2d"/>
+<path d="M491.4820228 518 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M656.1361710 518 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="544" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 0</text>
+<g id="table-outside-10">
+<rect x="452.0000000" y="533" width="19.7807375" height="12" fill="#c15a2d"/>
+<rect x="471.7807375" y="533" width="270.2192625" height="12" fill="#007265"/>
+<path d="M471.7807375 533 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="559" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 1</text>
+<g id="table-outside-11">
+<rect x="452.0000000" y="548" width="151.9964948" height="12" fill="#c15a2d"/>
+<rect x="603.9964948" y="548" width="138.0035052" height="12" fill="#007265"/>
+<path d="M603.9964948 548 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="574" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 2</text>
+<g id="table-outside-12">
+<rect x="452.0000000" y="563" width="65.9510574" height="12" fill="#c15a2d"/>
+<rect x="517.9510574" y="563" width="224.0489426" height="12" fill="#007265"/>
+<path d="M517.9510574 563 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="589" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 3</text>
+<g id="table-outside-13">
+<rect x="452.0000000" y="578" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="441" y="604" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 0</text>
+<g id="table-outside-20">
+<rect x="452.0000000" y="593" width="290.0000000" height="12" fill="#c15a2d"/>
+</g>
+<text x="441" y="619" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 1</text>
+<g id="table-outside-21">
+<rect x="452.0000000" y="608" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="441" y="634" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 2</text>
+<g id="table-outside-22">
+<rect x="452.0000000" y="623" width="143.7511596" height="12" fill="#c15a2d"/>
+<rect x="595.7511596" y="623" width="146.2488404" height="12" fill="#007265"/>
+<path d="M595.7511596 623 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="649" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 3</text>
+<g id="table-outside-23">
+<rect x="452.0000000" y="638" width="41.7750105" height="12" fill="#c15a2d"/>
+<rect x="493.7750105" y="638" width="228.1702793" height="12" fill="#007265"/>
+<rect x="721.9452898" y="638" width="20.0547102" height="12" fill="#c15a2d"/>
+<path d="M493.7750105 638 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M721.9452898 638 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="664" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 0</text>
+<g id="table-outside-30">
+<rect x="452.0000000" y="653" width="38.1595036" height="12" fill="#c15a2d"/>
+<rect x="490.1595036" y="653" width="251.8404964" height="12" fill="#007265"/>
+<path d="M490.1595036 653 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="679" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 1</text>
+<g id="table-outside-31">
+<rect x="452.0000000" y="668" width="68.0211851" height="12" fill="#c15a2d"/>
+<rect x="520.0211851" y="668" width="221.9788149" height="12" fill="#007265"/>
+<path d="M520.0211851 668 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="694" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 2</text>
+<g id="table-outside-32">
+<rect x="452.0000000" y="683" width="6.6102710" height="12" fill="#c15a2d"/>
+<rect x="458.6102710" y="683" width="283.3897290" height="12" fill="#007265"/>
+<path d="M458.6102710 683 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="441" y="709" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 3</text>
+<g id="table-outside-33">
+<rect x="452.0000000" y="698" width="38.7341204" height="12" fill="#c15a2d"/>
+<rect x="490.7341204" y="698" width="201.5220302" height="12" fill="#007265"/>
+<rect x="692.2561507" y="698" width="49.7438493" height="12" fill="#c15a2d"/>
+<path d="M490.7341204 698 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M692.2561507 698 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="452" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">0</text>
+<text x="510" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">2</text>
+<text x="568" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">4</text>
+<path d="M568 469 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="597" y="729" font-size="13" text-anchor="middle" font-weight="700" fill="#18323b">5</text>
+<text x="626" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">6</text>
+<path d="M626 469 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="684" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">8</text>
+<text x="742" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">10</text>
+<text x="965" y="112" font-size="21" text-anchor="middle" font-weight="700" fill="#18323b">Neural</text>
+<text x="822" y="141" font-size="16" text-anchor="start" font-weight="700" fill="#18323b">In-plane lights</text>
+<text x="811" y="167" font-size="12" text-anchor="end" font-weight="700" fill="#18323b">0, 0</text>
+<g id="neural-plane-00">
+<rect x="822.0000000" y="156" width="19.9825785" height="12" fill="#c15a2d"/>
+<rect x="841.9825785" y="156" width="265.0938201" height="12" fill="#007265"/>
+<rect x="1107.0763986" y="156" width="4.9236014" height="12" fill="#c15a2d"/>
+<path d="M841.9825785 156 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M1107.0763986 156 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="182" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 1</text>
+<g id="neural-plane-01">
+<rect x="822.0000000" y="171" width="127.9554638" height="12" fill="#c15a2d"/>
+<rect x="949.9554638" y="171" width="162.0445362" height="12" fill="#007265"/>
+<path d="M949.9554638 171 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="197" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 2</text>
+<g id="neural-plane-02">
+<rect x="822.0000000" y="186" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="811" y="212" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 3</text>
+<g id="neural-plane-03">
+<rect x="822.0000000" y="201" width="56.6534767" height="12" fill="#c15a2d"/>
+<rect x="878.6534767" y="201" width="233.3465233" height="12" fill="#007265"/>
+<path d="M878.6534767 201 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="227" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 0</text>
+<g id="neural-plane-10">
+<rect x="822.0000000" y="216" width="65.1948234" height="12" fill="#c15a2d"/>
+<rect x="887.1948234" y="216" width="224.8051766" height="12" fill="#007265"/>
+<path d="M887.1948234 216 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="242" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 1</text>
+<g id="neural-plane-11">
+<rect x="822.0000000" y="231" width="142.1890309" height="12" fill="#c15a2d"/>
+<rect x="964.1890309" y="231" width="147.8109691" height="12" fill="#007265"/>
+<path d="M964.1890309 231 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="257" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 2</text>
+<g id="neural-plane-12">
+<rect x="822.0000000" y="246" width="120.3975150" height="12" fill="#c15a2d"/>
+<rect x="942.3975150" y="246" width="169.6024850" height="12" fill="#007265"/>
+<path d="M942.3975150 246 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="272" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 3</text>
+<g id="neural-plane-13">
+<rect x="822.0000000" y="261" width="88.2962403" height="12" fill="#c15a2d"/>
+<rect x="910.2962403" y="261" width="201.7037597" height="12" fill="#007265"/>
+<path d="M910.2962403 261 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="287" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 0</text>
+<g id="neural-plane-20">
+<rect x="822.0000000" y="276" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="811" y="302" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 1</text>
+<g id="neural-plane-21">
+<rect x="822.0000000" y="291" width="186.4973387" height="12" fill="#c15a2d"/>
+<rect x="1008.4973387" y="291" width="103.5026613" height="12" fill="#007265"/>
+<path d="M1008.4973387 291 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="317" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 2</text>
+<g id="neural-plane-22">
+<rect x="822.0000000" y="306" width="77.8517249" height="12" fill="#c15a2d"/>
+<rect x="899.8517249" y="306" width="212.1482751" height="12" fill="#007265"/>
+<path d="M899.8517249 306 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="332" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 3</text>
+<g id="neural-plane-23">
+<rect x="822.0000000" y="321" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="811" y="347" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 0</text>
+<g id="neural-plane-30">
+<rect x="822.0000000" y="336" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="811" y="362" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 1</text>
+<g id="neural-plane-31">
+<rect x="822.0000000" y="351" width="23.6315498" height="12" fill="#c15a2d"/>
+<rect x="845.6315498" y="351" width="266.3684502" height="12" fill="#007265"/>
+<path d="M845.6315498 351 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="377" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 2</text>
+<g id="neural-plane-32">
+<rect x="822.0000000" y="366" width="60.8654144" height="12" fill="#c15a2d"/>
+<rect x="882.8654144" y="366" width="229.1345856" height="12" fill="#007265"/>
+<path d="M882.8654144 366 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="392" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 3</text>
+<g id="neural-plane-33">
+<rect x="822.0000000" y="381" width="112.3983231" height="12" fill="#c15a2d"/>
+<rect x="934.3983231" y="381" width="177.6016769" height="12" fill="#007265"/>
+<path d="M934.3983231 381 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="822" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">0</text>
+<text x="880" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">2</text>
+<text x="938" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">4</text>
+<path d="M938 152 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="967" y="412" font-size="13" text-anchor="middle" font-weight="700" fill="#18323b">5</text>
+<text x="996" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">6</text>
+<path d="M996 152 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="1054" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">8</text>
+<text x="1112" y="412" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">10</text>
+<text x="822" y="458" font-size="16" text-anchor="start" font-weight="700" fill="#18323b">Off-plane lights</text>
+<text x="811" y="484" font-size="12" text-anchor="end" font-weight="700" fill="#18323b">0, 0</text>
+<g id="neural-outside-00">
+<rect x="822.0000000" y="473" width="51.7243007" height="12" fill="#c15a2d"/>
+<rect x="873.7243007" y="473" width="238.2756993" height="12" fill="#007265"/>
+<path d="M873.7243007 473 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="499" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 1</text>
+<g id="neural-outside-01">
+<rect x="822.0000000" y="488" width="113.6254618" height="12" fill="#c15a2d"/>
+<rect x="935.6254618" y="488" width="176.3745382" height="12" fill="#007265"/>
+<path d="M935.6254618 488 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="514" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 2</text>
+<g id="neural-outside-02">
+<rect x="822.0000000" y="503" width="15.5353352" height="12" fill="#c15a2d"/>
+<rect x="837.5353352" y="503" width="210.4696345" height="12" fill="#007265"/>
+<rect x="1048.0049698" y="503" width="63.9950302" height="12" fill="#c15a2d"/>
+<path d="M837.5353352 503 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M1048.0049698 503 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="529" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">0, 3</text>
+<g id="neural-outside-03">
+<rect x="822.0000000" y="518" width="8.5986218" height="12" fill="#c15a2d"/>
+<rect x="830.5986218" y="518" width="272.1861190" height="12" fill="#007265"/>
+<rect x="1102.7847407" y="518" width="9.2152593" height="12" fill="#c15a2d"/>
+<path d="M830.5986218 518 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M1102.7847407 518 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="544" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 0</text>
+<g id="neural-outside-10">
+<rect x="822.0000000" y="533" width="290.0000000" height="12" fill="#007265"/>
+</g>
+<text x="811" y="559" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 1</text>
+<g id="neural-outside-11">
+<rect x="822.0000000" y="548" width="274.0858909" height="12" fill="#c15a2d"/>
+<rect x="1096.0858909" y="548" width="15.9141091" height="12" fill="#007265"/>
+<path d="M1096.0858909 548 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="574" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 2</text>
+<g id="neural-outside-12">
+<rect x="822.0000000" y="563" width="105.9941021" height="12" fill="#c15a2d"/>
+<rect x="927.9941021" y="563" width="184.0058979" height="12" fill="#007265"/>
+<path d="M927.9941021 563 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="589" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">1, 3</text>
+<g id="neural-outside-13">
+<rect x="822.0000000" y="578" width="133.1250617" height="12" fill="#c15a2d"/>
+<rect x="955.1250617" y="578" width="156.8749383" height="12" fill="#007265"/>
+<path d="M955.1250617 578 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="604" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 0</text>
+<g id="neural-outside-20">
+<rect x="822.0000000" y="593" width="184.5044765" height="12" fill="#c15a2d"/>
+<rect x="1006.5044765" y="593" width="105.4955235" height="12" fill="#007265"/>
+<path d="M1006.5044765 593 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="619" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 1</text>
+<g id="neural-outside-21">
+<rect x="822.0000000" y="608" width="69.6267000" height="12" fill="#c15a2d"/>
+<rect x="891.6267000" y="608" width="220.3733000" height="12" fill="#007265"/>
+<path d="M891.6267000 608 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="634" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 2</text>
+<g id="neural-outside-22">
+<rect x="822.0000000" y="623" width="71.4471409" height="12" fill="#c15a2d"/>
+<rect x="893.4471409" y="623" width="218.5528591" height="12" fill="#007265"/>
+<path d="M893.4471409 623 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="649" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">2, 3</text>
+<g id="neural-outside-23">
+<rect x="822.0000000" y="638" width="290.0000000" height="12" fill="#c15a2d"/>
+</g>
+<text x="811" y="664" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 0</text>
+<g id="neural-outside-30">
+<rect x="822.0000000" y="653" width="49.9465546" height="12" fill="#c15a2d"/>
+<rect x="871.9465546" y="653" width="236.9786847" height="12" fill="#007265"/>
+<rect x="1108.9252393" y="653" width="3.0747607" height="12" fill="#c15a2d"/>
+<path d="M871.9465546 653 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+<path d="M1108.9252393 653 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="679" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 1</text>
+<g id="neural-outside-31">
+<rect x="822.0000000" y="668" width="38.8331136" height="12" fill="#c15a2d"/>
+<rect x="860.8331136" y="668" width="251.1668864" height="12" fill="#007265"/>
+<path d="M860.8331136 668 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="694" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 2</text>
+<g id="neural-outside-32">
+<rect x="822.0000000" y="683" width="42.5122997" height="12" fill="#c15a2d"/>
+<rect x="864.5122997" y="683" width="247.4877003" height="12" fill="#007265"/>
+<path d="M864.5122997 683 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="811" y="709" font-size="12" text-anchor="end" font-weight="400" fill="#18323b">3, 3</text>
+<g id="neural-outside-33">
+<rect x="822.0000000" y="698" width="36.3057539" height="12" fill="#c15a2d"/>
+<rect x="858.3057539" y="698" width="253.6942461" height="12" fill="#007265"/>
+<path d="M858.3057539 698 v12" stroke="#fcfbf6" stroke-width="1.2"/>
+</g>
+<text x="822" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">0</text>
+<text x="880" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">2</text>
+<text x="938" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">4</text>
+<path d="M938 469 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="967" y="729" font-size="13" text-anchor="middle" font-weight="700" fill="#18323b">5</text>
+<text x="996" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">6</text>
+<path d="M996 469 v246" stroke="#122936" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="1054" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">8</text>
+<text x="1112" y="729" font-size="13" text-anchor="middle" font-weight="400" fill="#18323b">10</text>
+<text x="30" y="778" font-size="16" text-anchor="start" font-weight="400" fill="#18323b">Horizontal axis shows square width in millimetres. Each row is one texture offset (x, y).</text>
+<text x="30" y="807" font-size="15" text-anchor="start" font-weight="400" fill="#18323b">White ticks locate ties. Narrow intervals and nearby roots can overlap at this scale.</text>
+</g>
+</svg>
