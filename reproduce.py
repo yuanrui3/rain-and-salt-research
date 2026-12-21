@@ -51,7 +51,7 @@ def compare_lines(actual, expected, name):
             raise ValueError(f'{name} exact reproduction failed')
         return
     if name in ('availability/results.txt', 'surveys/results.txt', 'drying/results.txt', 'memory/separation.txt',
-                'availability/boundary.txt', 'contact/witness.txt', 'contact/gaps.txt',
+                'availability/boundary.txt', 'contact/witness.txt', 'contact/rounded.txt', 'contact/gaps.txt',
                 'interaction/carryover.txt', 'interaction/balance.txt', 'interaction/derived.txt',
                 'interaction/pairing.txt',
                 'observability/shared.txt',
@@ -571,6 +571,12 @@ def main():
         execute(work, 'contact/compare.py', report='contact/results.txt')
         execute(work, 'contact/figure.py', report='contact/support.svg')
         execute(work, 'contact/test_witness.py', report='contact/witness.txt')
+        execute(work, 'contact/test_resolution.py')
+        execute(work, 'contact/test_status_sets.py')
+        execute(work, 'contact/test_rounded_archive.py')
+        execute(work, 'contact/rounded.py', report='contact/rounded.txt')
+        execute(work, 'contact/audit_rounded.py')
+        execute(work, 'contact/test_resolution_report.py')
         execute(work, 'contact/test_class_risk.py')
         execute(work, 'contact/test_zone_box.py')
         execute(work, 'contact/test_zones.py')
