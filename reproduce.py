@@ -764,6 +764,7 @@ def main():
         execute(work, 'spill/audit_smoothing.py')
         execute(work, 'spill/hinge_figure.py', report='spill/hinge.svg')
         execute(work, 'spill/test_hinge_summary.py')
+        execute(work, 'spill/test_concavity.py')
         execute(work, 'trampling/test_readout.py')
         execute(work, 'trampling/report_readout.py', report='trampling/readout.txt')
         execute(work, 'trampling/check_readout.py')

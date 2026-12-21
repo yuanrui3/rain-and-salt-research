@@ -166,6 +166,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can slope geometry improve the normal bound? | [Product and chord](spill/ChordResults.md) | `python spill/report_chord.py` |
 | Does the drift ranking hold for a family of roughness laws? | [Quadratic laws](spill/RankingResults.md) | `python spill/report_ranking.py` |
 | Can moving one bend reverse the ranking? | [Single change of slope](spill/HingeResults.md) | `python spill/report_hinge.py` |
+| Can the slope decrease many times? | [Water histories and materials](spill/README.md) and [concavity protocol](spill/ConcavityPlan.md) | `python spill/test_concavity.py` |
 | Which reference helps the two ice materials? | [Readout results](trampling/Readout.md) | `python trampling/check_readout.py` |
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
