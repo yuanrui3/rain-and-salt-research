@@ -123,6 +123,8 @@ Each pair also contributed to training the corrections for three other folds. Wh
 
 [Matching the same splits across precisions](fold-choice/Precision.md) showed that rounding reversed both material comparisons in 11 of 32 alternative splits. Eight went from greater drift to less drift in both channels, and three went the other way. In two other splits only one channel reversed. This retrospective count describes how sensitive the ranking was to storage precision. It leaves the accuracy of each fit open.
 
+The two changes of precision each reversed both rankings in 11 alternatives. [Only five splits belonged to both sets](frost-code/Paths.md). In those five, the higher training weight increased both drifts with continuous frost, decreased both with eight bits and increased both again with seven bits.
+
 Even a reduction in both physical coordinates need not survive their combination. The higher penalty reduced thickness and rime drift separately in seven alternative splits. In [four of those seven](state-metric/Results.md), the mean product of their signed drifts rose enough to increase drift in a positive weighted average of the two scaled coordinates. This diagnostic precedes the actual frost conversion.
 
 #### The material curve and lighting determine what survives

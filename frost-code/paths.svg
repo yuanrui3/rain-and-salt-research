@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="540" viewBox="0 0 1240 540" role="img">
+  <title>Drift rankings for the same fits at three frost precisions</title>
+  <desc>Arrows indicate more or less drift at the higher weight. The two transitions reversed both rankings on the same splits 6, 15, 20, 21, 22.</desc>
+  <rect x="0" y="0" width="1240" height="540" fill="#fcfbf7" />
+  <text x="24" y="39" font-size="27" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start" fill="#153342">Both rankings reversed twice on 5 of 32 alternative splits</text>
+  <text x="24" y="71" font-size="18" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">Read down each column. The training split stays fixed as the frost input changes.</text>
+  <text x="24" y="106" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start" fill="#a3401f">▲ More drift at the higher weight</text>
+  <text x="337" y="106" font-size="16" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start" fill="#006859">▼ Less drift at the higher weight</text>
+  <text x="655" y="106" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">00   Original split</text>
+  <text x="24" y="149" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">Split</text>
+  <text x="24" y="183" font-size="19" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start" fill="#153342">Roughness</text>
+  <text x="24" y="217" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">Continuous</text>
+  <text x="24" y="251" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">8 bits</text>
+  <text x="24" y="285" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">7 bits</text>
+  <text x="24" y="335" font-size="19" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start" fill="#153342">Shading normals</text>
+  <text x="24" y="369" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">Continuous</text>
+  <text x="24" y="403" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">8 bits</text>
+  <text x="24" y="437" font-size="16" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">7 bits</text>
+  <rect x="188" y="125" width="30" height="335" fill="#dfeaf1" />
+  <text x="203" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">00</text>
+  <polygon points="203,203 195,217 211,217" fill="#a3401f" id="split-0-0-0" />
+  <polygon points="203,237 195,251 211,251" fill="#a3401f" id="split-0-0-1" />
+  <polygon points="203,271 195,285 211,285" fill="#a3401f" id="split-0-0-2" />
+  <polygon points="203,355 195,369 211,369" fill="#a3401f" id="split-0-1-0" />
+  <polygon points="203,389 195,403 211,403" fill="#a3401f" id="split-0-1-1" />
+  <polygon points="203,423 195,437 211,437" fill="#a3401f" id="split-0-1-2" />
+  <rect x="231" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="246" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">01</text>
+  <polygon points="246,203 238,217 254,217" fill="#a3401f" id="split-1-0-0" />
+  <polygon points="246,237 238,251 254,251" fill="#a3401f" id="split-1-0-1" />
+  <polygon points="246,271 238,285 254,285" fill="#a3401f" id="split-1-0-2" />
+  <polygon points="246,355 238,369 254,369" fill="#a3401f" id="split-1-1-0" />
+  <polygon points="246,389 238,403 254,403" fill="#a3401f" id="split-1-1-1" />
+  <polygon points="246,423 238,437 254,437" fill="#a3401f" id="split-1-1-2" />
+  <rect x="262" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="277" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">02</text>
+  <polygon points="277,203 269,217 285,217" fill="#a3401f" id="split-2-0-0" />
+  <polygon points="277,237 269,251 285,251" fill="#a3401f" id="split-2-0-1" />
+  <polygon points="277,271 269,285 285,285" fill="#a3401f" id="split-2-0-2" />
+  <polygon points="277,355 269,369 285,369" fill="#a3401f" id="split-2-1-0" />
+  <polygon points="277,389 269,403 285,403" fill="#a3401f" id="split-2-1-1" />
+  <polygon points="277,423 269,437 285,437" fill="#a3401f" id="split-2-1-2" />
+  <rect x="293" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="308" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">03</text>
+  <polygon points="308,203 300,217 316,217" fill="#a3401f" id="split-3-0-0" />
+  <polygon points="308,237 300,251 316,251" fill="#a3401f" id="split-3-0-1" />
+  <polygon points="308,271 300,285 316,285" fill="#a3401f" id="split-3-0-2" />
+  <polygon points="308,355 300,369 316,369" fill="#a3401f" id="split-3-1-0" />
+  <polygon points="308,389 300,403 316,403" fill="#a3401f" id="split-3-1-1" />
+  <polygon points="308,423 300,437 316,437" fill="#a3401f" id="split-3-1-2" />
+  <rect x="324" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="339" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">04</text>
+  <polygon points="339,203 331,217 347,217" fill="#a3401f" id="split-4-0-0" />
+  <polygon points="339,237 331,251 347,251" fill="#a3401f" id="split-4-0-1" />
+  <polygon points="339,271 331,285 347,285" fill="#a3401f" id="split-4-0-2" />
+  <polygon points="339,355 331,369 347,369" fill="#a3401f" id="split-4-1-0" />
+  <polygon points="339,389 331,403 347,403" fill="#a3401f" id="split-4-1-1" />
+  <polygon points="339,423 331,437 347,437" fill="#a3401f" id="split-4-1-2" />
+  <rect x="355" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="370" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">09</text>
+  <polygon points="370,203 362,217 378,217" fill="#a3401f" id="split-9-0-0" />
+  <polygon points="370,237 362,251 378,251" fill="#a3401f" id="split-9-0-1" />
+  <polygon points="370,271 362,285 378,285" fill="#a3401f" id="split-9-0-2" />
+  <polygon points="370,355 362,369 378,369" fill="#a3401f" id="split-9-1-0" />
+  <polygon points="370,389 362,403 378,403" fill="#a3401f" id="split-9-1-1" />
+  <polygon points="370,423 362,437 378,437" fill="#a3401f" id="split-9-1-2" />
+  <rect x="386" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="401" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">10</text>
+  <polygon points="401,203 393,217 409,217" fill="#a3401f" id="split-10-0-0" />
+  <polygon points="401,237 393,251 409,251" fill="#a3401f" id="split-10-0-1" />
+  <polygon points="401,271 393,285 409,285" fill="#a3401f" id="split-10-0-2" />
+  <polygon points="401,355 393,369 409,369" fill="#a3401f" id="split-10-1-0" />
+  <polygon points="401,389 393,403 409,403" fill="#a3401f" id="split-10-1-1" />
+  <polygon points="401,423 393,437 409,437" fill="#a3401f" id="split-10-1-2" />
+  <rect x="417" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="432" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">13</text>
+  <polygon points="432,203 424,217 440,217" fill="#a3401f" id="split-13-0-0" />
+  <polygon points="432,237 424,251 440,251" fill="#a3401f" id="split-13-0-1" />
+  <polygon points="432,271 424,285 440,285" fill="#a3401f" id="split-13-0-2" />
+  <polygon points="432,355 424,369 440,369" fill="#a3401f" id="split-13-1-0" />
+  <polygon points="432,389 424,403 440,403" fill="#a3401f" id="split-13-1-1" />
+  <polygon points="432,423 424,437 440,437" fill="#a3401f" id="split-13-1-2" />
+  <rect x="448" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="463" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">17</text>
+  <polygon points="463,219 455,205 471,205" fill="#006859" id="split-17-0-0" />
+  <polygon points="463,253 455,239 471,239" fill="#006859" id="split-17-0-1" />
+  <polygon points="463,287 455,273 471,273" fill="#006859" id="split-17-0-2" />
+  <polygon points="463,371 455,357 471,357" fill="#006859" id="split-17-1-0" />
+  <polygon points="463,405 455,391 471,391" fill="#006859" id="split-17-1-1" />
+  <polygon points="463,439 455,425 471,425" fill="#006859" id="split-17-1-2" />
+  <rect x="479" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="494" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">18</text>
+  <polygon points="494,203 486,217 502,217" fill="#a3401f" id="split-18-0-0" />
+  <polygon points="494,237 486,251 502,251" fill="#a3401f" id="split-18-0-1" />
+  <polygon points="494,271 486,285 502,285" fill="#a3401f" id="split-18-0-2" />
+  <polygon points="494,355 486,369 502,369" fill="#a3401f" id="split-18-1-0" />
+  <polygon points="494,389 486,403 502,403" fill="#a3401f" id="split-18-1-1" />
+  <polygon points="494,423 486,437 502,437" fill="#a3401f" id="split-18-1-2" />
+  <rect x="510" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="525" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">24</text>
+  <polygon points="525,219 517,205 533,205" fill="#006859" id="split-24-0-0" />
+  <polygon points="525,253 517,239 533,239" fill="#006859" id="split-24-0-1" />
+  <polygon points="525,287 517,273 533,273" fill="#006859" id="split-24-0-2" />
+  <polygon points="525,371 517,357 533,357" fill="#006859" id="split-24-1-0" />
+  <polygon points="525,405 517,391 533,391" fill="#006859" id="split-24-1-1" />
+  <polygon points="525,439 517,425 533,425" fill="#006859" id="split-24-1-2" />
+  <rect x="541" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="556" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">25</text>
+  <polygon points="556,203 548,217 564,217" fill="#a3401f" id="split-25-0-0" />
+  <polygon points="556,237 548,251 564,251" fill="#a3401f" id="split-25-0-1" />
+  <polygon points="556,271 548,285 564,285" fill="#a3401f" id="split-25-0-2" />
+  <polygon points="556,355 548,369 564,369" fill="#a3401f" id="split-25-1-0" />
+  <polygon points="556,389 548,403 564,403" fill="#a3401f" id="split-25-1-1" />
+  <polygon points="556,423 548,437 564,437" fill="#a3401f" id="split-25-1-2" />
+  <rect x="572" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="587" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">27</text>
+  <polygon points="587,203 579,217 595,217" fill="#a3401f" id="split-27-0-0" />
+  <polygon points="587,237 579,251 595,251" fill="#a3401f" id="split-27-0-1" />
+  <polygon points="587,271 579,285 595,285" fill="#a3401f" id="split-27-0-2" />
+  <polygon points="587,355 579,369 595,369" fill="#a3401f" id="split-27-1-0" />
+  <polygon points="587,389 579,403 595,403" fill="#a3401f" id="split-27-1-1" />
+  <polygon points="587,423 579,437 595,437" fill="#a3401f" id="split-27-1-2" />
+  <rect x="603" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="618" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">11</text>
+  <polygon points="618,203 610,217 626,217" fill="#a3401f" id="split-11-0-0" />
+  <polygon points="618,237 610,251 626,251" fill="#a3401f" id="split-11-0-1" />
+  <polygon points="618,271 610,285 626,285" fill="#a3401f" id="split-11-0-2" />
+  <polygon points="618,355 610,369 626,369" fill="#a3401f" id="split-11-1-0" />
+  <polygon points="618,389 610,403 626,403" fill="#a3401f" id="split-11-1-1" />
+  <polygon points="618,439 610,425 626,425" fill="#006859" id="split-11-1-2" />
+  <rect x="634" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="649" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">32</text>
+  <polygon points="649,219 641,205 657,205" fill="#006859" id="split-32-0-0" />
+  <polygon points="649,253 641,239 657,239" fill="#006859" id="split-32-0-1" />
+  <polygon points="649,271 641,285 657,285" fill="#a3401f" id="split-32-0-2" />
+  <polygon points="649,371 641,357 657,357" fill="#006859" id="split-32-1-0" />
+  <polygon points="649,405 641,391 657,391" fill="#006859" id="split-32-1-1" />
+  <polygon points="649,439 641,425 657,425" fill="#006859" id="split-32-1-2" />
+  <rect x="665" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="680" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">07</text>
+  <polygon points="680,203 672,217 688,217" fill="#a3401f" id="split-7-0-0" />
+  <polygon points="680,237 672,251 688,251" fill="#a3401f" id="split-7-0-1" />
+  <polygon points="680,287 672,273 688,273" fill="#006859" id="split-7-0-2" />
+  <polygon points="680,355 672,369 688,369" fill="#a3401f" id="split-7-1-0" />
+  <polygon points="680,389 672,403 688,403" fill="#a3401f" id="split-7-1-1" />
+  <polygon points="680,439 672,425 688,425" fill="#006859" id="split-7-1-2" />
+  <rect x="696" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="711" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">12</text>
+  <polygon points="711,203 703,217 719,217" fill="#a3401f" id="split-12-0-0" />
+  <polygon points="711,237 703,251 719,251" fill="#a3401f" id="split-12-0-1" />
+  <polygon points="711,287 703,273 719,273" fill="#006859" id="split-12-0-2" />
+  <polygon points="711,355 703,369 719,369" fill="#a3401f" id="split-12-1-0" />
+  <polygon points="711,389 703,403 719,403" fill="#a3401f" id="split-12-1-1" />
+  <polygon points="711,439 703,425 719,425" fill="#006859" id="split-12-1-2" />
+  <rect x="727" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="742" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">16</text>
+  <polygon points="742,219 734,205 750,205" fill="#006859" id="split-16-0-0" />
+  <polygon points="742,253 734,239 750,239" fill="#006859" id="split-16-0-1" />
+  <polygon points="742,271 734,285 750,285" fill="#a3401f" id="split-16-0-2" />
+  <polygon points="742,371 734,357 750,357" fill="#006859" id="split-16-1-0" />
+  <polygon points="742,405 734,391 750,391" fill="#006859" id="split-16-1-1" />
+  <polygon points="742,423 734,437 750,437" fill="#a3401f" id="split-16-1-2" />
+  <rect x="758" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="773" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">26</text>
+  <polygon points="773,203 765,217 781,217" fill="#a3401f" id="split-26-0-0" />
+  <polygon points="773,237 765,251 781,251" fill="#a3401f" id="split-26-0-1" />
+  <polygon points="773,287 765,273 781,273" fill="#006859" id="split-26-0-2" />
+  <polygon points="773,355 765,369 781,369" fill="#a3401f" id="split-26-1-0" />
+  <polygon points="773,389 765,403 781,403" fill="#a3401f" id="split-26-1-1" />
+  <polygon points="773,439 765,425 781,425" fill="#006859" id="split-26-1-2" />
+  <rect x="789" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="804" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">30</text>
+  <polygon points="804,219 796,205 812,205" fill="#006859" id="split-30-0-0" />
+  <polygon points="804,253 796,239 812,239" fill="#006859" id="split-30-0-1" />
+  <polygon points="804,271 796,285 812,285" fill="#a3401f" id="split-30-0-2" />
+  <polygon points="804,371 796,357 812,357" fill="#006859" id="split-30-1-0" />
+  <polygon points="804,405 796,391 812,391" fill="#006859" id="split-30-1-1" />
+  <polygon points="804,423 796,437 812,437" fill="#a3401f" id="split-30-1-2" />
+  <rect x="820" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="835" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">08</text>
+  <polygon points="835,219 827,205 843,205" fill="#006859" id="split-8-0-0" />
+  <polygon points="835,237 827,251 843,251" fill="#a3401f" id="split-8-0-1" />
+  <polygon points="835,271 827,285 843,285" fill="#a3401f" id="split-8-0-2" />
+  <polygon points="835,355 827,369 843,369" fill="#a3401f" id="split-8-1-0" />
+  <polygon points="835,389 827,403 843,403" fill="#a3401f" id="split-8-1-1" />
+  <polygon points="835,423 827,437 843,437" fill="#a3401f" id="split-8-1-2" />
+  <rect x="851" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="866" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">14</text>
+  <polygon points="866,219 858,205 874,205" fill="#006859" id="split-14-0-0" />
+  <polygon points="866,253 858,239 874,239" fill="#006859" id="split-14-0-1" />
+  <polygon points="866,271 858,285 874,285" fill="#a3401f" id="split-14-0-2" />
+  <polygon points="866,355 858,369 874,369" fill="#a3401f" id="split-14-1-0" />
+  <polygon points="866,405 858,391 874,391" fill="#006859" id="split-14-1-1" />
+  <polygon points="866,423 858,437 874,437" fill="#a3401f" id="split-14-1-2" />
+  <rect x="882" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="897" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">23</text>
+  <polygon points="897,203 889,217 905,217" fill="#a3401f" id="split-23-0-0" />
+  <polygon points="897,253 889,239 905,239" fill="#006859" id="split-23-0-1" />
+  <polygon points="897,287 889,273 905,273" fill="#006859" id="split-23-0-2" />
+  <polygon points="897,355 889,369 905,369" fill="#a3401f" id="split-23-1-0" />
+  <polygon points="897,405 889,391 905,391" fill="#006859" id="split-23-1-1" />
+  <polygon points="897,439 889,425 905,425" fill="#006859" id="split-23-1-2" />
+  <rect x="913" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="928" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">29</text>
+  <polygon points="928,203 920,217 936,217" fill="#a3401f" id="split-29-0-0" />
+  <polygon points="928,253 920,239 936,239" fill="#006859" id="split-29-0-1" />
+  <polygon points="928,287 920,273 936,273" fill="#006859" id="split-29-0-2" />
+  <polygon points="928,355 920,369 936,369" fill="#a3401f" id="split-29-1-0" />
+  <polygon points="928,405 920,391 936,391" fill="#006859" id="split-29-1-1" />
+  <polygon points="928,439 920,425 936,425" fill="#006859" id="split-29-1-2" />
+  <rect x="944" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="959" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">31</text>
+  <polygon points="959,219 951,205 967,205" fill="#006859" id="split-31-0-0" />
+  <polygon points="959,237 951,251 967,251" fill="#a3401f" id="split-31-0-1" />
+  <polygon points="959,271 951,285 967,285" fill="#a3401f" id="split-31-0-2" />
+  <polygon points="959,371 951,357 967,357" fill="#006859" id="split-31-1-0" />
+  <polygon points="959,389 951,403 967,403" fill="#a3401f" id="split-31-1-1" />
+  <polygon points="959,423 951,437 967,437" fill="#a3401f" id="split-31-1-2" />
+  <rect x="975" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="990" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">05</text>
+  <polygon points="990,219 982,205 998,205" fill="#006859" id="split-5-0-0" />
+  <polygon points="990,237 982,251 998,251" fill="#a3401f" id="split-5-0-1" />
+  <polygon points="990,287 982,273 998,273" fill="#006859" id="split-5-0-2" />
+  <polygon points="990,371 982,357 998,357" fill="#006859" id="split-5-1-0" />
+  <polygon points="990,389 982,403 998,403" fill="#a3401f" id="split-5-1-1" />
+  <polygon points="990,423 982,437 998,437" fill="#a3401f" id="split-5-1-2" />
+  <rect x="1006" y="125" width="30" height="335" fill="#fcfbf7" />
+  <text x="1021" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">19</text>
+  <polygon points="1021,219 1013,205 1029,205" fill="#006859" id="split-19-0-0" />
+  <polygon points="1021,237 1013,251 1029,251" fill="#a3401f" id="split-19-0-1" />
+  <polygon points="1021,287 1013,273 1029,273" fill="#006859" id="split-19-0-2" />
+  <polygon points="1021,371 1013,357 1029,357" fill="#006859" id="split-19-1-0" />
+  <polygon points="1021,389 1013,403 1029,403" fill="#a3401f" id="split-19-1-1" />
+  <polygon points="1021,423 1013,437 1029,437" fill="#a3401f" id="split-19-1-2" />
+  <rect x="1037" y="125" width="30" height="335" fill="#f0f2ef" />
+  <text x="1052" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">28</text>
+  <polygon points="1052,203 1044,217 1060,217" fill="#a3401f" id="split-28-0-0" />
+  <polygon points="1052,253 1044,239 1060,239" fill="#006859" id="split-28-0-1" />
+  <polygon points="1052,287 1044,273 1060,273" fill="#006859" id="split-28-0-2" />
+  <polygon points="1052,355 1044,369 1060,369" fill="#a3401f" id="split-28-1-0" />
+  <polygon points="1052,405 1044,391 1060,391" fill="#006859" id="split-28-1-1" />
+  <polygon points="1052,423 1044,437 1060,437" fill="#a3401f" id="split-28-1-2" />
+  <rect x="1068" y="125" width="30" height="335" fill="#f9e4b8" />
+  <text x="1083" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">06</text>
+  <polygon points="1083,203 1075,217 1091,217" fill="#a3401f" id="split-6-0-0" />
+  <polygon points="1083,253 1075,239 1091,239" fill="#006859" id="split-6-0-1" />
+  <polygon points="1083,271 1075,285 1091,285" fill="#a3401f" id="split-6-0-2" />
+  <polygon points="1083,355 1075,369 1091,369" fill="#a3401f" id="split-6-1-0" />
+  <polygon points="1083,405 1075,391 1091,391" fill="#006859" id="split-6-1-1" />
+  <polygon points="1083,423 1075,437 1091,437" fill="#a3401f" id="split-6-1-2" />
+  <rect x="1099" y="125" width="30" height="335" fill="#f9e4b8" />
+  <text x="1114" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">15</text>
+  <polygon points="1114,203 1106,217 1122,217" fill="#a3401f" id="split-15-0-0" />
+  <polygon points="1114,253 1106,239 1122,239" fill="#006859" id="split-15-0-1" />
+  <polygon points="1114,271 1106,285 1122,285" fill="#a3401f" id="split-15-0-2" />
+  <polygon points="1114,355 1106,369 1122,369" fill="#a3401f" id="split-15-1-0" />
+  <polygon points="1114,405 1106,391 1122,391" fill="#006859" id="split-15-1-1" />
+  <polygon points="1114,423 1106,437 1122,437" fill="#a3401f" id="split-15-1-2" />
+  <rect x="1130" y="125" width="30" height="335" fill="#f9e4b8" />
+  <text x="1145" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">20</text>
+  <polygon points="1145,203 1137,217 1153,217" fill="#a3401f" id="split-20-0-0" />
+  <polygon points="1145,253 1137,239 1153,239" fill="#006859" id="split-20-0-1" />
+  <polygon points="1145,271 1137,285 1153,285" fill="#a3401f" id="split-20-0-2" />
+  <polygon points="1145,355 1137,369 1153,369" fill="#a3401f" id="split-20-1-0" />
+  <polygon points="1145,405 1137,391 1153,391" fill="#006859" id="split-20-1-1" />
+  <polygon points="1145,423 1137,437 1153,437" fill="#a3401f" id="split-20-1-2" />
+  <rect x="1161" y="125" width="30" height="335" fill="#f9e4b8" />
+  <text x="1176" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">21</text>
+  <polygon points="1176,203 1168,217 1184,217" fill="#a3401f" id="split-21-0-0" />
+  <polygon points="1176,253 1168,239 1184,239" fill="#006859" id="split-21-0-1" />
+  <polygon points="1176,271 1168,285 1184,285" fill="#a3401f" id="split-21-0-2" />
+  <polygon points="1176,355 1168,369 1184,369" fill="#a3401f" id="split-21-1-0" />
+  <polygon points="1176,405 1168,391 1184,391" fill="#006859" id="split-21-1-1" />
+  <polygon points="1176,423 1168,437 1184,437" fill="#a3401f" id="split-21-1-2" />
+  <rect x="1192" y="125" width="30" height="335" fill="#f9e4b8" />
+  <text x="1207" y="149" font-size="14" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" fill="#153342">22</text>
+  <polygon points="1207,203 1199,217 1215,217" fill="#a3401f" id="split-22-0-0" />
+  <polygon points="1207,253 1199,239 1215,239" fill="#006859" id="split-22-0-1" />
+  <polygon points="1207,271 1199,285 1215,285" fill="#a3401f" id="split-22-0-2" />
+  <polygon points="1207,355 1199,369 1215,369" fill="#a3401f" id="split-22-1-0" />
+  <polygon points="1207,405 1199,391 1215,391" fill="#006859" id="split-22-1-1" />
+  <polygon points="1207,423 1199,437 1215,437" fill="#a3401f" id="split-22-1-2" />
+  <rect x="24" y="483" width="18" height="18" fill="#f9e4b8" />
+  <text x="53" y="498" font-size="17" font-weight="bold" font-family="Arial, sans-serif" text-anchor="start" fill="#153342">Two reversals in both channels. The final rankings match the continuous ones.</text>
+  <text x="24" y="525" font-size="15" font-weight="normal" font-family="Arial, sans-serif" text-anchor="start" fill="#496275">All columns reuse 164 synthetic storm pairs. Arrows compare stability across update schedules.</text>
+</svg>

@@ -75,6 +75,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does this material carry a direction between visits? | [Registered material](materials/ice.py) and [readout check](normal-geometry/test_frame.py) | `python normal-geometry/test_frame.py` |
 | Can a smaller frost code preserve a weather contrast? | [Endpoint test](frost-code/Results.md) and [signed response](frost-code/SignedResults.md) | `python frost-code/score.py` and `python frost-code/signed.py` |
 | Does a bound on one signed response protect a drift comparison? | [Seven-bit drift comparison](frost-code/DriftResults.md) | `python frost-code/drift.py` |
+| Which splits reversed twice? | [The same splits at three precisions](frost-code/Paths.md) | `python frost-code/test_paths.py` |
 | Can equal state shifts change the material contrast? | [Finite grid](penalties/Equal.md) | `python penalties/grid.py` and `python penalties/verify_grid.py` |
 | Can two orders of the same weather actually produce such shifts? | [Two orders of a clear night](reachable/Results.md) | `python reachable/experiment.py` |
 | How much does shared motion contribute to frost drift? | [Cancellation between contributions](drift-terms/Results.md) | `python drift-terms/measure.py` |
@@ -193,6 +194,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does one alignment favour a material at both times? | [Joint rankings on the synthetic film](shared-shift/Results.md) | `python shared-shift/study.py` |
 | What if the two axes of registration error are dependent? | [Fixed marginal distributions and joint wins](registration-law/Results.md) | `python registration-law/calibrate.py` |
 | Did the object lift, the trace expire or the effect disappear? | [Contact evidence checks](contact/Evidence.md) | `python contact/test_witness.py` |
+| Can rounded contact readings identify when a mark faded? | [Resolution protocol](contact/ResolutionPlan.md) | Pending |
 | Can a missing visit conceal a rebound? | [Possible loss intervals](contact/Intervals.md) | `python contact/test_gaps.py` |
 | Could relief alone change the light response? | [Slope uncertainty](contact/Relief.md) | `python contact/test_slopes.py` |
 | Do different light pairs agree? | [One normal and one diffuse gain](contact/Opposed.md) | `python contact/test_paired.py` |

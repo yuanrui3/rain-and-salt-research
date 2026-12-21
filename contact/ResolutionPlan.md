@@ -1,0 +1,17 @@
+# When can rounding move the last observed contact effect?
+
+A small error in a height measurement can change a threshold decision. If that decision moves the last resolved sample, a recorded disappearance time can change even though contact and storage are identical. We ask which conclusions the [existing synthetic record](Evidence.md) supports when we retain only rounded heights. Publish this design before computing the new outcomes. The original exact result remains the reference.
+
+## What changes
+
+Use only the ordinary invented ample-storage hit and miss from [the original fixture](Witness.md). Validate the full record and its witnesses before rounding. Keep the original contact, release, eviction and recording windows. The estimand is the observed response on the ample branch. We are not inferring timing from a cache or using a physical sensor. This exercise concerns an observer who receives only the two height series and the observation window, with a certified zero baseline through second 1. All other facts about the hidden trajectory, including whether it declines monotonically, are unavailable to that observer.
+
+Work in integer micrometres. Round the two level series separately to the nearest multiple of q, with half steps rounded toward positive infinity. Use q = 1, 2, 4, 8 and 16 micrometres. The primary case is q = 4 and a window ending at second 12. Also report every common window ending at seconds 4 through 11. Retain exact baseline equality. Assume no other linkage across samples or branches and allow signed levels relative to a datum. Explicitly verify that the original levels lie in their own preimages. Do not round the difference before encoding.
+
+## What counts as an answer
+
+Use the exact [three-sample rule](Witness.md), including its strict threshold of 10 micrometres, rebound reset, follow-up, censoring and never-resolved categories. For each reading, determine which resolution flags are consistent with its two bins. Find every attainable final outcome over these flag sequences. Return the set itself, including holes and mixed categories. A unique answer requires a singleton equal to the original exact outcome. The primary question is whether that happens at four micrometres with all observations. A negative result stays negative regardless of the other windows. For comparison, also run the rule directly on the rounded series and report when that result agrees with the original despite uncertainty. Every window with a nonsingleton set must supply two concrete integer histories with the same rounded readings and different outcomes.
+
+## Checks and limits
+
+Use two independent methods. One intersects the integer interval of differences with the resolved and unresolved regions, then tests each candidate last resolved index and the never-resolved case. The second enumerates integer pairs inside each bin separately, then every possible flag sequence, applying the existing decision function. Re-encode each witness, confirm baseline consistency and require both methods to agree exactly on every set. Test invented boundary ties, negative values, a possible rebound, forced censoring, never resolved and separated possible brackets before reading fixture results. Withhold interpretation on disagreement. Do not count the windows as independent trials, infer a probability over compatible histories, or extrapolate beyond monitoring. This measures information lost in a supplied record, not physical disappearance or evidence of an actual game failure.

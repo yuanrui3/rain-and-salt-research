@@ -45,7 +45,8 @@ def compare_lines(actual, expected, name):
                 'rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
-                'spill/hinge.svg', 'spill/drops.svg', 'staf/visits.svg', 'fold-choice/precision.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
+                'spill/hinge.svg', 'spill/drops.svg', 'staf/visits.svg', 'fold-choice/precision.svg', 'frost-code/paths.svg',
+                'spill/datum.txt', 'acquisition/phase.svg'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -369,6 +370,8 @@ def main():
         execute(work, 'frost-code/drift.py', report='frost-code/drift.txt')
         execute(work, 'frost-code/audit_drift.py')
         execute(work, 'frost-code/test_drift_report.py')
+        execute(work, 'frost-code/paths.py', report='frost-code/paths.svg')
+        execute(work, 'frost-code/test_paths.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
         execute(work, 'penalties/verify_grid.py')
