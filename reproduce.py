@@ -577,6 +577,7 @@ def main():
         execute(work, 'contact/rounded.py', report='contact/rounded.txt')
         execute(work, 'contact/audit_rounded.py')
         execute(work, 'contact/test_resolution_report.py')
+        execute(work, 'contact/test_between.py')
         execute(work, 'contact/test_class_risk.py')
         execute(work, 'contact/test_zone_box.py')
         execute(work, 'contact/test_zones.py')

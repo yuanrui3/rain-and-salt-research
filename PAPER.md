@@ -315,6 +315,8 @@ In a [separate synthetic contact check](contact/Evidence.md), the object lifted 
 
 [Rounding the hit and miss heights](contact/ResolutionResults.md) gave the original decision in all 45 combinations of spacing and observation window. Two matches concealed ambiguity. At 16 µm spacing, the readings through second 12 were compatible with loss between seconds 8 and 9, loss between 9 and 10, or right censoring. The planned four-micrometre test uniquely recovered the original bracket. All windows reused one invented trace.
 
+A [continuous-time check](contact/Between.md) asks what can happen between observations. Given only two exact zeros one second apart and a response bounded in rate by K µm/s, the largest compatible magnitude is K/2 µm. At K = 20 this just meets the 10 µm threshold. At K = 24 a hidden excursion is possible. These illustrative upper bounds cannot be inferred from quiet readings.
+
 The pond, exposure, windshield and contact studies answer different questions. Their separate synthetic samples cannot establish end-to-end performance. A [separate recurrent correction](transition/README.md) improved rime but increased weather-order error on 128 development pairs. We retain the physical solver and the fitted material as controls. No result here establishes a learned advantage in a game, transfer to natural ice or a perceptible difference in motion.
 
 The reference determines which changes count as errors. A material can faithfully render a change that the solver should never have introduced. Conversely, sequential lighting can make a changing surface look tilted even when it is flat. We examine both effects and the limits of the available field and laboratory observations in [the measurement checks](Appendices.md#e-measurement).
