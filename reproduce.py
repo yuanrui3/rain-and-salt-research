@@ -34,7 +34,7 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt',
+    if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt', 'hodge/visit.svg',
                 'hodge/profile.txt', 'hodge/offsets.txt', 'hodge/offsets.svg', 'hodge/swaps.svg',
                 'hodge/reencode.txt',
                 'split/inventory.txt', 'split/counts.txt', 'split/design.svg', 'split/resolution.txt',
@@ -121,7 +121,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('hodge/pair_light.txt','hodge/pair_light_decisions.txt'):
         atol, rtol = 3e-14, 0.
-    if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt','hodge/decoder.txt'):
+    if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt','hodge/decoder.txt','hodge/visit.txt'):
         atol, rtol = 2e-14, 0.
     if name in ('hodge/rank.txt','hodge/swap.txt'):
         atol, rtol = 1e-17, 0.
@@ -454,6 +454,15 @@ def main():
         execute(work, 'hodge/test_visit_stream.py')
         execute(work, 'hodge/test_visit_boundary.py')
         execute(work, 'hodge/test_visit_score.py')
+        execute(work, 'hodge/test_visit_identity.py')
+        execute(work, 'hodge/test_visit_example.py')
+        execute(work, 'hodge/test_visit_lattice.py')
+        execute(work, 'hodge/test_visit_verify.py')
+        execute(work, 'hodge/test_visit_table.py')
+        execute(work, 'hodge/visit_score.py', report='hodge/visit.txt')
+        execute(work, 'hodge/visit_verify.py')
+        execute(work, 'hodge/visit_figure.py', report='hodge/visit.svg')
+        execute(work, 'hodge/test_visit_report.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')
