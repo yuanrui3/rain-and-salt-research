@@ -138,6 +138,10 @@ Even a reading that separates those histories at every fixed setting can fit eit
 
 When only intervals at saved times are known, [one feasible interpolation](return-grid/Centre.md) attains a worst-case error of half the widest range at the requested times. This holds for nonincreasing histories with or without convexity. Taking the midpoint separately at each time can violate convexity. In a [retrospective check of measured track volumes](return-grid/Results.md), separate midpoints violated convexity on one plot. For the actual measurements, the worst individual discrepancy accounted for the entire extra tolerance needed to fit all intermediate surveys together on each plot.
 
+### The difference between tracking grains and revisiting sites
+
+A surface site can also change which grain it contains. [Neiderbach et al.](https://arxiv.org/pdf/2207.02897#page=8) fitted the outward and upward displacements of sand grains by their starting radius. In a [hypothetical continuous sheet](transport/Results.md) using their power fit, the grain reaching 7.5 cm started 2.12 mm closer to the impact. Treating the fitted rise as a height at the original coordinates gave a tilt of 2.355°. Moving each grain and accounting for the change in spacing gave 3.011°. At five other sampled sites the choice between the two published fits mattered more than this coordinate correction. The observed tracks do not establish a continuous sheet or calibrated normals.
+
 ### Observations between wheel passes
 
 Observation spacing alone can hide a discrepancy. In a [field survey of repeated wheel passes](traffic/README.md), the LKT plot's measured surface volume never increased at ten-pass checkpoints. Between passes 25 and 30 it rose by 8 L. A nonincreasing curve needs at least 3.5 L of extra tolerance per observation after allowing for printed precision. This concerns measurement schedules. It cannot identify a physical cause or test a solver.

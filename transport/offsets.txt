@@ -1,0 +1,9 @@
+cm offset_-0.3 nominal offset_+0.3 changed_power changed_exponential
+7.5 unsupported transport/transport transport/transport 0 0
+8.0 transport/transport fit/transport fit/fit 1 1
+9.0 fit/fit fit/fit fit/fit 0 0
+10.0 fit/fit fit/fit fit/fit 0 0
+11.0 fit/fit fit/fit fit/fit 0 0
+12.0 fit/fit fit/fit fit/fit 0 0
+13.0 fit/fit fit/fit fit/fit 0 0
+13.5 fit/fit transport/transport fit/fit 1 1

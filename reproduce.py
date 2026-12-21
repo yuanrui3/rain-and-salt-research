@@ -35,6 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt',
+                'transport/sheet.txt', 'transport/site.svg', 'transport/offsets.txt',
                 'selector/positions.svg', 'selector/allocation.txt',
                 'rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
@@ -509,6 +510,12 @@ def main():
         execute(work, 'contact/track.py', report='contact/track.txt')
         execute(work, 'contact/wheel_scan.py', report='contact/wheel_scan.txt')
         execute(work, 'contact/test_wheel_scan.py')
+        execute(work, 'transport/test_sheet.py')
+        execute(work, 'transport/sheet.py', report='transport/sheet.txt')
+        execute(work, 'transport/offsets.py', report='transport/offsets.txt')
+        execute(work, 'transport/view.py', report='transport/site.svg')
+        execute(work, 'transport/precision.py')
+        execute(work, 'transport/test_report.py')
         execute(work, 'contact/lag.py', report='contact/lag.txt')
         execute(work, 'contact/test_lag.py')
         execute(work, 'contact/test_timing.py', report='contact/timing.txt')

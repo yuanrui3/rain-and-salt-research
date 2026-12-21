@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title desc">
+<title id="title">A fixed site receives a grain from closer to the impact</title>
+<desc id="desc">Illustration at 7.5 cm using the power fit, alongside eight comparisons of ignoring transport and switching fits. The sand sheet is hypothetical.</desc>
+<rect width="1080" height="528" fill="white"/>
+<text x="26" y="38" fill="#173745" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">A grain moves. The measurement site stays fixed.</text>
+<text x="26" y="68" fill="#49616e" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Calculated from two published displacement fits. The continuous sand sheet is an assumption.</text>
+<text x="26" y="115" fill="#173745" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">At 7.5 cm from impact</text>
+<text x="26" y="142" fill="#49616e" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Power fit · schematic distances</text>
+<path d="M40 201 L405 201" fill="none" stroke="#49616e" stroke-width="1"/>
+<path d="M308 177 L308 225" fill="none" stroke="#49616e" stroke-width="1"/>
+<path d="M93 201 L308 201" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M298 194 L308 201" fill="none" stroke="#006d67" stroke-width="3"/>
+<path d="M298 208 L308 201" fill="none" stroke="#006d67" stroke-width="3"/>
+<circle cx="93" cy="201" r="5.5" fill="#006d67"/>
+<text x="93" y="230" fill="#006d67" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">7.288 cm</text>
+<text x="93" y="250" fill="#49616e" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">Grain starts</text>
+<text x="316" y="248" fill="#49616e" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">Fixed site</text>
+<text x="201" y="187" fill="#006d67" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">2.12 mm</text>
+<text x="26" y="304" fill="#173745" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">How far does the normal tilt?</text>
+<text x="26" y="340" fill="#173745" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Read the original grid</text>
+<path d="M221 334 L315.18096556 334" fill="none" stroke="#49616e" stroke-width="8"/>
+<text x="415" y="340" fill="#173745" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">2.355°</text>
+<text x="26" y="380" fill="#173745" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Move the grain only</text>
+<path d="M221 374 L327.34759392 374" fill="none" stroke="#49616e" stroke-width="8"/>
+<text x="415" y="380" fill="#173745" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">2.659°</text>
+<text x="26" y="420" fill="#173745" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Also adjust spacing</text>
+<path d="M221 414 L341.45672336 414" fill="none" stroke="#006d67" stroke-width="8"/>
+<text x="415" y="420" fill="#173745" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">3.011°</text>
+<path d="M444 94 L444 456" fill="none" stroke="#dae4e5" stroke-width="1"/>
+<text x="472" y="115" fill="#173745" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">Difference in tilt at the same final site</text>
+<circle cx="478" cy="143" r="5.5" fill="#006d67"/>
+<text x="489" y="148" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Omit motion, power</text>
+<circle cx="676" cy="143" r="5.5" fill="#ab4c18"/>
+<text x="687" y="148" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Omit motion, exp.</text>
+<circle cx="848" cy="143" r="5.5" fill="#5e4e92"/>
+<text x="859" y="148" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Change fit</text>
+<path d="M556 190.0 L1047 190.0" fill="none" stroke="#dae4e5" stroke-width="1"/>
+<text x="544" y="195.0" fill="#49616e" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">1°</text>
+<path d="M556 240.0 L1047 240.0" fill="none" stroke="#dae4e5" stroke-width="1"/>
+<text x="544" y="245.0" fill="#49616e" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">0.1°</text>
+<path d="M556 290.0 L1047 290.0" fill="none" stroke="#dae4e5" stroke-width="1"/>
+<text x="544" y="295.0" fill="#49616e" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">0.01°</text>
+<path d="M556 340.0 L1047 340.0" fill="none" stroke="#dae4e5" stroke-width="1"/>
+<text x="544" y="345.0" fill="#49616e" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">0.001°</text>
+<path d="M556 390.0 L1047 390.0" fill="none" stroke="#dae4e5" stroke-width="1"/>
+<text x="544" y="395.0" fill="#49616e" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">0.0001°</text>
+<circle cx="565" cy="199.125" r="5.5" fill="#006d67"/>
+<circle cx="578" cy="200.194" r="5.5" fill="#ab4c18"/>
+<circle cx="591" cy="222.79" r="5.5" fill="#5e4e92"/>
+<text x="578" y="417" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">7.5</text>
+<circle cx="629" cy="214.118" r="5.5" fill="#006d67"/>
+<circle cx="642" cy="211.541" r="5.5" fill="#ab4c18"/>
+<circle cx="655" cy="212.705" r="5.5" fill="#5e4e92"/>
+<text x="642" y="417" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">8</text>
+<circle cx="693" cy="239.947" r="5.5" fill="#006d67"/>
+<circle cx="706" cy="233.305" r="5.5" fill="#ab4c18"/>
+<circle cx="719" cy="215.22" r="5.5" fill="#5e4e92"/>
+<text x="706" y="417" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">9</text>
+<circle cx="757" cy="262.174" r="5.5" fill="#006d67"/>
+<circle cx="770" cy="254.346" r="5.5" fill="#ab4c18"/>
+<circle cx="783" cy="224.322" r="5.5" fill="#5e4e92"/>
+<text x="770" y="417" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">10</text>
+<circle cx="821" cy="281.911" r="5.5" fill="#006d67"/>
+<circle cx="834" cy="274.988" r="5.5" fill="#ab4c18"/>
+<circle cx="847" cy="236.749" r="5.5" fill="#5e4e92"/>
+<text x="834" y="417" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">11</text>
+<circle cx="885" cy="299.751" r="5.5" fill="#006d67"/>
+<circle cx="898" cy="295.401" r="5.5" fill="#ab4c18"/>
+<circle cx="911" cy="253.511" r="5.5" fill="#5e4e92"/>
+<text x="898" y="417" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">12</text>
+<circle cx="949" cy="316.07" r="5.5" fill="#006d67"/>
+<circle cx="962" cy="315.678" r="5.5" fill="#ab4c18"/>
+<circle cx="975" cy="282.986" r="5.5" fill="#5e4e92"/>
+<text x="962" y="417" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">13</text>
+<circle cx="1013" cy="323.742" r="5.5" fill="#006d67"/>
+<circle cx="1026" cy="325.784" r="5.5" fill="#ab4c18"/>
+<circle cx="1039" cy="364.146" r="5.5" fill="#5e4e92"/>
+<text x="1026" y="417" fill="#173745" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">13.5</text>
+<text x="801" y="446" fill="#49616e" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">Sites by radius (cm), equally spaced · log angle axis</text>
+<path d="M26 465 L1050 465" fill="none" stroke="#dae4e5" stroke-width="1"/>
+<text x="26" y="497" fill="#173745" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">At 8 cm the two fits disagree about which difference is larger. At 13.5 cm all three differences are below 0.003°.</text>
+</svg>
