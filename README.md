@@ -124,7 +124,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Which grid alignments preserve all labels? | [Rounding results](memory/PhaseResults.md) | `python memory/test_phase_report.py` |
 | Which defrost errors survive a new table? | [Arrival grid results](memory/RecoveryResults.md) | `python memory/test_recovery_report.py` |
 | How much do identical fitting labels leave undecided? | [Threshold placement results](memory/SlackResults.md) | `python memory/test_slack_report.py` |
-| Do equivalent fitting codes minimize the same shading errors? | [Forecast sensitivity protocol](memory/TransferPlan.md) | `python memory/test_transfer.py` |
+| Do equivalent fitting codes minimize the same shading errors? | [Forecast sensitivity results](memory/TransferResults.md) | `python memory/test_transfer_report.py` |
 | How well do the codes predict action responses? | [Fold-excluded forecasts](forecast/README.md) | `python forecast/study.py` and `python forecast/audit.py` |
 | Does the frost reading help once order is known? | [Matched input controls](chronology/README.md) | `python chronology/study_controls.py` |
 | How reliable must the order flag be? | [Paired flag errors](flag-reliability/Results.md) | `python flag-reliability/reliability.py` |
@@ -262,6 +262,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can neighbouring errors reverse a lighting comparison? | [Spatial error results](hodge/CoherenceResults.md) | `python hodge/test_coherence_report.py` |
 | Can choosing texture indices from normals alone improve lighting? | [Footprint results](hodge/RefineResults.md) | `python hodge/test_refine_report.py` |
 | Does the same texture win over a range of footprint widths? | [Width results](hodge/WidthResults.md) | `python hodge/test_width_report.py` |
+| What is the trade-off at fixed texture size? | [Compression research note](article/Footprint.md) | `python article/test_footprint.py` |
 | Can identical bytes give different normals? | [Separating the payload and the decoder](hodge/DecoderResults.md) | `python hodge/decoder_cross.py` and `python hodge/decoder_audit.py` |
 | Does coding the normal change help after shading? | [Paired lighting results](hodge/PairLightResults.md) and [diffuse controls](hodge/DiffuseControl.md) | `python hodge/pair_light_score.py` and `python hodge/pair_light_audit.py` |
 | Can saving a preview change the later stamp? | [Recording schedules and a failed rounding check](hodge/VisitPlan.md) | `python hodge/test_visit_boundary.py` and `python hodge/test_visit_score.py` |
