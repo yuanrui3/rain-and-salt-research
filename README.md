@@ -72,6 +72,8 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does the normal comparison depend on the frame? | [Transport bounds](normal-geometry/README.md) and [fitted results](normal-geometry/Results.md) | `python normal-geometry/score.py` |
 | Can a time skip lose a direction when the normal returns? | [Closed paths and the orientation budget](normal-geometry/Loop.md) | `python normal-geometry/test_loop.py` |
 | How do tilt and turn limits change that budget? | [A path bound and its failed first estimate](normal-geometry/Cap.md) | `python normal-geometry/test_cap.py` |
+| Does this material carry a direction between visits? | [Registered material](materials/ice.py) and [readout check](normal-geometry/test_frame.py) | `python normal-geometry/test_frame.py` |
+| Can a smaller frost code preserve a weather contrast? | [Weather-order protocol](frost-code/Plan.md) and [coverage bound](frost-code/Coverage.md) | `python frost-code/test_coverage.py` |
 | Can equal state shifts change the material contrast? | [Finite grid](penalties/Equal.md) | `python penalties/grid.py` and `python penalties/verify_grid.py` |
 | Can two orders of the same weather actually produce such shifts? | [Two orders of a clear night](reachable/Results.md) | `python reachable/experiment.py` |
 | How much does shared motion contribute to frost drift? | [Cancellation between contributions](drift-terms/Results.md) | `python drift-terms/measure.py` |
