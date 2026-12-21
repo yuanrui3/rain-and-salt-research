@@ -364,6 +364,7 @@ def main():
         execute(work, 'frost-code/test_stream.py')
         execute(work, 'frost-code/signed.py', report='frost-code/signed.txt')
         execute(work, 'frost-code/test_signed_report.py')
+        execute(work, 'frost-code/test_drift_bound.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
         execute(work, 'penalties/verify_grid.py')
@@ -970,6 +971,7 @@ def main():
         execute(work, 'article/schedule.py', report='article/schedule.txt')
         execute(work, 'article/test_schedule_text.py')
         execute(work, 'article/test_traces.py')
+        execute(work, 'article/test_memory.py')
     print('All CPU checks passed.')
 
 

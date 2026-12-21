@@ -44,6 +44,29 @@ An [independent check from pooled and omitted RMS values](penalties/Archive.md) 
 
 ![Of the 67 pairs with lower thickness drift, 47 tied on both material drifts with eight-bit frost. With continuous frost, both material drifts fell in 28 pairs and rose in 26.](penalties/paired.svg)
 
+### What a stored reading can replace
+
+The pond experiment involves three different questions about memory. The stored values needed to shade the current patch need not determine the future physical state. A mark carried by a moving frame would introduce a third question, but the registered material here carries no such mark.
+
+**Shading the same patch.** The [registered material](shelter/check.py) takes frost, coverage, surface coordinates and a fixed detail seed. A [replay](normal-geometry/test_frame.py) repeated all 256 byte inputs under three masks at 16 sites. After intervening calls, both the analytic and neural readouts reproduced their original outputs exactly. Earlier events affect the result through the supplied inputs.
+
+**Preserving a difference.** The actual frost packing rule uses only indices 0 through 217. Holding coverage fixed between the original and decoded input, we measured worst errors over all sites and masks. A [coverage bound](frost-code/Coverage.md) puts each maximum at full coverage. For both materials, the [ordered integer codes](frost-code/Results.md) needed 218, 73 and 32 bins at endpoint tolerances of 1/510, 1/255 and 2/255. Uniform bins matched those counts.
+
+The [direct test](frost-code/SignedResults.md) asks for the signed response at tolerance 1/255. For any distinct even inputs, some output at some site differed by more than that amount under full coverage. A shared decoder that received the same label for both would erase the difference. This proves the lower bound of 109 labels even without an ordering assumption. Reconstructing each odd index as its even predecessor bounded signed roughness error by 0.002423 and signed normal error by 0.001190 for both materials. The seven-bit code applies independently to each reading. A joint code for a pair of visits lies outside this test.
+
+**Advancing the physical state.** The [constructed collision](frost-code/test_state.py) begins with rime fraction 0.8 and stored coverage, thickness and frost bytes (255, 41, 173) on both branches. A common half hour removes 56/85 mm of ice from both. The resulting bytes are (218, 24, 81) and (220, 25, 82). A predictor given just the common initial bytes and forcing must miss at least one branch. This ambiguity precedes the seven-bit encoding.
+
+### When a moving frame would require extra memory
+
+The transported comparison in §3.1 aligns two signed tilts along a specified short arc. Incrementally transporting a directional mark between visits would be a different operation. A [closed path of normals](normal-geometry/Loop.md) can leave such a mark rotated when the normal returns to its original direction. The following budgets are for invented paths, a known mark length, a length-preserving decoder and less than 1% relative vector error. They count only the residual orientation.
+
+* **9 bits** cover any final twist.
+* **5 bits** cover twenty triangular excursions from vertical with a 10° tilt limit.
+* **7 bits** cover sixty steps starting and ending at vertical with a 10° tilt limit.
+* **4 bits** cover those sixty steps if each turn is at most 2°.
+
+For the last case, bounding each edge separately failed to establish that four bits suffice. [Tracking feasible tilt through the path](normal-geometry/Cap.md) bounded the twist by 0.159304 radians. An explicit family of paths ruled out three bits. These costs do not apply to the fixed pond material.
+
 ### Tracing the change back to frost
 
 **Why did continuous frost drift rise?** A [decomposition of the same predictions](drift-terms/Results.md) separates changes in the physical contrast from shifts shared by the two histories. Before coverage, the two squared contributions together fell by 9.25 × 10⁻⁹. They also cancelled each other less. The cross term rose by 17.82 × 10⁻⁹, leaving a net increase of 8.58 × 10⁻⁹ in mean squared drift. With reference coverage, the squares alone already increased. Both overall increases reversed when pair 30 was omitted from scoring.

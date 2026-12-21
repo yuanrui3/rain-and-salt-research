@@ -1,0 +1,21 @@
+# Does a bound on signed shading error protect the drift comparison?
+
+The [signed test](SignedResults.md) concerns one subtraction. The [pond comparison](../fold-choice/Plan.md) takes two subtractions and then compares two RMS values. The seven-bit code could satisfy the first specification and still change the answer to the second question. We have seen the eight-bit results and the error bounds. Publish this protocol before computing any seven-bit storm scores.
+
+## One question and fixed controls
+
+On the original four folds, does discarding the low bit of the frost index preserve the direction of the higher-minus-lower drift comparison for **both** roughness and shading normals? Repeat on all 32 previously inspected alternative fold assignments as a sensitivity check. Separate the original from the alternatives. The assignments share the same 164 training pairs, so do not treat them as repeated samples. No new storm or test group, refitting choice, calibration or code search.
+
+Keep [the original fits](../fold-choice/score.py), all sites, both schedules, both orders, reference mask, fixed material phase and the original three-dimensional normal score. Reproduce the archived eight-bit rows as the control. For the compressed replay replace each predicted frost byte i by 2 floor(i/2) before evaluating the same neural material. Do not change the physical state, mask or spacing between sites. Use an independent label for each branch. Do not save and reload a physical state through the code.
+
+For each assignment and each material channel, record the RMS drift of main and both under each precision and the difference (both minus main). As in the original study, call a difference above 10⁻⁹ an increase, one below −10⁻⁹ a decrease and the rest a tie. The primary check passes only if each original strict direction remains strict and unchanged. For the 32 alternatives report the complete direction transitions, including ties, and counts changing neither, one or both directions. A tie defeats strict preservation. Keep a failed result. This comparison cannot change the original six-fit decision.
+
+## Why the direct guarantee is insufficient on its own
+
+Let e be an upper bound on the norm of the error of one signed response at any site. A schedule difference changes by at most 2e. Applying the reverse triangle inequality in the weighted Euclidean norm over all pairs and sites, the change in an RMS drift is at most 2e. Hence a gap between two RMS drifts can move by at most 4e. A strict ordering is certified when the eight-bit absolute gap exceeds 4e + 10⁻⁹. Use the unrounded neural roughness range and twice the neural normal chord from the signed calculation, with 10⁻¹² added to each for printed precision. Report whether these bounds certify any rows. A failed certificate leaves the actual ordering open.
+
+## Checks before interpretation
+
+Verify the 33 assignment digests, 164 row identities, fold membership, original arm labels and eight-bit drift scores against the [archive](../fold-choice/scores.txt). Use the existing independent fitting checks, including the three original cross-fit replays for assignments 0, 1 and 32. Require exact byte agreement. Decode both by clearing the low bit and by an actual [packed stream](test_stream.py). Check reference masks and input bytes, including unchanged and clear sites. Use the independent material reconstruction in [audit.py](audit.py) at full coverage with the actual gates applied before normalizing. Compare every output to the ordinary readout within 10⁻¹² absolute.
+
+Independently reduce the four response cells with schedule-first and weather-first subtraction. Require RMS values and gaps to agree to 10⁻¹² absolute, including the archived eight-bit rows, and all direction labels to agree exactly. Check every per-site signed error against e and each change of gap against 4e with 10⁻¹² arithmetic slack. Withhold interpretation on a failed check. First use invented cases that preserve and reverse a ranking under a common error bound, give a numerical tie, and detect a branch swap or a changed byte. Report limitations even when every comparison passes. This test measures a ranking on fixed synthetic data. It does not measure visual quality or generalization.
