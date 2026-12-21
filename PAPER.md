@@ -349,7 +349,7 @@ In [12 additional pairs with different weather durations](acquisition/WindowResu
 
 A decisive test needs independent material measurements, verified correspondence during camera motion and observations of real contact. The [prospective protocol](PROTOCOL.md) compares ordinary, fitted and learned shading at the same physical state before varying the state predictor. If ordinary shading matches the learned material on held-out lights, motion and blind comparisons, the neural component has no demonstrated benefit. The [supplement](SUPPLEMENT.md) records failures, coverage and contact checks, source limitations and the remaining measurements.
 
-A [planned angular compression test](snow-code/Plan.md) asks how much of the measured snow response can be shared across views. We separate exact feasibility from the error after storing the curve and its coefficients in half precision. These measurements constrain a lookup table at sampled directions only.
+In a [retrospective compression test](snow-code/Results.md), one angular curve with a separate offset and gain for each of nine snow sweeps could reproduce all 63 red reflectances within 2%. The half-precision table took 46 bytes with 1.825% maximum relative error, compared with 126 bytes and 0.030% for direct storage. At 1%, even exact arithmetic could not fit one shared curve. Separate curves for the three specimens worked in exact arithmetic, but our rounding choice missed the target for one specimen. This measures representation at the sampled angles only.
 
 ## Reproducibility
 
