@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<title>Which spatial products change the ranking?</title>
+<desc>Sixteen texture placements share one scale. A dark line tracks the original corner. Positive values favour Chart and negative values favour Linear.</desc>
+<rect width="1000" height="560" fill="#fcfbf6"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#162f39">
+<text x="32" y="42" text-anchor="start" font-size="25" fill="#162f39" font-weight="700">Which spatial products change the ranking?</text>
+<text x="32" y="74" text-anchor="start" font-size="17" fill="#162f39" font-weight="400">Difference in mean squared response error × 1,000,000     ·     Linear minus Chart</text>
+<text x="32" y="113" text-anchor="start" font-size="16" fill="#162f39" font-weight="700">Original corner</text>
+<text x="210" y="113" text-anchor="start" font-size="16" fill="#627c88" font-weight="400">15 other placements</text>
+<text x="500" y="113" text-anchor="start" font-size="16" fill="#a23e11" font-weight="700">Above zero favours Chart</text>
+<text x="756" y="113" text-anchor="start" font-size="16" fill="#00635b" font-weight="700">Below favours Linear</text>
+<path d="M102 430.0 H940" stroke="#d8dfdb" stroke-width="1"/>
+<text x="88" y="435.0" text-anchor="end" font-size="14" fill="#162f39" font-weight="400">-8</text>
+<path d="M102 361.5 H940" stroke="#d8dfdb" stroke-width="1"/>
+<text x="88" y="366.5" text-anchor="end" font-size="14" fill="#162f39" font-weight="400">-4</text>
+<path d="M102 293.0 H940" stroke="#596b70" stroke-width="2"/>
+<text x="88" y="298.0" text-anchor="end" font-size="14" fill="#162f39" font-weight="400">0</text>
+<path d="M102 224.5 H940" stroke="#d8dfdb" stroke-width="1"/>
+<text x="88" y="229.5" text-anchor="end" font-size="14" fill="#162f39" font-weight="400">4</text>
+<path d="M102 156.0 H940" stroke="#d8dfdb" stroke-width="1"/>
+<text x="88" y="161.0" text-anchor="end" font-size="14" fill="#162f39" font-weight="400">8</text>
+<polyline id="p01" points="170,287.74900 392,289.92533 614,275.76590 836,279.06713" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="287.74900" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="289.92533" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="275.76590" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="279.06713" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p02" points="170,391.78967 392,352.04142 614,348.20567 836,349.52490" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="391.78967" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="352.04142" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="348.20567" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="349.52490" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p03" points="170,388.14789 392,349.87024 614,346.39259 836,346.35667" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="388.14789" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="349.87024" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="346.39259" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="346.35667" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p10" points="170,313.90066 392,305.41641 614,305.46387 836,306.43604" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="313.90066" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="305.41641" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="305.46387" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="306.43604" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p11" points="170,310.20617 392,303.27960 614,289.29821 836,290.38572" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="310.20617" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="303.27960" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="289.29821" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="290.38572" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p12" points="170,353.34947 392,329.07072 614,317.79892 836,315.34705" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="353.34947" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="329.07072" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="317.79892" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="315.34705" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p13" points="170,337.34258 392,319.56174 614,318.78490 836,321.33139" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="337.34258" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="319.56174" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="318.78490" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="321.33139" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p20" points="170,422.21295 392,370.18847 614,359.21401 836,359.00821" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="422.21295" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="370.18847" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="359.21401" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="359.00821" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p21" points="170,344.03576 392,323.52938 614,323.88053 836,327.06278" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="344.03576" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="323.52938" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="323.88053" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="327.06278" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p22" points="170,346.51814 392,325.01033 614,329.29805 836,329.97660" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="346.51814" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="325.01033" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="329.29805" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="329.97660" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p23" points="170,418.68918 392,368.18341 614,367.05020 836,369.94478" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="418.68918" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="368.18341" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="367.05020" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="369.94478" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p30" points="170,346.71187 392,325.08077 614,323.72850 836,325.36554" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="346.71187" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="325.08077" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="323.72850" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="325.36554" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p31" points="170,293.93882 392,293.57891 614,282.87976 836,282.66659" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="293.93882" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="293.57891" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="282.87976" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="282.66659" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p32" points="170,405.07109 392,359.95121 614,356.84382 836,358.07059" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="405.07109" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="359.95121" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="356.84382" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="358.07059" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p33" points="170,349.20671 392,326.57826 614,327.67212 836,326.40266" stroke="#809ba6" stroke-width="1.5" stroke-opacity="0.57" fill="none"/>
+<circle cx="170" cy="349.20671" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="392" cy="326.57826" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="614" cy="327.67212" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<circle cx="836" cy="326.40266" r="2.5" fill="#809ba6" stroke="#fcfbf6" stroke-width="0"/>
+<polyline id="p00" points="170,321.86057 392,310.27852 614,292.09750 836,292.78926" stroke="#162f39" stroke-width="4" stroke-opacity="1" fill="none"/>
+<circle cx="170" cy="321.86057" r="7" fill="#00635b" stroke="#fcfbf6" stroke-width="2"/>
+<circle cx="392" cy="310.27852" r="7" fill="#00635b" stroke="#fcfbf6" stroke-width="2"/>
+<circle cx="614" cy="292.09750" r="7" fill="#a23e11" stroke="#fcfbf6" stroke-width="2"/>
+<circle cx="836" cy="292.78926" r="7" fill="#a23e11" stroke="#fcfbf6" stroke-width="2"/>
+<text x="170" y="465" text-anchor="middle" font-size="17" fill="#162f39" font-weight="700">Centre</text>
+<text x="170" y="491" text-anchor="middle" font-size="16" fill="#162f39" font-weight="400">-1.6853</text>
+<text x="392" y="465" text-anchor="middle" font-size="17" fill="#162f39" font-weight="700">Site weights</text>
+<text x="392" y="491" text-anchor="middle" font-size="16" fill="#162f39" font-weight="400">-1.009</text>
+<text x="614" y="465" text-anchor="middle" font-size="17" fill="#162f39" font-weight="700">Same block</text>
+<text x="614" y="491" text-anchor="middle" font-size="16" fill="#162f39" font-weight="400">+0.052701</text>
+<text x="836" y="465" text-anchor="middle" font-size="17" fill="#162f39" font-weight="700">All products</text>
+<text x="836" y="491" text-anchor="middle" font-size="16" fill="#162f39" font-weight="400">+0.012306</text>
+<text x="32" y="535" text-anchor="start" font-size="16" fill="#162f39" font-weight="400">Analytic stamp at 8 s   ·   In-plane lights   ·   Last three columns use a 5 mm footprint</text>
+</g>
+</svg>
