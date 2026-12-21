@@ -1,0 +1,29 @@
+control channel early_ticks late_ticks nominal guaranteed possible
+main ice_order -784699 1041507 (1041607/1826206,1] (520804/913103,1] (520803/913103,1]
+main order_2s -784700 1041508 (130201/228276,1] (347203/608736,1] (61271/107424,1]
+main rough_order -1644217 -1430393 [0,1] [0,1] [0,1]
+main normal_order -8886 108659 (108759/117545,1] (21752/23509,1] (108758/117545,1]
+main joint - - (108759/117545,1] (21752/23509,1] (108758/117545,1]
+fixed_failures main 8 rough_drift normal_drift early_rime early_rough early_normal late_rime late_rough late_normal
+response_failures main 0 3 ice_order order_2s normal_order
+response_failures main 1/2 3 ice_order order_2s normal_order
+response_failures main 1 0
+scaled ice_order -1072552 1002621 (1002721/2075173,1] (1002722/2075173,1] (1002720/2075173,1]
+scaled order_2s -1072553 1002621 (1002721/2075174,1] (501361/1037587,1] (501360/1037587,1]
+scaled rough_order -2755323 613463 (613563/3368786,1] (306782/1684393,1] (306781/1684393,1]
+scaled normal_order -156369 251411 (251511/407780,1] (62878/101945,1] (25151/40778,1]
+scaled joint - - (251511/407780,1] (62878/101945,1] (25151/40778,1]
+fixed_failures scaled 8 rough_drift normal_drift early_rime early_rough early_normal late_rime late_rough late_normal
+response_failures scaled 0 4 ice_order order_2s rough_order normal_order
+response_failures scaled 1/2 1 normal_order
+response_failures scaled 1 0
+coarse ice_order 137188415 125050226 empty empty empty
+coarse order_2s 137069031 125019923 empty empty empty
+coarse rough_order 10524820 11017621 empty empty empty
+coarse normal_order 1167697 1248136 empty empty empty
+coarse joint - - empty empty empty
+fixed_failures coarse 13 ice_drift rough_drift normal_drift early_heat early_rime early_ice early_rough early_normal late_heat late_rime late_ice late_rough late_normal
+response_failures coarse 0 4 ice_order order_2s rough_order normal_order
+response_failures coarse 1/2 4 ice_order order_2s rough_order normal_order
+response_failures coarse 1 4 ice_order order_2s rough_order normal_order
+main+scaled joint - - (108759/117545,1] (21752/23509,1] (108758/117545,1]

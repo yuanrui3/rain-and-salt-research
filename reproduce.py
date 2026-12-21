@@ -35,6 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt',
+                'article/schedule.txt',
                 'transport/sheet.txt', 'transport/site.svg', 'transport/offsets.txt',
                 'selector/positions.svg', 'selector/allocation.txt',
                 'rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
@@ -810,6 +811,9 @@ def main():
         execute(work, 'article/test_decisions.py')
         execute(work, 'article/test_units.py')
         execute(work, 'article/test_action.py')
+        execute(work, 'article/test_schedule.py')
+        execute(work, 'article/schedule.py', report='article/schedule.txt')
+        execute(work, 'article/test_schedule_text.py')
         execute(work, 'article/test_traces.py')
     print('All CPU checks passed.')
 

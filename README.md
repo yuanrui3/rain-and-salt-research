@@ -62,6 +62,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | What changes with the integration step? | [Numerical sensitivity](numerics.txt) | `python refine.py pairs.jsonl finer.jsonl` |
 | Can a compact memory survive different time steps? | [Exponential memory and a shared learned readout](dynamics/README.md) | `python dynamics/stream.py` |
 | Do the two training penalties overlap? | [Exact loss decomposition](scope/README.md) | `python scope/check.py` |
+| Could the mix of early and late updates change the decision? | [Schedule weights and conditional errors](article/Schedules.md) | `python article/schedule.py` |
 | Can eight error summaries still miss drift? | [Sharp bounds and a matched example](scope/Margins.md) | `python scope/test_margins.py` |
 | Which drift rankings survive reduced reporting? | [Archive audit](scope/ArchiveResults.md) | `python scope/reduced.py` |
 | Does stabilizing thickness also stabilize shading? | [Six matched losses](penalties/README.md) | `python penalties/study.py` |
