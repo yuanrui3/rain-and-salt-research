@@ -142,6 +142,7 @@ def compare_lines(actual, expected, name):
     if name in ('sampling/results.txt','moments/results.txt'):
         atol, rtol = 1e-10, 1e-12
     if name in ('penalties/nonlinear.txt', 'normal-geometry/results.txt', 'frost-code/results.txt',
+                'normal-geometry/lamp.txt',
                 'frost-code/signed.txt', 'frost-code/drift.txt'):
         atol, rtol = 1e-12, 0.
     if name in ('deletion/scores.txt', 'deletion/summary.txt',
@@ -354,6 +355,11 @@ def main():
         execute(work, 'normal-geometry/score.py', report='normal-geometry/results.txt')
         execute(work, 'normal-geometry/test_report.py')
         execute(work, 'normal-geometry/test_hemisphere.py')
+        execute(work, 'normal-geometry/test_lamp_decimal.py')
+        execute(work, 'normal-geometry/test_lamp_score.py')
+        execute(work, 'normal-geometry/test_grazing.py')
+        execute(work, 'normal-geometry/lamp_score.py', report='normal-geometry/lamp.txt')
+        execute(work, 'normal-geometry/test_lamp_report.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')
