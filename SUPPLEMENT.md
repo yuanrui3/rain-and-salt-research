@@ -149,6 +149,8 @@ We then [solved for the smallest monotone threshold encoding](memory/Separation.
 
 A [second test](memory/StablePlan.md) requires the code for each history to stay fixed when the solver step changes from two to ten seconds. A single nondecreasing table has to assign the same code to all readings between the two outputs for that history. Even if the two histories of a night have disjoint ranges, [another night can connect those ranges](memory/StableExample.md). With the earlier cuts, [26 histories changed codes](memory/StableResults.md). Under stability, 27 cuts separated all but two nights. One direct overlap and one chain forced collisions at any precision. At both resolutions the chain contributed more to the lower bounds on action error in frost, roughness and normal response.
 
+The 26 changes belong to one table. A [follow-up protocol](memory/ChangesPlan.md) asks for the fewest changes possible while separating both orders on every night at each resolution.
+
 The apparent need for more than eight bits therefore depends on uniform spacing. The five-bit construction uses the complete set of paired training inputs. It can assign different codes to the two orders without teaching a predictor which action response goes with each code. The next test addresses that gap within the training sample.
 
 #### 4.6.4 Does better separation lead to better action forecasts?

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610">
+<title>Lossless record sizes for a pair of normal maps</title>
+<desc>Each row compares the same source bytes at one visit. Shaded rows form the primary comparison. Smaller is better.</desc>
+<rect width="1000" height="610" fill="#fafbf7"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142f38">
+<text x="28" y="41" font-size="26" text-anchor="start" fill="#142f38" font-weight="700">Storage for both sides of a stamp</text>
+<text x="28" y="73" font-size="16" text-anchor="start" fill="#142f38" font-weight="400">Bytes for a pair of normal maps including one four-byte offset. The four shaded visits determine the result.</text>
+<rect x="22" y="165" width="956" height="43" fill="#e7efeb"/>
+<rect x="22" y="209" width="956" height="43" fill="#e7efeb"/>
+<rect x="22" y="253" width="956" height="43" fill="#e7efeb"/>
+<rect x="22" y="297" width="956" height="43" fill="#e7efeb"/>
+<text x="130" y="109" font-size="14" text-anchor="middle" fill="#142f38" font-weight="400">0</text>
+<rect x="130" y="118" width="1" height="400" fill="#c1d0d0"/>
+<text x="250" y="109" font-size="14" text-anchor="middle" fill="#142f38" font-weight="400">120</text>
+<rect x="250" y="118" width="1" height="400" fill="#c1d0d0"/>
+<text x="370" y="109" font-size="14" text-anchor="middle" fill="#142f38" font-weight="400">240</text>
+<rect x="370" y="118" width="1" height="400" fill="#c1d0d0"/>
+<text x="490" y="109" font-size="14" text-anchor="middle" fill="#142f38" font-weight="400">360</text>
+<rect x="490" y="118" width="1" height="400" fill="#c1d0d0"/>
+<text x="610" y="109" font-size="14" text-anchor="middle" fill="#142f38" font-weight="400">480</text>
+<rect x="610" y="118" width="1" height="400" fill="#c1d0d0"/>
+<text x="48" y="109" font-size="14" text-anchor="start" fill="#142f38" font-weight="400">Time</text>
+<text x="706" y="109" font-size="14" text-anchor="middle" fill="#345388" font-weight="700">Independent</text>
+<text x="811" y="109" font-size="14" text-anchor="middle" fill="#a93f0c" font-weight="700">DEFLATE</text>
+<text x="916" y="109" font-size="14" text-anchor="middle" fill="#026863" font-weight="700">Four modes</text>
+<text x="81" y="147" font-size="16" text-anchor="end" fill="#142f38" font-weight="400">2 s</text>
+<rect x="130" y="129" width="215" height="6" fill="#345388"/>
+<text x="706" y="147" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">215</text>
+<rect x="130" y="138" width="228" height="6" fill="#a93f0c"/>
+<text x="811" y="147" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">228</text>
+<rect x="130" y="147" width="216" height="6" fill="#026863"/>
+<text x="916" y="147" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">216</text>
+<text x="81" y="191" font-size="16" text-anchor="end" fill="#142f38" font-weight="700">3 s</text>
+<rect x="130" y="173" width="402" height="6" fill="#345388"/>
+<text x="706" y="191" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">402</text>
+<rect x="130" y="182" width="408" height="6" fill="#a93f0c"/>
+<text x="811" y="191" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">408</text>
+<rect x="130" y="191" width="390" height="6" fill="#026863"/>
+<text x="916" y="191" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">390</text>
+<text x="81" y="235" font-size="16" text-anchor="end" fill="#142f38" font-weight="700">7 s</text>
+<rect x="130" y="217" width="409" height="6" fill="#345388"/>
+<text x="706" y="235" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">409</text>
+<rect x="130" y="226" width="413" height="6" fill="#a93f0c"/>
+<text x="811" y="235" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">413</text>
+<rect x="130" y="235" width="397" height="6" fill="#026863"/>
+<text x="916" y="235" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">397</text>
+<text x="81" y="279" font-size="16" text-anchor="end" fill="#142f38" font-weight="700">8 s</text>
+<rect x="130" y="261" width="409" height="6" fill="#345388"/>
+<text x="706" y="279" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">409</text>
+<rect x="130" y="270" width="413" height="6" fill="#a93f0c"/>
+<text x="811" y="279" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">413</text>
+<rect x="130" y="279" width="397" height="6" fill="#026863"/>
+<text x="916" y="279" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">397</text>
+<text x="81" y="323" font-size="16" text-anchor="end" fill="#142f38" font-weight="700">10 s</text>
+<rect x="130" y="305" width="425" height="6" fill="#345388"/>
+<text x="706" y="323" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">425</text>
+<rect x="130" y="314" width="420" height="6" fill="#a93f0c"/>
+<text x="811" y="323" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">420</text>
+<rect x="130" y="323" width="387" height="6" fill="#026863"/>
+<text x="916" y="323" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">387</text>
+<text x="81" y="367" font-size="16" text-anchor="end" fill="#142f38" font-weight="400">12 s</text>
+<rect x="130" y="349" width="430" height="6" fill="#345388"/>
+<text x="706" y="367" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">430</text>
+<rect x="130" y="358" width="239" height="6" fill="#a93f0c"/>
+<text x="811" y="367" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">239</text>
+<rect x="130" y="367" width="238" height="6" fill="#026863"/>
+<text x="916" y="367" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">238</text>
+<text x="81" y="411" font-size="16" text-anchor="end" fill="#142f38" font-weight="400">13 s</text>
+<rect x="130" y="393" width="432" height="6" fill="#345388"/>
+<text x="706" y="411" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">432</text>
+<rect x="130" y="402" width="240" height="6" fill="#a93f0c"/>
+<text x="811" y="411" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">240</text>
+<rect x="130" y="411" width="239" height="6" fill="#026863"/>
+<text x="916" y="411" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">239</text>
+<text x="81" y="455" font-size="16" text-anchor="end" fill="#142f38" font-weight="400">14 s</text>
+<rect x="130" y="437" width="44" height="6" fill="#345388"/>
+<text x="706" y="455" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">44</text>
+<rect x="130" y="446" width="27" height="6" fill="#a93f0c"/>
+<text x="811" y="455" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">27</text>
+<rect x="130" y="455" width="45" height="6" fill="#026863"/>
+<text x="916" y="455" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">45</text>
+<text x="81" y="499" font-size="16" text-anchor="end" fill="#142f38" font-weight="400">16 s</text>
+<rect x="130" y="481" width="44" height="6" fill="#345388"/>
+<text x="706" y="499" font-size="16" text-anchor="middle" fill="#345388" font-weight="700">44</text>
+<rect x="130" y="490" width="27" height="6" fill="#a93f0c"/>
+<text x="811" y="499" font-size="16" text-anchor="middle" fill="#a93f0c" font-weight="700">27</text>
+<rect x="130" y="499" width="45" height="6" fill="#026863"/>
+<text x="916" y="499" font-size="16" text-anchor="middle" fill="#026863" font-weight="700">45</text>
+<text x="28" y="551" font-size="16" text-anchor="start" fill="#142f38" font-weight="700">All methods recover the same 476 bytes. Storing them directly with an offset takes 480 bytes.</text>
+<text x="28" y="581" font-size="15" text-anchor="start" fill="#142f38" font-weight="400">One synthetic surface  ·  Analytic material  ·  Linear coordinates  ·  Split transform  ·  Outgoing edges</text>
+</g>
+</svg>
