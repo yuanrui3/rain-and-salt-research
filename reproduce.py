@@ -550,6 +550,8 @@ def main():
         execute(work, 'hodge/test_pole_radius.py')
         execute(work, 'hodge/test_pole_report.py')
         execute(work, 'hodge/test_error_circle.py')
+        execute(work, 'hodge/chord_figure.py', report='hodge/chord.svg')
+        execute(work, 'hodge/test_chord_floor.py')
         execute(work, 'hodge/test_circle_field.py')
         execute(work, 'hodge/test_circle_gain.py')
         execute(work, 'hodge/test_circle_score.py')

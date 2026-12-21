@@ -248,6 +248,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Why did the ranking reverse across a block? | [Choice of blocks and sampling positions](selector/Placement.md) | `python selector/allocation.py` |
 | Can a single height texture carry a change in shading normals? | [Discrete geometry protocol](hodge/Plan.md) and [measured coding errors on a synthetic stamp](hodge/Results.md) | `python hodge/test_trace.py` and `python hodge/report.py` |
 | Can we encode both branches without a free normal map? | [Paired geometry protocol](hodge/PairPlan.md) and [results](hodge/PairResults.md) | `python hodge/pair_score.py` and `python hodge/pair_audit.py` |
+| Can a tiny stored difference force a large normal error? | [Tilt constraints and minimum correction](hodge/ChordFloor.md) | `python hodge/test_chord_floor.py` |
 | Can identical bytes give different normals? | [Separating the payload and the decoder](hodge/DecoderResults.md) | `python hodge/decoder_cross.py` and `python hodge/decoder_audit.py` |
 | Does coding the normal change help after shading? | [Paired lighting results](hodge/PairLightResults.md) and [diffuse controls](hodge/DiffuseControl.md) | `python hodge/pair_light_score.py` and `python hodge/pair_light_audit.py` |
 | Can saving a preview change the later stamp? | [Recording schedules and a failed rounding check](hodge/VisitPlan.md) | `python hodge/test_visit_boundary.py` and `python hodge/test_visit_score.py` |
