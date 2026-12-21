@@ -139,7 +139,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('sampling/results.txt','moments/results.txt'):
         atol, rtol = 1e-10, 1e-12
-    if name == 'penalties/nonlinear.txt':
+    if name in ('penalties/nonlinear.txt', 'normal-geometry/results.txt'):
         atol, rtol = 1e-12, 0.
     if name in ('deletion/scores.txt', 'deletion/summary.txt',
                 'fold-choice/scores.txt', 'fold-choice/summary.txt'):
@@ -346,6 +346,9 @@ def main():
         execute(work, 'visibility/measure.py', report='visibility/results.txt')
         execute(work, 'penalties/verify_stages.py')
         execute(work, 'normal-geometry/test_bounds.py')
+        execute(work, 'normal-geometry/test_geometry.py')
+        execute(work, 'normal-geometry/score.py', report='normal-geometry/results.txt')
+        execute(work, 'normal-geometry/test_report.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
         execute(work, 'penalties/verify_grid.py')

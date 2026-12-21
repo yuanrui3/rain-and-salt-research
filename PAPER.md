@@ -101,6 +101,8 @@ At the [material input](penalties/Path.md), rime drift rose by 0.30% despite the
 
 With eight-bit frost, the higher weight increased roughness drift by 16.55% and normal drift by 18.06%. When we [removed only rounding](penalties/Precision.md), the increases persisted at 3.12% and 3.34%. The absolute differences between weights were 10.54 and 9.97 times as large with rounding. This comparison measures sensitivity to storage precision. We did not test whether a viewer could see the difference.
 
+[Comparing signed tilts on the sphere](normal-geometry/Results.md) preserved all four normal rankings on the original folds. We carried each tilt between the two midpoint directions by parallel transport. With eight-bit frost across all 164 pairs, RMS angular drift rose from 101.929 to 120.335 microradians. With continuous frost and pair 30 omitted from scoring, it fell by 0.373 microradians. Bounds from the endpoint directions alone established the ordering in each comparison.
+
 #### The pooled result depended on which storms trained each fit
 
 Lower thickness drift coincided with higher roughness and normal drift in 12 of 164 pairs with eight-bit frost and 26 of 164 with continuous frost. In the [analysis with fixed fits](penalties/Concentration.md), the eight-bit pooled directions survived every single-pair and whole-fold omission. With continuous frost, omitting the same single pair from scoring reversed both material increases. We retained that pair.

@@ -69,7 +69,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Where does an ice change disappear? | [Update order, coverage and frost precision](visibility/Results.md) | `python visibility/measure.py` |
 | What if the two histories update at different times? | [A reversal with fixed checkpoint frequencies](schedule-pairs/Results.md) | `python schedule-pairs/score.py` |
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
-| Does the normal comparison depend on the frame? | [Transport bounds](normal-geometry/README.md) and [comparison plan](normal-geometry/Plan.md) | `python normal-geometry/test_bounds.py` |
+| Does the normal comparison depend on the frame? | [Transport bounds](normal-geometry/README.md) and [fitted results](normal-geometry/Results.md) | `python normal-geometry/score.py` |
 | Can equal state shifts change the material contrast? | [Finite grid](penalties/Equal.md) | `python penalties/grid.py` and `python penalties/verify_grid.py` |
 | Can two orders of the same weather actually produce such shifts? | [Two orders of a clear night](reachable/Results.md) | `python reachable/experiment.py` |
 | How much does shared motion contribute to frost drift? | [Cancellation between contributions](drift-terms/Results.md) | `python drift-terms/measure.py` |
