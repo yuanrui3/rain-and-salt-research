@@ -475,6 +475,8 @@ def main():
         execute(work, 'hodge/pole_radius.py', report='hodge/pole_radius.svg')
         execute(work, 'hodge/test_pole_radius.py')
         execute(work, 'hodge/test_pole_report.py')
+        execute(work, 'hodge/test_error_circle.py')
+        execute(work, 'hodge/test_circle_field.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')
