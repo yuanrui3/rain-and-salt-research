@@ -119,7 +119,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
-    if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt'):
+    if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt','hodge/decoder.txt'):
         atol, rtol = 2e-14, 0.
     if name in ('hodge/rank.txt','hodge/swap.txt'):
         atol, rtol = 1e-17, 0.
@@ -436,6 +436,11 @@ def main():
         execute(work, 'hodge/pair_audit.py')
         execute(work, 'hodge/pair_example.py')
         execute(work, 'hodge/test_pair_report.py')
+        execute(work, 'hodge/decoder_cross.py', report='hodge/decoder.txt')
+        execute(work, 'hodge/decoder_audit.py')
+        execute(work, 'hodge/test_decoder_cross.py')
+        execute(work, 'hodge/decoder_figure.py', report='hodge/decoder.svg')
+        execute(work, 'hodge/test_decoder_report.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')

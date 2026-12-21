@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="575" viewBox="0 0 1120 575">
+<title>Changes in endpoint and response RMS from switching decoder or payload</title>
+<desc>Switching decoder yields 72 trade-offs. Switching encoded bytes alone changes 46 cases, with all four directions represented. The scales differ.</desc>
+<rect width="1120" height="575" fill="#fcfbf6"/>
+<g font-family="Arial, sans-serif" fill="#163544">
+<text x="38" y="40" text-anchor="start" font-size="26" font-weight="700">Which part of the reconstruction changed?</text>
+<text x="38" y="70" text-anchor="start" font-size="17" font-weight="400">Differences from the Linear method in billionths of RMS vector error. Left and down mean smaller errors.</text>
+<text x="90" y="115" text-anchor="start" font-size="20" font-weight="700">Change the decoder</text>
+<text x="90" y="140" text-anchor="start" font-size="16" font-weight="400">72 trade-offs, 90 ties</text>
+<path d="M90 439.00h416" stroke="#d9e2df"/>
+<text x="81" y="444.0" text-anchor="end" font-size="14" font-weight="400">-30</text>
+<path d="M90 393.33h416" stroke="#63828a"/>
+<text x="81" y="398.3333333333333" text-anchor="end" font-size="14" font-weight="400">0</text>
+<path d="M90 347.67h416" stroke="#d9e2df"/>
+<text x="81" y="352.6666666666667" text-anchor="end" font-size="14" font-weight="400">30</text>
+<path d="M90 302.00h416" stroke="#d9e2df"/>
+<text x="81" y="307.0" text-anchor="end" font-size="14" font-weight="400">60</text>
+<path d="M90 256.33h416" stroke="#d9e2df"/>
+<text x="81" y="261.33333333333337" text-anchor="end" font-size="14" font-weight="400">90</text>
+<path d="M90 210.67h416" stroke="#d9e2df"/>
+<text x="81" y="215.66666666666666" text-anchor="end" font-size="14" font-weight="400">120</text>
+<path d="M90 165.00h416" stroke="#d9e2df"/>
+<text x="81" y="170.0" text-anchor="end" font-size="14" font-weight="400">150</text>
+<path d="M90.00 165v274" stroke="#d9e2df"/>
+<text x="90.0" y="461" text-anchor="middle" font-size="14" font-weight="400">-80</text>
+<path d="M173.20 165v274" stroke="#d9e2df"/>
+<text x="173.2" y="461" text-anchor="middle" font-size="14" font-weight="400">-60</text>
+<path d="M256.40 165v274" stroke="#d9e2df"/>
+<text x="256.4" y="461" text-anchor="middle" font-size="14" font-weight="400">-40</text>
+<path d="M339.60 165v274" stroke="#d9e2df"/>
+<text x="339.6" y="461" text-anchor="middle" font-size="14" font-weight="400">-20</text>
+<path d="M422.80 165v274" stroke="#63828a"/>
+<text x="422.8" y="461" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<path d="M506.00 165v274" stroke="#d9e2df"/>
+<text x="506.0" y="461" text-anchor="middle" font-size="14" font-weight="400">20</text>
+<text x="298" y="493" text-anchor="middle" font-size="16" font-weight="400">Change in endpoint error</text>
+<text transform="translate(36 302) rotate(-90)" font-size="16" text-anchor="middle">Change in response error</text>
+<circle cx="342.69" cy="261.22" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="343.27" cy="261.22" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="164.52" cy="257.18" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="228.93" cy="237.09" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="323.65" cy="298.44" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="363.87" cy="236.10" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="340.15" cy="249.03" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="340.68" cy="249.03" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="211.37" cy="248.29" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="260.70" cy="202.93" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="296.58" cy="296.57" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="350.17" cy="190.04" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="297.88" cy="237.40" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="299.43" cy="237.40" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="175.76" cy="286.95" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="263.11" cy="265.23" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="271.09" cy="281.26" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="386.41" cy="191.31" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="372.87" cy="297.05" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="373.60" cy="297.05" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="421.85" cy="306.96" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="389.08" cy="327.63" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="371.42" cy="345.43" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="391.92" cy="312.28" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="359.82" cy="330.09" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="360.77" cy="330.09" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="405.98" cy="304.69" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="367.83" cy="334.48" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="369.37" cy="346.69" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="388.14" cy="305.19" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="342.92" cy="283.92" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="344.23" cy="283.92" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="380.11" cy="298.83" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="377.72" cy="320.76" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="368.95" cy="351.33" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="386.47" cy="308.84" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="372.87" cy="297.05" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="373.60" cy="297.05" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="421.85" cy="306.96" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="389.08" cy="327.63" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="371.42" cy="345.43" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="391.92" cy="312.28" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="359.82" cy="330.09" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="360.77" cy="330.09" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="405.98" cy="304.69" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="367.83" cy="334.48" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="369.37" cy="346.69" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="388.14" cy="305.19" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="342.92" cy="283.92" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="344.23" cy="283.92" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="380.11" cy="298.83" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="377.72" cy="320.76" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="368.95" cy="351.33" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="386.47" cy="308.84" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="377.64" cy="292.35" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="378.81" cy="292.35" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="385.61" cy="376.49" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="389.20" cy="359.66" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="406.30" cy="367.53" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="390.41" cy="368.57" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="358.58" cy="338.53" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="360.30" cy="338.53" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="395.15" cy="379.39" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="406.15" cy="363.25" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="417.37" cy="369.41" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="387.66" cy="379.54" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="366.54" cy="349.21" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="368.02" cy="349.21" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="399.29" cy="363.34" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="411.33" cy="357.39" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="416.96" cy="365.73" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<circle cx="397.53" cy="380.95" r="4.6" fill="#006b69" fill-opacity="0.55"/>
+<text x="635" y="115" text-anchor="start" font-size="20" font-weight="700">Change the payload</text>
+<text x="635" y="140" text-anchor="start" font-size="16" font-weight="400">46 scale changes, 116 ties</text>
+<path d="M635 439.00h416" stroke="#d9e2df"/>
+<text x="626" y="444.0" text-anchor="end" font-size="14" font-weight="400">-4</text>
+<path d="M635 393.33h416" stroke="#d9e2df"/>
+<text x="626" y="398.3333333333333" text-anchor="end" font-size="14" font-weight="400">-2</text>
+<path d="M635 347.67h416" stroke="#63828a"/>
+<text x="626" y="352.6666666666667" text-anchor="end" font-size="14" font-weight="400">0</text>
+<path d="M635 302.00h416" stroke="#d9e2df"/>
+<text x="626" y="307.0" text-anchor="end" font-size="14" font-weight="400">2</text>
+<path d="M635 256.33h416" stroke="#d9e2df"/>
+<text x="626" y="261.33333333333337" text-anchor="end" font-size="14" font-weight="400">4</text>
+<path d="M635 210.67h416" stroke="#d9e2df"/>
+<text x="626" y="215.66666666666666" text-anchor="end" font-size="14" font-weight="400">6</text>
+<path d="M635 165.00h416" stroke="#d9e2df"/>
+<text x="626" y="170.0" text-anchor="end" font-size="14" font-weight="400">8</text>
+<path d="M635.00 165v274" stroke="#d9e2df"/>
+<text x="635.0" y="461" text-anchor="middle" font-size="14" font-weight="400">-2</text>
+<path d="M739.00 165v274" stroke="#63828a"/>
+<text x="739.0" y="461" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<path d="M843.00 165v274" stroke="#d9e2df"/>
+<text x="843.0" y="461" text-anchor="middle" font-size="14" font-weight="400">2</text>
+<path d="M947.00 165v274" stroke="#d9e2df"/>
+<text x="947.0" y="461" text-anchor="middle" font-size="14" font-weight="400">4</text>
+<path d="M1051.00 165v274" stroke="#d9e2df"/>
+<text x="1051.0" y="461" text-anchor="middle" font-size="14" font-weight="400">6</text>
+<text x="843" y="493" text-anchor="middle" font-size="16" font-weight="400">Change in endpoint error</text>
+<text transform="translate(581 302) rotate(-90)" font-size="16" text-anchor="middle">Change in response error</text>
+<circle cx="725.83" cy="325.58" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="722.66" cy="325.58" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="739.44" cy="353.12" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="738.74" cy="354.98" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="730.81" cy="354.75" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="735.64" cy="349.82" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="769.77" cy="216.55" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="736.95" cy="216.55" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="787.18" cy="266.31" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="771.00" cy="331.67" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="712.41" cy="353.59" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="704.80" cy="401.98" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="738.00" cy="320.74" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="739.59" cy="320.74" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="735.80" cy="354.04" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="734.02" cy="358.09" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="761.92" cy="338.31" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="738.65" cy="348.40" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="958.50" cy="183.87" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="958.55" cy="183.87" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="746.94" cy="338.40" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="768.99" cy="291.74" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="735.30" cy="346.17" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="763.30" cy="328.95" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="738.00" cy="320.74" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="739.59" cy="320.74" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="735.80" cy="354.04" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="734.02" cy="358.09" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="761.92" cy="338.31" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="738.65" cy="348.40" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="958.50" cy="183.87" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="958.55" cy="183.87" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="746.94" cy="338.40" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="768.99" cy="291.74" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="735.30" cy="346.17" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="763.30" cy="328.95" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="739.78" cy="346.38" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="739.76" cy="346.38" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="740.58" cy="347.52" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="739.44" cy="346.99" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="728.11" cy="354.00" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="727.53" cy="354.00" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="761.03" cy="336.52" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="765.35" cy="330.14" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="765.55" cy="339.52" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<circle cx="758.37" cy="339.90" r="4.6" fill="#a74522" fill-opacity="0.55"/>
+<text x="38" y="545" text-anchor="start" font-size="16" font-weight="400">The right panel uses a finer scale. Each dot is one comparison. Repeated values overlap. Ties are omitted.</text>
+</g>
+</svg>

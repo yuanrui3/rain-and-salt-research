@@ -223,6 +223,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Why did the ranking reverse across a block? | [Choice of blocks and sampling positions](selector/Placement.md) | `python selector/allocation.py` |
 | Can a single height texture carry a change in shading normals? | [Discrete geometry protocol](hodge/Plan.md) and [measured coding errors on a synthetic stamp](hodge/Results.md) | `python hodge/test_trace.py` and `python hodge/report.py` |
 | Can we encode both branches without a free normal map? | [Paired geometry protocol](hodge/PairPlan.md) and [results](hodge/PairResults.md) | `python hodge/pair_score.py` and `python hodge/pair_audit.py` |
+| Can identical bytes give different normals? | [Separating the payload and the decoder](hodge/DecoderResults.md) | `python hodge/decoder_cross.py` and `python hodge/decoder_audit.py` |
 | Can slope histograms at every spacing detect a changed surface? | [Bounds from profile deviation](hodge/Profile.md), [registered shading](hodge/Offsets.md) and a [comparison with incomplete location data](hodge/Rank.md) | `python hodge/test_profile.py` and `python hodge/test_offsets.py` |
 | Can one misplaced pair change the winning code? | [Correspondence across nine visits](hodge/Swap.md) and [eligible neighbours](hodge/swaps.svg) | `python hodge/audit_swap.py` |
 | What can reproducing a compressed map rule out? | [Exact inputs and independent observations](hodge/Replay.md) | `python hodge/reencode.py` and `python hodge/audit_reencode.py` |
