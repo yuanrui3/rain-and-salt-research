@@ -387,6 +387,7 @@ def main():
         execute(work, 'normal-geometry/tilt_score.py', report='normal-geometry/tilt.txt')
         execute(work, 'normal-geometry/tilt_report.py', report='normal-geometry/TiltResults.md')
         execute(work, 'normal-geometry/test_pooled.py')
+        execute(work, 'normal-geometry/test_integer_grid.py')
         execute(work, 'cancellation/projection_figure.py', report='cancellation/projected.svg')
         execute(work, 'cancellation/test_projection_figure.py')
         execute(work, 'normal-geometry/test_lamp_decimal.py')
