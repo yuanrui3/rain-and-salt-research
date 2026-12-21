@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="502" viewBox="0 0 1080 502" role="img" aria-labelledby="title desc">
+<title id="title">One reading can narrow the range or settle the sign</title>
+<desc id="desc">The endpoint interval always includes zero. The crossing-time interval is strictly positive below three minutes and strictly negative above five minutes. At four minutes it spans the original range.</desc>
+<rect width="1080" height="502" fill="white"/>
+<text x="30" y="38" font-family="Arial,sans-serif" fill="#18384a" font-size="26" text-anchor="start" font-weight="700">Which reading tells us the sign?</text>
+<text x="30" y="68" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="start" font-weight="400">Each vertical slice shows every compatible value of wet-first minus dry-first. Both panels use the same speed limits.</text>
+<text x="90" y="116" font-family="Arial,sans-serif" fill="#18384a" font-size="19" text-anchor="start" font-weight="700">Reading after two minutes</text>
+<text x="90" y="395" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">1/8</text>
+<text x="290" y="395" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">1/4</text>
+<text x="490" y="395" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">3/8</text>
+<polygon points="90,260 290,205 290,315 90,370" fill="#c9deed"/>
+<path d="M90 260 L290 205" stroke="#226182" stroke-width="1.5"/>
+<path d="M90 370 L290 315" stroke="#226182" stroke-width="1.5"/>
+<polygon points="290,205 490,150 490,260 290,315" fill="#c9deed"/>
+<path d="M290 205 L490 150" stroke="#226182" stroke-width="1.5"/>
+<path d="M290 315 L490 260" stroke="#226182" stroke-width="1.5"/>
+<path d="M90 150 L90 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M290 150 L290 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M490 150 L490 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="78" y="155" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="end" font-weight="400">+1/4</text>
+<path d="M90 150 L490 150" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="78" y="265" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="end" font-weight="400">0</text>
+<path d="M90 260 L490 260" stroke="#153647" stroke-width="1.5"/>
+<text x="78" y="375" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="end" font-weight="400">−1/4</text>
+<path d="M90 370 L490 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="290" y="424" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">Wet displacement from zero</text>
+<text x="290" y="465" font-family="Arial,sans-serif" fill="#18384a" font-size="16" text-anchor="middle" font-weight="700">Half the original width, always including zero.</text>
+<text x="610" y="116" font-family="Arial,sans-serif" fill="#18384a" font-size="19" text-anchor="start" font-weight="700">Time to reach the halfway level</text>
+<text x="610" y="395" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">2:40</text>
+<text x="660" y="395" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">3:00</text>
+<text x="810" y="395" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">4:00</text>
+<text x="960" y="395" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">5:00</text>
+<text x="1010" y="395" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">5:20</text>
+<polygon points="610,150 660,150 660,260 610,223" fill="#a4dcd3"/>
+<path d="M610 150 L660 150" stroke="#226182" stroke-width="1.5"/>
+<path d="M610 223 L660 260" stroke="#226182" stroke-width="1.5"/>
+<polygon points="660,150 810,150 810,370 660,260" fill="#c9deed"/>
+<path d="M660 150 L810 150" stroke="#226182" stroke-width="1.5"/>
+<path d="M660 260 L810 370" stroke="#226182" stroke-width="1.5"/>
+<polygon points="810,150 960,260 960,370 810,370" fill="#c9deed"/>
+<path d="M810 150 L960 260" stroke="#226182" stroke-width="1.5"/>
+<path d="M810 370 L960 370" stroke="#226182" stroke-width="1.5"/>
+<polygon points="960,260 1010,296 1010,370 960,370" fill="#a4dcd3"/>
+<path d="M960 260 L1010 296" stroke="#226182" stroke-width="1.5"/>
+<path d="M960 370 L1010 370" stroke="#226182" stroke-width="1.5"/>
+<path d="M610 150 L610 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M660 150 L660 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M810 150 L810 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M960 150 L960 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M1010 150 L1010 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="598" y="155" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="end" font-weight="400">+1/4</text>
+<path d="M610 150 L1010 150" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="598" y="265" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="end" font-weight="400">0</text>
+<path d="M610 260 L1010 260" stroke="#153647" stroke-width="1.5"/>
+<text x="598" y="375" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="end" font-weight="400">−1/4</text>
+<path d="M610 370 L1010 370" stroke="#7896a6" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="810" y="424" font-family="Arial,sans-serif" fill="#18384a" font-size="15" text-anchor="middle" font-weight="400">Elapsed time in minutes and seconds</text>
+<text x="810" y="465" font-family="Arial,sans-serif" fill="#18384a" font-size="16" text-anchor="middle" font-weight="700">Only the two outer wedges exclude zero.</text>
+</svg>
