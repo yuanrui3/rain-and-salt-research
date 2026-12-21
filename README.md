@@ -254,6 +254,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does spatial clustering save bytes after quantization? | [Lossless storage protocol](hodge/StripPlan.md) | `python hodge/test_strip_record.py` |
 | Which records actually got smaller? | [Reversible storage results](hodge/StripResults.md) | `python hodge/strip_score.py` and `python hodge/strip_table.py` |
 | Does ordinary compression explain the saving? | [Storage and lookup protocol](hodge/SeekPlan.md) | `python hodge/test_seek.py` |
+| What does one archived visit cost to read? | [Storage and retrieval results](hodge/SeekResults.md) | `python hodge/seek_report.py` and `python hodge/test_seek_report.py` |
 | Does the block grid affect the result at an unchanged site? | [Protocol](texture/OffsetPlan.md) and [all sixteen positions](texture/OffsetResults.md) | `python texture/offset_scores.py` and `python texture/check_offsets.py` |
 | Which part of the result held across every alignment? | [Pooled error bounds and two unit-normal examples](texture/Averaging.md) | `python texture/test_ranges.py` and `python texture/test_averaging.py` |
 | Can two views aimed at the same spot sample different soil? | [Probe geometry](observability/Cone.md) | `python observability/cone.py` |

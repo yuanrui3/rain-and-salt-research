@@ -35,7 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt', 'hodge/visit.svg',
-                'hodge/strip.txt', 'hodge/strip.svg',
+                'hodge/strip.txt', 'hodge/strip.svg', 'hodge/seek.svg',
                 'hodge/pole_sites.svg', 'hodge/pole_radius.svg',
                 'hodge/profile.txt', 'hodge/offsets.txt', 'hodge/offsets.svg', 'hodge/swaps.svg',
                 'hodge/reencode.txt',
@@ -532,6 +532,9 @@ def main():
         execute(work, 'hodge/strip_figure.py', report='hodge/strip.svg')
         execute(work, 'hodge/test_strip_report.py')
         execute(work, 'hodge/test_seek.py')
+        execute(work, 'hodge/test_seek_verify.py')
+        execute(work, 'hodge/test_seek_report.py')
+        execute(work, 'hodge/seek_figure.py', report='hodge/seek.svg')
         execute(work, 'hodge/test_profile.py')
         execute(work, 'hodge/profile.py', report='hodge/profile.txt')
         execute(work, 'hodge/test_offsets.py')
