@@ -175,6 +175,10 @@ def compare_lines(actual, expected, name):
         atol, rtol = 2e-14, 6e-12
     if name == 'reachable/origin.txt':
         atol, rtol = 1e-18, 1e-8
+    if name == 'normal-geometry/horizon.txt':
+        atol, rtol = 1e-13, 0.
+    if name == 'normal-geometry/HorizonResults.md' and actual != expected:
+        raise ValueError('Horizon report changed')
     if name in ('cancellation/results.txt', 'schedule-pairs/results.txt',
                 'flag-reliability/results.txt', 'flag-reliability/spatial.txt'):
         atol, rtol = 1e-12, 0.
@@ -369,6 +373,10 @@ def main():
         execute(work, 'normal-geometry/test_hemisphere.py')
         execute(work, 'normal-geometry/test_horizon.py')
         execute(work, 'normal-geometry/test_horizon_gap.py')
+        execute(work, 'normal-geometry/test_horizon_score.py')
+        execute(work, 'normal-geometry/horizon_score.py', report='normal-geometry/horizon.txt')
+        execute(work, 'normal-geometry/horizon_report.py', report='normal-geometry/HorizonResults.md')
+        execute(work, 'cancellation/test_projection.py')
         execute(work, 'normal-geometry/test_lamp_decimal.py')
         execute(work, 'normal-geometry/test_lamp_score.py')
         execute(work, 'normal-geometry/test_grazing.py')

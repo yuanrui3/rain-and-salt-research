@@ -73,7 +73,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
 | Does the normal comparison depend on the frame? | [Transport bounds](normal-geometry/README.md) and [fitted results](normal-geometry/Results.md) | `python normal-geometry/score.py` |
 | How does clamping a directional lamp affect a signed change? | [Hemisphere integral](normal-geometry/Hemisphere.md) and [fitted comparison plan](normal-geometry/LampPlan.md) | `python normal-geometry/test_hemisphere.py` |
-| Can normal errors cancel and still leave a lighting error? | [Exact condition and cubic example](normal-geometry/Horizon.md) · [Planned compression test](normal-geometry/HorizonPlan.md) |
+| Can normal errors cancel and still leave a lighting error? | [Exact condition and cubic example](normal-geometry/Horizon.md) · [Compression reversal](normal-geometry/HorizonResults.md) | `python normal-geometry/horizon_score.py` |
 | Does diffuse lighting reverse the normal ranking? | [Registered results](normal-geometry/LampResults.md) and [grazing directions](normal-geometry/Grazing.md) | `python normal-geometry/lamp_score.py` |
 | Can a single high lamp disagree with the mean ranking? | [Continuous disk protocol](normal-geometry/FixedLampPlan.md) | `python normal-geometry/test_fixed_disk.py` |
 | Which comparisons hold across the whole lamp cap? | [Fixed-direction results](normal-geometry/FixedResults.md) | `python normal-geometry/fixed_score.py` and `python normal-geometry/fixed_audit.py` |
@@ -132,7 +132,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does the frost reading help once order is known? | [Matched input controls](chronology/README.md) | `python chronology/study_controls.py` |
 | How reliable must the order flag be? | [Paired flag errors](flag-reliability/Results.md) | `python flag-reliability/reliability.py` |
 | Can sites on one surface disagree? | [Common history across a windshield](flag-reliability/Surface.md) | `python flag-reliability/surface.py` |
-| Can a shading error offset a forecast error? | [Signed errors at fixed points](cancellation/README.md) | `python cancellation/measure.py` |
+| Can a shading error offset a forecast error? | [Signed errors at fixed points](cancellation/README.md) · [Projected error bounds](cancellation/ProjectionPlan.md) | `python cancellation/measure.py` |
 | Can a changing comparison set reverse the trend? | [Fixed anchor analysis](support/README.md) | `python support/compare.py` |
 | What is known about an independent melt sequence? | [Source and timing audit](flash/README.md) | `python flash/offline.py` |
 | Do different survey dates imply different sites? | [Rainfall survey metadata](surveys/README.md) | `python surveys/check.py` |
