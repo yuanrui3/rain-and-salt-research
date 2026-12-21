@@ -593,6 +593,7 @@ def main():
         execute(work, 'hodge/width_figure.py', report='hodge/width.svg')
         execute(work, 'hodge/test_width_report.py')
         execute(work, 'article/test_footprint.py')
+        execute(work, 'article/test_short_paper.py')
         execute(work, 'hodge/test_circle_field.py')
         execute(work, 'hodge/test_circle_gain.py')
         execute(work, 'hodge/test_circle_score.py')

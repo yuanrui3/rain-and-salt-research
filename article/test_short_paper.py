@@ -1,0 +1,95 @@
+"""Verify the short paper against the numerical archives, including refitted signs."""
+from collections import Counter
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+paper = (root / 'article/ShortPaper.md').read_text()
+
+
+def rows(name):
+    return [line.split() for line in (root / name).read_text().splitlines() if line]
+
+
+weather = rows('penalties/weather.txt')
+assert weather[0][:7] == ['pairs', '164', 'folds', '45', '42', '39', '38']
+drift = {(r[1], r[2]): float(r[-1]) for r in weather if r[0] == 'modes' and r[1] != 'method'}
+errors = {r[1]: list(map(float, r[3:])) for r in weather if r[0] == 'errors' and r[2] == 'average'}
+for arm, label in [('main', 'Lower weight'), ('both', 'Higher weight'),
+                   ('scaled', 'Scaled lower'), ('coarse', 'Coarse solver')]:
+    values = [drift[arm, 'ice'], errors[arm][3], drift[arm, 'rough'], drift[arm, 'normal']]
+    assert '| ' + label + ' | ' + ' | '.join(f'{v:.8f}' for v in values) + ' |' in paper
+for j in (3, 8):
+    assert errors['main'][j] < errors['both'][j] < errors['scaled'][j]
+assert all(errors['coarse'][3] < errors[a][3] for a in
+           ('endpoint', 'history', 'schedule', 'main', 'both', 'scaled'))
+assert f'{errors["coarse"][5]:.8f}' in paper
+assert 'counts coarse 0 0 0 0 0 0'.split() in weather
+assert 'both one clear near 84 17 63 120'.split() in weather
+assert 'in 84 pairs, for one in 17 and for neither in 63' in paper
+for arm, number in [('main', 57), ('both', 67)]:
+    assert ['counts', arm, '0', '0', '0', '0', str(number), '0'] in weather
+for j in (5, 7):
+    assert f'from {errors["main"][j]:.8f} to {errors["both"][j]:.8f}' in paper
+assert 'interaction rule fail coarse rule fail'.split() in weather
+assert 'mean ‖C_early − C★‖' in paper
+assert 'mean ‖C_late − C★‖' in paper
+for arm in ('main', 'both', 'scaled', 'coarse'):
+    split = [list(map(float, r[3:])) for r in weather
+             if r[:2] == ['errors', arm] and r[2] in ('early', 'late')]
+    assert len(split) == 2
+    for j in (3, 5, 7, 8):
+        assert abs((split[0][j] + split[1][j])/2 - errors[arm][j]) < 1.1e-11
+
+stages = {r[2]: tuple(map(float, r[3:5])) for r in rows('penalties/stages.txt')
+          if r[:2] == ['rms', 'all']}
+for label in ('rime', 'continuous_input'):
+    a, b = stages[label]
+    assert a < b and f'from {a:.6f} to {b:.6f}' in paper
+for label in ('ice', 'byte_rough', 'byte_normal', 'continuous_rough', 'continuous_normal'):
+    a, b = stages[label]
+    assert (b < a) == (label == 'ice')
+    assert f'{abs(100*(b/a-1)):.1f}%' in paper
+
+influence = rows('penalties/influence.txt')
+assert 'pairs ice 67 53 44'.split() in influence
+assert 'fell in 67 pairs, tied in 53 and rose in 44' in paper
+assert 'Only 12 pairs' in paper and 'tied in 47' in paper
+assert 'fell in 28 and rose in 26' in paper
+for precision, signs, count in [('byte', 'L H H', 12), ('byte', 'L T T', 47),
+                                ('continuous', 'L L L', 28), ('continuous', 'L H H', 26)]:
+    assert f'joint {precision} {signs} {count}'.split() in influence
+    assert str(count) in paper
+
+
+def direction(x):
+    return 'H' if x > 1e-9 else 'L' if x < -1e-9 else 'T'
+
+
+deletions = rows('deletion/scores.txt')[1:]
+for col in (6, 9):
+    by_pair = {(int(r[0]), r[2]): direction(float(r[col+1])-float(r[col])) for r in deletions}
+    assert all(by_pair[i, 'ice'] == 'L' for i in range(164))
+    changed = {i for i in range(164) if any(by_pair[i, c] == 'L'
+               for c in ('byte_rough', 'byte_normal'))}
+    assert len(changed) == (0 if col == 6 else 38)
+    if col == 6:
+        for c in ('continuous_rough', 'continuous_normal'):
+            assert [i for i in range(164) if by_pair[i, c] == 'L'] == [30]
+assert '38 of 164' in paper
+
+folds = {(int(r[0]), r[2]): direction(float(r[4])-float(r[3]))
+         for r in rows('fold-choice/scores.txt')[1:]}
+signs = Counter(''.join(folds[i, c] for c in ('ice', 'byte_rough', 'byte_normal'))
+                for i in range(1, 33))
+assert signs == {'LHH': 18, 'LLL': 14}
+assert 'rose in 18 and fell in 14' in paper
+
+witnesses = [r for r in rows('spill/hinge.txt') if r[:3] == ['all', 'continuous', 'increasing_slope']
+             and r[3] in ('min', 'max')]
+assert len(witnesses) == 2
+for r in witnesses:
+    t, a, b, lower, higher, gap = map(float, r[6:])
+    assert (a, b) == (0.18, 0.66)
+    assert (higher > lower) == (r[3] == 'max')
+    assert f'| {t:.6f} | {lower*1e6:.2f} | {higher*1e6:.2f} |' in paper
+print('PASS short paper tables, stages, deletions, folds and bends')

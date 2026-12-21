@@ -10,6 +10,8 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 [Five questions and results](article/Evidence.md) · [Working paper](PAPER.md) · [Supporting analyses](Appendices.md) · [Supplementary evidence](SUPPLEMENT.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
 
+**[Short paper · When a steadier ice prediction yields less stable shading](article/ShortPaper.md)** follows the effect of weather order from a pond simulation to roughness and surface normals. It includes the failed comparison with the physical solver and the sensitivity to training folds.
+
 ## What we found
 
 **One bit for weather order helped more than finer frost bins.** In a [five-bit comparison](forecast/README.md), saving which event happened first reduced error in the predicted response to idling with defrost by 61.8% relative to uniform bins. Adaptive bins reduced it by 3.9%. We excluded each night from its own fit within the 512 simulated training pairs.
