@@ -34,7 +34,8 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('selector/positions.svg', 'selector/allocation.txt',
+    if name in ('hodge/scores.txt', 'hodge/spatial.svg',
+                'selector/positions.svg', 'selector/allocation.txt',
                 'rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
@@ -396,6 +397,12 @@ def main():
         execute(work, 'selector/position_figure.py', report='selector/positions.svg')
         execute(work, 'selector/test_article.py')
         execute(work, 'hodge/test_edge_code.py')
+        execute(work, 'hodge/check_writer.py')
+        execute(work, 'hodge/test_trace.py')
+        execute(work, 'hodge/trace.py', report='hodge/scores.txt')
+        execute(work, 'hodge/report.py')
+        execute(work, 'hodge/figure.py', report='hodge/spatial.svg')
+        execute(work, 'hodge/test_article.py')
         execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
         execute(work, 'texture/test_offset_report.py')
         execute(work, 'texture/test_ranges.py')
