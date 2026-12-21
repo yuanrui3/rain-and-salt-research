@@ -291,6 +291,7 @@ def main():
         execute(work, 'subdivision/verify.py')
         execute(work, 'observations/study.py', report='observations/results.txt')
         execute(work, 'observations/verify.py')
+        execute(work, 'observations/test_aliasing.py')
         execute(work, 'penalties/study.py', report='penalties/weather.txt')
         execute(work, 'penalties/design_figure.py', report='penalties/design.svg')
         execute(work, 'penalties/audit.py')

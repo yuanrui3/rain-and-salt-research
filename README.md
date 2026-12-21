@@ -100,6 +100,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Is learning the thermal update worthwhile? | [Free rollout versus physical solvers](transition/README.md) | `python transition/rollout.py` |
 | Does the update schedule change the weather response? | [Paired subdivision test](subdivision/README.md) | `python subdivision/compare.py` |
 | Does saving a preview change later ice? | [Observation timing](observations/README.md) | `python observations/study.py` |
+| Does exact subdivision identify the effect of switching weather? | [Sampling and the sign of a response](observations/Aliasing.md) | `python observations/test_aliasing.py` |
 | Can prior observations identify wind exposure? | [Discrete inverse problem](shelter/README.md) | `python shelter/check.py` |
 | Does the benefit survive measurement noise and intermediate sites? | [Exposure sensitivity](exposure/REPORT.md) | `python exposure/study.py --check` |
 | Can a smaller search preserve both physical and material accuracy? | [Six error margins](inverse-cost/README.md) | `python inverse-cost/verify.py` |
