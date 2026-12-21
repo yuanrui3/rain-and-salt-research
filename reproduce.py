@@ -530,6 +530,7 @@ def main():
         execute(work, 'hodge/strip_table.py')
         execute(work, 'hodge/strip_figure.py', report='hodge/strip.svg')
         execute(work, 'hodge/test_strip_report.py')
+        execute(work, 'hodge/test_seek.py')
         execute(work, 'hodge/test_profile.py')
         execute(work, 'hodge/profile.py', report='hodge/profile.txt')
         execute(work, 'hodge/test_offsets.py')
