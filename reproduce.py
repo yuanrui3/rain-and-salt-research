@@ -362,6 +362,7 @@ def main():
         execute(work, 'normal-geometry/test_grazing.py')
         execute(work, 'normal-geometry/lamp_score.py', report='normal-geometry/lamp.txt')
         execute(work, 'normal-geometry/test_lamp_report.py')
+        execute(work, 'normal-geometry/test_fixed_disk.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')
