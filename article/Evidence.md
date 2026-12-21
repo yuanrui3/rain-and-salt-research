@@ -1,0 +1,48 @@
+# Which comparison answers your question?
+
+A pond freezes, a windshield clears and a wet footprint dries. Each experiment changes one part of the problem. The [working paper](../PAPER.md) asks whether a simulator keeps the effect of an earlier event when time advances differently between visits. The checks below use **synthetic references**. They measure errors in state and shading. None establishes what a player can see.
+
+## 1. Does a steadier ice prediction give steadier shading?
+
+**It did not in the pond comparison.** Take the predicted thickness after a wet interval followed by a dry one and subtract the thickness after the opposite order. Move an intermediate update without changing the physical weather. The change in that difference is drift. A simulator that always forgets the order has zero drift, so we also measure accuracy against the same reference for both schedules.
+
+Across [164 previously examined storm pairs](../penalties/Plan.md), increasing one training penalty reduced thickness drift by 7.9%. With eight-bit frost, drift in roughness rose by 16.5% and drift in normals rose by 18.1%. The higher weight also gave 5.09 times the uncorrected solver’s mean absolute error in the thickness difference.
+
+Only 12 of 164 pairs showed all three drift changes together. The aggregate directions survived every single-pair deletion from scoring alone. When we [also refitted without that pair](../deletion/Results.md), at least one shading comparison reversed in 38 of 164 deletions. Each deletion reused most of the same storms. See §3.1.
+
+## 2. When does a longer record help?
+
+In [96 development storms](../development/README.md), a physical estimator inferred wind exposure from one reading or three hourly readings. With wind, the three readings reduced mean absolute error in final thickness by 67.37% and in the weather-order difference by 11.95%. The two versions tied in calm air. Both used 4,096 possible exposures and the continuous reference.
+
+Why such different gains? About 99% of the reduction in endpoint error came from errors shared by the two weather histories. Subtraction already removes that part. The endpoint uncertainty interval cannot establish the precision of the smaller gain. See [the decomposition](../development/Shared.md) and §3.2.
+
+## 3. Does a more accurate prediction get the direction of an action right?
+
+On [512 windshield nights](../chronology/README.md) we measured how reversing weather order changed the difference in frost between idling with automatic defrost and parking. With the two-second reference, adding a four-bit frost reading reduced mean absolute error in this interaction from 0.3014 to 0.1906. But on the 508 nights with a resolved sign, it recovered 14 negative signs and lost 21 positive ones.
+
+| With the same weather and order information | Correct signs | Accuracy with equal weight per sign |
+|---|---:|---:|
+| Without the reading | 486 of 508 | 50.00% |
+| With the reading | 479 of 508 | 79.66% |
+
+Balanced accuracy averages the fractions correct within the positive and negative groups. Only 22 resolved nights had a negative sign. A zero prediction counts as a miss on a resolved night. All 512 nights contributed to the error calculation. The weather and order inputs already identified the whole sequence, so this gain is specific to the tested predictor. See [the sign comparison](../chronology/Accuracy.md) and §3.3.
+
+## 4. Can we detect a mark without knowing which material is better?
+
+**Yes, in one simulated stamp.** At eight seconds, a neural material and a fitted table both had lower mean squared error in the stamp response than a model that predicted no change. This held for roughness and normals over 165 interior sites when the reference moved by up to 2.5 mm per axis. We applied the same translation to both branches and both methods.
+
+On either channel considered separately, the ordering of the two materials depended on that translation. Detecting the effect required less precise registration than choosing a winner. See [the translation test](../shift/Plan.md) and §3.4.
+
+## 5. How many drying histories should we retain?
+
+On the same simulated surface, different drying histories could explain the same readings. We compared averaging the responses at the two extreme feasible histories with using the feasible history nearest the middle. After one further second of drying, averaging reduced worst-case error in the change of the normal with the analytic material and increased it with the neural material at all 13 primary probe positions. Those positions represented just four distinct sets of histories. We used the analytic material as the reference in both comparisons.
+
+The largest neural increase was below one millionth in RMS vector distance. This comparison concerns a particular use of memory. It does not establish a visible cost or a minimum storage requirement. See [the analytic comparison](../contact/ContinuationResults.md), [the fitted comparison](../contact/TransferResults.md) and §3.5.
+
+## Which record can check a location?
+
+If the reference is the exact input to a deterministic compressor, [reproducing its stored bytes](../hodge/Replay.md) can expose a location error. A sensor reading can disagree with a prediction precisely where the prediction fails. Keep independent observations and [check timing, location, support and quantity](../PROTOCOL.md) before scoring.
+
+When comparing storage, [count the texture blocks in the intended layout](../hodge/Storage.md). A 214-byte patch looks 106 bytes smaller than an individually padded BC5 rectangle but only seven bytes smaller than the average in a tightly packed atlas. These counts alone say nothing about equal visual quality.
+
+[How the sample counts overlap](../DATA.md#what-counts-as-a-separate-example) · [Check this guide against the archived results](test_evidence_guide.py)

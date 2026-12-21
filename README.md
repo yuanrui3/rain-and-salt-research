@@ -8,7 +8,7 @@ Take two windshields through the same rain and cold. Reverse the order of those 
 
 This is the first evaluation pair, number 512, from the [synthetic windshield data](DATA.md). It illustrates what can go wrong when a predictor loses event order. All aggregate results below include both branches of every eligible pair.
 
-[Working paper](PAPER.md) · [Supporting analyses](Appendices.md) · [Supplementary evidence](SUPPLEMENT.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
+[Five questions and results](article/Evidence.md) · [Working paper](PAPER.md) · [Supporting analyses](Appendices.md) · [Supplementary evidence](SUPPLEMENT.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
 
 ## What we found
 
@@ -219,6 +219,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can slope histograms at every spacing detect a changed surface? | [Bounds from profile deviation](hodge/Profile.md), [registered shading](hodge/Offsets.md) and a [comparison with incomplete location data](hodge/Rank.md) | `python hodge/test_profile.py` and `python hodge/test_offsets.py` |
 | Can one misplaced pair change the winning code? | [Correspondence across nine visits](hodge/Swap.md) and [eligible neighbours](hodge/swaps.svg) | `python hodge/audit_swap.py` |
 | What can reproducing a compressed map rule out? | [Exact inputs and independent observations](hodge/Replay.md) | `python hodge/reencode.py` and `python hodge/audit_reencode.py` |
+| How much do block layout and padding change the byte count? | [Stamp storage arithmetic](hodge/Storage.md) | `python hodge/test_storage_layout.py` |
 | Could a different height fit recover the normals? | [Lower bound and finite-input checks](hodge/Normals.md) | `python hodge/normal_bound.py` and `python hodge/certificate.py` |
 | Does the block grid affect the result at an unchanged site? | [Protocol](texture/OffsetPlan.md) and [all sixteen positions](texture/OffsetResults.md) | `python texture/offset_scores.py` and `python texture/check_offsets.py` |
 | Which part of the result held across every alignment? | [Pooled error bounds and two unit-normal examples](texture/Averaging.md) | `python texture/test_ranges.py` and `python texture/test_averaging.py` |

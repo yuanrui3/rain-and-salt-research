@@ -841,6 +841,8 @@ def main():
         execute(work, 'article/test_summaries.py')
         execute(work, 'article/test_decisions.py')
         execute(work, 'article/test_units.py')
+        execute(work, 'article/test_evidence_guide.py')
+        execute(work, 'hodge/test_storage_layout.py')
         execute(work, 'article/test_action.py')
         execute(work, 'article/test_schedule.py')
         execute(work, 'article/schedule.py', report='article/schedule.txt')
