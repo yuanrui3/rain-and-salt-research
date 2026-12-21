@@ -74,6 +74,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does diffuse lighting reverse the normal ranking? | [Registered results](normal-geometry/LampResults.md) and [grazing directions](normal-geometry/Grazing.md) | `python normal-geometry/lamp_score.py` |
 | Can a single high lamp disagree with the mean ranking? | [Continuous disk protocol](normal-geometry/FixedLampPlan.md) | `python normal-geometry/test_fixed_disk.py` |
 | Which comparisons hold across the whole lamp cap? | [Fixed-direction results](normal-geometry/FixedResults.md) | `python normal-geometry/fixed_score.py` and `python normal-geometry/fixed_audit.py` |
+| What changes under a shared sky or local illumination? | [Uniformity and a counterexample](normal-geometry/Sky.md) | `python normal-geometry/test_sky.py` |
 | Can a time skip lose a direction when the normal returns? | [Closed paths and the orientation budget](normal-geometry/Loop.md) | `python normal-geometry/test_loop.py` |
 | How do tilt and turn limits change that budget? | [A path bound and its failed first estimate](normal-geometry/Cap.md) | `python normal-geometry/test_cap.py` |
 | Does this material carry a direction between visits? | [Registered material](materials/ice.py) and [readout check](normal-geometry/test_frame.py) | `python normal-geometry/test_frame.py` |
@@ -147,7 +148,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does a random light preserve the ranking? | [Assignment probabilities and bounds](sampling/README.md) | `python sampling/evaluate.py` |
 | Does measured snow follow the ordering of a flat GGX material? | [Red and infrared comparisons](snow-angle/Results.md) | `python snow-angle/measure.py` |
 | Can different views share one snow curve? | [Measured errors and storage](snow-code/Results.md) | `python snow-code/test_results.py` |
-| Is the 1% rounding miss unavoidable? | [Finite search protocol](snow-code/LatticePlan.md) | `python snow-code/test_lattice_study.py` |
+| Is the 1% rounding miss unavoidable? | [Half-precision results](snow-code/LatticeResults.md) | `python snow-code/test_lattice_report.py` |
 | Can a rising response still contradict the flat shader? | [Measured angular bounds](angular-shape/Results.md) | `python angular-shape/report.py` |
 | Can separate angular checks require incompatible corrections? | [Joint measurement results](joint-shape/Results.md) | `python joint-shape/measure_joint.py` |
 | Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |
