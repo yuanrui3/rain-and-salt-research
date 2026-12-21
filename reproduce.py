@@ -395,6 +395,7 @@ def main():
         execute(work, 'selector/test_allocation.py')
         execute(work, 'selector/position_figure.py', report='selector/positions.svg')
         execute(work, 'selector/test_article.py')
+        execute(work, 'hodge/test_edge_code.py')
         execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
         execute(work, 'texture/test_offset_report.py')
         execute(work, 'texture/test_ranges.py')
