@@ -35,7 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt',
-                'hodge/profile.txt', 'hodge/offsets.txt', 'hodge/offsets.svg',
+                'hodge/profile.txt', 'hodge/offsets.txt', 'hodge/offsets.svg', 'hodge/swaps.svg',
                 'split/inventory.txt', 'split/counts.txt', 'split/design.svg', 'split/resolution.txt',
                 'article/schedule.txt',
                 'transport/sheet.txt', 'transport/site.svg', 'transport/offsets.txt',
@@ -116,7 +116,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
-    if name == 'hodge/rank.txt':
+    if name in ('hodge/rank.txt','hodge/swap.txt'):
         atol, rtol = 1e-17, 0.
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -422,6 +422,11 @@ def main():
         execute(work, 'hodge/rank.py', report='hodge/rank.txt')
         execute(work, 'hodge/audit_rank.py')
         execute(work, 'hodge/test_rank_text.py')
+        execute(work, 'hodge/test_swap.py')
+        execute(work, 'hodge/swap.py', report='hodge/swap.txt')
+        execute(work, 'hodge/audit_swap.py')
+        execute(work, 'hodge/swap_figure.py', report='hodge/swaps.svg')
+        execute(work, 'hodge/test_swap_text.py')
         execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
         execute(work, 'texture/test_offset_report.py')
         execute(work, 'texture/test_ranges.py')
