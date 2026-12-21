@@ -513,6 +513,8 @@ For a real comparison, keep separate clocks for direct contact, local pressure r
 
 The [track depth audit](contact/Depths.md) found that the method closest to the manual measurements on individual settings differed from the method closest on changes between settings. Even after allowing for printed precision, the best constant offset left at least 10.5 mm worst discrepancy for each method. These are descriptive comparisons of published summaries.
 
+[Takehana, Ares and colleagues (2025)](https://doi.org/10.3390/aerospace12010071) made tracks with a loaded wheel and scanned on a subsequent pass with the wheel raised. This separates wheel motion from the scan but makes the time since contact depend on both traversals. The [timing and filter calculation](contact/WheelScan.md) also illustrates how a small difference between nominal advance and fitted spacing can put corresponding marks almost a quarter cycle apart after ten repeats. A reported smoothing window in samples needs a spatial calibration before it can support claims about slope.
+
 #### 5.5.6 Does the sensor remember the contact?
 
 A pressure image can supply an area measurement distinct from the applied force. [Castillo Aguilar and colleagues](https://doi.org/10.3390/s17040707) counted filtered pixels exceeding the brightest unloaded reference and weighted them by local pixel area (§4.1). At fixed 1,000 N vertical load the footprint varied with tire inflation and camber. But in one unloading test the optical interface took about 13 seconds to return to its baseline grey level (Fig. 10). A slow signal alone cannot establish slow terrain recovery.

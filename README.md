@@ -196,6 +196,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can derived density change which predictor wins? | [Weighting linked measurements](interaction/Weights.md) | `python interaction/derived.py` |
 | What survives losing specimen identity? | [Paired snow reflectance measurements and attribution](interaction/Cores.md) | `python interaction/pairing.py` |
 | Does an offset reconcile track depth measurements? | [Field summaries and calibration limits](contact/Depths.md) | `python contact/track.py` |
+| How old is a wheel track at each scan position? | [Timing, spacing and smoothing](contact/WheelScan.md) | `python contact/wheel_scan.py` |
 | Can the instrument outlast the physical effect? | [Calibration and persistence](contact/Recovery.md) | `python contact/lag.py` |
 | Can a pixel depth error conceal an action? | [Subpixel contact test](ray/README.md) | `python ray/check_ray.py` |
 | Can the measurement separate state, material and image changes? | [Calibration controls](calibration/README.md) | `python calibration/test_calibrate.py` |

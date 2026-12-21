@@ -1,0 +1,9 @@
+nominal_advance_mm reported_pitch_mm offset_ten_mm phase_degrees
+35.903916 35.04 8.639160 88.758497
+centered_samples spacing_mm signed_gain peak_tilt_degrees
+15 0.000000 1.000000 10.165934
+15 0.500000 0.926636 9.434037
+15 1.000000 0.725646 7.413611
+15 2.336000 0.000000 0.000000
+15 2.920000 -0.182137 1.870603
+direct_filter_checks 612
