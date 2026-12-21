@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="568" viewBox="0 0 1060 568">
+<title>Relative drift and error for 164 weather pairs under eight-bit frost</title>
+<rect width="1060" height="568" fill="#fcfbf6"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#132e3a">
+<text x="34" y="43" font-size="25" text-anchor="start" fill="#132e3a" font-weight="700">Which prediction improved when the training weight rose?</text>
+<text x="34" y="76" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Each row sets the lower-weight correction to 100. Smaller values mean less drift or less error on that measure.</text>
+<line x1="312.0" y1="130" x2="312.0" y2="443" stroke="#d4dedc" stroke-width="1"/>
+<text x="312.0" y="119" font-size="14" text-anchor="middle" fill="#132e3a" font-weight="400">0</text>
+<line x1="412.0" y1="130" x2="412.0" y2="443" stroke="#d4dedc" stroke-width="1"/>
+<text x="412.0" y="119" font-size="14" text-anchor="middle" fill="#132e3a" font-weight="400">25</text>
+<line x1="512.0" y1="130" x2="512.0" y2="443" stroke="#d4dedc" stroke-width="1"/>
+<text x="512.0" y="119" font-size="14" text-anchor="middle" fill="#132e3a" font-weight="400">50</text>
+<line x1="612.0" y1="130" x2="612.0" y2="443" stroke="#d4dedc" stroke-width="1"/>
+<text x="612.0" y="119" font-size="14" text-anchor="middle" fill="#132e3a" font-weight="400">75</text>
+<line x1="712.0" y1="130" x2="712.0" y2="443" stroke="#132e3a" stroke-width="2"/>
+<text x="712.0" y="119" font-size="14" text-anchor="middle" fill="#132e3a" font-weight="700">100</text>
+<line x1="812.0" y1="130" x2="812.0" y2="443" stroke="#d4dedc" stroke-width="1"/>
+<text x="812.0" y="119" font-size="14" text-anchor="middle" fill="#132e3a" font-weight="400">125</text>
+<text x="888" y="119" font-size="15" text-anchor="middle" fill="#af471d" font-weight="700">Higher</text>
+<text x="990" y="119" font-size="15" text-anchor="middle" fill="#006c68" font-weight="700">Coarse</text>
+<text x="34" y="163" font-size="17" text-anchor="start" fill="#132e3a" font-weight="700">Thickness</text>
+<text x="198" y="163" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Drift</text>
+<line x1="440.25" y1="157" x2="680.482" y2="157" stroke="#94a8ae" stroke-width="3"/>
+<circle cx="680.482" cy="157" r="7" fill="#af471d"/>
+<rect x="434.250" y="151" width="12" height="12" fill="#006c68"/>
+<text x="888" y="163" font-size="16" text-anchor="middle" fill="#af471d" font-weight="700">92.12</text>
+<text x="990" y="163" font-size="16" text-anchor="middle" fill="#006c68" font-weight="700">32.06</text>
+<text x="198" y="208" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Error</text>
+<line x1="390.601" y1="202" x2="712.315" y2="202" stroke="#94a8ae" stroke-width="3"/>
+<circle cx="712.315" cy="202" r="7" fill="#af471d"/>
+<rect x="384.601" y="196" width="12" height="12" fill="#006c68"/>
+<text x="888" y="208" font-size="16" text-anchor="middle" fill="#af471d" font-weight="700">100.08</text>
+<text x="990" y="208" font-size="16" text-anchor="middle" fill="#006c68" font-weight="700">19.65</text>
+<text x="34" y="267" font-size="17" text-anchor="start" fill="#132e3a" font-weight="700">Roughness</text>
+<line x1="30" y1="231" x2="1028" y2="231" stroke="#c6d4d2" stroke-width="1"/>
+<text x="198" y="267" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Drift</text>
+<line x1="312.0" y1="261" x2="778.199" y2="261" stroke="#94a8ae" stroke-width="3"/>
+<circle cx="778.199" cy="261" r="7" fill="#af471d"/>
+<rect x="306.000" y="255" width="12" height="12" fill="#006c68"/>
+<text x="888" y="267" font-size="16" text-anchor="middle" fill="#af471d" font-weight="700">116.55</text>
+<text x="990" y="267" font-size="16" text-anchor="middle" fill="#006c68" font-weight="700">0.00</text>
+<text x="198" y="312" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Error</text>
+<line x1="597.286" y1="306" x2="697.672" y2="306" stroke="#94a8ae" stroke-width="3"/>
+<circle cx="697.672" cy="306" r="7" fill="#af471d"/>
+<rect x="591.286" y="300" width="12" height="12" fill="#006c68"/>
+<text x="888" y="312" font-size="16" text-anchor="middle" fill="#af471d" font-weight="700">96.42</text>
+<text x="990" y="312" font-size="16" text-anchor="middle" fill="#006c68" font-weight="700">71.32</text>
+<text x="34" y="371" font-size="17" text-anchor="start" fill="#132e3a" font-weight="700">Normals</text>
+<line x1="30" y1="335" x2="1028" y2="335" stroke="#c6d4d2" stroke-width="1"/>
+<text x="198" y="371" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Drift</text>
+<line x1="312.0" y1="365" x2="784.225" y2="365" stroke="#94a8ae" stroke-width="3"/>
+<circle cx="784.225" cy="365" r="7" fill="#af471d"/>
+<rect x="306.000" y="359" width="12" height="12" fill="#006c68"/>
+<text x="888" y="371" font-size="16" text-anchor="middle" fill="#af471d" font-weight="700">118.06</text>
+<text x="990" y="371" font-size="16" text-anchor="middle" fill="#006c68" font-weight="700">0.00</text>
+<text x="198" y="416" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Error</text>
+<line x1="659.205" y1="410" x2="714.274" y2="410" stroke="#94a8ae" stroke-width="3"/>
+<circle cx="714.274" cy="410" r="7" fill="#af471d"/>
+<rect x="653.205" y="404" width="12" height="12" fill="#006c68"/>
+<text x="888" y="416" font-size="16" text-anchor="middle" fill="#af471d" font-weight="700">100.57</text>
+<text x="990" y="416" font-size="16" text-anchor="middle" fill="#006c68" font-weight="700">86.80</text>
+<text x="34" y="477" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Higher (circle) uses nine times the weight on the interaction between weather order and update timing.</text>
+<text x="34" y="505" font-size="16" text-anchor="start" fill="#132e3a" font-weight="400">Coarse (square) uses the same physical steps without a learned correction. Zero drift can coexist with error.</text>
+<text x="34" y="539" font-size="15" text-anchor="start" fill="#132e3a" font-weight="700">164 synthetic storm pairs  ·  Eight-bit frost  ·  Fixed neural material  ·  Reference ice coverage</text>
+</g>
+</svg>

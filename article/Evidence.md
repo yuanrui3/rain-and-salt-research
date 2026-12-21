@@ -8,6 +8,8 @@ A pond freezes, a windshield clears and a wet footprint dries. Each experiment c
 
 Across [164 previously examined storm pairs](../penalties/Plan.md), increasing one training penalty reduced thickness drift by 7.9%. With eight-bit frost, drift in roughness rose by 16.5% and drift in normals rose by 18.1%. The higher weight also gave 5.09 times the uncorrected solver’s mean absolute error in the thickness difference.
 
+![The higher weight reduced thickness drift but increased shading drift. The uncorrected solver had lower drift and error on all six measures.](response.svg)
+
 Where does the memory live? In this test, the weather simulator supplies frost and the reference supplies ice coverage. The [material recomputes the shading](../normal-geometry/test_frame.py) at fixed locations. It carries no direction from the last visit. This comparison therefore leaves open how errors in the predicted extent of the ice would affect the result.
 
 Only 12 of 164 pairs showed all three drift changes together. The aggregate directions survived every single-pair deletion from scoring alone. When we [also refitted without that pair](../deletion/Results.md), at least one shading comparison reversed in 38 of 164 deletions. Each deletion reused most of the same storms. See §3.1.
