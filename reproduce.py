@@ -463,6 +463,7 @@ def main():
         execute(work, 'hodge/visit_verify.py')
         execute(work, 'hodge/visit_figure.py', report='hodge/visit.svg')
         execute(work, 'hodge/test_visit_report.py')
+        execute(work, 'hodge/test_pole_mask.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')
