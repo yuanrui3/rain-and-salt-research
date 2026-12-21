@@ -116,6 +116,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
+    if name == 'hodge/rank.txt':
+        atol, rtol = 1e-17, 0.
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
     if name == 'offset-sweep/binary.txt':
@@ -416,6 +418,10 @@ def main():
         execute(work, 'hodge/offsets.py', report='hodge/offsets.txt')
         execute(work, 'hodge/offset_figure.py', report='hodge/offsets.svg')
         execute(work, 'hodge/test_offset_report.py')
+        execute(work, 'hodge/test_rank.py')
+        execute(work, 'hodge/rank.py', report='hodge/rank.txt')
+        execute(work, 'hodge/audit_rank.py')
+        execute(work, 'hodge/test_rank_text.py')
         execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
         execute(work, 'texture/test_offset_report.py')
         execute(work, 'texture/test_ranges.py')
