@@ -349,6 +349,7 @@ def main():
         execute(work, 'normal-geometry/test_geometry.py')
         execute(work, 'normal-geometry/score.py', report='normal-geometry/results.txt')
         execute(work, 'normal-geometry/test_report.py')
+        execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
         execute(work, 'penalties/verify_grid.py')

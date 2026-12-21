@@ -103,6 +103,8 @@ With eight-bit frost, the higher weight increased roughness drift by 16.55% and 
 
 [Comparing signed tilts on the sphere](normal-geometry/Results.md) preserved all four normal rankings on the original folds. We carried each tilt between the two midpoint directions by parallel transport. With eight-bit frost across all 164 pairs, RMS angular drift rose from 101.929 to 120.335 microradians. With continuous frost and pair 30 omitted from scoring, it fell by 0.373 microradians. Bounds from the endpoint directions alone established the ordering in each comparison.
 
+A [closed path of normals](normal-geometry/Loop.md) illustrates a separate limit on skipping updates. If a directional mark follows successive shortest rotations, the normal can return to its initial value with the mark rotated. A fixed texture frame need not do this. For a known response length, storing the residual twist to less than 1% relative vector error requires nine bits in the worst case over the full circle. Twenty prescribed triangular loops limited to 10° tilt require five. These are single-site bounds for invented paths. They exclude the cost of learning the path or storing the normals.
+
 #### The pooled result depended on which storms trained each fit
 
 Lower thickness drift coincided with higher roughness and normal drift in 12 of 164 pairs with eight-bit frost and 26 of 164 with continuous frost. In the [analysis with fixed fits](penalties/Concentration.md), the eight-bit pooled directions survived every single-pair and whole-fold omission. With continuous frost, omitting the same single pair from scoring reversed both material increases. We retained that pair.
