@@ -1,6 +1,6 @@
 # Does a steadier ice prediction yield steadier shading?
 
-Rain & Salt Research · Working paper · 20 December 2026
+Rain & Salt Research · Working paper · 21 December 2026
 
 [Supplementary experiments and limitations](SUPPLEMENT.md) · [Data and code](DATA.md) · [Reproduction](README.md) · [Prospective evaluation](PROTOCOL.md)
 
@@ -118,6 +118,10 @@ With all 164 pairs, the higher weight gave more drift for every [quadratic rough
 A single change of slope allowed either ranking even with all 164 pairs. [Moving the bend](spill/HingeResults.md) between frost fractions near 0.401469 and 0.501761 while keeping the slopes at 0.18 and 0.66 changed higher-minus-lower RMS drift from +60.81 to −68.01 millionths of a roughness unit with continuous frost. The reversal survived [smoothing both bends](spill/HingeResults.md#does-the-reversal-require-a-sharp-corner). Eight-bit inputs also allowed opposite rankings, though the higher weight always gave more drift when the second slope was at most the first. We chose these examples to test a universal ordering.
 
 ![Two increasing roughness curves. The higher training weight raises drift at the earlier bend and lowers it at the later bend.](spill/hinge.svg)
+
+A test of one bend can miss a reversal even if we also test every mixture of two curves that bend at sampled frost levels. In [five invented pairs](spill/ThreeDrops.md), the difference in mean squared drift was positive along every edge of a triangle of such curves and negative at its center. Averaging the curves introduces cross terms when we square the drift. We therefore [test the sign over mixtures](spill/ConcavityPlan.md) and allow an unresolved answer when neither a bound nor a counterexample settles it.
+
+For the [164 synthetic pairs with eight-bit frost](spill/ConcavityResults.md), the higher weight gave more roughness drift for every increasing concave curve whose secant slopes stayed between 0.18 and 0.66. Every entry in the difference of the two matrices of mean products was positive. A constant slope of 0.18 attained the minimum difference in mean squared drift, 2.51938 × 10⁻⁸. The ordering survived omission of pair 30 from scoring. This result depends on precision and shape. With continuous frost a single decrease in slope could reverse the ordering.
 
 We first scored each lamp separately and averaged the squared drifts and errors within two groups. With eight-bit frost, [RMS drift in the light response](area-average/StormResults.md) rose by 17.71% under eight planar lamps and 15.65% under four off-plane lamps. Error against the fixed synthetic reference rose in both groups. Ten of the twelve individual directions showed more drift. Averaging intensity over the 16 registered sites retained most of the increase.
 

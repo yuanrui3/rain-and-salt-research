@@ -45,7 +45,7 @@ def compare_lines(actual, expected, name):
                 'rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
-                'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
+                'spill/hinge.svg', 'spill/drops.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -162,7 +162,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1.1e-8, 0.
     if name in ('visibility/results.txt', 'observability/traces.txt', 'observability/rates.txt'):
         atol, rtol = 1e-12, 0.
-    if name in ('spill/ranking.txt','spill/hinge.txt'):
+    if name in ('spill/ranking.txt','spill/hinge.txt','spill/concavity.txt'):
         atol, rtol = 1e-14, 1e-10
     if name in ('spill/shore.txt','spill/gate.txt','spill/response.txt','spill/chord.txt'):
         atol, rtol = 1e-12, 0.
@@ -765,6 +765,14 @@ def main():
         execute(work, 'spill/hinge_figure.py', report='spill/hinge.svg')
         execute(work, 'spill/test_hinge_summary.py')
         execute(work, 'spill/test_concavity.py')
+        execute(work, 'spill/test_three_drops.py')
+        execute(work, 'spill/drops_figure.py', report='spill/drops.svg')
+        execute(work, 'spill/test_three_text.py')
+        execute(work, 'spill/test_concavity_score.py')
+        execute(work, 'spill/test_concavity_table.py')
+        execute(work, 'spill/concavity_score.py', report='spill/concavity.txt')
+        execute(work, 'spill/test_concavity_face.py')
+        execute(work, 'spill/test_concavity_report.py')
         execute(work, 'trampling/test_readout.py')
         execute(work, 'trampling/report_readout.py', report='trampling/readout.txt')
         execute(work, 'trampling/check_readout.py')

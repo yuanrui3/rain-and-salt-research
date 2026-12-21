@@ -17,5 +17,7 @@ The [pond comparison](../PAPER.md) crosses two weather orders with two update sc
 * With [quadratic responses](RankingResults.md), the higher-weight fit had more drift throughout the tested family on all 164 pairs pooled. Omitting one pair from scoring allowed a reversal with continuous frost.
 * With [one movable change of slope](HingeResults.md), the ranking could reverse even on all 164 pairs. On eight-bit frost the order held if the slope could only decrease.
 * The [concavity protocol](ConcavityPlan.md) asks whether this last finding survives arbitrarily many decreases in slope. It holds secant slopes between 0.18 and 0.66. Each admissible response at the sampled frost values is a mixture of single-bend responses. Mean squared drift includes cross terms between them. An ordering at each bend separately cannot establish an ordering for all mixtures.
+* The [eight-bit comparison](ConcavityResults.md) gave more drift at the higher weight for every curve in that family. The minimum was attained by a straight line of slope 0.18. This held with and without pair 30 in the score.
+* In [five invented pairs](ThreeDrops.md), every mixture of two knot curves gives a positive difference. Equal weights on three curves give a negative difference. This example explains why the protocol allows an unresolved answer.
 
 These tests address possible responses at fixed sites. They give no threshold for visibility and no evidence about a player's preferences.
