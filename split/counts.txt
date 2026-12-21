@@ -1,0 +1,7 @@
+design examples variants components forced_train forced_test possible_test_counts
+full 64 512 64 0 0 none
+blocked 16 128 8,8 0 0 8
+one_bridge 17 136 17 0 0 none
+chain 5 40 1,4 0 0 1,4
+committed 5 40 1,4 4 0 1
+shared_parent 5 40 5 0 0 none

@@ -1,0 +1,5 @@
+design examples conflicting_pairs unrestricted both_populated
+blocked 16 0 0 0
+one_bridge 17 6 1 1
+uneven 5 4 2 2
+complete 5 6 2 impossible

@@ -229,6 +229,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can later scans change an earlier ice mask? | [Registration and temporal smoothing](availability/Smoothing.md) | `python availability/smoothing.py` |
 | Can a fitted parameter reveal how the experiment ends? | [Snow calibration and changes in liquid water](availability/Capillary.md) | `python availability/capillary.py` |
 | Are nights and surface patterns held out together? | [Assignment trace](availability/Transfer.md) | `python availability/assignment.py` |
+| Can a planned split hold out storms, surfaces and paths together? | [Source groups](split/Results.md) with [arrival checks](split/Inventory.md) and [independent signs](split/Resolution.md) | `python split/test_audit.py` and `python split/resolution.py` |
 | Can four sampled combinations represent sixteen? | [Crossed sampling design](availability/Crossing.md) | `python availability/crossing.py` |
 | How does a table compare at similar size? | [Matched material control](lookup/README.md) | `python lookup/trial.py` |
 

@@ -35,6 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt',
+                'split/inventory.txt', 'split/counts.txt', 'split/design.svg', 'split/resolution.txt',
                 'article/schedule.txt',
                 'transport/sheet.txt', 'transport/site.svg', 'transport/offsets.txt',
                 'selector/positions.svg', 'selector/allocation.txt',
@@ -797,6 +798,13 @@ def main():
         execute(work, 'availability/capillary.py')
         execute(work, 'availability/boundary.py', report='availability/boundary.txt')
         execute(work, 'availability/assignment.py', report='availability/assignment.txt')
+        execute(work, 'split/test_audit.py')
+        execute(work, 'split/audit.py', report='split/counts.txt')
+        execute(work, 'split/figure.py', report='split/design.svg')
+        execute(work, 'split/resolution.py', report='split/resolution.txt')
+        execute(work, 'split/test_report.py')
+        execute(work, 'split/test_inventory.py')
+        execute(work, 'split/inventory.py', report='split/inventory.txt')
         execute(work, 'availability/assignment_figure.py', report='availability/assignment.svg')
         execute(work, 'availability/crossing.py', report='availability/crossing.txt')
         execute(work, 'availability/variance.py', report='availability/variance.txt')

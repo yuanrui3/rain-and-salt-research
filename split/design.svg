@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="529" viewBox="0 0 1060 529" role="img" aria-labelledby="title desc">
+<title id="title">One capture can link both sides of a proposed evaluation</title>
+<desc id="desc">Rows are storms, columns are surfaces and four positions in each cell represent paths. Only the middle design admits a nonempty joint holdout.</desc>
+<rect width="1060" height="529" fill="white"/>
+<text x="28" y="39" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#163545" text-anchor="start">Which capture plans allow a joint holdout?</text>
+<text x="28" y="69" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#466170" text-anchor="start">Each dot is a matched example. Read the four paths from left to right within each cell. Empty slots are omitted.</text>
+<text x="190" y="119" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#163545" text-anchor="middle">All combinations</text>
+<text x="190" y="150" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">Surface</text>
+<text x="92" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">1</text>
+<text x="49" y="209" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">1</text>
+<text x="156" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">2</text>
+<text x="49" y="253" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">2</text>
+<text x="220" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">3</text>
+<text x="49" y="297" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">3</text>
+<text x="284" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">4</text>
+<text x="49" y="341" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">4</text>
+<rect x="60" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="70" cy="204" r="5" fill="#006f68"/>
+<circle cx="84" cy="204" r="5" fill="#006f68"/>
+<circle cx="98" cy="204" r="5" fill="#006f68"/>
+<circle cx="112" cy="204" r="5" fill="#006f68"/>
+<rect x="124" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="134" cy="204" r="5" fill="#006f68"/>
+<circle cx="148" cy="204" r="5" fill="#006f68"/>
+<circle cx="162" cy="204" r="5" fill="#006f68"/>
+<circle cx="176" cy="204" r="5" fill="#006f68"/>
+<rect x="188" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="198" cy="204" r="5" fill="#006f68"/>
+<circle cx="212" cy="204" r="5" fill="#006f68"/>
+<circle cx="226" cy="204" r="5" fill="#006f68"/>
+<circle cx="240" cy="204" r="5" fill="#006f68"/>
+<rect x="252" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="262" cy="204" r="5" fill="#006f68"/>
+<circle cx="276" cy="204" r="5" fill="#006f68"/>
+<circle cx="290" cy="204" r="5" fill="#006f68"/>
+<circle cx="304" cy="204" r="5" fill="#006f68"/>
+<rect x="60" y="227" width="62" height="42" fill="#edf2f4"/>
+<circle cx="70" cy="248" r="5" fill="#006f68"/>
+<circle cx="84" cy="248" r="5" fill="#006f68"/>
+<circle cx="98" cy="248" r="5" fill="#006f68"/>
+<circle cx="112" cy="248" r="5" fill="#006f68"/>
+<rect x="124" y="227" width="62" height="42" fill="#edf2f4"/>
+<circle cx="134" cy="248" r="5" fill="#006f68"/>
+<circle cx="148" cy="248" r="5" fill="#006f68"/>
+<circle cx="162" cy="248" r="5" fill="#006f68"/>
+<circle cx="176" cy="248" r="5" fill="#006f68"/>
+<rect x="188" y="227" width="62" height="42" fill="#edf2f4"/>
+<circle cx="198" cy="248" r="5" fill="#006f68"/>
+<circle cx="212" cy="248" r="5" fill="#006f68"/>
+<circle cx="226" cy="248" r="5" fill="#006f68"/>
+<circle cx="240" cy="248" r="5" fill="#006f68"/>
+<rect x="252" y="227" width="62" height="42" fill="#edf2f4"/>
+<circle cx="262" cy="248" r="5" fill="#006f68"/>
+<circle cx="276" cy="248" r="5" fill="#006f68"/>
+<circle cx="290" cy="248" r="5" fill="#006f68"/>
+<circle cx="304" cy="248" r="5" fill="#006f68"/>
+<rect x="60" y="271" width="62" height="42" fill="#edf2f4"/>
+<circle cx="70" cy="292" r="5" fill="#006f68"/>
+<circle cx="84" cy="292" r="5" fill="#006f68"/>
+<circle cx="98" cy="292" r="5" fill="#006f68"/>
+<circle cx="112" cy="292" r="5" fill="#006f68"/>
+<rect x="124" y="271" width="62" height="42" fill="#edf2f4"/>
+<circle cx="134" cy="292" r="5" fill="#006f68"/>
+<circle cx="148" cy="292" r="5" fill="#006f68"/>
+<circle cx="162" cy="292" r="5" fill="#006f68"/>
+<circle cx="176" cy="292" r="5" fill="#006f68"/>
+<rect x="188" y="271" width="62" height="42" fill="#edf2f4"/>
+<circle cx="198" cy="292" r="5" fill="#006f68"/>
+<circle cx="212" cy="292" r="5" fill="#006f68"/>
+<circle cx="226" cy="292" r="5" fill="#006f68"/>
+<circle cx="240" cy="292" r="5" fill="#006f68"/>
+<rect x="252" y="271" width="62" height="42" fill="#edf2f4"/>
+<circle cx="262" cy="292" r="5" fill="#006f68"/>
+<circle cx="276" cy="292" r="5" fill="#006f68"/>
+<circle cx="290" cy="292" r="5" fill="#006f68"/>
+<circle cx="304" cy="292" r="5" fill="#006f68"/>
+<rect x="60" y="315" width="62" height="42" fill="#edf2f4"/>
+<circle cx="70" cy="336" r="5" fill="#006f68"/>
+<circle cx="84" cy="336" r="5" fill="#006f68"/>
+<circle cx="98" cy="336" r="5" fill="#006f68"/>
+<circle cx="112" cy="336" r="5" fill="#006f68"/>
+<rect x="124" y="315" width="62" height="42" fill="#edf2f4"/>
+<circle cx="134" cy="336" r="5" fill="#006f68"/>
+<circle cx="148" cy="336" r="5" fill="#006f68"/>
+<circle cx="162" cy="336" r="5" fill="#006f68"/>
+<circle cx="176" cy="336" r="5" fill="#006f68"/>
+<rect x="188" y="315" width="62" height="42" fill="#edf2f4"/>
+<circle cx="198" cy="336" r="5" fill="#006f68"/>
+<circle cx="212" cy="336" r="5" fill="#006f68"/>
+<circle cx="226" cy="336" r="5" fill="#006f68"/>
+<circle cx="240" cy="336" r="5" fill="#006f68"/>
+<rect x="252" y="315" width="62" height="42" fill="#edf2f4"/>
+<circle cx="262" cy="336" r="5" fill="#006f68"/>
+<circle cx="276" cy="336" r="5" fill="#006f68"/>
+<circle cx="290" cy="336" r="5" fill="#006f68"/>
+<circle cx="304" cy="336" r="5" fill="#006f68"/>
+<text x="188" y="389" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#466170" text-anchor="middle">Linked sizes    64</text>
+<text x="188" y="419" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#163545" text-anchor="middle">No split</text>
+<text x="188" y="449" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#163545" text-anchor="middle">Every capture is linked.</text>
+<text x="533" y="119" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#163545" text-anchor="middle">Cross within each side</text>
+<text x="533" y="150" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">Surface</text>
+<text x="435" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">1</text>
+<text x="392" y="209" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">1</text>
+<text x="499" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">2</text>
+<text x="392" y="253" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">2</text>
+<text x="563" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">3</text>
+<text x="392" y="297" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">3</text>
+<text x="627" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">4</text>
+<text x="392" y="341" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">4</text>
+<rect x="403" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="413" cy="204" r="5" fill="#006f68"/>
+<circle cx="427" cy="204" r="5" fill="#006f68"/>
+<rect x="467" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="477" cy="204" r="5" fill="#006f68"/>
+<circle cx="491" cy="204" r="5" fill="#006f68"/>
+<rect x="531" y="183" width="62" height="42" fill="#edf2f4"/>
+<rect x="595" y="183" width="62" height="42" fill="#edf2f4"/>
+<rect x="403" y="227" width="62" height="42" fill="#edf2f4"/>
+<circle cx="413" cy="248" r="5" fill="#006f68"/>
+<circle cx="427" cy="248" r="5" fill="#006f68"/>
+<rect x="467" y="227" width="62" height="42" fill="#edf2f4"/>
+<circle cx="477" cy="248" r="5" fill="#006f68"/>
+<circle cx="491" cy="248" r="5" fill="#006f68"/>
+<rect x="531" y="227" width="62" height="42" fill="#edf2f4"/>
+<rect x="595" y="227" width="62" height="42" fill="#edf2f4"/>
+<rect x="403" y="271" width="62" height="42" fill="#edf2f4"/>
+<rect x="467" y="271" width="62" height="42" fill="#edf2f4"/>
+<rect x="531" y="271" width="62" height="42" fill="#edf2f4"/>
+<circle cx="569" cy="292" r="5" fill="#75518a"/>
+<circle cx="583" cy="292" r="5" fill="#75518a"/>
+<rect x="595" y="271" width="62" height="42" fill="#edf2f4"/>
+<circle cx="633" cy="292" r="5" fill="#75518a"/>
+<circle cx="647" cy="292" r="5" fill="#75518a"/>
+<rect x="403" y="315" width="62" height="42" fill="#edf2f4"/>
+<rect x="467" y="315" width="62" height="42" fill="#edf2f4"/>
+<rect x="531" y="315" width="62" height="42" fill="#edf2f4"/>
+<circle cx="569" cy="336" r="5" fill="#75518a"/>
+<circle cx="583" cy="336" r="5" fill="#75518a"/>
+<rect x="595" y="315" width="62" height="42" fill="#edf2f4"/>
+<circle cx="633" cy="336" r="5" fill="#75518a"/>
+<circle cx="647" cy="336" r="5" fill="#75518a"/>
+<text x="531" y="389" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#466170" text-anchor="middle">Linked sizes    8 + 8</text>
+<text x="531" y="419" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#163545" text-anchor="middle">8 train and 8 test</text>
+<text x="531" y="449" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#163545" text-anchor="middle">The two groups share no IDs.</text>
+<text x="876" y="119" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#163545" text-anchor="middle">Add one shared example</text>
+<text x="876" y="150" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">Surface</text>
+<text x="778" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">1</text>
+<text x="735" y="209" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">1</text>
+<text x="842" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">2</text>
+<text x="735" y="253" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">2</text>
+<text x="906" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">3</text>
+<text x="735" y="297" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">3</text>
+<text x="970" y="174" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="middle">4</text>
+<text x="735" y="341" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#466170" text-anchor="end">4</text>
+<rect x="746" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="756" cy="204" r="5" fill="#006f68"/>
+<circle cx="770" cy="204" r="5" fill="#006f68"/>
+<rect x="810" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="820" cy="204" r="5" fill="#006f68"/>
+<circle cx="834" cy="204" r="5" fill="#006f68"/>
+<rect x="874" y="183" width="62" height="42" fill="#edf2f4"/>
+<circle cx="912" cy="204" r="5" fill="#c3511a"/>
+<rect x="938" y="183" width="62" height="42" fill="#edf2f4"/>
+<rect x="746" y="227" width="62" height="42" fill="#edf2f4"/>
+<circle cx="756" cy="248" r="5" fill="#006f68"/>
+<circle cx="770" cy="248" r="5" fill="#006f68"/>
+<rect x="810" y="227" width="62" height="42" fill="#edf2f4"/>
+<circle cx="820" cy="248" r="5" fill="#006f68"/>
+<circle cx="834" cy="248" r="5" fill="#006f68"/>
+<rect x="874" y="227" width="62" height="42" fill="#edf2f4"/>
+<rect x="938" y="227" width="62" height="42" fill="#edf2f4"/>
+<rect x="746" y="271" width="62" height="42" fill="#edf2f4"/>
+<rect x="810" y="271" width="62" height="42" fill="#edf2f4"/>
+<rect x="874" y="271" width="62" height="42" fill="#edf2f4"/>
+<circle cx="912" cy="292" r="5" fill="#75518a"/>
+<circle cx="926" cy="292" r="5" fill="#75518a"/>
+<rect x="938" y="271" width="62" height="42" fill="#edf2f4"/>
+<circle cx="976" cy="292" r="5" fill="#75518a"/>
+<circle cx="990" cy="292" r="5" fill="#75518a"/>
+<rect x="746" y="315" width="62" height="42" fill="#edf2f4"/>
+<rect x="810" y="315" width="62" height="42" fill="#edf2f4"/>
+<rect x="874" y="315" width="62" height="42" fill="#edf2f4"/>
+<circle cx="912" cy="336" r="5" fill="#75518a"/>
+<circle cx="926" cy="336" r="5" fill="#75518a"/>
+<rect x="938" y="315" width="62" height="42" fill="#edf2f4"/>
+<circle cx="976" cy="336" r="5" fill="#75518a"/>
+<circle cx="990" cy="336" r="5" fill="#75518a"/>
+<text x="874" y="389" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#466170" text-anchor="middle">Linked sizes    17</text>
+<text x="874" y="419" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#163545" text-anchor="middle">No split</text>
+<text x="874" y="449" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#163545" text-anchor="middle">Storm 1 meets surface 3 and path 3.</text>
+<text transform="translate(19,271) rotate(-90)" fill="#466170" font-size="15" font-family="Arial,sans-serif" text-anchor="middle">Storm</text>
+<path d="M30 473 H1030" stroke="#cddade"/>
+<text x="28" y="504" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#163545" text-anchor="start">The orange capture shares a storm with the teal block and both a surface and path with the purple block.</text>
+</svg>
