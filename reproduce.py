@@ -79,6 +79,7 @@ def compare_lines(actual, expected, name):
                 'drift-terms/allocation.svg',
                 'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
+                'traffic-spectrum/visits.svg',
                 'pass-direction/results.txt', 'pass-direction/offset.svg',
                 'contact/return.svg', 'contact/zones.txt', 'contact/common.svg',
                 'contact/position.svg', 'contact/position.txt', 'contact/risk.txt',
@@ -788,6 +789,11 @@ def main():
         execute(work, 'traffic/test_measure.py')
         execute(work, 'traffic/measure.py', report='traffic/results.txt')
         execute(work, 'traffic/verify.py')
+        execute(work, 'traffic-spectrum/bounds.py', report='traffic-spectrum/results.txt')
+        execute(work, 'traffic-spectrum/verify.py')
+        execute(work, 'traffic-spectrum/test_report.py')
+        execute(work, 'traffic-spectrum/figure.py', report='traffic-spectrum/visits.svg')
+        execute(work, 'traffic-spectrum/test_figure.py')
         execute(work, 'dune/test_directory.py')
         execute(work, 'dune/test_strip.py')
         execute(work, 'dune/test_empty.py')

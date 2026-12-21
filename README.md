@@ -145,6 +145,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | How much choice remains after matching temperature? | [Five soil pairs and the effect of fixing the moisture groups](repeat-support/Results.md) | `python repeat-support/ledger.py` |
 | Is the mean detector direction enough? | [Bounds without symmetry](centroid/Results.md) | `python centroid/measure.py` |
 | What do ten-pass inspections miss? | [Measured surface volume after repeated traffic](traffic/README.md) | `python traffic/measure.py` |
+| Can a fixed bias explain differences between field methods? | [Volume changes on the UAT plot](traffic-spectrum/Results.md) | `python traffic-spectrum/verify.py` |
 | Can separate return estimates describe one history? | [Interpolation bound](return-grid/Centre.md) and [measurement plan](return-grid/Plan.md) | `python return-grid/test_centre.py` |
 | How much extra tolerance did intermediate surveys require? | [Observed volumes and fixed interpolation](return-grid/Results.md) | `python return-grid/check_grid.py` |
 | Can one batch reproduce five visits? | [Action timing and two recovery rates](trampling/Timing.md) | `python trampling/test_visits.py` |

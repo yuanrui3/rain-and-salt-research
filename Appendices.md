@@ -146,6 +146,8 @@ A surface site can also change which grain it contains. [Neiderbach et al.](http
 
 Observation spacing alone can hide a discrepancy. In a [field survey of repeated wheel passes](traffic/README.md), the LKT plot's measured surface volume never increased at ten-pass checkpoints. Between passes 25 and 30 it rose by 8 L. A nonincreasing curve needs at least 3.5 L of extra tolerance per observation after allowing for printed precision. This concerns measurement schedules. It cannot identify a physical cause or test a solver.
 
+The same study compared two methods on a different plot, UAT. Its 12 post-pass surveys included three early visits omitted from the shared volume table. Using [only the reported dispersion of differences](traffic-spectrum/Results.md), the root mean square disagreement about successive volume changes must have been at least 11.72 L on the full schedule. Restricting the question to the nine post-pass visits in the volume table reduced that lower bound to zero. The summaries cannot identify which method was closer to the true surface.
+
 [Allowing a constant offset after uphill passes](pass-direction/Results.md) reduced the LKT discrepancy to 3 L on the positive-pass schedule. All optimal offsets were between −8 and −1 L. Requiring that the average loss per pass also never increase changed the optimal offset to +7.675 L. Under this stronger assumption one offset required 4.317 L more tolerance than separate curves for the two directions. The gap was zero on the other two plots. The inferred sign therefore depends on the assumed damage law.
 
 ### Snow and the detector response
