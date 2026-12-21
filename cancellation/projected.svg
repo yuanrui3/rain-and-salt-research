@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="576" viewBox="0 0 1060 576" role="img" aria-labelledby="name description">
+<title id="name">Opposing errors can still increase mean distance</title>
+<desc id="description">A projected error of four partly cancels an error of minus three. Four rows show probability lower bounds and separate magnitude fractions for a two-second synthetic replay. All four fractions lie below one half.</desc>
+<rect width="1060" height="576" fill="#fbfbf7"/>
+<text x="36" y="39" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#006a70">WEATHER ORDER   /   AUTOMATIC DEFROST</text>
+<text x="36" y="78" text-anchor="start" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#102f40">How much of one error cancels the other?</text>
+<text x="36" y="109" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#102f40">One direction measures both errors in the predicted change of surface normals.</text>
+<path d="M36 132 L1024 132" stroke="#d3dfdc" stroke-width="1" fill="none"/>
+<text x="36" y="166" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#102f40">A single projection</text>
+<text x="36" y="194" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#102f40">Illustrative signed components</text>
+<path d="M54 215 L54 352" stroke="#d3dfdc" stroke-width="1" fill="none"/>
+<path d="M100 215 L100 352" stroke="#d3dfdc" stroke-width="1" fill="none"/>
+<path d="M238 215 L238 352" stroke="#d3dfdc" stroke-width="1" fill="none"/>
+<path d="M54 234 L229 234" stroke="#006a70" stroke-width="4" fill="none"/>
+<path d="M238 234 l-12 -7 v14 Z" fill="#006a70"/>
+<text x="250" y="240" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#006a70">Forecast  +4</text>
+<path d="M238 283 L109 283" stroke="#a33d20" stroke-width="4" fill="none"/>
+<path d="M100 283 l12 -7 v14 Z" fill="#a33d20"/>
+<text x="250" y="289" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#a33d20">Material  −3</text>
+<path d="M54 332 L91 332" stroke="#102f40" stroke-width="4" fill="none"/>
+<path d="M100 332 l-12 -7 v14 Z" fill="#102f40"/>
+<text x="250" y="338" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#102f40">Total  +1</text>
+<text x="54" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#102f40">0</text>
+<text x="100" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#102f40">1</text>
+<text x="238" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#102f40">4</text>
+<text x="36" y="411" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#102f40">The smaller magnitude is 3.</text>
+<text x="36" y="437" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#102f40">Subtract twice that overlap from</text>
+<text x="36" y="460" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#102f40">the sum of lengths to get 1.</text>
+<path d="M385 154 L385 475" stroke="#d3dfdc" stroke-width="1" fill="none"/>
+<text x="412" y="166" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#102f40">Across 512 synthetic nights</text>
+<text x="412" y="194" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#102f40">Two-second replay, 64 sites per night and a uniform direction</text>
+<text x="412" y="231" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#102f40">Forecast and material</text>
+<text x="652" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#102f40">Opposing signs</text>
+<text x="652" y="251" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#102f40">Lower bound</text>
+<text x="877" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#102f40">Share of material error</text>
+<text x="877" y="251" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#102f40">Mean overlap / mean magnitude</text>
+<path d="M756 265 L756 431" stroke="#d3dfdc" stroke-width="1" fill="none"/>
+<text x="756" y="453" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#102f40">0%</text>
+<path d="M843.5 265 L843.5 431" stroke="#d3dfdc" stroke-width="1" fill="none"/>
+<text x="843.5" y="453" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#102f40">25%</text>
+<path d="M931.0 265 L931.0 431" stroke="#a33d20" stroke-width="1" fill="none"/>
+<text x="931.0" y="453" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#a33d20">50%</text>
+<text x="412" y="289" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#102f40">No reading · table</text>
+<text x="652" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#102f40">≥ 8.60%</text>
+<path d="M756 284 L925.1690787499999 284" stroke="#006a70" stroke-width="10" fill="none"/>
+<text x="1014" y="289" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#006a70">48.33%</text>
+<text x="412" y="331" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#102f40">No reading · neural</text>
+<text x="652" y="331" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#102f40">≥ 15.34%</text>
+<path d="M756 326 L922.15698575 326" stroke="#006a70" stroke-width="10" fill="none"/>
+<text x="1014" y="331" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#006a70">47.47%</text>
+<text x="412" y="373" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#102f40">Reading · table</text>
+<text x="652" y="373" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#102f40">≥ 7.96%</text>
+<path d="M756 368 L919.64712175 368" stroke="#006a70" stroke-width="10" fill="none"/>
+<text x="1014" y="373" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#006a70">46.76%</text>
+<text x="412" y="415" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#102f40">Reading · neural</text>
+<text x="652" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#102f40">≥ 12.61%</text>
+<path d="M756 410 L909.28048575 410" stroke="#006a70" stroke-width="10" fill="none"/>
+<text x="1014" y="415" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#006a70">43.79%</text>
+<path d="M36 486 L1024 486" stroke="#d3dfdc" stroke-width="1" fill="none"/>
+<text x="36" y="519" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#102f40">All four shares fall below 50%, so the material change increases mean vector distance.</text>
+<text x="36" y="548" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#102f40">Both forecasts know weather order. The optional reading adds four bits of arrival frost. Bounds do not rank frequencies.</text>
+</svg>

@@ -175,7 +175,9 @@ def compare_lines(actual, expected, name):
         atol, rtol = 2e-14, 6e-12
     if name == 'reachable/origin.txt':
         atol, rtol = 1e-18, 1e-8
-    if name == 'normal-geometry/horizon.txt':
+    if name in ('normal-geometry/TiltResults.md', 'cancellation/projected.svg') and actual != expected:
+        raise ValueError(f'{name} changed')
+    if name in ('normal-geometry/tilt.txt', 'normal-geometry/horizon.txt'):
         atol, rtol = 1e-13, 0.
     if name in ('normal-geometry/HorizonResults.md', 'cancellation/ProjectionResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
@@ -381,6 +383,12 @@ def main():
         execute(work, 'cancellation/projection_report.py', report='cancellation/ProjectionResults.md')
         execute(work, 'normal-geometry/test_tilt.py')
         execute(work, 'normal-geometry/test_tilt_score.py')
+        execute(work, 'normal-geometry/test_tilt_report.py')
+        execute(work, 'normal-geometry/tilt_score.py', report='normal-geometry/tilt.txt')
+        execute(work, 'normal-geometry/tilt_report.py', report='normal-geometry/TiltResults.md')
+        execute(work, 'normal-geometry/test_pooled.py')
+        execute(work, 'cancellation/projection_figure.py', report='cancellation/projected.svg')
+        execute(work, 'cancellation/test_projection_figure.py')
         execute(work, 'normal-geometry/test_lamp_decimal.py')
         execute(work, 'normal-geometry/test_lamp_score.py')
         execute(work, 'normal-geometry/test_grazing.py')
