@@ -146,6 +146,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can choosing one direction per night reverse a ranking? | [How widely lighting is shared](display/Scope.md) | `python display/sharing.py` |
 | Does a random light preserve the ranking? | [Assignment probabilities and bounds](sampling/README.md) | `python sampling/evaluate.py` |
 | Does measured snow follow the ordering of a flat GGX material? | [Red and infrared comparisons](snow-angle/Results.md) | `python snow-angle/measure.py` |
+| Can different views share one snow curve? | [Compression protocol](snow-code/Plan.md) | `python snow-code/test_study.py` |
 | Can a rising response still contradict the flat shader? | [Measured angular bounds](angular-shape/Results.md) | `python angular-shape/report.py` |
 | Can separate angular checks require incompatible corrections? | [Joint measurement results](joint-shape/Results.md) | `python joint-shape/measure_joint.py` |
 | Can one flat material explain several viewing zeniths? | [Measured cross-view ratios](cross-view/Results.md) | `python cross-view/measure_pairs.py` |

@@ -349,6 +349,8 @@ In [12 additional pairs with different weather durations](acquisition/WindowResu
 
 A decisive test needs independent material measurements, verified correspondence during camera motion and observations of real contact. The [prospective protocol](PROTOCOL.md) compares ordinary, fitted and learned shading at the same physical state before varying the state predictor. If ordinary shading matches the learned material on held-out lights, motion and blind comparisons, the neural component has no demonstrated benefit. The [supplement](SUPPLEMENT.md) records failures, coverage and contact checks, source limitations and the remaining measurements.
 
+A [planned angular compression test](snow-code/Plan.md) asks how much of the measured snow response can be shared across views. We separate exact feasibility from the error after storing the curve and its coefficients in half precision. These measurements constrain a lookup table at sampled directions only.
+
 ## Reproducibility
 
 The [counts of reused inputs](DATA.md) distinguish histories from decisions. For example, the 3,120 fitted stamp decisions reduce to 432 combinations of shader, event and feasible set on one surface. Within each combination all recorded outputs agree. We retain the original weighting by probe observation.
