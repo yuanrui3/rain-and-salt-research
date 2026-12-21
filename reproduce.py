@@ -175,6 +175,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 2e-14, 6e-12
     if name == 'reachable/origin.txt':
         atol, rtol = 1e-18, 1e-8
+    if name in ('memory/robust.txt','memory/RobustResults.md','normal-geometry/integer.svg') and actual != expected:
+        raise ValueError(f'{name} changed')
     if name in ('normal-geometry/integer.txt', 'normal-geometry/integer_input.csv',
                 'normal-geometry/IntegerResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
@@ -398,6 +400,12 @@ def main():
         execute(work, 'normal-geometry/integer_input.py')
         execute(work, 'normal-geometry/integer_report.py', report='normal-geometry/IntegerResults.md')
         execute(work, 'memory/test_robust.py')
+        execute(work, 'memory/test_robust_report.py')
+        execute(work, 'memory/robust_score.py', report='memory/robust.txt')
+        execute(work, 'memory/robust_report.py', report='memory/RobustResults.md')
+        execute(work, 'memory/test_triangle.py')
+        execute(work, 'memory/test_chord.py')
+        execute(work, 'normal-geometry/integer_figure.py', report='normal-geometry/integer.svg')
         execute(work, 'cancellation/projection_figure.py', report='cancellation/projected.svg')
         execute(work, 'cancellation/test_projection_figure.py')
         execute(work, 'normal-geometry/test_lamp_decimal.py')

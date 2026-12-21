@@ -198,6 +198,8 @@ We then [held the fitting labels fixed](memory/SlackResults.md) in four folds, e
 
 The [forecast sensitivity test](memory/TransferResults.md) found no conflict among the pooled minima. For the quadratic forecast using integer code ranks, both shading excesses at the best frost response were zero. As an additional check, all three independently minimized objectives selected identical cut vectors in every fold. These placements use excluded outcomes. Among the fixed rules, the midpoint reduced frost response error from 0.183676 to 0.183581 even though it merged 78 order pairs compared with 76 for the upper rule. Fewer collisions alone did not select the more accurate rule.
 
+For [uncertain readings](memory/RobustResults.md), a separate nonexpanding decoder per night could achieve mean worst-case defrost error of 0.268875 at radius 1/512. Giving it weather order reduced this optimum to 0.007867. These are descriptive fits with access to the targets. The [triangle bound](memory/Triangle.md) never improved on disjoint pairings in the primary setting. It improved on one night at slope 64, with a mean excess of only 5.80 × 10⁻¹⁰.
+
 Four-fold regression with initial temperature, weather and an order flag predicted a positive interaction on every night under two-second replay. Adding a four-bit arrival frost reading cut mean absolute interaction error from 0.3014 to 0.1906 on the unitless frost scale. It recovered 14 of 22 negative signs but lost 21 of 486 positive signs, including four predictions of zero. The order flag already allowed reconstruction of the weather sequence. The additional reading helped this predictor, without establishing a minimum memory requirement.
 
 On the 508 nights with a resolved sign, adding the frost reading yielded seven fewer correct signs. [Overall accuracy](chronology/Accuracy.md) fell from 486/508 to 479/508. With equal weight per sign, the reading raised balanced accuracy from 50.00% to 79.66%. The ten-second comparison also lost seven correct signs overall. All 512 nights contributed to the error estimates, including the four whose reference signs were unresolved.
@@ -340,6 +342,8 @@ With a [uniform lamp on a hemisphere](normal-geometry/HorizonResults.md), the 5 
 A [restricted follow-up](normal-geometry/TiltResults.md) varied the hemisphere axis continuously from the equator to the pole. At 5 mm the numerical upper bound on the error difference remained negative after accounting for angles between 16,385 samples. At the centre sample, an upward axis gave higher error under refinement. The restriction applies to the distribution axis. A tilted hemisphere can include lamps below the plane.
 
 An [integer audit](normal-geometry/IntegerResults.md) started from the archived binary normals and enclosed the largest gap over the same domain. At 5 mm its upper limit was −0.00514756 millionths of mean squared error. At the centre the lower limit was +0.03279037 millionths. The rounding bounds apply from the stored triplets onward. They leave the generation of the stamp and the perceptual importance of the difference untested.
+
+![Bounds on the largest gap at the centre and at 5 mm.](normal-geometry/integer.svg)
 
 A running simulation may have only one of the two histories. In the [single-history test](hodge/VisitPlan.md), each branch predicted its next map from its own previous reconstruction. We moved the second recording from three to seven seconds. A preview control displayed the same intermediate map but discarded its predictor update.
 

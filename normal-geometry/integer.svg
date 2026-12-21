@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="554" viewBox="0 0 1050 554" role="img" aria-labelledby="title desc">
+<title id="title">Averaging the stamp changes which compression method wins</title>
+<desc id="desc">On upward hemisphere axes the maximum gap lies below zero at 5 mm and above zero at the centre. A separate downward hemisphere reversed the 5 mm result.</desc>
+<rect width="1050" height="554" fill="#fcfbf7"/>
+<text x="34" y="38" font-family="Arial, sans-serif" font-size="14" fill="#006961" font-weight="700" text-anchor="start">CONTACT MARK   /   PAIRED NORMAL MAPS   /   672 BYTES</text>
+<text x="34" y="79" font-family="Arial, sans-serif" font-size="32" fill="#132f41" font-weight="700" text-anchor="start">A footprint changes which encoding wins</text>
+<text x="34" y="112" font-family="Arial, sans-serif" font-size="18" fill="#132f41" font-weight="400" text-anchor="start">Largest mean squared error difference over all upward hemisphere axes, including the equator.</text>
+<text x="34" y="139" font-family="Arial, sans-serif" font-size="17" fill="#132f41" font-weight="400" text-anchor="start">Area minus Original, in billionths. Each bar encloses one maximum.</text>
+<text x="395" y="186" font-family="Arial, sans-serif" font-size="17" fill="#006961" font-weight="700" text-anchor="middle">Area has less error</text>
+<text x="762" y="186" font-family="Arial, sans-serif" font-size="17" fill="#a13920" font-weight="700" text-anchor="middle">Original has less error</text>
+<path d="M266 202L266 357" stroke="#cbd7d6" stroke-width="1"/>
+<text x="266" y="380" font-family="Arial, sans-serif" font-size="15" fill="#132f41" font-weight="400" text-anchor="middle">−60</text>
+<path d="M366 202L366 357" stroke="#cbd7d6" stroke-width="1"/>
+<text x="366" y="380" font-family="Arial, sans-serif" font-size="15" fill="#132f41" font-weight="400" text-anchor="middle">−40</text>
+<path d="M466 202L466 357" stroke="#cbd7d6" stroke-width="1"/>
+<text x="466" y="380" font-family="Arial, sans-serif" font-size="15" fill="#132f41" font-weight="400" text-anchor="middle">−20</text>
+<path d="M566 202L566 357" stroke="#132f41" stroke-width="2"/>
+<text x="566" y="380" font-family="Arial, sans-serif" font-size="15" fill="#132f41" font-weight="400" text-anchor="middle">0</text>
+<path d="M666 202L666 357" stroke="#cbd7d6" stroke-width="1"/>
+<text x="666" y="380" font-family="Arial, sans-serif" font-size="15" fill="#132f41" font-weight="400" text-anchor="middle">20</text>
+<path d="M766 202L766 357" stroke="#cbd7d6" stroke-width="1"/>
+<text x="766" y="380" font-family="Arial, sans-serif" font-size="15" fill="#132f41" font-weight="400" text-anchor="middle">40</text>
+<path d="M866 202L866 357" stroke="#cbd7d6" stroke-width="1"/>
+<text x="866" y="380" font-family="Arial, sans-serif" font-size="15" fill="#132f41" font-weight="400" text-anchor="middle">60</text>
+<path d="M966 202L966 357" stroke="#cbd7d6" stroke-width="1"/>
+<text x="966" y="380" font-family="Arial, sans-serif" font-size="15" fill="#132f41" font-weight="400" text-anchor="middle">80</text>
+<text x="34" y="254" font-family="Arial, sans-serif" font-size="19" fill="#132f41" font-weight="700" text-anchor="start">5 mm square</text>
+<path d="M289.3388 248L540.2622 248" stroke="#006961" stroke-width="9"/>
+<path d="M289.3388 238L289.3388 258" stroke="#006961" stroke-width="3"/>
+<path d="M540.2622 238L540.2622 258" stroke="#006961" stroke-width="3"/>
+<text x="289.3388" y="231" font-family="Arial, sans-serif" font-size="15" fill="#006961" font-weight="700" text-anchor="middle">−55.34</text>
+<text x="540.2622" y="231" font-family="Arial, sans-serif" font-size="15" fill="#006961" font-weight="700" text-anchor="middle">−5.14</text>
+<text x="34" y="328" font-family="Arial, sans-serif" font-size="19" fill="#132f41" font-weight="700" text-anchor="start">Centre sample</text>
+<path d="M729.9519 322L910.8296 322" stroke="#a13920" stroke-width="9"/>
+<path d="M729.9519 312L729.9519 332" stroke="#a13920" stroke-width="3"/>
+<path d="M910.8296 312L910.8296 332" stroke="#a13920" stroke-width="3"/>
+<text x="729.9519" y="305" font-family="Arial, sans-serif" font-size="15" fill="#a13920" font-weight="700" text-anchor="middle">32.79</text>
+<text x="910.8296" y="305" font-family="Arial, sans-serif" font-size="15" fill="#a13920" font-weight="700" text-anchor="middle">68.97</text>
+<path d="M34 402L1016 402" stroke="#cbd7d6" stroke-width="1"/>
+<text x="34" y="435" font-family="Arial, sans-serif" font-size="20" fill="#132f41" font-weight="700" text-anchor="start">Why the axis restriction matters</text>
+<text x="34" y="466" font-family="Arial, sans-serif" font-size="17" fill="#132f41" font-weight="400" text-anchor="start">The downward hemisphere gave a positive gap of 0.699 billionths at 5 mm, favouring Original.</text>
+<text x="34" y="495" font-family="Arial, sans-serif" font-size="16" fill="#132f41" font-weight="400" text-anchor="start">The bars include rounding and interpolation allowances. They are not confidence intervals.</text>
+<text x="34" y="522" font-family="Arial, sans-serif" font-size="16" fill="#132f41" font-weight="400" text-anchor="start">One analytic stamp at eight seconds. Diffuse responses only. Visibility remains untested.</text>
+</svg>
