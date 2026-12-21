@@ -35,6 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt', 'hodge/visit.svg',
+                'hodge/pole_sites.svg', 'hodge/pole_radius.svg',
                 'hodge/profile.txt', 'hodge/offsets.txt', 'hodge/offsets.svg', 'hodge/swaps.svg',
                 'hodge/reencode.txt',
                 'split/inventory.txt', 'split/counts.txt', 'split/design.svg', 'split/resolution.txt',
@@ -121,7 +122,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('hodge/pair_light.txt','hodge/pair_light_decisions.txt'):
         atol, rtol = 3e-14, 0.
-    if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt','hodge/decoder.txt','hodge/visit.txt'):
+    if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt','hodge/decoder.txt','hodge/visit.txt',
+                'hodge/pole.txt','hodge/pole_sites.txt'):
         atol, rtol = 2e-14, 0.
     if name in ('hodge/rank.txt','hodge/swap.txt'):
         atol, rtol = 1e-17, 0.
@@ -464,6 +466,15 @@ def main():
         execute(work, 'hodge/visit_figure.py', report='hodge/visit.svg')
         execute(work, 'hodge/test_visit_report.py')
         execute(work, 'hodge/test_pole_mask.py')
+        execute(work, 'hodge/test_pole_score.py')
+        execute(work, 'hodge/test_pole_table.py')
+        execute(work, 'hodge/pole_score.py', report='hodge/pole.txt')
+        execute(work, 'hodge/pole_verify.py')
+        execute(work, 'hodge/pole_sites.py', report='hodge/pole_sites.txt')
+        execute(work, 'hodge/pole_figure.py', report='hodge/pole_sites.svg')
+        execute(work, 'hodge/pole_radius.py', report='hodge/pole_radius.svg')
+        execute(work, 'hodge/test_pole_radius.py')
+        execute(work, 'hodge/test_pole_report.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')
