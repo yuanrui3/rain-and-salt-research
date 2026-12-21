@@ -109,6 +109,8 @@ Each pair also contributed to training the corrections for three other folds. Wh
 
 [Changing only the four training folds](fold-choice/Results.md) retained all 164 pairs and the weather group counts in each fold. Thickness drift fell in all 32 alternative assignments. With eight-bit frost, roughness and normal drift both rose in 18 assignments and both fell in 14. With continuous frost they rose together in 22 and fell together in eight. All assignments reused the same storms.
 
+[Matching the same splits across precisions](fold-choice/Precision.md) showed that rounding reversed both material comparisons in 11 of 32 alternative splits. Eight went from greater drift to less drift in both channels, and three went the other way. In two other splits only one channel reversed. This retrospective count describes how sensitive the ranking was to storage precision. It leaves the accuracy of each fit open.
+
 Even a reduction in both physical coordinates need not survive their combination. The higher penalty reduced thickness and rime drift separately in seven alternative splits. In [four of those seven](state-metric/Results.md), the mean product of their signed drifts rose enough to increase drift in a positive weighted average of the two scaled coordinates. This diagnostic precedes the actual frost conversion.
 
 #### The material curve and lighting determine what survives

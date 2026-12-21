@@ -83,6 +83,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Did thickness and shading drift change together? | [Pair counts and sensitivity to omissions](penalties/Concentration.md) | `python penalties/influence.py` |
 | What if we also remove the storm from training? | [Paired scores before and after refitting](deletion/Results.md) | `python deletion/refit.py` |
 | Does changing training folds alone reverse a shading result? | [Same storms, different assignments](fold-choice/Results.md) | `python fold-choice/score.py` and `python fold-choice/audit.py` |
+| Which splits change direction after rounding? | [Precision within each split](fold-choice/Precision.md) | `python fold-choice/test_precision.py` |
 | Can both physical coordinates improve while a blend gets worse? | [Second moments of schedule drift](state-metric/Results.md) | `python state-metric/replay.py` |
 | Do individual examples coincide with influential omissions? | [Three of 38 with eight-bit frost](deletion/Overlap.md) | `python deletion/link_overlap.py` and `python deletion/audit_overlap.py` |
 | Where did the drift increase start? | [From rime to shaded ice](penalties/Path.md) | `python penalties/stages.py` |

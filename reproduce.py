@@ -45,7 +45,7 @@ def compare_lines(actual, expected, name):
                 'rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
-                'spill/hinge.svg', 'spill/drops.svg', 'staf/visits.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
+                'spill/hinge.svg', 'spill/drops.svg', 'staf/visits.svg', 'fold-choice/precision.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -317,6 +317,8 @@ def main():
         execute(work, 'fold-choice/summary.py', report='fold-choice/summary.txt')
         execute(work, 'fold-choice/audit.py')
         execute(work, 'fold-choice/test_report.py')
+        execute(work, 'fold-choice/precision_figure.py', report='fold-choice/precision.svg')
+        execute(work, 'fold-choice/test_precision.py')
         execute(work, 'state-metric/forms.py')
         execute(work, 'state-metric/certificate.py')
         execute(work, 'state-metric/replay.py')

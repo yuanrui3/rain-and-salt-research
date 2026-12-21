@@ -20,6 +20,8 @@ The [analysis plan](Plan.md) was written after seeing the original results and b
 
 With continuous frost, both material drifts rose together in 22 assignments and fell together in eight. The other two had lower roughness drift and higher normal drift. Removing the rounding of predicted frost therefore leaves examples of both outcomes. This comparison does not identify which changes in the fitted corrections caused the reversals.
 
+[Pairing the same splits across both precisions](Precision.md) shows where the two material comparisons changed together.
+
 ## What this changes in the paper
 
 The [single-storm deletion test](../deletion/Results.md) left the surviving storms in their original folds. The new test shows that the material ranking can reverse **without losing a single storm**. The original increase remains a counterexample to any guarantee that more stable thickness gives more stable shading. It is weak evidence for expecting the same cost under other training splits.
