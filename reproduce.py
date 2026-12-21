@@ -125,6 +125,8 @@ def compare_lines(actual, expected, name):
     if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt','hodge/decoder.txt','hodge/visit.txt',
                 'hodge/pole.txt','hodge/pole_sites.txt'):
         atol, rtol = 2e-14, 0.
+    if name == 'hodge/circle.txt':
+        atol, rtol = 1e-14, 0.
     if name in ('hodge/rank.txt','hodge/swap.txt'):
         atol, rtol = 1e-17, 0.
     if name == 'coverage/results.txt':
@@ -477,6 +479,12 @@ def main():
         execute(work, 'hodge/test_pole_report.py')
         execute(work, 'hodge/test_error_circle.py')
         execute(work, 'hodge/test_circle_field.py')
+        execute(work, 'hodge/test_circle_gain.py')
+        execute(work, 'hodge/test_circle_score.py')
+        execute(work, 'hodge/test_circle_table.py')
+        execute(work, 'hodge/circle_score.py', report='hodge/circle.txt')
+        execute(work, 'hodge/circle_verify.py')
+        execute(work, 'hodge/test_circle_report.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')
