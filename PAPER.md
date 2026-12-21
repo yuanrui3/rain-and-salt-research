@@ -111,6 +111,8 @@ The [registered pond material](shelter/check.py) uses a fixed frame. It [recompu
 
 [Compressing the frost input](frost-code/Results.md) to six bits failed a sufficient test for preserving the signed response. At an endpoint tolerance of 1/510 in both roughness and normal chord distance, all 218 frost values needed separate bins in an ordered code with integer representatives. At 1/255 the minimum was 73 bins, and at 2/255 it was 32. Uniform bins achieved the same counts. These results concern stored readings. [Two physical states](frost-code/Methods.md) that agreed on all three original bytes produced different bytes after the same half hour.
 
+[Testing the signed response directly](frost-code/SignedResults.md) reduced the requirement to exactly 109 labels at tolerance 1/255. All even inputs had to remain distinct. Rounding each odd input down by one kept the signed roughness error below 0.002423 on both materials. Its endpoint errors had the same sign. The signed normal error was bounded by 0.001190. This seven-bit code saves one byte per eight frost readings. It assumes a common decoder, fixed sites and unchanged coverage.
+
 #### The pooled result depended on which storms trained each fit
 
 Lower thickness drift coincided with higher roughness and normal drift in 12 of 164 pairs with eight-bit frost and 26 of 164 with continuous frost. In the [analysis with fixed fits](penalties/Concentration.md), the eight-bit pooled directions survived every single-pair and whole-fold omission. With continuous frost, omitting the same single pair from scoring reversed both material increases. We retained that pair.

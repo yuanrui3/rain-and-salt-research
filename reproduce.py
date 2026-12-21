@@ -139,7 +139,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('sampling/results.txt','moments/results.txt'):
         atol, rtol = 1e-10, 1e-12
-    if name in ('penalties/nonlinear.txt', 'normal-geometry/results.txt', 'frost-code/results.txt'):
+    if name in ('penalties/nonlinear.txt', 'normal-geometry/results.txt', 'frost-code/results.txt',
+                'frost-code/signed.txt'):
         atol, rtol = 1e-12, 0.
     if name in ('deletion/scores.txt', 'deletion/summary.txt',
                 'fold-choice/scores.txt', 'fold-choice/summary.txt'):
@@ -359,6 +360,10 @@ def main():
         execute(work, 'frost-code/score.py', report='frost-code/results.txt')
         execute(work, 'frost-code/check_codes.py')
         execute(work, 'frost-code/test_results.py')
+        execute(work, 'frost-code/test_signed.py')
+        execute(work, 'frost-code/test_stream.py')
+        execute(work, 'frost-code/signed.py', report='frost-code/signed.txt')
+        execute(work, 'frost-code/test_signed_report.py')
         execute(work, 'penalties/counts.py', report='penalties/counts.txt')
         execute(work, 'penalties/grid.py', report='penalties/grid.txt')
         execute(work, 'penalties/verify_grid.py')

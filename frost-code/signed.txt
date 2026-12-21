@@ -1,0 +1,23 @@
+target 3.92156862745e-03
+neural even_min rough_span twice_normal
+original 4.20647055661e-03 2.42218038229e-03 1.16918354286e-03
+even 0 2 1 rough
+rough 0 217 2
+normal 1 0 11
+independent 4.20647055661e-03 2.42218038229e-03 1.16918354286e-03
+even 0 2 1 rough
+rough 0 217 2
+normal 1 0 11
+sampled_normal 5.84591771428e-04
+lower109 True upper109 True exact109 True
+reference even_min rough_span twice_normal
+original 4.20396942173e-03 2.42242969087e-03 1.18941739608e-03
+even 0 2 1 rough
+rough 0 217 2
+normal 1 0 11
+independent 4.20396942173e-03 2.42242969087e-03 1.18941739608e-03
+even 0 2 1 rough
+rough 0 217 2
+normal 1 0 11
+sampled_normal 5.94708698042e-04
+lower109 True upper109 True exact109 True
