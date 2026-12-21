@@ -70,6 +70,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | What if the two histories update at different times? | [A reversal with fixed checkpoint frequencies](schedule-pairs/Results.md) | `python schedule-pairs/score.py` |
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
 | Does the normal comparison depend on the frame? | [Transport bounds](normal-geometry/README.md) and [fitted results](normal-geometry/Results.md) | `python normal-geometry/score.py` |
+| How does clamping a directional lamp affect a signed change? | [Hemisphere integral](normal-geometry/Hemisphere.md) and [fitted comparison plan](normal-geometry/LampPlan.md) | `python normal-geometry/test_hemisphere.py` |
 | Can a time skip lose a direction when the normal returns? | [Closed paths and the orientation budget](normal-geometry/Loop.md) | `python normal-geometry/test_loop.py` |
 | How do tilt and turn limits change that budget? | [A path bound and its failed first estimate](normal-geometry/Cap.md) | `python normal-geometry/test_cap.py` |
 | Does this material carry a direction between visits? | [Registered material](materials/ice.py) and [readout check](normal-geometry/test_frame.py) | `python normal-geometry/test_frame.py` |

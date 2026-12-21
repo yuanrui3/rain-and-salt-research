@@ -1,0 +1,17 @@
+# Does the schedule ranking survive averaging over a moving lamp?
+
+The [normal comparison](Results.md) is known. The [constructed directions](Hemisphere.md) show that diffuse responses can drift even when the signed normal contrast does not. Freeze this retrospective follow-up before computing any hemisphere scores on fitted fields.
+
+## Target
+
+Use [the original replay](score.py) with its two reconstruction paths, the same two fitting weights, all 16 sites, all 164 previously inspected storm pairs, original four folds, masks, fits, clocks and reference checks. No new training or evaluation groups. Normalize each recovered vector to unit length. For a unit directional lamp ℓ drawn uniformly in solid angle on the upper hemisphere in the shared surface frame, measure max(0,n·ℓ) with no other factor. Use the same direction in all cells. There is no occlusion, specular term, albedo variation, exposure adjustment or perceptual transform.
+
+Compute the signed wet-first minus dry-first change at each schedule, then subtract schedules. Square before averaging over directions. Average those mean squares over all sites and pairs including unchanged and clear cells, and take a square root. This measures the RMS of directional responses. Averaging over directions before squaring answers a different question.
+
+The primary comparison is higher weight (both) minus lower weight (main) with eight-bit frost on all pairs. A difference greater than 10⁻¹⁰ supports a strict increase in directional drift, below −10⁻¹⁰ supports a decrease, and otherwise record a tie. Preserve all three outcomes. Repeat separately with continuous frost and with pair 30 removed only at scoring for each precision. Report the individual scores, differences and decisions. As a control remove clamping. Under the uniform hemisphere the second moment matrix of ℓ is I/3, so the unclamped score equals the unit-normal chord drift divided by √3. Recheck the published chord drift. Do not select a lamp, redefine the primary outcome or infer new weather performance.
+
+## Numerical safeguards
+
+The [hemisphere formula](Hemisphere.md) subtracts large terms to obtain a small mean square. Do not apply the illustrative floating-point routine directly to the fitted fields. Evaluate the projection formula on the first path and the bisector formula on the second. Use at least 40 significant decimal digits, starting with the binary64 entries as given, then normalizing. Use independently evaluated angles from a cross product and from the half-angle sum/difference formula respectively. Handle identical directions analytically, including exact cancellation of equal terms. Treat negative mean squares with magnitude above 10⁻³⁰ as failures. Report any smaller negative roundoff values and their count before replacing them by zero. Do not drop difficult sites.
+
+Check both high-precision methods on the constructed examples and near-coincident cases before replay. Repeat the first method at 60 digits or higher on the first and last site of every pair in each condition. Require absolute agreement of individual mean squares to 10⁻²⁵ on that precision check. Require absolute agreement of both aggregate RMS scores to 10⁻¹¹ and identical decisions across the two input paths. Report any failure and withhold the affected interpretation. The two evaluations share an analytic identity. Numerical agreement is not a proof of correct physical lighting or a bound on visibility.

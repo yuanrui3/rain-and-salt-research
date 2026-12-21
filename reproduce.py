@@ -353,6 +353,7 @@ def main():
         execute(work, 'normal-geometry/test_geometry.py')
         execute(work, 'normal-geometry/score.py', report='normal-geometry/results.txt')
         execute(work, 'normal-geometry/test_report.py')
+        execute(work, 'normal-geometry/test_hemisphere.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')
