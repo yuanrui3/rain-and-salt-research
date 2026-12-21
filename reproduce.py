@@ -45,7 +45,7 @@ def compare_lines(actual, expected, name):
                 'rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
-                'spill/hinge.svg', 'spill/drops.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
+                'spill/hinge.svg', 'spill/drops.svg', 'staf/visits.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
         if actual != expected:
             raise ValueError(f'{name} exact reproduction failed')
         return
@@ -663,6 +663,9 @@ def main():
         execute(work, 'staf/light_check.py')
         execute(work, 'staf/shared_site.py')
         execute(work, 'staf/active.py')
+        execute(work, 'staf/test_two_visits.py')
+        execute(work, 'staf/test_three_visits.py')
+        execute(work, 'staf/visit_figure.py', report='staf/visits.svg')
         execute(work, 'sensitivity/measure.py', report='sensitivity/results.txt')
         execute(work, 'sensitivity/audit.py')
         execute(work, 'sensitivity/transfer.py', report='sensitivity/transfer.txt')

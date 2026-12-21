@@ -261,4 +261,6 @@ The single training commands in the subfolders can replace stored outputs. Use t
 
 For a possible independent lighting test, see [what Columbia’s drying-rock release can establish](staf/README.md) and [how much lighting geometry survives a missing lamp](staf/Geometry.md). We checked the rig specification only.
 
+A [two-visit lighting example](staf/TwoVisits.md) shows how six lamps can give identical readings for two different changes in normal direction. Run `python staf/test_two_visits.py` for the constructed cases. A [third state](staf/ThreeVisits.md) can break the ambiguity. Run `python staf/test_three_visits.py` to check the conditions.
+
 This repository contains the public research package, including synthetic data exports, fitted arrays, code, reports and a working paper. The original windshield simulator, game project, assets and recordings are excluded. The [pond cell equations](transition/cell.py) run independently in NumPy. The study has no external validation on real ice or moving game footage.
