@@ -10,6 +10,8 @@ Across [164 previously examined storm pairs](../penalties/Plan.md), increasing o
 
 Only 12 of 164 pairs showed all three drift changes together. The aggregate directions survived every single-pair deletion from scoring alone. When we [also refitted without that pair](../deletion/Results.md), at least one shading comparison reversed in 38 of 164 deletions. Each deletion reused most of the same storms. See §3.1.
 
+In [32 alternative assignments of the same storms to training folds](../fold-choice/Results.md), thickness drift fell every time. With eight-bit frost, both shading drifts rose in 18 assignments and fell in 14. These assignments reuse every pair.
+
 ## 2. When does a longer record help?
 
 In [96 development storms](../development/README.md), a physical estimator inferred wind exposure from one reading or three hourly readings. With wind, the three readings reduced mean absolute error in final thickness by 67.37% and in the weather-order difference by 11.95%. The two versions tied in calm air. Both used 4,096 possible exposures and the continuous reference.

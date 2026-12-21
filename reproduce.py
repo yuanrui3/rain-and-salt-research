@@ -131,7 +131,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 1e-12
     if name == 'penalties/nonlinear.txt':
         atol, rtol = 1e-12, 0.
-    if name in ('deletion/scores.txt', 'deletion/summary.txt'):
+    if name in ('deletion/scores.txt', 'deletion/summary.txt',
+                'fold-choice/scores.txt', 'fold-choice/summary.txt'):
         atol, rtol = 1.01e-9, 0.
     if name == 'penalties/influence.txt':
         atol, rtol = 1e-14, 1e-9
@@ -293,6 +294,10 @@ def main():
         execute(work, 'deletion/test_link_overlap.py')
         execute(work, 'deletion/link_overlap.py', report='deletion/overlap.txt')
         execute(work, 'deletion/audit_overlap.py')
+        execute(work, 'fold-choice/score.py', report='fold-choice/scores.txt')
+        execute(work, 'fold-choice/summary.py', report='fold-choice/summary.txt')
+        execute(work, 'fold-choice/audit.py')
+        execute(work, 'fold-choice/test_report.py')
         execute(work, 'penalties/paired_figure.py', report='penalties/paired.svg')
         execute(work, 'penalties/test_scores.py')
         execute(work, 'schedule-pairs/test_budget.py')

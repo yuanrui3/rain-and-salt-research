@@ -1,0 +1,17 @@
+# How much does the choice of training folds matter?
+
+The [published comparison](../penalties/Plan.md) assigns storms cyclically in their original order. The [deletion analysis](../deletion/Results.md) changes the sample but holds those assignments fixed. Here we hold the sample fixed and change which other storms train each prediction. This is a retrospective sensitivity check. We know the original and deletion results. We fix the following rules before computing scores for any new assignment.
+
+## Cases and assignments
+
+Use exactly the same 164 eligible synthetic training pairs in original order. Keep both histories, both schedules and all sites together. No additional weather, development or reserved data. Assignment 0 is the published cyclic assignment. For each integer k from 1 through 32, within each of the ten duration by wet-temperature strata, order the eligible pair indices i by the SHA-256 digest of ASCII `rain-fold-k-i` with unpadded decimal k and zero-based i in the 164-pair array. Break ties by i. Give the sorted list labels 0, 1, 2, 3 cyclically. Require 33 distinct assignments and exactly the original counts for each stratum and fold, including overall totals 45, 42, 39 and 38. Record the SHA-256 of the 164 unsigned label bytes for each assignment.
+
+## Frozen endpoints
+
+Refit only main and both with the original features, seed, ridge, target, clipping and ten-second reference gate, separately on the complement of each fold. Apply the [same five drift scores](../deletion/refit.py). For each storm take the change from early to late in the wet-first minus dry-first contrast. Square its magnitude, average over sites and storms, then take the square root. Keep all normal components in the squared length. Report RMS for each arm and both minus main for thickness, roughness and normal with byte frost, and roughness and normal with continuous frost. Report every row. An absolute difference at most 1e−9 is a tie.
+
+For the 32 new assignments report the minimum, middle (average of the two central values), maximum and lower/tied/higher counts per signed difference. Count assignments with strictly lower thickness drift and strictly higher drift in **both** byte material channels together, then separately for the two continuous material channels with the same thickness test. A tie or reversal defeats strict stability for that channel or joint test. No selection of splits, significance tests, or extrapolation to new storms. This audit addresses schedule drift only. It cannot reverse the original decision rule, measure response accuracy or establish perceptual significance.
+
+## Checks required before interpretation
+
+Reproduce the five original scores and directions from [the archive](../penalties/influence.txt) within 1.01e−9 absolute and with exact labels. Verify membership independently by counting smaller within-stratum keys. Require each pair predicted once per objective, means and deviations computed on fitting rows only, projected and direct augmented fits agreeing on training and excluded corrections to 1e−9 absolute and identical packed predictions. Check every RMS independently by cell-wise material evaluation and a second reduction, with the archive tolerance and identical directions. For assignments 0, 1 and 32 also repeat using the original cross-fit and compare states to 1e−9 and packed bytes exactly. Test rejection of lost rows, changed membership, swapped arms and changed direction labels. Record discrepancies and stop interpretation on failure.
