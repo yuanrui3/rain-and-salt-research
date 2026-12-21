@@ -109,6 +109,8 @@ With eight-bit frost, the higher weight increased roughness drift by 16.55% and 
 
 A [directional lighting test](normal-geometry/LampResults.md) retained the same four rankings. We squared the change in a diffuse lamp response before averaging over upper-hemisphere directions. With eight-bit frost on all pairs, RMS drift rose from 58.53 to 69.08 millionths of a unit response. The continuous comparison still reversed when pair 30 was omitted. This test excludes shadows and specular reflection.
 
+A [single fixed lamp](normal-geometry/FixedResults.md) gave a stronger result for eight-bit frost. The higher weight increased drift for every lamp within 45 degrees of vertical, with or without pair 30. The same held for continuous frost on all pairs. With continuous frost and pair 30 omitted, the higher weight increased drift directly overhead but reduced it at a 45-degree tilt toward negative x. Both lamps faced every tested normal.
+
 #### How much of the material input can we discard?
 
 We tested the shading response separately from the physical update. At the same 16 sites, we required a single code to work for every pair of frost readings with either history’s coverage held fixed during reconstruction. The numerical tolerance was 1/255 for the absolute error in the roughness difference and the Euclidean error in the difference of normals.

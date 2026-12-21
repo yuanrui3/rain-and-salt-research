@@ -36,6 +36,7 @@ def check_files():
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt', 'hodge/visit.svg',
                 'hodge/strip.txt', 'hodge/strip.svg', 'hodge/seek.svg', 'observations/probe.svg',
+                'normal-geometry/fixed.txt', 'normal-geometry/fixed.svg',
                 'hodge/pole_sites.svg', 'hodge/pole_radius.svg',
                 'hodge/profile.txt', 'hodge/offsets.txt', 'hodge/offsets.svg', 'hodge/swaps.svg',
                 'hodge/reencode.txt',
@@ -363,6 +364,11 @@ def main():
         execute(work, 'normal-geometry/lamp_score.py', report='normal-geometry/lamp.txt')
         execute(work, 'normal-geometry/test_lamp_report.py')
         execute(work, 'normal-geometry/test_fixed_disk.py')
+        execute(work, 'normal-geometry/test_fixed_matrix.py')
+        execute(work, 'normal-geometry/fixed_score.py', report='normal-geometry/fixed.txt')
+        execute(work, 'normal-geometry/fixed_audit.py')
+        execute(work, 'normal-geometry/fixed_figure.py', report='normal-geometry/fixed.svg')
+        execute(work, 'normal-geometry/test_fixed_report.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')

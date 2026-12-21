@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="455" viewBox="0 0 1040 455" role="img" aria-labelledby="title desc">
+<title id="title">Changing the direction of a high lamp</title>
+<desc id="desc">The higher weight produces greater drift for all directions in three comparisons. For continuous frost without pair 30 it produces greater drift near vertical and less at the left rim.</desc>
+<rect width="1040" height="455" fill="white"/>
+<text x="25" y="37" font-family="Arial,sans-serif" font-size="25" text-anchor="start" fill="#193449" font-weight="700">Does the higher training weight make the response steadier?</text>
+<text x="25" y="66" font-family="Arial,sans-serif" font-size="16" text-anchor="start" fill="#193449" font-weight="400">Each disk covers lamp directions up to 45° from vertical. The center is overhead. Dots mark checked directions.</text>
+<rect x="25" y="87" width="17" height="17" fill="#d37843"/>
+<text x="51" y="101" font-family="Arial,sans-serif" font-size="16" text-anchor="start" fill="#193449" font-weight="400">More drift</text>
+<rect x="178" y="87" width="17" height="17" fill="#20788b"/>
+<text x="204" y="101" font-family="Arial,sans-serif" font-size="16" text-anchor="start" fill="#193449" font-weight="400">Less drift</text>
+<text x="142" y="143" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#193449" font-weight="700">Eight-bit · All pairs</text>
+<circle cx="142" cy="265" r="98" fill="#d37843"/>
+<circle cx="142" cy="265" r="4" fill="#193449" stroke="white" stroke-width="1.5"/>
+<text x="394" y="143" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#193449" font-weight="700">Eight-bit · Omit 30</text>
+<circle cx="394" cy="265" r="98" fill="#d37843"/>
+<circle cx="394" cy="265" r="4" fill="#193449" stroke="white" stroke-width="1.5"/>
+<text x="646" y="143" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#193449" font-weight="700">Continuous · All pairs</text>
+<circle cx="646" cy="265" r="98" fill="#d37843"/>
+<circle cx="646" cy="265" r="4" fill="#193449" stroke="white" stroke-width="1.5"/>
+<text x="898" y="143" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#193449" font-weight="700">Continuous · Omit 30</text>
+<circle cx="898" cy="265" r="98" fill="#20788b"/>
+<circle cx="0" cy="0" r="1" fill="#d37843" transform="matrix(7.533150 0 -4.091583 -12.901196 899.821681 266.936266)"/>
+<circle cx="800" cy="265" r="4" fill="#193449" stroke="white" stroke-width="1.5"/>
+<circle cx="898" cy="265" r="4" fill="#193449" stroke="white" stroke-width="1.5"/>
+<text x="25" y="405" font-family="Arial,sans-serif" font-size="16" text-anchor="start" fill="#193449" font-weight="400">The last disk shows the approximate zero boundary of the first reconstruction. Colors show sign alone.</text>
+<text x="25" y="431" font-family="Arial,sans-serif" font-size="15" text-anchor="start" fill="#193449" font-weight="400">Positions are horizontal lamp components divided by the vertical component. Area does not represent probability.</text>
+</svg>
