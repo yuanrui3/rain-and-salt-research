@@ -109,6 +109,8 @@ A [closed path of normals](normal-geometry/Loop.md) illustrates a separate limit
 
 The [registered pond material](shelter/check.py) uses a fixed frame. It [recomputes](materials/ice.py) normal and roughness from the current frost, coverage, surface coordinates and fixed detail seed. It carries no directional mark between calls. A [replay check](normal-geometry/test_frame.py) varied intervening requests and recovered identical outputs at all 256 frost bytes, three coverage levels and 16 sites in both neural and reference modes. Thus no extra twist bits are needed in this readout. Earlier weather still matters through the state that supplies its inputs.
 
+[Compressing the frost input](frost-code/Results.md) to six bits failed a sufficient test for preserving the signed response. At an endpoint tolerance of 1/510 in both roughness and normal chord distance, all 218 frost values needed separate bins in an ordered code with integer representatives. At 1/255 the minimum was 73 bins, and at 2/255 it was 32. Uniform bins achieved the same counts. These results concern stored readings. [Two physical states](frost-code/Methods.md) that agreed on all three original bytes produced different bytes after the same half hour.
+
 #### The pooled result depended on which storms trained each fit
 
 Lower thickness drift coincided with higher roughness and normal drift in 12 of 164 pairs with eight-bit frost and 26 of 164 with continuous frost. In the [analysis with fixed fits](penalties/Concentration.md), the eight-bit pooled directions survived every single-pair and whole-fold omission. With continuous frost, omitting the same single pair from scoring reversed both material increases. We retained that pair.
