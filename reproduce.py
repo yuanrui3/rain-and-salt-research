@@ -276,6 +276,8 @@ def main():
         execute(work, 'frost-line/test_trend_audit.py')
         execute(work, 'frost-line/test_trend_table.py')
         execute(work, 'frost-line/test_trend_report.py')
+        execute(work, 'frost-line/test_skip.py')
+        execute(work, 'article/test_time_gaps.py')
         execute(work, 'frost-line/test_order_report.py')
         execute(work, 'rainfall-memory/bounds.py')
         execute(work, 'rainfall-memory/test_triplets.py')
