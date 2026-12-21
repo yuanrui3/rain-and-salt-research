@@ -441,6 +441,7 @@ def main():
         execute(work, 'hodge/test_decoder_cross.py')
         execute(work, 'hodge/decoder_figure.py', report='hodge/decoder.svg')
         execute(work, 'hodge/test_decoder_report.py')
+        execute(work, 'hodge/test_pair_light_controls.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')
