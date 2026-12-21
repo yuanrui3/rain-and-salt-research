@@ -109,6 +109,8 @@ We tested the shading response separately from the physical update. At the same 
 
 [Bounding each endpoint](frost-code/Results.md) to half that tolerance required all 218 frost indices in an ordered code with integer representatives. [Testing the difference directly](frost-code/SignedResults.md) required exactly 109 labels for each material. The even indices had to remain distinct. Rounding each odd index down by one worked because the roughness errors had the same sign and the normal errors were small enough. This saves one byte per eight frost readings.
 
+That error bound concerns one subtraction. Drift compares the results of two subtractions. With [seven-bit frost](frost-code/DriftResults.md), both drift rankings survived on the original folds, even though roughness drift for the lower weight more than doubled. On 32 alternative assignments of the same storms to training folds, replacing eight bits with seven reversed both rankings in 11 assignments and one ranking in five. Each signed response remained within tolerance.
+
 The saved readings cannot replace the state needed to advance the pond. Two ice thicknesses, 1.61 and 1.62 mm, gave [identical stored bytes](frost-code/Methods.md) at the same rime fraction. After the same half hour, all three bytes differed. [Appendix B](Appendices.md#what-a-stored-reading-can-replace) separates this loss of physical information from compression of a fixed shading input.
 
 #### The pooled result depended on which storms trained each fit
