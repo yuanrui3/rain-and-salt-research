@@ -105,6 +105,8 @@ With eight-bit frost, the higher weight increased roughness drift by 16.55% and 
 
 A [closed path of normals](normal-geometry/Loop.md) illustrates a separate limit on skipping updates. If a directional mark follows successive shortest rotations, the normal can return to its initial value with the mark rotated. A fixed texture frame need not do this. For a known response length, storing the residual twist to less than 1% relative vector error requires nine bits in the worst case over the full circle. Twenty prescribed triangular loops limited to 10° tilt require five. These are single-site bounds for invented paths. They exclude the cost of learning the path or storing the normals.
 
+[Removing the forced returns to vertical](normal-geometry/Cap.md) raises the requirement to seven bits over 60 steps at the same tilt limit. Restricting each step to a 2° turn instead brings it down to four bits. A bound that treats each edge independently failed to establish this last result. Tracking the allowed tilt through the sequence gave an upper bound of 0.159304 radians on the accumulated twist. The achievable range already excludes three bits.
+
 #### The pooled result depended on which storms trained each fit
 
 Lower thickness drift coincided with higher roughness and normal drift in 12 of 164 pairs with eight-bit frost and 26 of 164 with continuous frost. In the [analysis with fixed fits](penalties/Concentration.md), the eight-bit pooled directions survived every single-pair and whole-fold omission. With continuous frost, omitting the same single pair from scoring reversed both material increases. We retained that pair.
