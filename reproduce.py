@@ -426,6 +426,8 @@ def main():
         execute(work, 'hodge/test_edge_code.py')
         execute(work, 'hodge/check_writer.py')
         execute(work, 'hodge/test_trace.py')
+        execute(work, 'hodge/test_normal_pair.py')
+        execute(work, 'hodge/test_pair_reader.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')
