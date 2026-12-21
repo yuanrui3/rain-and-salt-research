@@ -1,0 +1,6 @@
+samples lags matched_lags pairs intervals changed
+32 31 31 496 31 16
+response same_histogram rms lower_bound midpoint_max
+normal 1 0.264385163 0.132192581 0.132192581
+right 1 0.127007241 0.063503621 0.063503621
+left 1 0.189568891 0.094784445 0.094784445

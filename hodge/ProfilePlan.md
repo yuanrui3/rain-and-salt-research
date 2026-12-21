@@ -1,0 +1,9 @@
+# What information does a frost profile average retain?
+
+Prospective mathematical check, using no study observations or unpublished data. [Niroomand, Chapter 2, §2.4.2.3, Eq. 2.3](https://harvest.usask.ca/bitstream/handle/10388/10692/NIROOMAND-DISSERTATION-2018.pdf) describes the mean absolute deviation from the mean height on an equally sampled profile. The reported sampling density is 110 pixels per millimetre over a 45 mm plate. Use these dimensions only. The calculation addresses a geometric summary and cannot measure optical roughness.
+
+Consider n ≥ 4 equally spaced samples on an open line, mean subtracted, and the RMS forward slope over n−1 adjacent pairs with spacing d. Given a positive mean absolute deviation R, find sharp lower and upper bounds on this RMS. No periodic wrap, slope cap or height cap. Permit an arbitrary vertical offset. Give explicit witnesses. Distinguish the unrestricted bounds from the following stronger constraint on the witnesses.
+
+For even n compare two orderings of exactly the same balanced binary heights, one with a single step and one with alternating heights. Evaluate n = 4, 8, 16 and 4950. Report RMS slope divided by R/d, plus the ratio for equal histograms. Explain how a smaller profile deviation can coexist with larger slope error relative to a flat surface. Do not infer a material parameter or physically realizable frost from these examples.
+
+Before reporting, check the lower bound independently by enumerating all dual signs on small lines and the upper bound over all opposite pairs of spikes. Verify constructed heights directly with exact arithmetic including odd lengths. Check all small binary permutations. This is an illustration of lost spatial information for a possible measurement or compressor, with no change to an existing study or imaging protocol.

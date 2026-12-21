@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="494" viewBox="0 0 920 494">
+<title>Same slope histograms, different shading at fixed sites</title>
+<desc>Two 32-sample profiles share all signed increment histograms but change the normal at 16 of 31 intervals. Grey bars show right-light response.</desc>
+<rect width="920" height="494" fill="#fcfcf9"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="39" fill="#173641" font-size="25" font-weight="700" text-anchor="start">Identical slope histograms can hide a change in shading</text>
+<text x="32" y="65" fill="#50636a" font-size="16" font-weight="400" text-anchor="start">All 31 offsets agree. The profiles differ at fixed locations along the same line.</text>
+<path d="M 125 221 h 744" stroke="#d6e0df"/>
+<text x="108" y="226" fill="#50636a" font-size="14" font-weight="400" text-anchor="end">0</text>
+<path d="M 125 191 h 744" stroke="#d6e0df"/>
+<text x="108" y="196" fill="#50636a" font-size="14" font-weight="400" text-anchor="end">1</text>
+<path d="M 125 161 h 744" stroke="#d6e0df"/>
+<text x="108" y="166" fill="#50636a" font-size="14" font-weight="400" text-anchor="end">2</text>
+<path d="M 125 131 h 744" stroke="#d6e0df"/>
+<text x="108" y="136" fill="#50636a" font-size="14" font-weight="400" text-anchor="end">3</text>
+<path d="M 125 101 h 744" stroke="#d6e0df"/>
+<text x="108" y="106" fill="#50636a" font-size="14" font-weight="400" text-anchor="end">4</text>
+<text x="32" y="150" fill="#173641" font-size="14" font-weight="700" text-anchor="start">Height</text>
+<text x="32" y="169" fill="#50636a" font-size="14" font-weight="400" text-anchor="start">in ticks</text>
+<polyline points="125,191 149,191 173,191 197,191 221,161 245,221 269,191 293,191 317,131 341,131 365,131 389,131 413,101 437,161 461,131 485,131 509,161 533,161 557,161 581,161 605,131 629,191 653,161 677,161 701,191 725,191 749,191 773,191 797,161 821,221 845,191 869,191" stroke="#b2461a" fill="none" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="125,191 149,191 173,161 197,221 221,191 245,191 269,191 293,191 317,131 341,131 365,101 389,161 413,131 437,131 461,131 485,131 509,161 533,161 557,131 581,191 605,161 629,161 653,161 677,161 701,191 725,191 749,161 773,221 797,191 821,191 845,191 869,191" stroke="#116c73" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<text x="125" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<text x="221" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">4</text>
+<text x="317" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">8</text>
+<text x="413" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">12</text>
+<text x="509" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">16</text>
+<text x="605" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">20</text>
+<text x="701" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">24</text>
+<text x="797" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">28</text>
+<text x="869" y="243" fill="#50636a" font-size="13" font-weight="400" text-anchor="middle">31</text>
+<text x="125" y="271" fill="#116c73" font-size="15" font-weight="700" text-anchor="start">A    original</text>
+<text x="264" y="271" fill="#b2461a" font-size="15" font-weight="700" text-anchor="start">B    dashed</text>
+<text x="869" y="271" fill="#50636a" font-size="14" font-weight="400" text-anchor="end">Sample index</text>
+<text x="100" y="319" fill="#116c73" font-size="17" font-weight="700" text-anchor="end">A</text>
+<rect x="125" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="149" y="298" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="173" y="298" width="24" height="31" fill="rgb(251,251,251)" stroke="#d6e0df"/>
+<rect x="197" y="298" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="221" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="245" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="269" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="293" y="298" width="24" height="31" fill="rgb(114,114,114)" stroke="#d6e0df"/>
+<rect x="317" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="341" y="298" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="365" y="298" width="24" height="31" fill="rgb(251,251,251)" stroke="#d6e0df"/>
+<rect x="389" y="298" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="413" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="437" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="461" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="485" y="298" width="24" height="31" fill="rgb(235,235,235)" stroke="#d6e0df"/>
+<rect x="509" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="533" y="298" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="557" y="298" width="24" height="31" fill="rgb(251,251,251)" stroke="#d6e0df"/>
+<rect x="581" y="298" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="605" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="629" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="653" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="677" y="298" width="24" height="31" fill="rgb(235,235,235)" stroke="#d6e0df"/>
+<rect x="701" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="725" y="298" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="749" y="298" width="24" height="31" fill="rgb(251,251,251)" stroke="#d6e0df"/>
+<rect x="773" y="298" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="797" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="821" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="845" y="298" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<text x="100" y="357" fill="#b2461a" font-size="17" font-weight="700" text-anchor="end">B</text>
+<rect x="125" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="149" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="173" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="197" y="336" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="221" y="336" width="24" height="31" fill="rgb(251,251,251)" stroke="#d6e0df"/>
+<rect x="245" y="336" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="269" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="293" y="336" width="24" height="31" fill="rgb(114,114,114)" stroke="#d6e0df"/>
+<rect x="317" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="341" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="365" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="389" y="336" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="413" y="336" width="24" height="31" fill="rgb(251,251,251)" stroke="#d6e0df"/>
+<rect x="437" y="336" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="461" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="485" y="336" width="24" height="31" fill="rgb(235,235,235)" stroke="#d6e0df"/>
+<rect x="509" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="533" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="557" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="581" y="336" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="605" y="336" width="24" height="31" fill="rgb(251,251,251)" stroke="#d6e0df"/>
+<rect x="629" y="336" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="653" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="677" y="336" width="24" height="31" fill="rgb(235,235,235)" stroke="#d6e0df"/>
+<rect x="701" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="725" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="749" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<rect x="773" y="336" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="797" y="336" width="24" height="31" fill="rgb(251,251,251)" stroke="#d6e0df"/>
+<rect x="821" y="336" width="24" height="31" fill="rgb(161,161,161)" stroke="#d6e0df"/>
+<rect x="845" y="336" width="24" height="31" fill="rgb(204,204,204)" stroke="#d6e0df"/>
+<text x="100" y="401" fill="#173641" font-size="14" font-weight="700" text-anchor="end">Changed</text>
+<circle cx="161" cy="396" r="5" fill="#973c16"/>
+<circle cx="185" cy="396" r="5" fill="#973c16"/>
+<circle cx="233" cy="396" r="5" fill="#973c16"/>
+<circle cx="257" cy="396" r="5" fill="#973c16"/>
+<circle cx="353" cy="396" r="5" fill="#973c16"/>
+<circle cx="377" cy="396" r="5" fill="#973c16"/>
+<circle cx="425" cy="396" r="5" fill="#973c16"/>
+<circle cx="449" cy="396" r="5" fill="#973c16"/>
+<circle cx="545" cy="396" r="5" fill="#973c16"/>
+<circle cx="569" cy="396" r="5" fill="#973c16"/>
+<circle cx="617" cy="396" r="5" fill="#973c16"/>
+<circle cx="641" cy="396" r="5" fill="#973c16"/>
+<circle cx="737" cy="396" r="5" fill="#973c16"/>
+<circle cx="761" cy="396" r="5" fill="#973c16"/>
+<circle cx="809" cy="396" r="5" fill="#973c16"/>
+<circle cx="833" cy="396" r="5" fill="#973c16"/>
+<text x="32" y="445" fill="#173641" font-size="15" font-weight="400" text-anchor="start">Each strip shows diffuse response to a light from the right. White means 1 and black means 0.</text>
+<text x="32" y="470" fill="#50636a" font-size="15" font-weight="400" text-anchor="start">Dots mark 16 of 31 intervals with different normals. Height is exaggerated for clarity.</text>
+</g>
+</svg>

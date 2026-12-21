@@ -353,6 +353,8 @@ A check on density can reuse the same thickness error it is supposed to catch. T
 
 Keep a record of the specimen, spatial support, time interval and source readings behind each target. Where sampling destroys a patch, allocate separate specimens for later times and report treatment effects instead of claiming to track that patch. For a registered shading test, reserve independent directional images and keep the specimen out of training. None of these methods by itself validates the effect of reversing weather history on an attached normal. This audit uses published methods only.
 
+A [profile calculation](hodge/Profile.md) shows what an amplitude measurement can miss. At the sample count of the plate study, two invented profiles with the same height histogram differ by a factor of 70.35 in RMS slope. More information need not resolve the location of a change. On a [separate 32-sample line](hodge/Offsets.md), two profiles agree on the full signed slope histogram at every integer spacing. Their normals differ on 16 of 31 intervals. Both calculations concern geometric information. They provide no optical roughness measurements.
+
 We [specified an arithmetic control](interaction/Derived.md) for how scoring density together with its inputs changes the weight assigned to different errors.
 
 #### 5.2.4 Should a derived label get a separate vote?

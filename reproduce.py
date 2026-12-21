@@ -35,6 +35,7 @@ def check_files():
 
 def compare_lines(actual, expected, name):
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt',
+                'hodge/profile.txt', 'hodge/offsets.txt', 'hodge/offsets.svg',
                 'split/inventory.txt', 'split/counts.txt', 'split/design.svg', 'split/resolution.txt',
                 'article/schedule.txt',
                 'transport/sheet.txt', 'transport/site.svg', 'transport/offsets.txt',
@@ -409,6 +410,12 @@ def main():
         execute(work, 'hodge/normal_bound.py', report='hodge/normal_bound.txt')
         execute(work, 'hodge/certificate.py')
         execute(work, 'hodge/test_normal_bound.py')
+        execute(work, 'hodge/test_profile.py')
+        execute(work, 'hodge/profile.py', report='hodge/profile.txt')
+        execute(work, 'hodge/test_offsets.py')
+        execute(work, 'hodge/offsets.py', report='hodge/offsets.txt')
+        execute(work, 'hodge/offset_figure.py', report='hodge/offsets.svg')
+        execute(work, 'hodge/test_offset_report.py')
         execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
         execute(work, 'texture/test_offset_report.py')
         execute(work, 'texture/test_ranges.py')
