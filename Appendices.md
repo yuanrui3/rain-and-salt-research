@@ -160,6 +160,8 @@ A [separate orientation test](normal-tilt/Results.md) kept the point rays fixed 
 
 With [height-correlated Smith masking](receiver/Smith.md), the nominal and centred-detector comparisons still exclude all three specimens at 5%. The unrestricted detector and the tilted normal still allow all three pairs to fit. The two constructions use the same readings and cannot tell us which effect occurred in the laboratory.
 
+A [three-band frost test](frost-line/Results.md) shows why zero spread needs a separate check. We asked if each laboratory record could be explained by a scalar blend of two fixed spectra. All six records rejected the blend even at twice the reported standard deviation. Each ended with several zero spreads that forced an exact fit to noncollinear points. Restricting the comparison to the 286 of 346 visits with strictly positive spreads allowed all six blends at one standard deviation. This changes the time range as well as the constraint. Neither result identifies a physical frost law or validates shading normals.
+
 ### Rainfall history and soil measurements
 
 In a [repeated rainfall experiment](rainfall-memory/Results.md), the last five events each delivered 20 mm. For each of nine soil groups, we allowed three fixed predictions of surface height standard deviation, one for each possible tray, with free reassignment at every observation. The smallest achievable worst discrepancy ranged from 0.095 to 1.045 mm. Three predictions fit the surface area ratio exactly in three groups. These are bounds on recorded relief. Measurement uncertainty, elapsed time and accumulated dose prevent a causal interpretation of order.

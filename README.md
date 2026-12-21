@@ -140,6 +140,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Could one common tilted normal change the snow comparison? | [Tilt sensitivity](normal-tilt/Results.md) | `python normal-tilt/report_tilt.py` |
 | How much does weighting opposite rays equally matter? | [Sensitivity to angular weighting](aperture-balance/Results.md) | `python aperture-balance/measure.py` |
 | Can moisture alone specify soil colour up to brightness? | [Three measured bands at matching moisture readings](soil-colour/Results.md) | `python soil-colour/report.py` |
+| Does one frost blend fit three wavelengths? | [Six laboratory records and the effect of zero spread](frost-line/Results.md) | `python frost-line/test_geometry.py` |
 | How much relief can a fixed response to rain explain? | [Repeated doses and uncertain tray identities](rainfall-memory/README.md) | `python rainfall-memory/test_triplets.py` |
 | What does the measured surface area say about normal compression? | [The cost of flattening a patch and the missing change](rainfall-memory/Normals.md) | `python rainfall-memory/relief_normals.py` |
 | How much choice remains after matching temperature? | [Five soil pairs and the effect of fixing the moisture groups](repeat-support/Results.md) | `python repeat-support/ledger.py` |

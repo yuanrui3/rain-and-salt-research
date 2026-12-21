@@ -250,6 +250,8 @@ def main():
         execute(work, 'soil-colour/figure.py', report='soil-colour/intervals.svg')
         execute(work, 'soil-colour/tables.py')
         execute(work, 'soil-colour/test_report.py')
+        execute(work, 'frost-line/test_geometry.py')
+        execute(work, 'frost-line/test_report.py')
         execute(work, 'rainfall-memory/bounds.py')
         execute(work, 'rainfall-memory/test_triplets.py')
         execute(work, 'rainfall-memory/test_archive.py')
