@@ -164,6 +164,8 @@ A [three-band frost test](frost-line/Results.md) shows why zero spread needs a s
 
 Keeping all visits and [allowing a minimum absolute tolerance](frost-line/FloorResults.md) gave another result. In one file all three two-band projections could fit at the same tolerance even though no line fit the three bands together. The pairwise fits could share a direction. They could not share a full three-dimensional line. A material controlled by one linear blend therefore needs a joint test across bands.
 
+In the [same six laboratory records](frost-line/OrderResults.md), the shared blend could rise and then fall once in each file. At the first accepted tolerance for each file, requiring one common blend retained 31 of the 60 peak positions that the three bands allowed separately. At a common floor of 0.02 both tests allowed the same 76 positions. Only eight of 346 visits repeated a reported mean temperature within their file. The records cannot establish whether a peak in the blend tracked the thickest frost.
+
 ### Rainfall history and soil measurements
 
 In a [repeated rainfall experiment](rainfall-memory/Results.md), the last five events each delivered 20 mm. For each of nine soil groups, we allowed three fixed predictions of surface height standard deviation, one for each possible tray, with free reassignment at every observation. The smallest achievable worst discrepancy ranged from 0.095 to 1.045 mm. Three predictions fit the surface area ratio exactly in three groups. These are bounds on recorded relief. Measurement uncertainty, elapsed time and accumulated dose prevent a causal interpretation of order.

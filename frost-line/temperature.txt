@@ -1,0 +1,13 @@
+file allowance groups visits conflict_450 conflict_550 conflict_750 separate joint
+CR_16.txt first 1 2 0 0 0 1 1
+CR_16.txt common 1 2 0 0 0 1 1
+CR_5.txt first 0 0 0 0 0 1 1
+CR_5.txt common 0 0 0 0 0 1 1
+mars_cold_16.txt first 0 0 0 0 0 1 1
+mars_cold_16.txt common 0 0 0 0 0 1 1
+mars_cold_5.txt first 0 0 0 0 0 1 1
+mars_cold_5.txt common 0 0 0 0 0 1 1
+mars_hot_16.txt first 1 2 0 0 1 0 0
+mars_hot_16.txt common 1 2 0 0 0 1 1
+mars_hot_5.txt first 2 4 1 1 1 0 0
+mars_hot_5.txt common 2 4 1 1 1 0 0

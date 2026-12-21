@@ -142,6 +142,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can moisture alone specify soil colour up to brightness? | [Three measured bands at matching moisture readings](soil-colour/Results.md) | `python soil-colour/report.py` |
 | Does one frost blend fit three wavelengths? | [Six laboratory records and the effect of zero spread](frost-line/Results.md) | `python frost-line/test_geometry.py` |
 | Can all band pairs fit separately while a shared blend fails? | [Absolute tolerance and projection checks](frost-line/FloorResults.md) | `python frost-line/test_floor_report.py` |
+| Can one spectral blend follow a single rise and fall? | [Time order and temperature ties](frost-line/OrderResults.md) | `python frost-line/test_order_report.py` |
 | How much relief can a fixed response to rain explain? | [Repeated doses and uncertain tray identities](rainfall-memory/README.md) | `python rainfall-memory/test_triplets.py` |
 | What does the measured surface area say about normal compression? | [The cost of flattening a patch and the missing change](rainfall-memory/Normals.md) | `python rainfall-memory/relief_normals.py` |
 | How much choice remains after matching temperature? | [Five soil pairs and the effect of fixing the moisture groups](repeat-support/Results.md) | `python repeat-support/ledger.py` |
