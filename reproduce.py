@@ -175,6 +175,9 @@ def compare_lines(actual, expected, name):
         atol, rtol = 2e-14, 6e-12
     if name == 'reachable/origin.txt':
         atol, rtol = 1e-18, 1e-8
+    if name in ('normal-geometry/integer.txt', 'normal-geometry/integer_input.csv',
+                'normal-geometry/IntegerResults.md') and actual != expected:
+        raise ValueError(f'{name} changed')
     if name in ('normal-geometry/TiltResults.md', 'cancellation/projected.svg') and actual != expected:
         raise ValueError(f'{name} changed')
     if name in ('normal-geometry/tilt.txt', 'normal-geometry/horizon.txt'):
@@ -388,6 +391,13 @@ def main():
         execute(work, 'normal-geometry/tilt_report.py', report='normal-geometry/TiltResults.md')
         execute(work, 'normal-geometry/test_pooled.py')
         execute(work, 'normal-geometry/test_integer_grid.py')
+        execute(work, 'normal-geometry/test_integer_input.py')
+        execute(work, 'normal-geometry/test_integer_report.py')
+        execute(work, 'normal-geometry/integer_score.py', report='normal-geometry/integer.txt')
+        execute(work, 'normal-geometry/integer_input.py', '--export', report='normal-geometry/integer_input.csv')
+        execute(work, 'normal-geometry/integer_input.py')
+        execute(work, 'normal-geometry/integer_report.py', report='normal-geometry/IntegerResults.md')
+        execute(work, 'memory/test_robust.py')
         execute(work, 'cancellation/projection_figure.py', report='cancellation/projected.svg')
         execute(work, 'cancellation/test_projection_figure.py')
         execute(work, 'normal-geometry/test_lamp_decimal.py')

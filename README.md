@@ -73,7 +73,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Did rounding explain the drift increase? | [Continuous and eight-bit frost](penalties/Precision.md) | `python penalties/packing.py` |
 | Does the normal comparison depend on the frame? | [Transport bounds](normal-geometry/README.md) and [fitted results](normal-geometry/Results.md) | `python normal-geometry/score.py` |
 | How does clamping a directional lamp affect a signed change? | [Hemisphere integral](normal-geometry/Hemisphere.md) and [fitted comparison plan](normal-geometry/LampPlan.md) | `python normal-geometry/test_hemisphere.py` |
-| Can normal errors cancel and still leave a lighting error? | [Exact condition and cubic example](normal-geometry/Horizon.md) · [Compression reversal](normal-geometry/HorizonResults.md) · [Upward axes](normal-geometry/TiltResults.md) · [Pooled criterion](normal-geometry/Pooled.md) · [Rounding audit design](normal-geometry/IntegerPlan.md) | `python normal-geometry/horizon_score.py` |
+| Can normal errors cancel and still leave a lighting error? | [Exact condition and cubic example](normal-geometry/Horizon.md) · [Compression reversal](normal-geometry/HorizonResults.md) · [Upward axes](normal-geometry/TiltResults.md) · [Pooled criterion](normal-geometry/Pooled.md) · [Integer bounds](normal-geometry/IntegerResults.md) | `python normal-geometry/horizon_score.py` |
 | Does diffuse lighting reverse the normal ranking? | [Registered results](normal-geometry/LampResults.md) and [grazing directions](normal-geometry/Grazing.md) | `python normal-geometry/lamp_score.py` |
 | Can a single high lamp disagree with the mean ranking? | [Continuous disk protocol](normal-geometry/FixedLampPlan.md) | `python normal-geometry/test_fixed_disk.py` |
 | Which comparisons hold across the whole lamp cap? | [Fixed-direction results](normal-geometry/FixedResults.md) | `python normal-geometry/fixed_score.py` and `python normal-geometry/fixed_audit.py` |
@@ -128,6 +128,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Which defrost errors survive a new table? | [Arrival grid results](memory/RecoveryResults.md) | `python memory/test_recovery_report.py` |
 | How much do identical fitting labels leave undecided? | [Threshold placement results](memory/SlackResults.md) | `python memory/test_slack_report.py` |
 | Do equivalent fitting codes minimize the same shading errors? | [Forecast sensitivity results](memory/TransferResults.md) | `python memory/test_transfer_report.py` |
+| What does uncertainty cost a smooth defrost forecast? | [Four-case design](memory/RobustPlan.md) | `python memory/test_robust.py` |
 | How well do the codes predict action responses? | [Fold-excluded forecasts](forecast/README.md) | `python forecast/study.py` and `python forecast/audit.py` |
 | Does the frost reading help once order is known? | [Matched input controls](chronology/README.md) | `python chronology/study_controls.py` |
 | How reliable must the order flag be? | [Paired flag errors](flag-reliability/Results.md) | `python flag-reliability/reliability.py` |
