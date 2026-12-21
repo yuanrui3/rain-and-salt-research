@@ -214,6 +214,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Should each block be chosen for endpoint accuracy or for preserving changes? | [Mixed encoding protocol](selector/Plan.md) and [results](selector/Results.md) | `python selector/study.py` and `python selector/audit_report.py` |
 | Why did the ranking reverse across a block? | [Choice of blocks and sampling positions](selector/Placement.md) | `python selector/allocation.py` |
 | Can a single height texture carry a change in shading normals? | [Discrete geometry protocol](hodge/Plan.md) and [measured coding errors on a synthetic stamp](hodge/Results.md) | `python hodge/test_trace.py` and `python hodge/report.py` |
+| Could a different height fit recover the normals? | [Lower bound and finite-input checks](hodge/Normals.md) | `python hodge/normal_bound.py` and `python hodge/certificate.py` |
 | Does the block grid affect the result at an unchanged site? | [Protocol](texture/OffsetPlan.md) and [all sixteen positions](texture/OffsetResults.md) | `python texture/offset_scores.py` and `python texture/check_offsets.py` |
 | Which part of the result held across every alignment? | [Pooled error bounds and two unit-normal examples](texture/Averaging.md) | `python texture/test_ranges.py` and `python texture/test_averaging.py` |
 | Can two views aimed at the same spot sample different soil? | [Probe geometry](observability/Cone.md) | `python observability/cone.py` |
