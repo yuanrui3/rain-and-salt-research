@@ -119,6 +119,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name in ('display/balanced.txt', 'display/mixtures.txt', 'display/sharing.txt'):
         atol, rtol = 1e-12, 0.
+    if name in ('hodge/pair_scores.txt','hodge/pair_decisions.txt'):
+        atol, rtol = 2e-14, 0.
     if name in ('hodge/rank.txt','hodge/swap.txt'):
         atol, rtol = 1e-17, 0.
     if name == 'coverage/results.txt':
@@ -428,6 +430,12 @@ def main():
         execute(work, 'hodge/test_trace.py')
         execute(work, 'hodge/test_normal_pair.py')
         execute(work, 'hodge/test_pair_reader.py')
+        execute(work, 'hodge/test_pair_score.py')
+        execute(work, 'hodge/pair_score.py', report='hodge/pair_scores.txt')
+        execute(work, 'hodge/pair_decisions.py', report='hodge/pair_decisions.txt')
+        execute(work, 'hodge/pair_audit.py')
+        execute(work, 'hodge/pair_example.py')
+        execute(work, 'hodge/test_pair_report.py')
         execute(work, 'hodge/trace.py', report='hodge/scores.txt')
         execute(work, 'hodge/report.py')
         execute(work, 'hodge/figure.py', report='hodge/spatial.svg')

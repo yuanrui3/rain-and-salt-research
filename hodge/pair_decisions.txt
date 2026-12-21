@@ -1,0 +1,23 @@
+primary Arc Linear fail
+check time first second E_D delta_E delta_D
+check 12 Arc Linear TT 0 0
+check 12 Coupled Separate TT 0 0
+check 12 Chart Separate WW -1.8445115406058588e-07 -2.6085332366777673e-07
+check 12 Linear Chart TT 0 0
+check 8 Arc Linear WL -1.2350116250416793e-08 3.1472353821584281e-08
+check 8 Coupled Separate WW -7.7589549119770791e-05 -0.0021430344231899178
+check 8 Chart Separate WW -2.0646578078064616e-06 -2.749101647414251e-06
+check 8 Linear Chart WW -7.737733343145866e-05 -0.0021442700970417078
+other spatial first second n WW WT WL TW TT TL LW LT LL XX
+other Direct Arc Linear 54 0 0 24 0 30 0 0 0 0 0
+other Direct Coupled Separate 54 18 0 0 0 30 0 6 0 0 0
+other Direct Chart Separate 54 32 6 4 0 12 0 0 0 0 0
+other Direct Linear Chart 54 18 0 0 0 30 0 6 0 0 0
+other Cosine Arc Linear 54 0 0 24 0 30 0 0 0 0 0
+other Cosine Coupled Separate 54 11 0 0 0 30 0 13 0 0 0
+other Cosine Chart Separate 54 32 6 0 0 12 0 0 0 4 0
+other Cosine Linear Chart 54 11 0 0 0 30 0 13 0 0 0
+other Split Arc Linear 53 0 0 24 0 29 0 0 0 0 0
+other Split Coupled Separate 53 22 0 0 0 29 0 2 0 0 0
+other Split Chart Separate 53 31 6 4 0 12 0 0 0 0 0
+other Split Linear Chart 53 22 0 0 0 29 0 2 0 0 0
