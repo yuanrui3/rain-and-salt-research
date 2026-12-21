@@ -80,6 +80,7 @@ def compare_lines(actual, expected, name):
                 'offset-sweep/share.svg',
                 'traffic/volumes.svg', 'traffic/results.txt',
                 'traffic-spectrum/visits.svg',
+                'frost-line/floor.svg',
                 'pass-direction/results.txt', 'pass-direction/offset.svg',
                 'contact/return.svg', 'contact/zones.txt', 'contact/common.svg',
                 'contact/position.svg', 'contact/position.txt', 'contact/risk.txt',
@@ -252,6 +253,10 @@ def main():
         execute(work, 'soil-colour/test_report.py')
         execute(work, 'frost-line/test_geometry.py')
         execute(work, 'frost-line/test_report.py')
+        execute(work, 'frost-line/test_floor.py')
+        execute(work, 'frost-line/test_directions.py')
+        execute(work, 'frost-line/floor_figure.py', report='frost-line/floor.svg')
+        execute(work, 'frost-line/test_floor_report.py')
         execute(work, 'rainfall-memory/bounds.py')
         execute(work, 'rainfall-memory/test_triplets.py')
         execute(work, 'rainfall-memory/test_archive.py')

@@ -1,0 +1,4 @@
+rule low_01 low_02 low_12 low_joint gap_lower gap_upper diagnostic gap
+floor 262 303 245 347 43 45 offset_gap_at_witness 0.000330084659616
+zeros 262 303 245 347 43 45 offset_gap_at_witness 0.000330084659616
+uniform 1943 2402 2358 2444 41 43 offset_gap_at_witness 0.000449798981708
