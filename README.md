@@ -76,7 +76,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Which comparisons hold across the whole lamp cap? | [Fixed-direction results](normal-geometry/FixedResults.md) | `python normal-geometry/fixed_score.py` and `python normal-geometry/fixed_audit.py` |
 | What changes under a shared sky or local illumination? | [Uniformity and a counterexample](normal-geometry/Sky.md) | `python normal-geometry/test_sky.py` |
 | Can a light histogram hide a reversal? | [Four-site construction](normal-geometry/Assignment.md) and [fitted comparison](normal-geometry/AssignmentResults.md) | `python normal-geometry/assign_score.py` |
-| Can each site choose any high direction? | [Continuous protocol](normal-geometry/LocalCapPlan.md) and [matrix argument](normal-geometry/LocalGeometry.md) | `python normal-geometry/test_local_verify.py` |
+| Can each site choose any high direction? | [Certified extrema](normal-geometry/LocalResults.md) and [matrix argument](normal-geometry/LocalGeometry.md) | `python normal-geometry/local_replay.py` |
 | Can a time skip lose a direction when the normal returns? | [Closed paths and the orientation budget](normal-geometry/Loop.md) | `python normal-geometry/test_loop.py` |
 | How do tilt and turn limits change that budget? | [A path bound and its failed first estimate](normal-geometry/Cap.md) | `python normal-geometry/test_cap.py` |
 | Does this material carry a direction between visits? | [Registered material](materials/ice.py) and [readout check](normal-geometry/test_frame.py) | `python normal-geometry/test_frame.py` |
@@ -162,6 +162,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Does one frost blend fit three wavelengths? | [Six laboratory records and the effect of zero spread](frost-line/Results.md) | `python frost-line/test_geometry.py` |
 | Can all band pairs fit separately while a shared blend fails? | [Absolute tolerance and projection checks](frost-line/FloorResults.md) | `python frost-line/test_floor_report.py` |
 | Can one spectral blend follow a single rise and fall? | [Time order and temperature ties](frost-line/OrderResults.md) | `python frost-line/test_order_report.py` |
+| Does recent warming reduce the steepest required response? | [Temperature trend protocol](frost-line/TrendPlan.md) | Design only |
 | How much relief can a fixed response to rain explain? | [Repeated doses and uncertain tray identities](rainfall-memory/README.md) | `python rainfall-memory/test_triplets.py` |
 | What does the measured surface area say about normal compression? | [The cost of flattening a patch and the missing change](rainfall-memory/Normals.md) | `python rainfall-memory/relief_normals.py` |
 | How much choice remains after matching temperature? | [Five soil pairs and the effect of fixing the moisture groups](repeat-support/Results.md) | `python repeat-support/ledger.py` |
