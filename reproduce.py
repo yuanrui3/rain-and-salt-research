@@ -522,6 +522,7 @@ def main():
         execute(work, 'hodge/normal_bound.py', report='hodge/normal_bound.txt')
         execute(work, 'hodge/certificate.py')
         execute(work, 'hodge/test_normal_bound.py')
+        execute(work, 'hodge/test_local_loop.py')
         execute(work, 'hodge/test_profile.py')
         execute(work, 'hodge/profile.py', report='hodge/profile.txt')
         execute(work, 'hodge/test_offsets.py')
