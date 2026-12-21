@@ -75,6 +75,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can a single high lamp disagree with the mean ranking? | [Continuous disk protocol](normal-geometry/FixedLampPlan.md) | `python normal-geometry/test_fixed_disk.py` |
 | Which comparisons hold across the whole lamp cap? | [Fixed-direction results](normal-geometry/FixedResults.md) | `python normal-geometry/fixed_score.py` and `python normal-geometry/fixed_audit.py` |
 | What changes under a shared sky or local illumination? | [Uniformity and a counterexample](normal-geometry/Sky.md) | `python normal-geometry/test_sky.py` |
+| Can a light histogram hide a reversal? | [Four-site construction](normal-geometry/Assignment.md) and [protocol](normal-geometry/AssignmentPlan.md) | `python normal-geometry/test_assignment.py` |
 | Can a time skip lose a direction when the normal returns? | [Closed paths and the orientation budget](normal-geometry/Loop.md) | `python normal-geometry/test_loop.py` |
 | How do tilt and turn limits change that budget? | [A path bound and its failed first estimate](normal-geometry/Cap.md) | `python normal-geometry/test_cap.py` |
 | Does this material carry a direction between visits? | [Registered material](materials/ice.py) and [readout check](normal-geometry/test_frame.py) | `python normal-geometry/test_frame.py` |

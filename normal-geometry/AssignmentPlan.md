@@ -1,0 +1,15 @@
+# Can a fixed pattern of local illumination reverse the pooled ranking?
+
+The [four-site construction](Assignment.md) motivates a retrospective sensitivity test. Does the [single-lamp conclusion](FixedResults.md) survive allocating those same two directions across the 16 fixed UV centres of the [pond test](../penalties/Plan.md)? Keep the [frozen reconstructions](FixedLampPlan.md), pairs, coverage, fitted materials, schedules and all four comparisons. These are reused synthetic training pairs. No new model selection, threshold tuning or claims about actual lighting.
+
+Assign every site one of X = (1,0,1)/√2 and Y = (0,1,1)/√2 in the original surface frame. Each site's light stays fixed across all storms, orders, schedules and both predictors. Both lights have the same elevation and intensity. No shadows, Fresnel response or ambient term. Keep the same front-facing test. Keep every site, including those with zero contrast. This isolates local azimuth while holding illumination of a horizontal plane constant.
+
+## Decisions
+
+For each site and direction compute the higher minus lower interaction weight difference in mean squared diffuse drift over pairs. Average the selected gaps across sites. Positive means more drift with the higher weight. Primary comparison is eight-bit frost on all 164 pairs with exactly eight sites assigned Y. The question is whether two assignments of this very same set of lights give **opposite strict signs**. Report a negative result if the entire range is strictly positive or strictly negative. Otherwise return inconclusive unless both signs are certified.
+
+Include both uniform controls, all counts from zero through sixteen, and the original continuous and pair-30 omission comparisons. Report each range, decisions and the number of assignments checked, plus one example mask for each certified sign. Bit j indicates Y at the original zero-based site j. Use the smallest mask with that certified sign. Masks are a sensitivity set. No sampling probability, spatial smoothness or canopy model is implied. Even a uniform sign here cannot prove robustness to other pairs of directions.
+
+## Checks
+
+Use the same 80-bit component truncation and signed gap allowance of 224/2⁸⁰ from the fixed-lamp test. This conservatively retains the unnormalized disk allowance even though the bound on a normalized directional gap is below 112/2⁸⁰ at each site. Averaging does not increase that bound. On each reconstruction independently, check the [sorted increments](Assignment.md) against all 65,536 masks by exact integer accumulation. At each count retain the smaller minimum and larger maximum across paths, expanded by the allowance. A strict sign witness must clear that allowance on both paths using the same mask. Verify the all-X and all-Y controls against the archived quadratic. Recompute the two projected responses at each site and arm from normalized inputs with at least 52 decimal digits, requiring agreement within 10⁻¹⁹ in mean square. Treat a failed check as a validation error. No fitting or scoring before this plan is public.

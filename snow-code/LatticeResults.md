@@ -21,7 +21,7 @@ Each error is the largest absolute change divided by its original reading across
 
 Both searches agreed on every decision. For S1 and S2 the original encodings already passed. Their new errors actually increased because the search stops at the first feasible table. This is an existence test. The very small margins below 1% make it particularly important to check actual decoder arithmetic before using the format.
 
-The program serializes each returned table in little-endian binary16, decodes the bits independently, and checks the reconstructed values with rational arithmetic. This tests the format at measured angles. It does not establish fidelity after finite-precision shader operations, between directions or on new material samples. The question was selected after seeing the original rounding miss.
+The program serializes each returned table in little-endian binary16, decodes the bits independently, and checks the reconstructed values with rational arithmetic. This tests the format at measured angles. It does not establish fidelity after finite-precision shader operations, between directions or on new material samples. The question was selected after seeing the original rounding miss. A [separate bound](Decode.md) covers one specified single-precision decoder.
 
 ## Reproduction
 
