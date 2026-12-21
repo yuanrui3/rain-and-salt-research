@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="532" viewBox="0 0 1040 532" role="img" aria-labelledby="title desc">
+<title id="title">Where the probe falls within a block changes the comparison</title>
+<desc id="desc">Three positions favour Change and thirteen favour Level. The mean reverses as the placement benefit grows.</desc>
+<rect width="1040" height="532" fill="white"/>
+<text x="32" y="41" text-anchor="start" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#163545">The original corner favoured Change. Most positions favoured Level.</text>
+<text x="32" y="73" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#466170">Normal interaction loss, Change minus Level, in millionths. The same encoded blocks are used throughout.</text>
+<text x="32" y="124" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#163545">Gap by position in a 4 × 4 block</text>
+<text x="32" y="151" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#466170">Column increases to the right, row down.</text>
+<text x="104" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">0</text>
+<text x="39" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">0</text>
+<text x="193" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">1</text>
+<text x="39" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">1</text>
+<text x="282" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">2</text>
+<text x="39" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">2</text>
+<text x="371" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">3</text>
+<text x="39" y="406" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">3</text>
+<rect x="61" y="200" width="87" height="56" rx="3" fill="#f9e4d5" stroke="#163545" stroke-width="2"/>
+<text x="105" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#8c4413">−0.225</text>
+<rect x="150" y="200" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="194" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.558</text>
+<rect x="239" y="200" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="283" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.214</text>
+<rect x="328" y="200" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="372" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.652</text>
+<rect x="61" y="258" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="105" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.259</text>
+<rect x="150" y="258" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="194" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.348</text>
+<rect x="239" y="258" width="87" height="56" rx="3" fill="#f9e4d5" stroke="white" stroke-width="2"/>
+<text x="283" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#8c4413">−0.305</text>
+<rect x="328" y="258" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="372" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.132</text>
+<rect x="61" y="316" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="105" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.101</text>
+<rect x="150" y="316" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="194" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.244</text>
+<rect x="239" y="316" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="283" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.556</text>
+<rect x="328" y="316" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="372" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.239</text>
+<rect x="61" y="374" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="105" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.060</text>
+<rect x="150" y="374" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="194" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.023</text>
+<rect x="239" y="374" width="87" height="56" rx="3" fill="#d7efeb" stroke="white" stroke-width="2"/>
+<text x="283" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#066b66">+0.156</text>
+<rect x="328" y="374" width="87" height="56" rx="3" fill="#f9e4d5" stroke="white" stroke-width="2"/>
+<text x="372" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#8c4413">−0.110</text>
+<text x="32" y="465" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#8c4413">Negative favours Change</text>
+<text x="231" y="465" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#066b66">Positive favours Level</text>
+<text x="32" y="496" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#466170">The outline marks the original sites.</text>
+<path d="M454 109 L454 500" fill="none" stroke="#c7d7df" stroke-width="1"/>
+<text x="490" y="124" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#163545">Why the average reverses</text>
+<text x="490" y="151" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#466170">The two contributions add to the gap.</text>
+<path d="M582.0 194 L582.0 439" fill="none" stroke="#c7d7df" stroke-width="1"/>
+<text x="582.0" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#466170">-0.4</text>
+<path d="M664.0 194 L664.0 439" fill="none" stroke="#c7d7df" stroke-width="1"/>
+<text x="664.0" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#466170">-0.2</text>
+<path d="M746.0 194 L746.0 439" fill="none" stroke="#163545" stroke-width="1"/>
+<text x="746.0" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#466170">0</text>
+<path d="M828.0 194 L828.0 439" fill="none" stroke="#c7d7df" stroke-width="1"/>
+<text x="828.0" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#466170">+0.2</text>
+<path d="M910.0 194 L910.0 439" fill="none" stroke="#c7d7df" stroke-width="1"/>
+<text x="910.0" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#466170">+0.4</text>
+<text x="490" y="223" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#163545">Original corner</text>
+<text x="490" y="252" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">Mix</text>
+<path d="M746.0 247 L629.0581225471552 247" fill="none" stroke="#637d8b" stroke-width="12"/>
+<rect x="562.0581225471552" y="237" width="59" height="20" fill="white"/>
+<text x="563.0581225471552" y="252" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#637d8b">−0.285</text>
+<text x="490" y="279" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">Placement</text>
+<path d="M746.0 274 L770.842992852454 274" fill="none" stroke="#637d8b" stroke-width="12"/>
+<rect x="777.842992852454" y="264" width="59" height="20" fill="white"/>
+<text x="778.842992852454" y="279" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#637d8b">+0.061</text>
+<text x="490" y="306" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">Gap</text>
+<path d="M746.0 301 L653.9011153996092 301" fill="none" stroke="#8c4413" stroke-width="12"/>
+<rect x="586.9011153996092" y="291" width="59" height="20" fill="white"/>
+<text x="587.9011153996092" y="306" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#8c4413">−0.225</text>
+<text x="490" y="358" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#163545">All positions</text>
+<text x="490" y="387" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">Mix</text>
+<path d="M746.0 382 L646.5851888491011 382" fill="none" stroke="#637d8b" stroke-width="12"/>
+<rect x="579.5851888491011" y="372" width="59" height="20" fill="white"/>
+<text x="580.5851888491011" y="387" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#637d8b">−0.242</text>
+<text x="490" y="414" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">Placement</text>
+<path d="M746.0 409 L919.776224113075 409" fill="none" stroke="#637d8b" stroke-width="12"/>
+<rect x="926.776224113075" y="399" width="59" height="20" fill="white"/>
+<text x="927.776224113075" y="414" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#637d8b">+0.424</text>
+<text x="490" y="441" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#466170">Gap</text>
+<path d="M746.0 436 L820.3614129621762 436" fill="none" stroke="#066b66" stroke-width="12"/>
+<rect x="827.3614129621762" y="426" width="59" height="20" fill="white"/>
+<text x="828.3614129621762" y="441" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#066b66">+0.181</text>
+<text x="490" y="472" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#466170">Mix assumes a random allocation at fixed counts.</text>
+<text x="490" y="497" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#466170">Placement measures the gain from Level’s actual choices.</text>
+</svg>

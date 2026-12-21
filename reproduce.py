@@ -34,7 +34,8 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
-    if name in ('rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
+    if name in ('selector/positions.svg', 'selector/allocation.txt',
+                'rainfall-memory/normals.svg', 'observability/footprint.svg', 'texture/offsets.svg', 'dune/recount.txt', 'observability/turn.svg', 'deletion/overlap.txt', 'return-grid/predictions.txt', 'return-grid/scores.txt', 'return-grid/ranges.svg',
                 'normal-tilt/results.txt', 'penalties/design.svg', 'spill/transfer.svg',
                 'spill/gate.svg', 'spill/clock.svg', 'spill/chord.svg', 'spill/ranking.svg',
                 'spill/hinge.svg', 'spill/datum.txt', 'acquisition/phase.svg'):
@@ -390,6 +391,10 @@ def main():
         execute(work, 'selector/test_report.py')
         execute(work, 'selector/study.py', report='selector/scores.txt')
         execute(work, 'selector/audit_report.py')
+        execute(work, 'selector/allocation.py', report='selector/allocation.txt')
+        execute(work, 'selector/test_allocation.py')
+        execute(work, 'selector/position_figure.py', report='selector/positions.svg')
+        execute(work, 'selector/test_article.py')
         execute(work, 'texture/offset_figure.py', report='texture/offsets.svg')
         execute(work, 'texture/test_offset_report.py')
         execute(work, 'texture/test_ranges.py')
