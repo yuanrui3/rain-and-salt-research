@@ -216,6 +216,8 @@ A [separate check](memory/audit_bend.py) expands the rotations into scalar trigo
 
 [Clamping each endpoint before subtraction](memory/ArcResults.md) reduced the average neural gain from 56.838 to 43.419 millionths of squared response error for a 90° bend on the 121 two-second collisions. This average covers one horizon-to-horizon lamp sweep. The earlier guarantee for every linear projection does not extend automatically to individual clamped lamp angles.
 
+A [continuous search over that arc](memory/WorstLampResults.md) found the smallest neural gain near −2.994°, where it was 22.413 millionths. Both materials retained a positive group gain throughout the sweep. This result covers one plane of incident directions.
+
 A [second calculation](memory/audit_directional.py) groups error products by site and checks the gain matrices without an eigensolver. Subtracting 10⁻¹² from each diagonal leaves all three leading principal minors positive in each of the 12 matrices. The determinant changes sign across disjoint intervals of radius 10⁻¹⁵ around all 36 reported eigenvalues. These are floating-point checks on the same forecasts and materials.
 
 Four-fold regression with initial temperature, weather and an order flag predicted a positive interaction on every night under two-second replay. Adding a four-bit arrival frost reading cut mean absolute interaction error from 0.3014 to 0.1906 on the unitless frost scale. It recovered 14 of 22 negative signs but lost 21 of 486 positive signs, including four predictions of zero. The order flag already allowed reconstruction of the weather sequence. The additional reading helped this predictor, without establishing a minimum memory requirement.

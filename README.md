@@ -136,7 +136,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can site-specific axes reverse the directional gain? | [Spatial protocol](memory/SitePlan.md) | [Results](memory/SiteResults.md) |
 | Can cylindrical curvature reverse the gain? | [Continuous bend protocol](memory/BendPlan.md) | [Results](memory/BendResults.md) |
 | Does the order advantage survive cosine clamping? | [Lamp arc protocol](memory/ArcPlan.md) | [Results](memory/ArcResults.md) |
-| Can a single lamp angle reverse the average gain? | [Continuous search](memory/WorstLampPlan.md) | Pending |
+| Can a single lamp angle reverse the average gain? | [Continuous search](memory/WorstLampPlan.md) | [Results](memory/WorstLampResults.md) |
 | How well do the codes predict action responses? | [Fold-excluded forecasts](forecast/README.md) | `python forecast/study.py` and `python forecast/audit.py` |
 | Does the frost reading help once order is known? | [Matched input controls](chronology/README.md) | `python chronology/study_controls.py` |
 | How reliable must the order flag be? | [Paired flag errors](flag-reliability/Results.md) | `python flag-reliability/reliability.py` |
