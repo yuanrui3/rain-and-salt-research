@@ -129,7 +129,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | How much do identical fitting labels leave undecided? | [Threshold placement results](memory/SlackResults.md) | `python memory/test_slack_report.py` |
 | Do equivalent fitting codes minimize the same shading errors? | [Forecast sensitivity results](memory/TransferResults.md) | `python memory/test_transfer_report.py` |
 | What does uncertainty cost a smooth defrost forecast? | [Four-case results](memory/RobustResults.md) · [Triangle limit](memory/Triangle.md) · [Midpoint results](memory/ChordResults.md) | `python memory/test_robust.py` |
-| How large is the worst-case penalty from requiring one frost pair? | [Numerical protocol](memory/RadiusPlan.md) | `python memory/test_radius.py` |
+| How large is the worst-case penalty from requiring one frost pair? | [Numerical results](memory/RadiusResults.md) · [Protocol](memory/RadiusPlan.md) | `python memory/test_radius.py` |
 | How well do the codes predict action responses? | [Fold-excluded forecasts](forecast/README.md) | `python forecast/study.py` and `python forecast/audit.py` |
 | Does the frost reading help once order is known? | [Matched input controls](chronology/README.md) | `python chronology/study_controls.py` |
 | How reliable must the order flag be? | [Paired flag errors](flag-reliability/Results.md) | `python flag-reliability/reliability.py` |

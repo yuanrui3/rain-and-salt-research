@@ -175,7 +175,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 2e-14, 6e-12
     if name == 'reachable/origin.txt':
         atol, rtol = 1e-18, 1e-8
-    if name in ('memory/chord.txt','memory/ChordResults.md') and actual != expected:
+    if name in ('memory/RadiusResults.md','memory/chord.txt','memory/ChordResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name in ('memory/robust.txt','memory/RobustResults.md','normal-geometry/integer.svg') and actual != expected:
         raise ValueError(f'{name} changed')
@@ -408,6 +408,9 @@ def main():
         execute(work, 'memory/test_triangle.py')
         execute(work, 'memory/test_chord.py')
         execute(work, 'memory/test_radius.py')
+        execute(work, 'memory/test_radius_grid.py')
+        execute(work, 'memory/radius_score.py', report='memory/radius.txt')
+        execute(work, 'memory/radius_report.py', report='memory/RadiusResults.md')
         execute(work, 'memory/test_chord_report.py')
         execute(work, 'memory/chord_score.py', report='memory/chord.txt')
         execute(work, 'memory/chord_report.py', report='memory/ChordResults.md')
