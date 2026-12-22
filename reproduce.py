@@ -407,6 +407,7 @@ def main():
         execute(work, 'memory/robust_report.py', report='memory/RobustResults.md')
         execute(work, 'memory/test_triangle.py')
         execute(work, 'memory/test_chord.py')
+        execute(work, 'memory/test_radius.py')
         execute(work, 'memory/test_chord_report.py')
         execute(work, 'memory/chord_score.py', report='memory/chord.txt')
         execute(work, 'memory/chord_report.py', report='memory/ChordResults.md')
