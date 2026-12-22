@@ -208,6 +208,8 @@ Could a fitted model use a weather-order bit to beat that oracle? [Trading one o
 
 For [normal changes](memory/DirectionalResults.md), the order flag reduced mean squared error along every fixed unit direction in local tangent coordinates. The smallest reduction on the 121 two-second collisions was about 8.10 × 10⁻⁷ with neural predictions. The direction must be common across sites and histories. The result does not imply improvement for each night or under arbitrary illumination.
 
+The [spatial test](memory/SiteResults.md) found a limit to this result. On those 121 nights the minimum gain stayed positive with one axis per surface but turned negative with one axis per site for both materials. These adversarial directions need not describe a physical light.
+
 A [second calculation](memory/audit_directional.py) groups error products by site and checks the gain matrices without an eigensolver. Subtracting 10⁻¹² from each diagonal leaves all three leading principal minors positive in each of the 12 matrices. The determinant changes sign across disjoint intervals of radius 10⁻¹⁵ around all 36 reported eigenvalues. These are floating-point checks on the same forecasts and materials.
 
 Four-fold regression with initial temperature, weather and an order flag predicted a positive interaction on every night under two-second replay. Adding a four-bit arrival frost reading cut mean absolute interaction error from 0.3014 to 0.1906 on the unitless frost scale. It recovered 14 of 22 negative signs but lost 21 of 486 positive signs, including four predictions of zero. The order flag already allowed reconstruction of the weather sequence. The additional reading helped this predictor, without establishing a minimum memory requirement.
