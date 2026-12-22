@@ -132,6 +132,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | How large is the worst-case penalty from requiring one frost pair? | [Numerical results](memory/RadiusResults.md) · [Protocol](memory/RadiusPlan.md) | `python memory/test_radius.py` |
 | Can an order flag beat the shared-pair oracle? | [Cross-fitted protocol](memory/OrderPlan.md) | [Results](memory/OrderResults.md) |
 | Does the order advantage survive neural shading? | [Material comparison](memory/MaterialOrderPlan.md) | [Results](memory/MaterialOrderResults.md) |
+| Does order help every fixed normal projection? | [Directional protocol](memory/DirectionalPlan.md) | Pending |
 | How well do the codes predict action responses? | [Fold-excluded forecasts](forecast/README.md) | `python forecast/study.py` and `python forecast/audit.py` |
 | Does the frost reading help once order is known? | [Matched input controls](chronology/README.md) | `python chronology/study_controls.py` |
 | How reliable must the order flag be? | [Paired flag errors](flag-reliability/Results.md) | `python flag-reliability/reliability.py` |
