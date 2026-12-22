@@ -106,6 +106,15 @@ def check_controls(text):
 if __name__ == '__main__':
     identity()
     article = read('article/Action.md')
+    records = [r.split() for r in read('memory/radius.txt').splitlines()[1:]]
+    for step in ('2','10'):
+        subset = [r for r in records if r[0]==step]
+        assert len(subset)==len({r[1] for r in subset})==121
+        base = sum(D(r[2]) for r in subset)/121
+        extra = sum(D(r[4]) for r in subset)/121
+        assert f'**{base:.5f}**' in article
+        ceiling = extra.quantize(D('.0000001'),rounding='ROUND_CEILING')
+        assert f'**at most {ceiling:.7f}**' in article
     scores = read('chronology/results.txt')
     check_scores(article, scores)
     paper = ROOT / 'PAPER.md'

@@ -30,6 +30,14 @@ We used the [overall rows](../chronology/results.txt) from the [four-fold traini
 
 At both replay steps the overlap across actions fell while the overlap across orders rose. An improved interaction score alone would miss this change. The two steps reuse histories and cannot count as independent replications. No significance test was planned for this quantity.
 
+## Which part of the error comes from forgetting the weather order?
+
+A separate [storage experiment](../memory/RadiusResults.md) asks what happens if the arrival byte is the only clue to order. In the two-second replay, 121 of 512 synthetic training pairs shared that byte. For each collision, imagine an oracle that knows both true defrost responses but must give the same forecast for both histories.
+
+Allow the oracle to report any joint change in frost and roughness. The midpoint minimizes its larger error across the two histories. That error averages **0.15135** over collisions. Now require the oracle to choose one parked and one idling frost value and derive roughness through the analytic material. The midpoint becomes [impossible](../memory/ChordResults.md), yet the average extra error is **at most 0.0000096**. The ten-second replay gives **0.18171** and **at most 0.0000132**, respectively.
+
+For this oracle the lost distinction between histories accounts for almost all the error. A forecast that receives order directly escapes that constraint. These distances combine frost and roughness, so they cannot be compared numerically with the scalar errors above.
+
 ## What to retain on a return visit
 
 These checks concern distinct synthetic experiments. None establishes a visible effect in a game capture.
