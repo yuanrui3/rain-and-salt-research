@@ -418,6 +418,7 @@ def main():
         execute(work, 'memory/test_site.py')
         execute(work, 'memory/test_bend.py')
         execute(work, 'memory/test_arc.py')
+        execute(work, 'memory/test_lamp_events.py')
         execute(work, 'memory/arc_score.py', report='memory/arc.txt')
         execute(work, 'memory/arc_report.py', report='memory/ArcResults.md')
         execute(work, 'memory/audit_bend.py')
