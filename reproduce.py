@@ -417,6 +417,8 @@ def main():
         execute(work, 'memory/test_directional.py')
         execute(work, 'memory/test_site.py')
         execute(work, 'memory/test_bend.py')
+        execute(work, 'memory/bend_score.py', report='memory/bend.txt')
+        execute(work, 'memory/bend_report.py', report='memory/BendResults.md')
         execute(work, 'memory/audit_site.py')
         execute(work, 'memory/site_score.py', report='memory/site.txt')
         execute(work, 'memory/site_report.py', report='memory/SiteResults.md')

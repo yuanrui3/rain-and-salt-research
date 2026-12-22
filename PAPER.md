@@ -210,6 +210,8 @@ For [normal changes](memory/DirectionalResults.md), the order flag reduced mean 
 
 The [spatial test](memory/SiteResults.md) found a limit to this result. On those 121 nights the minimum gain stayed positive with one axis per surface but turned negative with one axis per site for both materials. These adversarial directions need not describe a physical light.
 
+When the local axes instead came from a common world direction on [aligned cylindrical patches](memory/BendResults.md), the gain remained positive across bends from −180° to 180°. This comparison holds the forecasts and local normals fixed and rotates only their coordinate frames.
+
 A [second calculation](memory/audit_directional.py) groups error products by site and checks the gain matrices without an eigensolver. Subtracting 10⁻¹² from each diagonal leaves all three leading principal minors positive in each of the 12 matrices. The determinant changes sign across disjoint intervals of radius 10⁻¹⁵ around all 36 reported eigenvalues. These are floating-point checks on the same forecasts and materials.
 
 Four-fold regression with initial temperature, weather and an order flag predicted a positive interaction on every night under two-second replay. Adding a four-bit arrival frost reading cut mean absolute interaction error from 0.3014 to 0.1906 on the unitless frost scale. It recovered 14 of 22 negative signs but lost 21 of 486 positive signs, including four predictions of zero. The order flag already allowed reconstruction of the weather sequence. The additional reading helped this predictor, without establishing a minimum memory requirement.
