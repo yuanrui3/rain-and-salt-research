@@ -126,6 +126,17 @@ def facts():
     yield f'| {lo.quantize(D(".001"),rounding="ROUND_FLOOR")} to {hi.quantize(D(".001"),rounding="ROUND_CEILING")} |'
 
 
+    lamp = ('2','neural','90','121')
+    arc = one(rows('memory/arc.txt'),*lamp)
+    minimum,angle,mean,decision = one(rows('memory/worst_lamp.txt'),*lamp)
+    clamped,linear = map(D,arc[2:4])
+    assert abs(clamped-D(mean))<D('1e-12')
+    assert decision=='positive' and 0<D(minimum)<clamped<linear
+    assert -20<D(angle)<0
+    yield f'falls from {linear*10**6:.3f} to {clamped*10**6:.3f} millionths'
+    yield f'{D(minimum)*10**6:.3f} millionths near −{-D(angle):.3f}°'
+
+
 def verify(text,tokens):
     for claim in tokens:
         assert text.count(claim)==1, claim

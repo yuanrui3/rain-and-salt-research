@@ -47,6 +47,14 @@ The gain below is the reduction in mean squared error after projecting that chan
 
 The reversal occurred only in the last of these three comparisons. The last row permits abrupt changes between neighbouring sites. These projections do not include shadowing or the way a surface stops receiving direct light when it turns away.
 
+### Does the advantage survive when the light moves behind a surface?
+
+Keep the same 121 pairs and neural predictions. Fix the bend at 90° and sweep a single lamp from horizon to horizon in the plane of curvature. At each endpoint, set negative illumination to zero before subtracting parked from idling. The [average gain](../memory/ArcResults.md) falls from 56.838 to 43.419 millionths of squared response error.
+
+The [smallest clamped gain](../memory/WorstLampResults.md) is 22.413 millionths near −2.994°. At that angle all endpoints face the lamp, so the linear and clamped gains agree there. An [independent calculation](../memory/audit_lamp.py) checks this interior minimum. The full sweep also checks the horizon regions where clamping matters.
+
+The cylinder row above searches over all bends and all world directions. The lamp test fixes one bend and one plane. Comparing their minima cannot isolate the effect of clamping. The paired averages use the same angles and geometry for both calculations. Neither test includes occlusion or reflections.
+
 ## 4. Can we detect a mark without knowing which material is better?
 
 **Yes, in one simulated stamp.** At eight seconds, a neural material and a fitted table both had lower mean squared error in the stamp response than a model that predicted no change. This held for roughness and normals over 165 interior sites when the reference moved by up to 2.5 mm per axis. We applied the same translation to both branches and both methods.
