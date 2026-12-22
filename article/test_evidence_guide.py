@@ -116,6 +116,16 @@ def facts():
     yield 'only seven bytes smaller than the average in a tightly packed atlas'
 
 
+    key = ('2','neural','121')
+    flat = D(one(rows('memory/directional.txt'),*key)[0])*10**6
+    site = D(one(rows('memory/site.txt'),*key)[4])*10**6
+    lo,hi = [D(x)*10**6 for x in one(rows('memory/bend.txt'),*key)[-2:]]
+    assert site<0<lo<=hi<flat
+    yield f'| {flat:.3f} |'
+    yield f'| −{-site:.3f} |'
+    yield f'| {lo.quantize(D(".001"),rounding="ROUND_FLOOR")} to {hi.quantize(D(".001"),rounding="ROUND_CEILING")} |'
+
+
 def verify(text,tokens):
     for claim in tokens:
         assert text.count(claim)==1, claim

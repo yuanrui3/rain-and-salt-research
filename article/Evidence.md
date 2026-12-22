@@ -33,6 +33,20 @@ On [512 windshield nights](../chronology/README.md) we measured how reversing we
 
 Balanced accuracy averages the fractions correct within the positive and negative groups. Only 22 resolved nights had a negative sign. A zero prediction counts as a miss on a resolved night. All 512 nights contributed to the error calculation. The weather and order inputs already identified the whole sequence, so this gain is specific to the tested predictor. See [the sign comparison](../chronology/Accuracy.md) and §3.3.
 
+### Can geometry reverse the benefit of saving weather order?
+
+Consider the 121 synthetic nights where opposite weather histories produced the same frost byte in the two-second replay. We traded one frost bit for a correct order flag. We then compared the predicted change in the surface normal after idling versus parking, using neural shading and analytic targets.
+
+The gain below is the reduction in mean squared error after projecting that change onto an axis. Values are in millionths. Positive favours keeping the order flag.
+
+| Which axes are allowed? | Worst gain |
+|---|---:|
+| [One shared direction in local coordinates](../memory/DirectionalResults.md) | 0.810 |
+| [One world direction across a cylindrical patch](../memory/BendResults.md), allowing bends from −180° to 180° | 0.792 to 0.794 |
+| [A separate direction at each registered site](../memory/SiteResults.md) | −0.076 |
+
+The reversal occurred only in the last of these three comparisons. The last row permits abrupt changes between neighbouring sites. These projections do not include shadowing or the way a surface stops receiving direct light when it turns away.
+
 ## 4. Can we detect a mark without knowing which material is better?
 
 **Yes, in one simulated stamp.** At eight seconds, a neural material and a fitted table both had lower mean squared error in the stamp response than a model that predicted no change. This held for roughness and normals over 165 interior sites when the reference moved by up to 2.5 mm per axis. We applied the same translation to both branches and both methods.
