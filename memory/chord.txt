@@ -1,0 +1,3 @@
+step heights0 heights1 heights2 heights3 collisions identical static reversed unattainable
+2 64 64 64 64 121 0 0 0 121
+10 64 64 64 64 121 0 0 0 121
