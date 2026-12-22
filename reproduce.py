@@ -415,6 +415,7 @@ def main():
         execute(work, 'memory/test_material_order.py')
         execute(work, 'memory/audit_material_order.py')
         execute(work, 'memory/test_directional.py')
+        execute(work, 'memory/audit_directional.py')
         execute(work, 'memory/directional.py', report='memory/directional.txt')
         execute(work, 'memory/directional_report.py', report='memory/DirectionalResults.md')
         execute(work, 'memory/material_order.py', report='memory/material_order.txt')
