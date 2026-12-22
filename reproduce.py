@@ -413,6 +413,7 @@ def main():
         execute(work, 'memory/test_order.py')
         execute(work, 'memory/audit_order.py')
         execute(work, 'memory/test_material_order.py')
+        execute(work, 'memory/audit_material_order.py')
         execute(work, 'memory/material_order.py', report='memory/material_order.txt')
         execute(work, 'memory/material_report.py', report='memory/MaterialOrderResults.md')
         execute(work, 'memory/radius_score.py', report='memory/radius.txt')
