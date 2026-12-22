@@ -411,6 +411,7 @@ def main():
         execute(work, 'memory/test_radius_grid.py')
         execute(work, 'memory/order_score.py', report='memory/order.txt')
         execute(work, 'memory/test_order.py')
+        execute(work, 'memory/audit_order.py')
         execute(work, 'memory/radius_score.py', report='memory/radius.txt')
         execute(work, 'memory/radius_report.py', report='memory/RadiusResults.md')
         execute(work, 'memory/test_chord_report.py')
