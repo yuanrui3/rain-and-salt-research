@@ -49,6 +49,8 @@ All columns concern the signed effect of weather order. The last two use eight-b
 
 Roughness illustrates why accuracy needs its own column in an evaluation. Although roughness drift rose, mean roughness error fell from 0.00042919 to 0.00041382. Normal error rose from 0.00008774 to 0.00008824. Both comparisons use the same analytic target.
 
+How often the simulation updates early also matters for accuracy. In a [retrospective reweighting](Schedules.md), we kept each fitted prediction fixed and used the same early-update probability for every storm and method. With equal schedule weights, the higher penalty beat the lower one on one of four response errors. At 93% early updates it won all four, counting thickness against two reference resolutions, roughness and normal error. The uncorrected solver still beat the higher penalty on every response at every mixture. Reweighting changes the expected error without changing the drift between the two schedules.
+
 ### Where does the discrepancy begin?
 
 Continuous frost is 0.85 times rime fraction times a smoothstep of thickness divided by 1.6 mm. The material uses either that value or its nearest eight-bit representation, with reference coverage fixed for each history. The same fitted network supplies local corrections for roughness and the tangent-space normal. This isolates the response at fixed sites while excluding prediction of coverage itself.

@@ -92,4 +92,16 @@ for r in witnesses:
     assert (a, b) == (0.18, 0.66)
     assert (higher > lower) == (r[3] == 'max')
     assert f'| {t:.6f} | {lower*1e6:.2f} | {higher*1e6:.2f} |' in paper
+schedule = rows('article/schedule.txt')
+for control in ('main','coarse'):
+    pairs = [(int(r[2]),int(r[3])) for r in schedule if r[0]==control and r[1]!='joint']
+    assert len(pairs)==4
+    if control=='main':
+        # Differences in 1e-11 ticks. Require improvement beyond 100 ticks.
+        assert sum(a+b < -200 for a,b in pairs)==1
+        assert all(93*a+7*b < -10000 for a,b in pairs)
+    else:
+        assert all(min(a,b)>100 for a,b in pairs)
+assert 'At 93% early updates it won all four' in paper
+assert 'every response at every mixture' in paper
 print('PASS short paper tables, stages, deletions, folds and bends')
