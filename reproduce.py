@@ -745,6 +745,7 @@ def main():
         execute(work, 'contact/compare.py', report='contact/results.txt')
         execute(work, 'contact/figure.py', report='contact/support.svg')
         execute(work, 'contact/test_witness.py', report='contact/witness.txt')
+        execute(work, 'contact/test_sampling.py')
         execute(work, 'contact/test_resolution.py')
         execute(work, 'contact/test_status_sets.py')
         execute(work, 'contact/test_rounded_archive.py')
