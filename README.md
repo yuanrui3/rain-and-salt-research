@@ -213,7 +213,7 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
 | Can a simulated indentation outlast its display record? | [Isolated contact pilot](contact/PilotPlan.md) | [Results from nonpublic logs](contact/PilotResults.md) |
-| Can sparse readings distinguish unloading from release? | [Sampling protocol](contact/SamplingPlan.md) | `python contact/test_sampling.py` |
+| Can sparse readings distinguish unloading from release? | [Results from nonpublic logs](contact/SamplingResults.md) · [Sampling protocol](contact/SamplingPlan.md) | `python contact/test_sampling.py` |
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |
 | Do hidden film depths change the material response? | [Matched roughness and normal comparisons](contact/AppearanceResults.md) | `python contact/appearance.py` |
 | Is the signed depth map enough to shade the stamp? | [Common drying and missing depths](contact/CommonResults.md) | `python contact/common_loss.py` |
