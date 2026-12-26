@@ -39,7 +39,7 @@ Each row compares the predicted change between branches to the change in an anal
 
 The [fitted table](../lookup/README.md) had lower errors than the network here. It exploits knowledge of the analytic material family. The base envelope has flat normals and varying roughness. Omitting contact also predicted zero normal change, which explains the matching normal errors. When the model drops contact, the positive mask on the stamped branch alone cannot restore thickness because the external multiplier is mask times film amount.
 
-On the same 19 affected sites carrying film in both branches at both 8 and 10 seconds, neural roughness response error fell from 0.000648 to 0.000504 and normal response error from 0.001219 to 0.000915. The shared set has no continuation to the 12-second measurement. The report marks unavailable comparisons as `NA`.
+On the same 19 affected sites carrying film in both branches at both 8 and 10 seconds, neural roughness response error fell from 0.000648 to 0.000504 and normal response error from 0.001219 to 0.000915. The shared set has no continuation to the 12-second measurement. The report marks unavailable comparisons as `NA`. A [follow-up protocol](Cohort.md) separates the effect of changing membership from changes at fixed sites.
 
 ## Checks and scope
 

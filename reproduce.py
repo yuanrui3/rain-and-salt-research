@@ -752,6 +752,7 @@ def main():
         execute(work, 'contact/test_witness.py', report='contact/witness.txt')
         execute(work, 'contact/test_sampling.py')
         execute(work, 'contact/test_clocks.py')
+        execute(work, 'contact/test_cohort.py')
         execute(work, 'contact/test_aliasing.py')
         execute(work, 'contact/test_resolution.py')
         execute(work, 'contact/test_status_sets.py')
