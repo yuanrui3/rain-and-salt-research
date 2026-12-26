@@ -439,6 +439,8 @@ The [reference encoder](contact/ActionCodec.md) assigns consecutive integers to 
 
 The [number of sites](contact/SharedArchive.md) alone does not determine archive size. If all sites receive identical clipped updates, one full transfer suffices even when the sites use different observation tables. If each site can independently realize every history, the joint class count is the product of the individual counts. A local action can invalidate the common transfer even when all sites experience the same weather.
 
+For the eight-bit neural roughness tables, each site's terminal query with the optional action fit in 22 bits or fewer. Together the 16 sites required [23 bits for 5,559,935 classes](contact/SharedArchiveResults.md). The only indistinguishable pair consisted of the [two constant maps to opposite endpoints](contact/SharedArchive.md#which-two-histories-remained-indistinguishable). One shared positive step before the action separated them. The base control still required only 21 bits with one shared step. These results assume one common transfer. Allowing independent histories across sites raises the eight-bit neural terminal requirement to 345 bits because many more inputs become possible.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

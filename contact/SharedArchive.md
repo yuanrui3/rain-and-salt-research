@@ -17,3 +17,15 @@ If each site can realize every history independently and the reader can request 
 Take cap two and identical tables (0,0,1). A shared zero update leaves a site at state one unchanged. A local +1 at the other site sends that same state to two. The final action increment is one at the first site and zero at the second. A single common map with identical initial states and no record of that local action cannot answer both queries. Real sites may also have coupled updates between the two extremes. Neither multiplying per-site counts nor assuming one common transfer establishes their exact budget.
 
 Run `python contact/test_shared_archive.py` to compare projected counts with direct queries on small invented tables.
+
+## Which two histories remained indistinguishable?
+
+The [eight-bit neural result](SharedArchiveResults.md) has exactly one fewer class than there are update maps at horizon zero. After seeing this count we checked every pair of constant maps. Consider two sequences of 255 steps, one entirely negative and the other entirely positive. The first sends every starting state to zero and the second sends every state to 255.
+
+Without the action both branches agree under either history. With the action the low history compares states 0 and 1. All 16 rounded roughness tables give the same value at those two inputs. The high history stays at 255 because the action clips. Both histories therefore answer every terminal contrast query identically. This pair accounts for the entire deficit of one.
+
+Now apply one shared positive step before the action. The low history compares states 1 and 2, whose codes differ by one at every site. The high history still gives zero. Even one site can separate this particular pair after that step. The proof of full separation uses the joint count across all sites.
+
+Run `python contact/test_shared_endpoints.py` for the constant-map witness and `python contact/shared_archive_audit.py` to check all reported widths against individual counts.
+
+When some sites deviate, the [local exception count](SparseSites.md) gives the cost of preserving their full update maps for later simulation.

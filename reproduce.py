@@ -141,7 +141,8 @@ def compare_lines(actual, expected, name):
                 'scope/CompatibilityResults.md','contact/ShadedResults.md',
                 'contact/HorizonResults.md','contact/JointResults.md',
                 'contact/NormalCellsResults.md','contact/TwoChannelResults.md',
-                'contact/ActionProbeResults.md','contact/ActionCountResults.md') and actual != expected:
+                'contact/ActionProbeResults.md','contact/ActionCountResults.md',
+                'contact/SharedArchiveResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -819,6 +820,11 @@ def main():
         execute(work, 'contact/test_action_codec.py')
         execute(work, 'contact/test_action_pack.py')
         execute(work, 'contact/test_shared_archive.py')
+        execute(work, 'contact/test_shared_archive_score.py')
+        execute(work, 'contact/shared_archive_score.py', report='contact/SharedArchiveResults.md')
+        execute(work, 'contact/shared_archive_audit.py')
+        execute(work, 'contact/test_shared_endpoints.py')
+        execute(work, 'contact/test_sparse_sites.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')
