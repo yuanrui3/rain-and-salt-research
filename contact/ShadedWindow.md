@@ -21,3 +21,5 @@ The [calibration protocol](ShadedPlan.md) fixes the decoder tables, rounding and
 In the [calibration results](ShadedResults.md), every eight-bit neural table required 18 to 21 bits for an exact answer at its site. The rounded base alone required 18 bits. Rounding a linear function can create irregular steps, so this increase over 15 bits does not identify a neural effect. At twelve-bit output, 14 of the 16 neural tables required 23 bits. No entry fell within the specified boundary margin. The [report check](test_shaded_report.py) recomputes the summaries using decimal rounding and distinct integer representations of the blocks.
 
 The [continuation calculation](ShadedContinuation.md) asks what changes if the final observation can follow further shared updates.
+
+The [joint observation argument](JointObservation.md) extends the scalar count to exact differences across multiple integer channels at a site.
