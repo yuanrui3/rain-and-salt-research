@@ -60,3 +60,7 @@ Run `python normal-geometry/state_replay_score.py` for the tables and `python no
 When both bytes depend on the same thickness, the [exact count](JointBytes.md) gives a 15-bit code for the pair. Run `python normal-geometry/test_joint_bytes.py` to check all witnesses and ranks against a second count.
 
 The [predicted coverage replay protocol](PredictedReplayPlan.md) replaces reference coverage with each prediction’s own coverage. It checks whether the two-byte records are admissible under the shared thickness constraint.
+
+The [predicted replay](PredictedReplayResults.md) kept the primary ranking and passed the byte-frost accuracy criteria. Both two-byte formats still failed for continuous frost. Run `python normal-geometry/predicted_replay_score.py` and `python normal-geometry/predicted_replay_audit.py` for the report and separate checks.
+
+A separate [block layout](JointBlocks.md) covers both frost precisions under the common-thickness constraint. Run `python normal-geometry/test_joint_blocks.py` for the independent counts and byte-level checks.
