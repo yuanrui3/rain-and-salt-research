@@ -515,6 +515,7 @@ def main():
         execute(work, 'normal-geometry/fixed_figure.py', report='normal-geometry/fixed.svg')
         execute(work, 'normal-geometry/test_fixed_report.py')
         execute(work, 'normal-geometry/test_storage.py')
+        execute(work, 'normal-geometry/test_state_replay.py')
         execute(work, 'normal-geometry/test_storage_score.py')
         execute(work, 'normal-geometry/storage_score.py', report='normal-geometry/StorageResults.md')
         execute(work, 'normal-geometry/storage_audit.py')
