@@ -840,6 +840,7 @@ def main():
         execute(work, 'contact/test_offset_codes_score.py')
         execute(work, 'contact/offset_codes_score.py', report='contact/OffsetCodesResults.md')
         execute(work, 'contact/test_offset_tie.py')
+        execute(work, 'contact/test_offset_phase.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')

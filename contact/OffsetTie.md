@@ -11,3 +11,5 @@ After seeing the discrepancies against rational arithmetic, we checked each inpu
 A separate calculation with exact decimal coefficients yielded 49 changed linear roughness contrasts in each order. The apparent order difference in the binary64 control thus disappears under that arithmetic convention. The original counts stand. This diagnostic changes only the control and says nothing about viewer sensitivity or what a GPU would compute.
 
 Run `python contact/test_offset_tie.py` to reproduce the tie and both sets of linear counts from integer depths.
+
+The [threshold sensitivity protocol](OffsetPhasePlan.md) varies one common rounding threshold across both event orders.

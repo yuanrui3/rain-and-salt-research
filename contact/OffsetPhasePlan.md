@@ -1,0 +1,15 @@
+# Is the majority decision stable under a shared rounding threshold?
+
+The [byte comparison](OffsetCodesResults.md) met its neural criterion by the narrowest possible margin in one order. This retrospective sensitivity test keeps the data and varies one numerical convention. Freeze before inspecting fitted threshold sweeps.
+
+For each real output component let u be its unrounded value on the 0 through 255 scale, with normal channels mapped by 255(x+1)/2 and roughness by 255x. Treat binary64 outputs as exact rationals. Store floor(u+t) for 0 ≤ t < 1. Use one t simultaneously for all sites, components, branches, depth settings, materials and orders. At t = 1/2 this is the previous round-half-up rule. Varying t probes the dependence of the conclusion on threshold placement. It is neither independent dithering nor a distribution of device behavior.
+
+Use all [previous inputs and checks](OffsetCodesPlan.md) including both evaluator implementations. For each order, material and t, let J be the number of the 73 stamped sites where both stored normal and stored roughness contrasts change. Report minimum, maximum, J at 1/2, and the fraction of the unit interval with J ≥ 37. For each material also report the fraction passing in both orders at the same t. The primary robustness criterion requires a neural joint fraction of at least 9/10. Compare using exact fractions before rounding. Give fractions as decimals to eight places. Keep misses and the analytic and linear controls. If the two evaluators differ anywhere in the printed statistics or primary decision, report both sets. Use the primary evaluation for the decision.
+
+## Exact sweep
+
+A noninteger u increments once at t = 1 − fractional part of u. Integer u never increments in this domain. Group equal breakpoints and update every tied entry before recording a new count. The count is constant on each interval including its left endpoint. Integrate the length of passing intervals exactly. Intersect the passing sets for the two orders, without multiplying marginal fractions. Report the first interval where the neural decision fails in either order, if present, as exact rational endpoints. Verify the membership at its left endpoint and midpoint.
+
+Require agreement at t = 1/2 with the [stored report](OffsetCodesResults.md), zero outside the ellipse, zero joint linear changes and at most one code of linear roughness change for every interval. Independently rebuild each interval's byte contrasts from integer ratios or sorted breakpoint indices. Check signs, simultaneous changes and category counts. Require positive interval lengths summing to one, and stop on disagreement. The sweep does not measure visibility.
+
+For the first failure use the elementary interval from the union of the two neural orders’ breakpoints, including all sites and both branches. Do not merge neighboring intervals, even if the count is unchanged. Report both evaluators separately, including the exact endpoints for each. Those endpoints pertain to the particular binary64 values evaluated, and their last bits may depend on the numerical platform.
