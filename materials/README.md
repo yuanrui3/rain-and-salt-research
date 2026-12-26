@@ -35,7 +35,7 @@ These ranges show the smallest and largest paired error differences across surfa
 | Quadratic − linear | -0.0035824 to -0.0023172 | -0.0028249 to -0.0010774 | -0.0053717 to +0.0003791 |
 | Network − quadratic | -0.3741110 to -0.3557582 | -0.0122168 to -0.0115590 | -0.0231270 to -0.0224156 |
 
-The quadratic fit improved on the linear fit in mean roughness-change error, yet lost on surface 101. These four phase combinations share one synthetic material model. The ranges describe those surfaces only.
+The quadratic fit improved on the linear fit in mean roughness-change error, yet lost on surface 101. These four phase combinations share one synthetic material model. The ranges describe those surfaces only. The [crossed comparison](CrossPlan.md) will test whether the exception follows the phase or the sampled locations.
 
 The [registered lighting comparison](../normal-geometry/LampResults.md) measures how much a weather-order contrast changes across update schedules. Its clamped cosine response ignores roughness. It averages squared changes across light directions. The same wrong contrast under both schedules would give zero drift. For a fixed light, even the contrast itself can disappear when the lamp misses the tilt direction, as the [two-history examples](../relighting/README.md) show.
 
