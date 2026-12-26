@@ -139,7 +139,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1.01e-6, 0.
     if name in ('coverage/PairResults.md','scope/MaterialBoundResults.md','scope/OffsetResults.md',
                 'scope/CompatibilityResults.md','contact/ShadedResults.md',
-                'contact/HorizonResults.md') and actual != expected:
+                'contact/HorizonResults.md','contact/JointResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -804,6 +804,9 @@ def main():
         execute(work, 'contact/horizon_report_check.py')
         execute(work, 'contact/test_known_pair.py')
         execute(work, 'contact/test_joint_observation.py')
+        execute(work, 'contact/test_joint_score.py')
+        execute(work, 'contact/joint_score.py', report='contact/JointResults.md')
+        execute(work, 'contact/joint_report_check.py')
         execute(work, 'contact/test_resolution.py')
         execute(work, 'contact/test_status_sets.py')
         execute(work, 'contact/test_rounded_archive.py')

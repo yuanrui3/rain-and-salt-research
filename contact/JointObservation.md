@@ -11,3 +11,11 @@ Using the ordinary storage radix M + 1 can fail. With M = 1, successive vectors 
 The joint record must distinguish any pair of histories distinguished by either component group. Its class count is therefore at least the larger component count. A larger count need not cross the next power of two. The [protocol](JointPlan.md) tests whether the fixed-width requirement actually increases.
 
 Run `python contact/test_joint_observation.py`. It compares [the projection](joint_observation.py) with direct vector contrasts on every reachable map for 1,364 invented two-channel tables. Subtracting the output at starting state zero from every output suffices because subtracting any two such answers recovers their contrast.
+
+## Calibration
+
+The [comparison](JointResults.md) missed the planned minimum of nine neural sites. The joint width exceeded both separate widths at five neural sites and three analytic sites. At every site the roughness width exceeded the normal width. The remaining sites required the same number of bits for joint observation as for roughness alone. Equal widths can still conceal different class counts.
+
+For each decoder one site's stored normal stayed constant over all 256 inputs. It therefore needed zero bits to answer a normal difference there. This does not imply that its continuous normal was constant. At zero input the x and y components were exactly zero at all sites and rounded to code 128. Both shader implementations gave the same integer codes, including those ties.
+
+The [report audit](joint_report_check.py) checks the sites in pairs, counts crossings of powers of two, locates exact ties and checks the roughness rows against the [previous scalar results](ShadedResults.md). It shares the original shader inputs and tuple counter with the scorer.
