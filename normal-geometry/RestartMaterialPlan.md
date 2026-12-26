@@ -1,0 +1,17 @@
+# Can indistinguishable liquid saves lead to different shading fields?
+
+The [restart](RestartResults.md) established a difference in first coverage byte time. A nonzero source byte alone need not change the material. The mask can still vanish, and the material multiplies the mask by frost. Test the downstream consequence with the existing frozen neural decoder. This is a retrospective composition of published synthetic dynamics and material data, with no new training or held-out claims. Freeze before computing decoded trajectories.
+
+## Fixed comparison
+
+Use the two event orders and the common zero-heat reset from the [restart protocol](RestartPlan.md), each at 721 timestamps from zero through 7,200 seconds. Use both solvers separately. For each timestamp compute support from that trajectory's own coverage source byte and evaluate the [registered material](StateReplayPlan.md) with phase 100 at the same 16 sites. Use byte frost as primary. Repeat with continuous frost and the same source byte. Never borrow support from the other weather order. All clocks, future inputs, sites and saved material codes agree between histories. No order label or earlier forcing is supplied to the shared predictor.
+
+For each channel define the instantaneous distance as root mean square across sites. Use Euclidean chord length between unit normals and absolute difference for roughness. Record the first timestamp with distance greater than 10⁻¹⁰, the number of such timestamps, and the first time of positive support times positive frost for each history. Preserve missing times. The primary question is whether both channels exceed threshold at some common observation for byte frost under both solvers. Report first simultaneous timestamp and count. Treat values within 10⁻¹² of a decision threshold as unresolved and report the ambiguity. Check that both zero products force zero difference. Numerical separation does not establish human visibility.
+
+## Error floor for a shared trajectory
+
+For each solver, channel and frost precision, measure distance over the whole trajectory by averaging squared distances across all 721 timestamps before taking the square root. Report this distance, half the distance, and the two full-trajectory errors of the shared zero-heat reset against each history. Use nine decimal places. The triangle inequality implies that a deterministic predictor of a shared trajectory must incur at least half the distance on one history. The midpoint realizes that bound in unconstrained coordinates. It need not be a valid normal or a realizable decoder output. Check the midpoint for both histories without renormalization. The bound does not apply to a save that retains liquid heat.
+
+## Independent checks
+
+Recheck the vector solver against scalar warm and cooling recurrences, packed codes and support as in the restart study. Use both existing material evaluators, compare components within 10⁻¹² and require identical decisions. Require finite fields, normal lengths within 10⁻¹² of unity and identical initial materials. Verify instantaneous and joint distances by scalar sums of squared component differences, dividing by site count without a component divisor. Check both reset errors jointly against the lower bound and midpoint equality within 10⁻¹². Stop on unexplained mismatch. Before scoring run `python normal-geometry/test_restart_distance.py` for invented scalar, vector, missing, boundary and timing controls.

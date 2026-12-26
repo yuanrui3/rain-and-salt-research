@@ -77,4 +77,6 @@ The [liquid heat layout](HeatReserve.md) reserves unused pair codes for heat whi
 
 The [repeated reload protocol](RepeatSavePlan.md) compares rounding heat once, rounding after each interval and storing a countdown under known constant cooling. Run `python normal-geometry/test_repeat_save_score.py` for invented controls and `python normal-geometry/repeat_save_score.py` for the [results](RepeatSaveResults.md). A direct binary64 simulation checks each graph transition and every sampled crossing.
 
-The [continuous heat protocol](ContinuousSavePlan.md) measures the length of initial heat intervals where reloading changes the first observed crossing. This removes the alignment of the previous test grid with heat code midpoints.
+The [continuous heat protocol](ContinuousSavePlan.md) measures the length of initial heat intervals where reloading changes the first observed crossing. This removes the alignment of the previous test grid with heat code midpoints. Run `python normal-geometry/test_continuous_save.py` and `python normal-geometry/continuous_save.py` to check rational partitions and reproduce the [interval results](ContinuousSaveResults.md).
+
+The [material restart protocol](RestartMaterialPlan.md) tests whether matching liquid saves yield different registered normals and roughness after cooling.
