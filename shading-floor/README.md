@@ -27,3 +27,24 @@ The opposite problem occurs when a change lies exactly on a grid boundary. Two r
 ## Controls
 
 Run `python shading-floor/test_bounds.py`, `python shading-floor/test_floor.py`, `python shading-floor/test_extrema.py` and `python shading-floor/test_audit_floor.py`. The last test cross-checks candidate minima by scalar site distances on invented fields and recovers attainable symbols by reversing simultaneous raw changes together.
+
+## Reading the bounds
+
+The [results](Results.md) give each channel its own comparison. The forecasts that maximize the bounds and the measured error can differ. For a pooled gap, first maximize each column, then subtract. A pooled match does not imply agreement within every forecast. Each first witness names a transition or a segment in its own forecast. These indices refer to different partitions.
+
+The test in `test_history_oracle.py` checks 180 small synthetic histories. It visits every transition and record boundary and samples their interiors. It computes the peak directly from those samples, checks both lower bounds and replays the reported witnesses.
+
+The measurements use an oriented unit normal at each of 16 sites. A chord of length d corresponds to an angular separation of 2 arcsin(d/2). Roughness uses an absolute difference on the unit interval. There is no common scale for these numbers. The experiment does not average them or treat them as visible differences.
+
+An alternative [display protocol](../endpoint-replay/Plan.md) asks how the bounds change if a decoder can combine two histories. This relaxation gives up the guarantee of using one physical state for all observations.
+
+## What the tight case looks like
+
+At −4 °C the largest errors in both channels come from a change between (240,63) and (240,62). The first number is the canonical coverage byte. The second controls frost. At 7,150 seconds both endpoint fields give the same worst error over the two possible targets. Could a third field interpolate between them?
+
+| Channel | Either endpoint | Best of the 145 other fields |
+| --- | --- | --- |
+| Normal chord | 0.000524433487 | 0.001047247135 |
+| Roughness | 0.002150927563 | 0.004301573560 |
+
+This additional check followed the main comparison. Run `python shading-floor/bisect_witness.py` to rebuild the local candidates without reading the certified transition list. Both raw bytes decrease or stay constant with increasing initial heat. If the two endpoint pairs of a heat interval are identical, there is no intermediate value to find. If their component sums differ by one, only the endpoints are possible. Otherwise the check bisects, stopping with an error if it cannot separate the changes. It reuses the two registered material evaluators. This independently checks local support, while the full sweep establishes which transitions maximize error.

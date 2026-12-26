@@ -157,7 +157,8 @@ def compare_lines(actual, expected, name):
                 'normal-geometry/CadenceResults.md','normal-geometry/cadence.svg',
                 'normal-geometry/RadiusResults.md','heat-replay/Results.md',
                 'forecast-branch/Results.md','finite-save/Results.md',
-                'finite-save/rounding.svg','grid-cover/Results.md') and actual != expected:
+                'finite-save/rounding.svg','grid-cover/Results.md',
+                'shading-floor/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -625,6 +626,24 @@ def main():
         execute(work, 'shading-floor/test_floor.py')
         execute(work, 'shading-floor/test_audit_floor.py')
         execute(work, 'shading-floor/test_extrema.py')
+        execute(work, 'shading-floor/test_study.py')
+        execute(work, 'shading-floor/test_sweep_check.py')
+        execute(work, 'shading-floor/test_floor_report.py')
+        execute(work, 'shading-floor/test_witness_check.py')
+        execute(work, 'shading-floor/test_check_floor_report.py')
+        execute(work, 'shading-floor/test_history_oracle.py')
+        execute(work, 'shading-floor/test_bisect_witness.py')
+        execute(work, 'shading-floor/evaluate_floor.py', report='shading-floor/Results.md')
+        execute(work, 'shading-floor/check_floor_report.py')
+        execute(work, 'shading-floor/bisect_witness.py')
+        execute(work, 'shading-floor/check_floor_text.py')
+        execute(work, 'endpoint-replay/test_split.py')
+        execute(work, 'endpoint-replay/test_geodesic.py')
+        execute(work, 'endpoint-replay/test_endpoint_bytes.py')
+        execute(work, 'endpoint-replay/test_boundary_check.py')
+        execute(work, 'endpoint-replay/test_pair_radii.py')
+        execute(work, 'endpoint-replay/test_display_table.py')
+        execute(work, 'endpoint-replay/test_examples.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')

@@ -40,6 +40,8 @@ Three questions lead to different storage decisions.
 
 **Can the table be designed for its actual storage precision?** Yes. The [grid-constrained construction](../grid-cover/README.md) met the two-observation guarantee with a 245,780-byte shared table and two bytes per cell. Rounding the old table to 48 bits per entry used 326,598 bytes and missed the guarantee. Both designs assume the input heat is available exactly when selecting a record.
 
+**What happens at the worst instant?** A count of changed timestamps gives every difference the same weight. A [separate comparison](../shading-floor/Results.md) measures how far a restored normal turns and how far roughness moves. If a storage cell straddles a material change, the decoder has to represent both sides of the change with one heat. The [worked example](../shading-floor/README.md) shows why averaging those appearances may give a surface the simulation never produces.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.
