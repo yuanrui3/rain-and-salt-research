@@ -529,6 +529,7 @@ def main():
         execute(work, 'normal-geometry/predicted_replay_score.py', report='normal-geometry/PredictedReplayResults.md')
         execute(work, 'normal-geometry/predicted_replay_audit.py')
         execute(work, 'normal-geometry/test_joint_blocks.py')
+        execute(work, 'normal-geometry/test_restart.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')

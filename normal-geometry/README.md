@@ -64,3 +64,5 @@ The [predicted coverage replay protocol](PredictedReplayPlan.md) replaces refere
 The [predicted replay](PredictedReplayResults.md) kept the primary ranking and passed the byte-frost accuracy criteria. Both two-byte formats still failed for continuous frost. Run `python normal-geometry/predicted_replay_score.py` and `python normal-geometry/predicted_replay_audit.py` for the report and separate checks.
 
 A separate [block layout](JointBlocks.md) covers both frost precisions under the common-thickness constraint. Run `python normal-geometry/test_joint_blocks.py` for the independent counts and byte-level checks.
+
+The [restart protocol](RestartPlan.md) tests whether two warm histories with matching material records give the same first coverage byte after a cold time skip.
