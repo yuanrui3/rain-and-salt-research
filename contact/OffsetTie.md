@@ -25,3 +25,5 @@ Run `python contact/offset_phase_figure.py` to reconstruct the primary neural in
 The [diffuse lighting protocol](OffsetLightPlan.md) asks whether rounding normal components introduces more error in a lighting contrast than the signal from the common depth offset.
 
 The [results](OffsetLightResults.md) show that storage error exceeded the change in diffuse contrast in both orders for the neural and analytic materials. A supplementary [scalar check](audit_offset_light.py) recovered all twelve rows with three equally spaced lamps on one ring. Their vertical component is √b from the protocol. This matches the vertical second moment, and the three azimuths cancel all mixed terms and split the horizontal energy equally. The rule applies to squared linear responses when all branches face every lamp. Run `python contact/audit_offset_light.py`.
+
+The [bounded slope protocol](OffsetSlopePlan.md) tests whether two signed slope components can preserve the diffuse response at a smaller payload.
