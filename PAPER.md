@@ -206,7 +206,11 @@ A [material-independent check](heat-action/Incidence.md) can also handle repeate
 
 **Saving before a heat pulse.** We [tested one optional addition](heat-action/Results.md) of 1/15 mm ice equivalent to the saved heat, clamped at one before cooling. The separate condition needs 2,781 records and 11,120 shared bytes. The paired condition fits in 7,922 records and 31,684 shared bytes, within the 45,247-record limit. These minima enforce restrictions on symbol changes. They do not measure shading error.
 
+A [separate size calculation](heat-action/BoundaryCost.md) gives 20,827 bytes for the paired boundary payload with the existing ordered integer format. The cell still needs two bytes.
+
 **What action accuracy can we infer from interaction scores?** The [defrost comparison](texture/InteractionResults.md) failed its primary reversal test. In a retrospective [construction](heat-action/ActionBounds.md), two opposite rankings of mean squared action error reproduce the endpoint and interaction statistics for both encodings across all eight synthetic tiles and both replay steps. The constructions use a common reference normal and cannot identify the ranking on the original surfaces. A separate [geometric bound](heat-action/EndpointGeometry.md) uses both individual error lengths and the angle between the targets when those data are available.
+
+[Repeated inputs](heat-action/SharedErrors.md) can narrow the range of possible action losses. Whether the [pooled scores suffice](heat-action/PooledIdentification.md) also depends on the weights. In a [constructed roughness example](heat-action/WeightIntervals.md), two lookups have the same endpoint loss (0.065) and interaction loss (0.4) at weights 3:2. Their action losses are 0.25 and 0.17. For the same pattern of inputs at equal weights, the interaction loss alone determines action loss.
 
 #### How lighting varies across the surface
 
@@ -347,6 +351,10 @@ A third method used the clear state and three directions of variation. It estima
 | Three directions from clear | 73,896 | 3.3964 | 2.8116 |
 
 The smaller representation had larger endpoint error but smaller interaction error because more error cancelled across the four branches. The [decision rule](texture/InteractionPlan.md) required this reversal in the pooled means and on at least seven tiles. Only five tiles met both inequalities. The comparison failed that criterion.
+
+**Action response at the original block alignment.** For two-second normals, the [mean squared error of the defrost response](texture/ResponseResults.md) was 1.73672020e-06 for the full encoding and 1.59894076e-06 for the compact encoding. The pooled difference was -1.37779435e-07 in unscaled squared units. The compact method had lower pooled error, with lower error on 6 tiles, a tie on 0 and higher error on 2. We averaged squared response errors across the two weather orders before comparing methods. This follow-up reuses the training nights and leaves the earlier interaction decision unchanged.
+
+The average hides a [weather-order difference](texture/OrderWeights.md). For two-second normals the compact method reduced response error on all eight tiles after rain first and on three after cold first. The pooled error rose after cold first. Giving rain first a weight of 30% instead of half retained the pooled advantage at two seconds and reversed it at ten seconds. This retrospective weighting exercise uses the same observations.
 
 All 64 sites on each tile fell in the same corner of a 4 × 4 compression block. [Moving only the grid](texture/OffsetResults.md) changed which neighbours shared a palette. The pooled result held at all sixteen positions, but only three positions also met the seven-tile requirement. Averaging losses over positions before comparing the two methods gave eight supporting tiles. [Two constructed examples](texture/Averaging.md) show why these answers can differ even when all normals lie within 0.6° of vertical. A claim about one fixed texture layout requires results for that layout. We did not measure visible quality or game performance.
 

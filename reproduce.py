@@ -165,6 +165,8 @@ def compare_lines(actual, expected, name):
                 'return-risk/tradeoff.svg','median-replay/Results.md',
                 'heat-action/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
+    if name in ('texture/ResponseResults.md','heat-action/shared_errors.svg') and actual!=expected:
+        raise ValueError('Response summary or figure changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
     if name == 'offset-sweep/binary.txt':
@@ -192,7 +194,7 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-10, 0.
     if name in ('acquisition/trailing.txt','acquisition/window.txt'):
         atol, rtol = 1e-14, 0.
-    if name in ('texture/replay.txt','texture/offsets.txt','selector/scores.txt'):
+    if name in ('texture/replay.txt','texture/response.txt','texture/offsets.txt','selector/scores.txt'):
         atol, rtol = 1e-12, 0.
     if name == 'texture/results.txt':
         atol, rtol = 1e-10, 0.
@@ -852,6 +854,19 @@ def main():
         execute(work, 'texture/test_replay.py')
         execute(work, 'texture/replay.py', report='texture/replay.txt')
         execute(work, 'texture/check_replay.py')
+        execute(work, 'heat-action/test_boundary_cost.py')
+        execute(work, 'heat-action/test_shared_errors.py')
+        execute(work, 'heat-action/shared_figure.py', report='heat-action/shared_errors.svg')
+        execute(work, 'heat-action/test_shared_figure.py')
+        execute(work, 'heat-action/test_pooled_identification.py')
+        execute(work, 'heat-action/test_weight_intervals.py')
+        execute(work, 'texture/test_response_report.py')
+        execute(work, 'texture/test_response_tile.py')
+        execute(work, 'texture/test_response_pipeline.py')
+        execute(work, 'texture/response_report.py', report='texture/response.txt')
+        execute(work, 'texture/check_response.py', report='texture/ResponseResults.md')
+        execute(work, 'texture/response_text.py')
+        execute(work, 'texture/test_order_weights.py')
         execute(work, 'texture/test_origins.py')
         execute(work, 'texture/test_offset_scores.py')
         execute(work, 'texture/offset_scores.py', report='texture/offsets.txt')
