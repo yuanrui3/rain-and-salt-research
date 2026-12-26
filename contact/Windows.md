@@ -15,3 +15,5 @@ Count each nonempty gap between loaded runs as one interruption. After a load ha
 Run `python contact/test_window_summary.py`. For all 3,279 strings of one through seven ticks it checks the [summary](window_summary.py) against a direct suffix search and pattern counts, with four cutoffs and two minimum lengths. It checks every split into two or three nonempty windows. These are invented streams. This procedure does not validate forces, distinguish eviction from recovery, preserve individual interruption durations in general or certify the contents of any private log.
 
 The [archived pilot protocol](WindowPlan.md) fixes the window boundaries and reference checks for a separate replay.
+
+The [replay results](WindowResults.md) matched the dense reference in every tested partition. The encoder consumed every tick.
