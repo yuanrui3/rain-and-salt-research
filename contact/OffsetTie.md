@@ -29,3 +29,5 @@ The [results](OffsetLightResults.md) show that storage error exceeded the change
 The [bounded slope protocol](OffsetSlopePlan.md) tests whether two signed slope components can preserve the diffuse response at a smaller payload.
 
 The [two-byte results](OffsetSlopeResults.md) passed in both neural orders. A [supplementary calculation](SlopeConeBound.md) derived before scoring uses the lamp distribution to bound RMS error. It gives a sufficient width without fitting additional codes. Run `python contact/audit_offset_slope.py` to reproduce all 36 RMS triplets with decimal rounding and three lamps.
+
+The [bilinear sampling protocol](OffsetFilterPlan.md) compares slopes with transverse components at the same byte count. A restricted-range control separates the choice of coordinates from the choice of range.

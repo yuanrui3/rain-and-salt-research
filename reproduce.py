@@ -856,6 +856,7 @@ def main():
         execute(work, 'contact/offset_slope_score.py', report='contact/OffsetSlopeResults.md')
         execute(work, 'contact/audit_offset_slope.py')
         execute(work, 'contact/test_slope_cone_bound.py')
+        execute(work, 'contact/test_offset_filter.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')
