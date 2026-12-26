@@ -21,3 +21,7 @@ The exact number of functions is N + 1 + N(N + 1)(2N + 1)/6. A deterministic arc
 This is a bound for an arbitrary-length window with known cap and no other information at decoding. If the only query is the final state for an already known initial state, one byte suffices at N = 255. The update preserves neither event timing nor intermediate values. A simulation whose contact forces depend on the evolving surface cannot generally reuse one prescribed sequence for a different starting state.
 
 Run `python contact/test_recovery_window.py`. For caps 0 through 10 the test independently generates every reachable function by applying unit steps to explicit tables. It checks the count, composition of every ordered pair, and label round trips. For cap 255 it checks the count and the corners of every width block.
+
+## Related mathematics
+
+The shape of these maps has a precedent. [Umar and Zubairu (2021), Lemma 12, pp. 313–314](https://doi.org/10.12958/adm1816), characterize regular full contractions that preserve or reverse order on a finite chain. For the nonconstant order-preserving case, set their chain length n = N + 1, image size p = w + 1, first block parameter a = s and image offset x = l. Subtracting one from the input and output indices gives exactly the two plateaus and unit-slope middle above. Their Theorem 6 gives closure for the broader class. We use the order-preserving form and ask [which distinctions a signed response needs](ContrastWindow.md). We make no priority claim for the function family.

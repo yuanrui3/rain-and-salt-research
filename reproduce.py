@@ -790,6 +790,7 @@ def main():
         execute(work, 'contact/test_window_text.py')
         execute(work, 'contact/test_pressure_bounds.py')
         execute(work, 'contact/test_recovery_window.py')
+        execute(work, 'contact/test_contrast_window.py')
         execute(work, 'contact/test_resolution.py')
         execute(work, 'contact/test_status_sets.py')
         execute(work, 'contact/test_rounded_archive.py')
