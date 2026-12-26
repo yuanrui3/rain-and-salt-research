@@ -20,4 +20,4 @@ For each decoder one site's stored normal stayed constant over all 256 inputs. I
 
 The [report audit](joint_report_check.py) checks the sites in pairs, counts crossings of powers of two, locates exact ties and checks the roughness rows against the [previous scalar results](ShadedResults.md). It shares the original shader inputs and tuple counter with the scorer.
 
-The [normal encoding protocol](NormalCellsPlan.md) tests how far apart the original directions can be when their three stored bytes agree.
+The [normal encoding protocol](NormalCellsPlan.md) tests how far apart the original directions can be when their three stored bytes agree. The [angular results](NormalCellsResults.md) separate reconstruction error from the largest change that shares one code.
