@@ -22,7 +22,13 @@ Between consecutive changes of the active lines, take the four selected codes an
 
 For M codes per cell, each line enters the stack once and leaves at most once. Sorting the lines and the combined list of changes costs O(M log M) arithmetic operations with O(M) storage. Exact rational arithmetic also incurs bit costs. The calculation assumes independent inputs and scalar outputs. It gives no runtime claim for a renderer or corresponding complexity result for joint normal vectors.
 
-The [material protocol](MaterialBoundPlan.md) specifies a separate test on the fitted roughness decoder.
+In the [frozen comparison](MaterialBoundPlan.md), the separate factor exceeded the exact factor by at least 25% in [all 48 finite positive neural cases](MaterialBoundResults.md). The median ratio was 1.416012. The analytic and base controls also passed in every finite case. Half the cases for each method had infinite factors. The finite result alone gives little evidence for a neural effect.
+
+### Why the linear control already gives a ratio near 1.414
+
+Consider an ideal affine ramp with unit slope. A nonzero constant slope just scales both factors by its magnitude. The three finite anchors have fractional byte coordinates 0.25 or 0.75. Each cell can change by one code for an input distance approaching 0.25 code units. A change by d ≥ 1 codes needs at least d − 0.75 ≥ d/4. The separate squared factor is therefore 4 × 4² / (1/4) = 256.
+
+Within one history both schedules start at the same anchor. To separate their outputs by one code requires a sum of squared distances of at least 1/16. For a separation d ≥ 2 the two input distances sum to at least d − 1, giving a squared cost of at least (d − 1)²/2 ≥ d²/16. For separations d and e across the two histories the squared contrast is at most (d + e)² ≤ 2(d² + e²). With weights 1/4 this bounds the squared factor by 128. Moving one schedule per history across its nearest threshold with signs chosen to add attains that supremum. The ideal ratio is √2. The [test](test_material_bound.py) checks the exact rational ramp separately from the rounded base decoder.
 
 ## Checks
 
