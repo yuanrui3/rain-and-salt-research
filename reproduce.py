@@ -809,6 +809,7 @@ def main():
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')
         execute(work, 'contact/test_normal_cells_score.py')
+        execute(work, 'contact/test_two_channel.py')
         execute(work, 'contact/normal_cells_score.py', report='contact/NormalCellsResults.md')
         execute(work, 'contact/normal_cells_audit.py')
         execute(work, 'contact/joint_score.py', report='contact/JointResults.md')
