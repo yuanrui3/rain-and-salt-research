@@ -449,6 +449,8 @@ The [archive replay](contact/WashTransferResults.md) matched all 31,824 vector d
 
 The offset that disappeared from the depth contrast [changed the stamp effect on both roughness and normal direction](contact/OffsetMaterialResults.md) at all 73 stamped sites in each event order. Both the neural and analytic materials showed this response, including at all 43 sites where both branches were already wet. The linear control canceled everywhere. These are numerical changes above 10⁻¹². We did not test whether a viewer could see them.
 
+After eight-bit storage, the neural stamp contrast changed in both channels at [37 of 73 sites with stamping first and 41 with washing first](contact/OffsetCodesResults.md). The first count just met the majority criterion. Even the linear control produced roughness changes at 36 and 19 sites respectively. Both binary64 implementations agreed, yet [an exact decimal calculation](contact/OffsetTie.md) gave 49 sites in both orders. At 0.5 mm the exact roughness fell on a rounding boundary and the binary64 value fell just below it.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

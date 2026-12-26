@@ -24,4 +24,4 @@ Write F for one site's depth-to-material function, d for the unstamped depth, a 
 
 Every affine F gives zero. A nonlinear F can give a different increment at the shifted depth. In the [material results](OffsetMaterialResults.md), both the analytic and neural materials changed in both channels at all 73 stamped sites in each order. This includes the 30 sites that were dry without stamping and the 43 where both branches were already wet. Changes therefore extend beyond sites where the offset changes the wet mask. No changes above tolerance occurred outside the stamp. The linear control canceled throughout.
 
-The [stored code protocol](OffsetCodesPlan.md) tests how rounding changes this conclusion and includes a linear control for rounding effects.
+The [stored code protocol](OffsetCodesPlan.md) tests how rounding changes this conclusion and includes a linear control for rounding effects. See the [stored results](OffsetCodesResults.md) and [decimal tie diagnostic](OffsetTie.md).
