@@ -29,3 +29,5 @@ In the [calibration results](OffsetResults.md), alignment cut the worst contrast
 The [independent report check](test_offset_report.py) samples all nine quarter-code offsets from −1 through 1. Every transition falls on this grid, so it covers every attainable pair, including the values at tied thresholds. It checks each ratio summary and count against the printed report.
 
 The [pond feasibility protocol](CompatibilityPlan.md) asks whether a common shift could account for the two observed late codes when the continuous early inputs are known.
+
+The [pond replay](CompatibilityResults.md) met the compatibility criterion. [The interpretation and controls](CompatibilityGuide.md) explain why the same four bytes can support opposite decisions when the starting precision changes.

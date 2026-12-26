@@ -137,7 +137,8 @@ def compare_lines(actual, expected, name):
     if name == 'coverage/SwitchResults.md':
         # This table prints differences in millionths.
         atol, rtol = 1.01e-6, 0.
-    if name in ('coverage/PairResults.md','scope/MaterialBoundResults.md','scope/OffsetResults.md') and actual != expected:
+    if name in ('coverage/PairResults.md','scope/MaterialBoundResults.md','scope/OffsetResults.md',
+                'scope/CompatibilityResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -287,6 +288,9 @@ def main():
         execute(work, 'scope/offset_score.py', report='scope/OffsetResults.md')
         execute(work, 'scope/test_offset_report.py')
         execute(work, 'scope/test_compatibility.py')
+        execute(work, 'scope/test_compatibility_score.py')
+        execute(work, 'scope/compatibility_score.py', report='scope/CompatibilityResults.md')
+        execute(work, 'scope/compatibility_check.py')
         execute(work, 'scope/test_scalar_bound.py')
         execute(work, 'scope/test_reduced.py')
         execute(work, 'scope/reduced.py')
