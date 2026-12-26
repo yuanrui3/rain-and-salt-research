@@ -17,3 +17,5 @@ Run `python contact/test_window_summary.py`. For all 3,279 strings of one throug
 The [archived pilot protocol](WindowPlan.md) fixes the window boundaries and reference checks for a separate replay.
 
 The [replay results](WindowResults.md) matched the dense reference in every tested partition. The encoder consumed every tick.
+
+Preserving these events does not generally preserve depth. An [invented pressure comparison](PressureBounds.md) gives equal impulse and peak pressure yet opposite decisions at a depth threshold.
