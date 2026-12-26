@@ -17,3 +17,5 @@ In the [replay](CompatibilityResults.md) at the higher interaction weight, 32 of
 The forward and reverse counts match in each row group. The identities can differ. At the higher weight, pair 30 fails forward and passes in reverse. At least one other pair must therefore change in the opposite direction. Reversing the test changes which continuous inputs are available and which two codes must be reproduced.
 
 This test allows an unrestricted common offset per pair, unlike the one-code limit in the calibration exercise. A feasible offset need not match either simulated change. The result concerns information lost in storage before coverage. It cannot establish that shared shifts caused the rendered drift.
+
+A [three-way comparison](ResidualOrder.md) of the two starting residuals preserves the answer for all future target codes, even when the archive discards the continuous values. This assumes the two inputs can be compared before storage.

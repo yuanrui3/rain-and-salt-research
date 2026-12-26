@@ -291,6 +291,7 @@ def main():
         execute(work, 'scope/test_compatibility_score.py')
         execute(work, 'scope/compatibility_score.py', report='scope/CompatibilityResults.md')
         execute(work, 'scope/compatibility_check.py')
+        execute(work, 'scope/test_residual_order.py')
         execute(work, 'scope/test_scalar_bound.py')
         execute(work, 'scope/test_reduced.py')
         execute(work, 'scope/reduced.py')
