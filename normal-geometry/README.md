@@ -82,3 +82,5 @@ The [continuous heat protocol](ContinuousSavePlan.md) measures the length of ini
 The [material restart protocol](RestartMaterialPlan.md) tests whether matching liquid saves yield different registered normals and roughness after cooling. Run `python normal-geometry/test_restart_material_score.py` for invented controls and `python normal-geometry/restart_material_score.py` for the [results](RestartMaterialResults.md).
 
 The [aligned countdown](AlignedClock.md) and [joint event count](EventClock.md) describe what a forecast can preserve when observation times are known. Run `python normal-geometry/test_aligned_clock.py` and `python normal-geometry/test_event_clock.py` for exact boundary controls.
+
+Two follow-ups ask how much information survives storage. The [heat replay protocol](HeatMaterialPlan.md) measures shading errors on the two warm histories. The [trace capacity protocol](TraceCapacityPlan.md) counts how many records would preserve all sampled coverage and frost inputs across the entire initial heat interval.
