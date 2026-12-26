@@ -6,6 +6,8 @@
 
 The [individual storm comparison](PairResults.md) found one strict reversal among 164 pairs. On the first pair in replay order, higher minus lower normal drift went from +7.22 to -16.60 millionths for the neural material and from +8.55 to -15.64 millionths for the analytic material. Predicted coverage favored the higher weight on that pair. No roughness comparison reversed. In each channel and material, five ties became decisive. The [protocol](PairPlan.md) counts these separately. Run `python coverage/pair_audit.py` to check the tables and margins with the independent shader.
 
+A [follow-up protocol](SwitchPlan.md) isolates the coverage inputs behind the one known reversal.
+
 ## What changed?
 
 Earlier predictions used each history’s reference coverage under both schedules. Here each prediction supplies its own coverage, derived from its own ice thickness. We kept the same frost codes, weather histories and update schedules. The analytic reference stayed fixed. Drift measures how much moving an update changes the wet-first minus dry-first response at 16 registered sites. Each entry is RMS, with three normal components contributing one vector per site.
