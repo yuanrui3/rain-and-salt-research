@@ -539,6 +539,7 @@ def main():
         execute(work, 'normal-geometry/test_heat_reserve.py')
         execute(work, 'normal-geometry/test_repeat_save.py')
         execute(work, 'normal-geometry/test_repeat_save_score.py')
+        execute(work, 'normal-geometry/test_observation_cells.py')
         execute(work, 'normal-geometry/repeat_save_score.py', report='normal-geometry/RepeatSaveResults.md')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
