@@ -148,7 +148,8 @@ def compare_lines(actual, expected, name):
                 'contact/OffsetLightResults.md','contact/OffsetSlopeResults.md',
                 'contact/OffsetFilterResults.md','contact/offset_filter.svg',
                 'normal-geometry/StorageResults.md','normal-geometry/StateReplayResults.md',
-                'normal-geometry/PredictedReplayResults.md') and actual != expected:
+                'normal-geometry/PredictedReplayResults.md',
+                'normal-geometry/RestartResults.md','normal-geometry/restart.svg') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -530,6 +531,10 @@ def main():
         execute(work, 'normal-geometry/predicted_replay_audit.py')
         execute(work, 'normal-geometry/test_joint_blocks.py')
         execute(work, 'normal-geometry/test_restart.py')
+        execute(work, 'normal-geometry/test_restart_score.py')
+        execute(work, 'normal-geometry/restart_score.py', report='normal-geometry/RestartResults.md')
+        execute(work, 'normal-geometry/restart_audit.py')
+        execute(work, 'normal-geometry/restart_figure.py', report='normal-geometry/restart.svg')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')

@@ -66,3 +66,9 @@ The [predicted replay](PredictedReplayResults.md) kept the primary ranking and p
 A separate [block layout](JointBlocks.md) covers both frost precisions under the common-thickness constraint. Run `python normal-geometry/test_joint_blocks.py` for the independent counts and byte-level checks.
 
 The [restart protocol](RestartPlan.md) tests whether two warm histories with matching material records give the same first coverage byte after a cold time skip.
+
+The [restart results](RestartResults.md) separate two histories with identical saved codes. Their first nonzero coverage bytes appeared twelve minutes apart in ten-second observations.
+
+![The first nonzero coverage byte appeared at 63 or 51 minutes. Resetting heat gave 3 minutes 10 seconds.](restart.svg)
+
+Run `python normal-geometry/restart_score.py` to reproduce the report, `python normal-geometry/restart_audit.py` to check the trajectories using decimal arithmetic and `python normal-geometry/restart_figure.py` to rebuild the timeline.

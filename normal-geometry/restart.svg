@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 346" role="img">
+<title>Same saved appearance, different coverage onset</title>
+<desc>Both solvers first detect a nonzero coverage byte after 63 or 51 minutes. Discarding heat gives 3 minutes 10 seconds.</desc>
+<rect width="860" height="346" fill="#f9faf7"/>
+<g font-family="sans-serif" fill="#172f37" font-size="15">
+<text x="24" y="33" font-size="22" font-weight="bold">Same saved appearance, different coverage onset</text>
+<text x="24" y="59">Minutes of common cooling after the save · sampled every ten seconds</text>
+<path d="M190 94v166" stroke="#d7ded9"/>
+<text x="190" y="87" text-anchor="middle">0</text>
+<path d="M270 94v166" stroke="#d7ded9"/>
+<text x="270" y="87" text-anchor="middle">10</text>
+<path d="M350 94v166" stroke="#d7ded9"/>
+<text x="350" y="87" text-anchor="middle">20</text>
+<path d="M430 94v166" stroke="#d7ded9"/>
+<text x="430" y="87" text-anchor="middle">30</text>
+<path d="M510 94v166" stroke="#d7ded9"/>
+<text x="510" y="87" text-anchor="middle">40</text>
+<path d="M590 94v166" stroke="#d7ded9"/>
+<text x="590" y="87" text-anchor="middle">50</text>
+<path d="M670 94v166" stroke="#d7ded9"/>
+<text x="670" y="87" text-anchor="middle">60</text>
+<path d="M750 94v166" stroke="#d7ded9"/>
+<text x="750" y="87" text-anchor="middle">70</text>
+<path d="M830 94v166" stroke="#d7ded9"/>
+<text x="830" y="87" text-anchor="middle">80</text>
+<text x="24" y="124">Mild then strong</text>
+<path d="M190 119H830" stroke="#c3cfc9" stroke-width="2"/>
+<path d="M694.00 119H787.33" stroke="#509e9b" stroke-width="3"/>
+<circle cx="694.00" cy="119" r="6" fill="#006c69"/>
+<rect x="782.33" y="114" width="10" height="10" fill="#9c481e"/>
+<text x="694.00" y="142" text-anchor="middle">63:00</text>
+<text x="24" y="181">Strong then mild</text>
+<path d="M190 176H830" stroke="#c3cfc9" stroke-width="2"/>
+<path d="M598.00 176H692.67" stroke="#509e9b" stroke-width="3"/>
+<circle cx="598.00" cy="176" r="6" fill="#006c69"/>
+<rect x="687.67" y="171" width="10" height="10" fill="#9c481e"/>
+<text x="598.00" y="199" text-anchor="middle">51:00</text>
+<text x="24" y="238">Reset</text>
+<path d="M190 233H830" stroke="#c3cfc9" stroke-width="2"/>
+<path d="M215.33 233H310.00" stroke="#509e9b" stroke-width="3"/>
+<circle cx="215.33" cy="233" r="6" fill="#006c69"/>
+<rect x="305.00" y="228" width="10" height="10" fill="#9c481e"/>
+<text x="215.33" y="256" text-anchor="middle">3:10</text>
+<circle cx="31" cy="290" r="6" fill="#006c69"/><text x="46" y="295">First nonzero coverage byte (min:sec)</text>
+<rect x="402" y="285" width="10" height="10" fill="#9c481e"/><text x="424" y="295">First positive coverage mask</text>
+<text x="24" y="326">Both solvers agree on these two sampled events. Reset discards the heat stored during the warm hours.</text>
+</g></svg>
