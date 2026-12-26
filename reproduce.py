@@ -829,6 +829,7 @@ def main():
         execute(work, 'contact/test_sparse_sites.py')
         execute(work, 'contact/test_sparse_codec.py')
         execute(work, 'contact/test_wash_transfer.py')
+        execute(work, 'contact/test_wash_width.py')
         execute(work, 'contact/test_wash_transfer_score.py')
         execute(work, 'contact/wash_transfer_score.py', report='contact/WashTransferResults.md')
         execute(work, 'contact/wash_transfer_audit.py')
