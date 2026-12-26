@@ -58,3 +58,5 @@ The [replay results](StateReplayResults.md) show why the target precision matter
 Run `python normal-geometry/state_replay_score.py` for the tables and `python normal-geometry/state_replay_audit.py` for separate decimal quantization and ring quadrature across 96 RMS triplets and 48 comparisons.
 
 When both bytes depend on the same thickness, the [exact count](JointBytes.md) gives a 15-bit code for the pair. Run `python normal-geometry/test_joint_bytes.py` to check all witnesses and ranks against a second count.
+
+The [predicted coverage replay protocol](PredictedReplayPlan.md) replaces reference coverage with each prediction’s own coverage. It checks whether the two-byte records are admissible under the shared thickness constraint.
