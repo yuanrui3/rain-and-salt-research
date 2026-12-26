@@ -123,4 +123,25 @@ assert sum(change > 1e-12 and max(a, b) < -1e-12
            for change, b, a in values.values()) == 7
 assert 'seven of ten comparisons across five methods and two material channels' in paper
 assert 'All ten comparisons share one replay' in paper
+
+# Predicted coverage changes the material input while retaining all sites.
+coverage = rows('coverage/results.txt')
+changes = {r[1]: int(r[-1]) for r in coverage if r[0] == 'counts'}
+histories = 2 * int(weather[0][1])
+assert (changes['main'], histories, changes['both']) == (27, 328, 32)
+assert '27 of 328 histories at the lower weight and 32 at the higher weight' in paper
+scores = {(r[1], r[3]): tuple(map(float, r[5:])) for r in coverage
+          if r[0] == 'score' and r[2] == 'neural' and r[4] == 'predicted'}
+for channel, name in [('rough', 'roughness'), ('normal', 'normal')]:
+    drift_lo, contrast_lo, endpoint_lo = scores['main', channel]
+    drift_hi, contrast_hi, endpoint_hi = scores['both', channel]
+    assert drift_hi > drift_lo > 0
+    assert f'{name} drift by {100*(drift_hi/drift_lo-1):.2f}%' in paper
+    if channel == 'rough':
+        assert contrast_hi < contrast_lo
+    else:
+        assert contrast_hi > contrast_lo
+    assert endpoint_hi > endpoint_lo
+assert 'roughness contrast fell while error in the normal contrast rose' in paper
+assert 'Both endpoint errors rose.' in paper
 print('PASS short paper tables, stages, deletions, folds and bends')
