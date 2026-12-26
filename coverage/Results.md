@@ -6,7 +6,9 @@
 
 The [individual storm comparison](PairResults.md) found one strict reversal among 164 pairs. On the first pair in replay order, higher minus lower normal drift went from +7.22 to -16.60 millionths for the neural material and from +8.55 to -15.64 millionths for the analytic material. Predicted coverage favored the higher weight on that pair. No roughness comparison reversed. In each channel and material, five ties became decisive. The [protocol](PairPlan.md) counts these separately. Run `python coverage/pair_audit.py` to check the tables and margins with the independent shader.
 
-A [follow-up protocol](SwitchPlan.md) isolates the coverage inputs behind the one known reversal. The first attempt stopped on a [normal-channel indexing error](SwitchCheck.md) before any coverage substitutions.
+In the [16 coverage substitutions](SwitchResults.md), both materials reversed exactly when the early update in the wet-first history used predicted coverage. A [check of the encoded inputs](test_switch_results.py) explains why only two distinct comparisons appear. Only the lower-weight fit changed a coverage code, from 127 to 128 in that cell. Its frost code stayed at 13. The higher-weight fit kept the reference coverage throughout. The ranking therefore changed because the lower-weight result moved. This is a retrospective explanation of one selected pair.
+
+The first attempt under the [protocol](SwitchPlan.md) stopped on a [normal-channel indexing error](SwitchCheck.md) before any substitutions. We published the correction before restarting.
 
 ## What changed?
 
