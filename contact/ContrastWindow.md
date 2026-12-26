@@ -19,3 +19,5 @@ For the general lower bound, the empty continuation already separates distinct i
 At N = 255 this requires 23 fixed-width bits. A 15-bit record suffices for a terminal contrast query but can lose information needed to resume a simulation. Both counts assume arbitrary initial pairs and prescribed shared updates. Neither applies to a solver that recomputes different loads for the two branches.
 
 Run `python contact/test_contrast_window.py` to check all initial pairs against explicit reachable tables at caps 0 through 8, all interval labels at cap 255, and the separation by upward continuations on the small caps.
+
+The [material observation calculation](ShadedWindow.md) replaces the final integer state with a fixed table of roughness values. The number of distinguishable differences can change even if the underlying updates stay the same.
