@@ -286,6 +286,7 @@ def main():
         execute(work, 'scope/test_offset_score.py')
         execute(work, 'scope/offset_score.py', report='scope/OffsetResults.md')
         execute(work, 'scope/test_offset_report.py')
+        execute(work, 'scope/test_compatibility.py')
         execute(work, 'scope/test_scalar_bound.py')
         execute(work, 'scope/test_reduced.py')
         execute(work, 'scope/reduced.py')

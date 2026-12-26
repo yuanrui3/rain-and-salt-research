@@ -27,3 +27,5 @@ The [alignment protocol](OffsetPlan.md) holds the starting codes and reachable c
 In the [calibration results](OffsetResults.md), alignment cut the worst contrast by at least half relative to the mean of the two staggered maxima in 87 of 96 neural cases. Five of the nine misses occurred at the widest code separation (38, 242). The analytic control passed in 86 cases and the base in all 96. This reduction can occur with a linear decoder. A printed zero in the base ratios means zero at six decimal places.
 
 The [independent report check](test_offset_report.py) samples all nine quarter-code offsets from −1 through 1. Every transition falls on this grid, so it covers every attainable pair, including the values at tied thresholds. It checks each ratio summary and count against the printed report.
+
+The [pond feasibility protocol](CompatibilityPlan.md) asks whether a common shift could account for the two observed late codes when the continuous early inputs are known.
