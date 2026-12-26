@@ -79,4 +79,6 @@ The [repeated reload protocol](RepeatSavePlan.md) compares rounding heat once, r
 
 The [continuous heat protocol](ContinuousSavePlan.md) measures the length of initial heat intervals where reloading changes the first observed crossing. This removes the alignment of the previous test grid with heat code midpoints. Run `python normal-geometry/test_continuous_save.py` and `python normal-geometry/continuous_save.py` to check rational partitions and reproduce the [interval results](ContinuousSaveResults.md).
 
-The [material restart protocol](RestartMaterialPlan.md) tests whether matching liquid saves yield different registered normals and roughness after cooling.
+The [material restart protocol](RestartMaterialPlan.md) tests whether matching liquid saves yield different registered normals and roughness after cooling. Run `python normal-geometry/test_restart_material_score.py` for invented controls and `python normal-geometry/restart_material_score.py` for the [results](RestartMaterialResults.md).
+
+The [aligned countdown](AlignedClock.md) and [joint event count](EventClock.md) describe what a forecast can preserve when observation times are known. Run `python normal-geometry/test_aligned_clock.py` and `python normal-geometry/test_event_clock.py` for exact boundary controls.
