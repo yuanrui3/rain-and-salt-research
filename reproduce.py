@@ -155,7 +155,7 @@ def compare_lines(actual, expected, name):
                 'normal-geometry/HeatMaterialResults.md','normal-geometry/TraceCapacityResults.md',
                 'normal-geometry/EffectiveTraceResults.md',
                 'normal-geometry/CadenceResults.md','normal-geometry/cadence.svg',
-                'normal-geometry/RadiusResults.md') and actual != expected:
+                'normal-geometry/RadiusResults.md','heat-replay/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -574,6 +574,14 @@ def main():
         execute(work, 'normal-geometry/radius_score.py', report='normal-geometry/RadiusResults.md')
         execute(work, 'heat-replay/test_partition.py')
         execute(work, 'heat-replay/test_bounds.py')
+        execute(work, 'heat-replay/test_certificates.py')
+        execute(work, 'heat-replay/test_sweep.py')
+        execute(work, 'heat-replay/test_replay_audit.py')
+        execute(work, 'heat-replay/test_midpoint.py')
+        execute(work, 'heat-replay/test_midpoint_partition.py')
+        execute(work, 'heat-replay/test_mean_check.py')
+        execute(work, 'heat-replay/score_heat.py', report='heat-replay/Results.md')
+        execute(work, 'heat-replay/check_results.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')

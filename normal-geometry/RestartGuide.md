@@ -32,6 +32,8 @@ Three questions lead to different storage decisions.
 
 **What if we allow one timestamp to differ?** A [forecast-specific table](RadiusResults.md) needs only 28,916 grouped records to preserve at least 720 of 721 observations for every initial heat. It can assign each group of three consecutive sequences to the middle sequence. The table itself costs extra space, and one mismatch could still be noticeable.
 
+**What if the encoder only knows the current heat?** We tried the [same uniform heat bins](../heat-replay/Results.md) over the entire heat interval. On 66.37% of its length, every grouped observation matched. At the worst starting heats, eight observations differed. This explains how a near-perfect replay on two examples can coexist with a weaker worst-case result. The experiment does not show that all encoders without a forecast must perform this way.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.

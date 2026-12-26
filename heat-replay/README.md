@@ -18,3 +18,11 @@ All dependencies are in the sibling `normal-geometry` directory. Put it on the P
 The inverse countdown needs an exponential at each difference between a sample time t and a delay d. We enclose exp(bt/3600) and exp(bd/3600) separately, then divide positive intervals. This reuses the calculation at each timestamp and delay and preserves a rational bound when the two times nearly coincide. Rounding the lower bound down and the upper bound up keeps denominators small. A cut strictly inside a half-bin cannot coincide with a bin edge or midpoint. If any bracket touches a half-bin boundary, the certificate rejects it.
 
 Run `python heat-replay/test_bounds.py` for near cancellation, tied event groups and reversed cuts. The checks use invented inputs. Run `python normal-geometry/check_trace_claims.py` to compare the earlier trace, schedule and mismatch reports with the working paper and guide.
+
+## Reproducing the comparison
+
+Run `python heat-replay/score_heat.py` to reproduce the [complete results](Results.md). The main calculation follows byte changes in heat order and compares each trace to its bin midpoint. A second calculation packs all 721 timestamps directly at an interior heat in each interval and at the decoded heat. The two paths must agree on which times changed and on both grouped input pairs at those times. Both material evaluators check the largest errors over the registered sites.
+
+An additional [integration check](Midpoint.md) sums lengths for each timestamp in each bin, independently of the histogram. This check was added after the initial score. The optimality discussion there is conditional on the specified bin partition and loss.
+
+The average and the worst case answer different questions. The mean counts changed observations over uniformly weighted heat. The worst case includes very short heat intervals. Neither determines the probability that a player notices an error.
