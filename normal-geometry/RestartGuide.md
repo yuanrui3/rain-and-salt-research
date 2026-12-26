@@ -42,6 +42,8 @@ Three questions lead to different storage decisions.
 
 **What happens at the worst instant?** A count of changed timestamps gives every difference the same weight. A [separate comparison](../shading-floor/Results.md) measures how far a restored normal turns and how far roughness moves. If a storage cell straddles a material change, the decoder has to represent both sides of the change with one heat. The [worked example](../shading-floor/README.md) shows why averaging those appearances may give a surface the simulation never produces.
 
+**Can we make the worst error smaller?** [Running both endpoints](../endpoint-replay/Results.md) and blending their surfaces nearly halved the largest normal and roughness errors. The shared table fell from 245,780 to 8,868 bytes. But in one −3 °C case the blended surface differed from the target at 88 observations. Saving one heat had guaranteed at most two changed observations. The blend also gives no unique heat to use if the player intervenes.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.

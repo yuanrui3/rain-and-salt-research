@@ -53,3 +53,16 @@ For one observation, consider three successive roughness values inside the cell.
 In the first row a second change is harmless. In the second it visits a value outside the endpoint range. The best prediction becomes 0.45, halfway between 0.1 and 0.8. Failure of the no-repeat check alone cannot distinguish these cases.
 
 For normals, even testing that every pair is close enough can miss a constraint. Take three mutually perpendicular coordinate directions in one cell. Each pair has a midpoint with worst chord √(2−√2). The three together need √(2−2/√3). At least one component of a unit prediction is at most 1/√3, and the normalized sum of all three directions achieves equality. This is another reason to distinguish a two-target certificate from a test of general display feasibility.
+
+## What the smaller peak costs
+
+| Decoder | Records | Shared bytes | Peak normal chord | Peak roughness error |
+| --- | ---: | ---: | ---: | ---: |
+| One heat | 30,723 | 245,780 | 0.000524433487 | 0.002150927563 |
+| Two endpoint replays | 2,218 | 8,868 | 0.000262216746 | 0.001075463782 |
+
+In the [results](Results.md), the common table has 2,218 records. Only the 2,217 interior boundaries need storage. A scan from the opposite end of the grid gave the same count. As an additional check, we packed all boundary histories directly from the three weather laws and recovered the same sets of differing observations as the transition lists. The no-repeat condition limits the changes **at each timestamp** as heat varies. Many different timestamps can change within the same record.
+
+At −3 °C one record had 88 such timestamps. This forecast also has an independent [separation check](../normal-geometry/EffectiveTraceResults.md) for all 38,781 pairs of distinct canonical fields. In each evaluator the smallest maximum site distance exceeded 1.69 × 10⁻⁶, taking the larger of the normal chord and absolute roughness difference. At each changed time the midpoint is at least half that distance from either field, up to normalization error. For the spherical midpoint the two distances are equal, so the triangle inequality gives the same conclusion as for the scalar average. The true target is one of the two fields. Thus the blend differs numerically from the target at all 88 times for every heat assigned to that record.
+
+This last inference is retrospective. It is specific to the −3 °C field check and does not measure perceived flicker or frequency under a distribution of saves. The smaller peak also says nothing about a player who returns between observations. The [continuous-clock plan](../free-clock/Plan.md) addresses that gap. A [separate storage plan](../ordered-save/Plan.md) keeps the original single-heat table and changes its binary layout.

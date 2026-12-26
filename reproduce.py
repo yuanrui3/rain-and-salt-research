@@ -158,7 +158,7 @@ def compare_lines(actual, expected, name):
                 'normal-geometry/RadiusResults.md','heat-replay/Results.md',
                 'forecast-branch/Results.md','finite-save/Results.md',
                 'finite-save/rounding.svg','grid-cover/Results.md',
-                'shading-floor/Results.md') and actual != expected:
+                'shading-floor/Results.md','endpoint-replay/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -644,6 +644,21 @@ def main():
         execute(work, 'endpoint-replay/test_pair_radii.py')
         execute(work, 'endpoint-replay/test_display_table.py')
         execute(work, 'endpoint-replay/test_examples.py')
+        execute(work, 'endpoint-replay/test_display_peak.py')
+        execute(work, 'endpoint-replay/test_display_report.py')
+        execute(work, 'endpoint-replay/test_joint_oracle.py')
+        execute(work, 'endpoint-replay/test_check_display_report.py')
+        execute(work, 'endpoint-replay/test_direct_display.py')
+        execute(work, 'endpoint-replay/evaluate_display.py', report='endpoint-replay/Results.md')
+        execute(work, 'endpoint-replay/check_display_report.py')
+        execute(work, 'endpoint-replay/check_display_witness.py')
+        execute(work, 'endpoint-replay/direct_display.py')
+        execute(work, 'endpoint-replay/check_display_text.py')
+        execute(work, 'ordered-save/test_ordered.py')
+        execute(work, 'ordered-save/test_interleaving.py')
+        execute(work, 'free-clock/test_windows_all.py')
+        execute(work, 'free-clock/test_grid_windows.py')
+        execute(work, 'free-clock/test_audit_windows.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')

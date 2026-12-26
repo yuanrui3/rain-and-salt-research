@@ -11,7 +11,10 @@ def worst(prediction,values):
 
 
 guide = Path(__file__).with_name('README.md').read_text()
-rows = [[k.strip() for k in line[1:-1].split('|')] for line in guide.splitlines()
+# The later measured comparison has its own validator in check_display_text.
+examples = guide.split('## Why the displayed surface can lose the history',1)[1]
+examples = examples.split('## What the smaller peak costs',1)[0]
+rows = [[k.strip() for k in line[1:-1].split('|')] for line in examples.splitlines()
         if line.startswith('| ') and '0.' in line]
 traces = [tuple(map(Q,row[1:])) for row in rows[:3]]
 predicted = tuple(map(Q,rows[3][1:]))
