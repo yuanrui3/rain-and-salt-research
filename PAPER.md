@@ -433,6 +433,8 @@ The two tasks first reached their respective maximum class counts after [the sam
 
 At shorter horizons, the [exact count](contact/ActionCount.md) depends on two responses. The first measures the difference between adjacent inputs after a shared continuation. The second measures how much the final action changes the output at each input. Even where the shared difference vanishes, a change in the action response can distinguish histories. We tested the count against direct enumeration on 967 combinations of invented tables and horizons.
 
+With no further shared step, allowing a final action on one branch increased the archive width by [one or two bits at all 16 eight-bit neural sites](contact/ActionCountResults.md). When both archives already supported up to one further shared step, the action increased the number of distinguishable histories at all 16 of those sites without increasing any of their widths. At twelve bits, only one neural site required more bits at each horizon. These widths assume exact roughness differences for every starting pair and exclude the decoder.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

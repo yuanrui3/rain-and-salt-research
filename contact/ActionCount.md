@@ -19,3 +19,9 @@ As in the [terminal count](ShadedWindow.md), the unit-slope part of f selects a 
     number of distinct P labels + sum over k = 1,...,N of (N−k+1) B(k).
 
 This includes maps whose entire slope is silent. It counts abstract labels and excludes the decoder. Run `python contact/test_action_count.py` to compare this formula with explicit map answers on invented tables.
+
+## A change in class count can fit in the same width
+
+The [site results](ActionCountResults.md) show why the baseline matters. At eight-bit neural site 0, when no shared step is allowed, the optional action increases the class count from 781,815 to 2,976,317. That changes the width from 20 to 22 bits. Allowing up to one shared step raises the baseline to 4,538,223 classes. The extra action now increases it to 4,597,771. Both counts already exceed 2²² and fit in 23 bits. Equality of widths does not allow the original labels to be reused unchanged.
+
+Run `python contact/action_count_audit.py` to verify all paired widths, summaries and the decision against the published integers.
