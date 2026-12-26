@@ -21,3 +21,5 @@ At N = 255 this requires 23 fixed-width bits. A 15-bit record suffices for a ter
 Run `python contact/test_contrast_window.py` to check all initial pairs against explicit reachable tables at caps 0 through 8, all interval labels at cap 255, and the separation by upward continuations on the small caps.
 
 The [material observation calculation](ShadedWindow.md) replaces the final integer state with a fixed table of roughness values. The number of distinguishable differences can change even if the underlying updates stay the same.
+
+If both starting states are known before encoding, a [single action pair](KnownPair.md) admits a smaller exact record. For example, with initial gap one and cap 255, eight bits suffice even for arbitrary shared continuations.

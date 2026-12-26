@@ -24,3 +24,11 @@ Run `python contact/test_horizon.py`. It checks [the refinement](horizon.py) aga
 A second check uses [distances between edge pairs](horizon_distance.py). Start with all pairs whose current outputs disagree. Search backward from them, adding any pair that can move to an already discovered pair by a common unit step. Breadth-first search gives the shortest distinguishing continuation for each pair. The greatest distance is the first horizon at which all classes are distinct. This is also the first full history count. If any two edges still share a class, or an edge shares the collapsed class, the one-position words alone give fewer than N distinct nonzero words. No longer word can exceed its maximum to offset the loss.
 
 The [calibration protocol](HorizonPlan.md) fixes the two milestones before evaluation.
+
+## Calibration results
+
+The [primary test](HorizonResults.md) missed its threshold. With eight-bit roughness, six of 16 neural sites required 23 bits by horizon one. Nine were needed. The analytic control also gave six and the rounded base gave zero. At twelve-bit precision, 15 neural sites met that threshold, including the 14 already there [at horizon zero](ShadedResults.md).
+
+Requiring the full bit width can precede distinguishing every history class. At eight-bit neural sites the median first horizon needing 23 bits was 3.5, while the median first horizon reaching all 5,559,681 classes was 31. These medians summarize integer milestones across sites. The bit width changes as soon as the count exceeds 4,194,304.
+
+The [report check](horizon_report_check.py) recomputes the one-step counts with explicit responses to three queries (no step, −1 and +1), then checks all six summaries against the horizon profiles. This verifies the one-step decision separately from the refinement algorithm. The summaries reuse the profiles.
