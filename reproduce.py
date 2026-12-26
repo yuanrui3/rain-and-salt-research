@@ -831,6 +831,7 @@ def main():
         execute(work, 'contact/wash_transfer_score.py', report='contact/WashTransferResults.md')
         execute(work, 'contact/wash_transfer_audit.py')
         execute(work, 'contact/test_wash_failure.py')
+        execute(work, 'contact/test_offset_metrics.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')

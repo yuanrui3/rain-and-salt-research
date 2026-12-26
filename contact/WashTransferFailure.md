@@ -13,3 +13,5 @@ The same offset appeared with and without stamping, so subtraction canceled it a
 The archive matched all 31,824 vector depths. Repeated time partitions reuse the same histories. The 2,036,736 exact integer checks establish consistency with the discrete update rule. They cannot establish exact real division. A single wash of an odd number of units lost 0.03125 mm in the control.
 
 Run `python contact/test_wash_failure.py` and `python contact/wash_transfer_audit.py` to verify the discrepancy and published counts.
+
+The [material comparison protocol](OffsetMaterialPlan.md) asks whether this cancellation survives nonlinear shading.
