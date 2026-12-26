@@ -1,0 +1,17 @@
+# How loose is the separate-input roughness bound on the fitted material?
+
+The [scalar envelope](Scalar.md) gives a worst-case factor for independent perturbations. The [separate-input bound](Quantized.md) can be looser on a constructed example. Here we ask if it exceeds the exact RMS factor by at least 25% on a majority of a fixed grid of neural roughness comparisons. This is a retrospective numerical diagnostic on a known calibration. It does not use new weather or predict typical errors.
+
+## Freeze before scoring
+
+Use the unchanged [material evaluator](../materials/ice.py), phase 100, full coverage, and all 16 sites (i/8,j/8) with i,j in {1,3,5,7}. Build one scalar roughness table per site and method for all 256 input values k/255. Use the stored neural model as primary, the analytic reference and base envelope as controls. Use the same table for both histories and both schedules within a comparison. Treat decoded binary64 values as exact rationals for the finite calculation. The result describes those tables only.
+
+Take the six unordered distinct pairs from the calibration frost values 0.15, 0.45, 0.70 and 0.95, interpreted as exact decimals. Put the smaller value first. Give all four cells weight 1/4. The known arithmetic 255 × 0.70 = 178.5 places that anchor exactly on a boundary. Preserve infinite cases explicitly. A rounded representation of the anchor could change the question.
+
+For each site and pair compute the exact squared factor J and the separate upper bound U = Σ Kᵢ²/wᵢ. Check J ≤ U and agreement on finiteness. Report infinite, zero and positive finite counts by pair and method. Among finite positive cases report the minimum, median and maximum of √(U/J) and the count with 16U ≥ 25J. For even counts the median averages the middle two ratios after taking square roots. The primary criterion is strict majority over all finite positive neural cases. An empty denominator leaves it unresolved. Report controls separately. Do not treat the shared sites as independent replicates or generalize to varying coverage.
+
+## Independent checks
+
+Reconstruct the decoder outputs through the independent shader for neural and analytic cases and a direct linear formula for the base, within 1e−12. Recheck the squared factors without using the line-stack implementation. The [independent check](integer_bound.py) puts input distances and output changes on separate integer grids. With z the signed sum of output changes in grid units and c the sum of squared distance units, it maximizes 4t(z−tc) for t ≥ 0. Swapping schedules negates z without changing c because both schedules have equal weight and the same anchors. Thus one sign suffices. The maximum for one tuple with z ≥ 0 and c > 0 is z²/c. Restore the input and output scales and multiply by four for the equal weights.
+
+For each cell, start with the largest signed output change, breaking ties in favor of smaller cost. Scan all cheaper choices to find the next crossing of the active line. At simultaneous crossings retain the cheapest maximizer. Costs strictly decrease. Merge crossing times and maximize each quadratic on its closed interval by clipping the stationary point to the interval. This repeated search uses no sorted slope stack. Check the separate factor by maximizing each squared output change divided by the squared interval distance in integer units. Verify every finite result with exact rational inequalities, and every infinity by exhibiting a zero-distance output jump. Stop on disagreement. No new fitting or parameter selection.

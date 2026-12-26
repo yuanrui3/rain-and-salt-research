@@ -22,6 +22,8 @@ Between consecutive changes of the active lines, take the four selected codes an
 
 For M codes per cell, each line enters the stack once and leaves at most once. Sorting the lines and the combined list of changes costs O(M log M) arithmetic operations with O(M) storage. Exact rational arithmetic also incurs bit costs. The calculation assumes independent inputs and scalar outputs. It gives no runtime claim for a renderer or corresponding complexity result for joint normal vectors.
 
+The [material protocol](MaterialBoundPlan.md) specifies a separate test on the fitted roughness decoder.
+
 ## Checks
 
 Run `python scope/test_scalar_bound.py`. It compares [the envelope implementation](scalar_bound.py) with independent exhaustive enumeration on 96 invented instances. It also tests simultaneous intersections, duplicate slopes and zero-cost jumps.
