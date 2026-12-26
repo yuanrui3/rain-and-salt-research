@@ -429,6 +429,8 @@ For a [single known starting pair](contact/KnownPair.md) with an initial gap of 
 
 When one archive must answer for every starting pair, [the extra action can separate all update maps](contact/ActionProbe.md) even if we observe only a nonconstant table of rounded roughness values. Choose an input on which two maps disagree and give both branches that input. Shift the smaller output to the last state where a unit step changes roughness. The larger output lands above it. Only one map then produces a change when the second branch takes the extra step. At cap 255 this takes at most 254 shared steps plus the action. The proof assumes exact differences and freely chosen updates.
 
+The two tasks first reached their respective maximum class counts after [the same number of shared steps at all 16 eight-bit neural sites](contact/ActionProbeResults.md). At twelve bits the shared-only horizon underestimated the steps needed with the extra action at site 7 in the neural and analytic decoders. The neural horizon rose from 27 to 31 and the analytic horizon from 44 to 87. At this site [a long run of identical roughness increments](contact/ActionProbe.md#two-misses-at-the-same-site) concealed the difference between two histories that mapped all inputs to zero and one respectively. These horizons describe exact queries in the synthetic model.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |
