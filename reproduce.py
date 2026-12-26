@@ -156,7 +156,8 @@ def compare_lines(actual, expected, name):
                 'normal-geometry/EffectiveTraceResults.md',
                 'normal-geometry/CadenceResults.md','normal-geometry/cadence.svg',
                 'normal-geometry/RadiusResults.md','heat-replay/Results.md',
-                'forecast-branch/Results.md') and actual != expected:
+                'forecast-branch/Results.md','finite-save/Results.md',
+                'finite-save/rounding.svg') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -597,6 +598,18 @@ def main():
         execute(work, 'finite-save/test_lengths.py')
         execute(work, 'finite-save/test_field_check.py')
         execute(work, 'finite-save/test_end_to_end.py')
+        execute(work, 'finite-save/test_centers.py')
+        execute(work, 'finite-save/test_checks.py')
+        execute(work, 'finite-save/test_measure.py')
+        execute(work, 'finite-save/test_reconstruction.py')
+        execute(work, 'finite-save/test_report_table.py')
+        execute(work, 'finite-save/test_witness.py')
+        execute(work, 'finite-save/test_guide.py')
+        execute(work, 'finite-save/test_paper.py')
+        execute(work, 'finite-save/test_figure.py')
+        execute(work, 'finite-save/figure.py', report='finite-save/rounding.svg')
+        execute(work, 'finite-save/evaluate.py', report='finite-save/Results.md')
+        execute(work, 'finite-save/check_report.py')
         execute(work, 'grid-cover/test_construct.py')
         execute(work, 'grid-cover/test_precision.py')
         execute(work, 'grid-cover/test_edge_cover.py')

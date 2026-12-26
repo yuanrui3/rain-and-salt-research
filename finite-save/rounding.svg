@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 365" role="img">
+<title>How rounding affects the shared pond save</title>
+<desc>Each row gives the largest timestamp mismatch count and the length of the heat range where any forecast exceeds two mismatches. The second axis is logarithmic.</desc>
+<rect width="960" height="365" fill="#f8faf8"/>
+<g font-family="sans-serif" fill="#192f39">
+<text x="27" y="35" font-size="24" font-weight="700" text-anchor="start">A small failure range can still break the guarantee</text>
+<text x="27" y="62" font-size="15" font-weight="400" text-anchor="start">Three synthetic forecasts   ·   721 observations each   ·   rounded boundaries and restored heats</text>
+<text x="27" y="100" font-size="16" font-weight="700" text-anchor="start">Bits</text>
+<text x="122" y="100" font-size="16" font-weight="700" text-anchor="start">Worst mismatch count</text>
+<text x="445" y="100" font-size="16" font-weight="700" text-anchor="start">Fraction of initial heat range above two mismatches</text>
+<path d="M126 118V285" stroke="#d3dddf" stroke-dasharray="3 3"/>
+<text x="126" y="306" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<path d="M174 118V285" stroke="#ad572a" stroke-dasharray="3 3"/>
+<text x="174" y="306" font-size="14" font-weight="400" text-anchor="middle">2</text>
+<path d="M222 118V285" stroke="#d3dddf" stroke-dasharray="3 3"/>
+<text x="222" y="306" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<path d="M270 118V285" stroke="#d3dddf" stroke-dasharray="3 3"/>
+<text x="270" y="306" font-size="14" font-weight="400" text-anchor="middle">6</text>
+<path d="M318 118V285" stroke="#d3dddf" stroke-dasharray="3 3"/>
+<text x="318" y="306" font-size="14" font-weight="400" text-anchor="middle">8</text>
+<path d="M366 118V285" stroke="#d3dddf" stroke-dasharray="3 3"/>
+<text x="366" y="306" font-size="14" font-weight="400" text-anchor="middle">10</text>
+<path d="M908 118V285" stroke="#d3dddf"/>
+<text x="908" y="306" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<path d="M797 118V285" stroke="#d3dddf"/>
+<text x="797" y="306" font-size="14" font-weight="400" text-anchor="middle">10⁻³</text>
+<path d="M686 118V285" stroke="#d3dddf"/>
+<text x="686" y="306" font-size="14" font-weight="400" text-anchor="middle">10⁻⁶</text>
+<path d="M575 118V285" stroke="#d3dddf"/>
+<text x="575" y="306" font-size="14" font-weight="400" text-anchor="middle">10⁻⁹</text>
+<path d="M464 118V285" stroke="#d3dddf"/>
+<text x="464" y="306" font-size="14" font-weight="400" text-anchor="middle">10⁻¹²</text>
+<text x="27" y="143" font-size="17" font-weight="600" text-anchor="start">16</text>
+<rect x="126" y="131" width="216" height="14" fill="#25596b"/>
+<text x="352" y="143" font-size="16" font-weight="600" text-anchor="start">9</text>
+<circle cx="883.826" cy="138" r="6" fill="#ad572a"/>
+<text x="870.826" y="143" font-size="15" font-weight="500" text-anchor="end">2.22 × 10⁻¹</text>
+<text x="27" y="186" font-size="17" font-weight="600" text-anchor="start">24</text>
+<rect x="126" y="174" width="96" height="14" fill="#25596b"/>
+<text x="232" y="186" font-size="16" font-weight="600" text-anchor="start">4</text>
+<circle cx="809.838" cy="181" r="6" fill="#ad572a"/>
+<text x="796.838" y="186" font-size="15" font-weight="500" text-anchor="end">2.22 × 10⁻³</text>
+<text x="27" y="229" font-size="17" font-weight="600" text-anchor="start">32</text>
+<rect x="126" y="217" width="72" height="14" fill="#25596b"/>
+<text x="208" y="229" font-size="16" font-weight="600" text-anchor="start">3</text>
+<circle cx="718.119" cy="224" r="6" fill="#ad572a"/>
+<text x="731.119" y="229" font-size="15" font-weight="500" text-anchor="start">7.38 × 10⁻⁶</text>
+<text x="27" y="272" font-size="17" font-weight="600" text-anchor="start">48</text>
+<rect x="126" y="260" width="72" height="14" fill="#25596b"/>
+<text x="208" y="272" font-size="16" font-weight="600" text-anchor="start">3</text>
+<circle cx="511.182" cy="267" r="6" fill="#ad572a"/>
+<text x="524.182" y="272" font-size="15" font-weight="500" text-anchor="start">1.88 × 10⁻¹¹</text>
+<text x="27" y="343" font-size="14" font-weight="400" text-anchor="start">The exact table guarantees at most two mismatches. The right axis uses a log scale and measures length, not play frequency.</text>
+</g>
+</svg>

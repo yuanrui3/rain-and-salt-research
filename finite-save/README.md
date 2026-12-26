@@ -2,6 +2,29 @@
 
 A [two-byte pond save](../forecast-branch/Results.md) can restore a single representative heat for three possible forecasts and guarantee at most two mismatched material observations in each forecast. The construction assumes exact table entries. The [protocol](Plan.md) asks what happens when endpoints or restored heats must be stored at a fixed precision.
 
+## Rounding a boundary can cost an observation
+
+**At 48 bits per table entry, the worst case rose from two mismatched observations to three out of 721.** Rounding only the restored heats kept the guarantee. Rounding only the record boundaries broke it. This distinction matters because the former changes the state restored by a record, while the latter can change which record gets loaded.
+
+![At 32 and 48 bits the worst count stays at three as the affected fraction falls from about 7.38 millionths to 1.88 times ten to the negative eleventh.](rounding.svg)
+
+The construction keeps 27,217 records and a two-byte code per liquid cell. The shared table stores one heat per record and one boundary between adjacent records. These results round both columns.
+
+| Bits per entry | Packed table bytes | Worst mismatches | Heat range failing in at least one forecast |
+|---:|---:|---:|---:|
+| 16 | 108,866 | 9 | 22.22% |
+| 24 | 163,299 | 4 | 0.2223% |
+| 32 | 217,732 | 3 | 0.0007381% |
+| 48 | 326,598 | 3 | 0.000000001884%–0.000000001885% |
+
+Percentages describe length on a unit interval of synthetic initial heat. The first three are rounded. The last is an outward enclosure. Neither player frequency nor perceptual impact can be inferred from those lengths.
+
+Across all 13 configurations the largest normal chord was **0.000524433487** and the largest absolute roughness difference was **0.002150927563** to twelve decimal places. Peak values alone therefore miss the change in how many observations can differ. Equal maxima do not establish equal shading at every site and time.
+
+[All tables and exact witnesses](Results.md) · [Scoring code](reconstruction.py) · [Witness replay](replay_witness.py)
+
+From the repository root run `python finite-save/evaluate.py` to regenerate the report and `python finite-save/check_report.py` to check its internal consistency.
+
 The separate [grid design study](../grid-cover/README.md) asks whether choosing representable values from the start changes the minimum record count.
 
 ## Why a very small movement can matter

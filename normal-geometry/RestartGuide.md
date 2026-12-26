@@ -34,6 +34,10 @@ Three questions lead to different storage decisions.
 
 **What if the encoder only knows the current heat?** We tried the [same uniform heat bins](../heat-replay/Results.md) over the entire heat interval. On 66.37% of its length, every grouped observation matched. At the worst starting heats, eight observations differed. This explains how a near-perfect replay on two examples can coexist with a weaker worst-case result. The experiment does not show that all encoders without a forecast must perform this way.
 
+**Can a save handle several possible forecasts?** In a [test with three air temperatures](../forecast-branch/Results.md), a single saved heat could guarantee at most two differences out of 721 for every forecast. Guaranteeing at most one difference was impossible within the liquid code budget, even with a decoder free to predict an arbitrary sequence.
+
+**Does that guarantee survive a finite lookup table?** [Rounding the table](../finite-save/README.md) to 48 bits per entry let a third difference appear over a tiny range of starting heats. The lookup boundary determined which record was restored there. Rounding only the reconstructed heats to the same precision kept the original guarantee. The largest shading errors were unchanged to the reported precision.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.
