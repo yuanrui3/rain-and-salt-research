@@ -443,6 +443,8 @@ For the eight-bit neural roughness tables, each site's terminal query with the o
 
 For unrestricted resumption, a shared transfer with one exceptional site among 16 needs [49 bits](contact/SparseSites.md) including its location. Two successive windows can each satisfy this limit while their composition violates it. In a [constructed example](contact/SparseCodec.md), the encoder switched to independent transfers and preserved all 4,096 site and starting-state combinations. A later saturation step restored sharing. With a format tag and byte alignment the two formats take seven and 45 bytes per record. We have no estimate of how often either format would apply in a game.
 
+A wash that halves the film can introduce plateaus between successive unit increases. For clipped integer additions and floor halving, the [composed transfer](contact/WashTransfer.md) has equally spaced unit jumps. Storing the lowest value, first jump, number of jumps and spacing exponent takes at most 27 bits at cap 255. We checked 170,914 ordered compositions through cap eight. Exact integer composition still loses half a unit relative to real division when the wash input is odd.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |
