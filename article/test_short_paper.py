@@ -23,6 +23,20 @@ for j in (3, 8):
 assert all(errors['coarse'][3] < errors[a][3] for a in
            ('endpoint', 'history', 'schedule', 'main', 'both', 'scaled'))
 assert f'{errors["coarse"][5]:.8f}' in paper
+
+# Control failures and rounded drift changes in the abstract.
+failed = {r[1]: set(r[2:]) for r in weather if r[0] == 'failed_against'}
+assert set(failed) == {'main', 'scaled', 'coarse'}
+assert all({'normal_order','rough_drift','normal_drift'} <= f for f in failed.values())
+assert weather[-1] == 'interaction rule fail coarse rule fail'.split()
+abstract = paper.split('## Abstract')[1].split('## 1.')[0]
+assert 'each of two histories from its own reference state' in abstract
+assert 'uncorrected solver had smaller thickness contrast error than every fitted correction' in abstract
+for name, sign in [('ice', -1), ('rough', 1), ('normal', 1)]:
+    change = 100*(drift['both',name]/drift['main',name] - 1)
+    assert change*sign > 0 and f'{abs(change):.1f}%' in abstract
+assert 'against all three controls' in paper
+
 assert 'counts coarse 0 0 0 0 0 0'.split() in weather
 assert 'both one clear near 84 17 63 120'.split() in weather
 assert 'in 84 pairs, for one in 17 and for neither in 63' in paper
