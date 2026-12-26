@@ -1,6 +1,6 @@
 # The last shared film vanished before the stamp did
 
-[Design](Plan.md) · [Replay and scoring](compare.py) · [Independent reference](reference.py) · [All errors](results.txt)
+[Design](Plan.md) · [Replay and scoring](compare.py) · [Independent reference](reference.py) · [All errors](results.txt) · [Contact, retention and recovery](Clocks.md)
 
 **At 12 seconds the unstamped plane was clear, while 56 of 221 sites on the stamped plane still carried film.** A score restricted to sites with film in both branches would have no observations. It would exclude every remaining effect of the action.
 
