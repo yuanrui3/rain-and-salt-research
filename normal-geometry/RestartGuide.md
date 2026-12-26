@@ -24,6 +24,8 @@ Three questions lead to different storage decisions.
 * **Can two bytes reproduce the two example histories closely?** Yes for the tested material. [Saving liquid heat](HeatMaterialResults.md) in the spare codes changed the byte-frost output above the numerical threshold at one of 1,442 observations. The decoder, geometry and shared parameters are outside the two-byte record.
 * **Can two bytes preserve every sampled input exactly?** No for the full initial heat interval. There are [95,333 distinct sequences](TraceCapacityResults.md) of coverage and frost bytes under this single forecast. A fixed two-byte record has 65,536 patterns. Even assigning all of them to liquid would leave some sequences indistinguishable.
 
+**What if we ignore input changes that leave the same material?** [Grouping equivalent inputs](EffectiveTraceResults.md) reduced the count to 86,748 sequences. Both implementations distinguished every remaining representative numerically. Exact storage still needs 17 bits for this fixed forecast.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.
