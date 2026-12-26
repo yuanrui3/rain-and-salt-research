@@ -138,7 +138,7 @@ def compare_lines(actual, expected, name):
         # This table prints differences in millionths.
         atol, rtol = 1.01e-6, 0.
     if name in ('coverage/PairResults.md','scope/MaterialBoundResults.md','scope/OffsetResults.md',
-                'scope/CompatibilityResults.md') and actual != expected:
+                'scope/CompatibilityResults.md','contact/ShadedResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -792,6 +792,10 @@ def main():
         execute(work, 'contact/test_recovery_window.py')
         execute(work, 'contact/test_contrast_window.py')
         execute(work, 'contact/test_shaded_window.py')
+        execute(work, 'contact/test_shaded_score.py')
+        execute(work, 'contact/shaded_score.py', report='contact/ShadedResults.md')
+        execute(work, 'contact/test_shaded_report.py')
+        execute(work, 'contact/test_shaded_continuation.py')
         execute(work, 'contact/test_resolution.py')
         execute(work, 'contact/test_status_sets.py')
         execute(work, 'contact/test_rounded_archive.py')

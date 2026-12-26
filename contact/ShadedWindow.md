@@ -17,3 +17,7 @@ For a constant table the count is one. A nonconstant affine table gives the [uns
 Run `python contact/test_shaded_window.py`. The [implementation](shaded_window.py) counts words directly and independently counts only lengths beyond the longest prefix seen at earlier positions. The test compares both methods against explicit reachable maps for all 3,279 tables with up to seven entries in {0,1,2}, including flat and nonmonotone cases. It also checks constant, affine and quadratic tables at N = 255.
 
 The [calibration protocol](ShadedPlan.md) fixes the decoder tables, rounding and decision rule before scoring.
+
+In the [calibration results](ShadedResults.md), every eight-bit neural table required 18 to 21 bits for an exact answer at its site. The rounded base alone required 18 bits. Rounding a linear function can create irregular steps, so this increase over 15 bits does not identify a neural effect. At twelve-bit output, 14 of the 16 neural tables required 23 bits. No entry fell within the specified boundary margin. The [report check](test_shaded_report.py) recomputes the summaries using decimal rounding and distinct integer representations of the blocks.
+
+The [continuation calculation](ShadedContinuation.md) asks what changes if the final observation can follow further shared updates.
