@@ -419,7 +419,17 @@ The observation matters too. We applied the [roughness decoder](contact/ShadedWi
 
 For a terminal observation of both the stored normal and roughness, [5 of 16 neural sites](contact/JointResults.md) required more bits than either channel group alone. This missed the planned minimum of nine. The analytic control gave 3 of 16. We compared signed differences of eight-bit components before renormalization. At one site per decoder the stored normal never changed. This result concerns exact code differences and cannot establish perceptual fidelity.
 
-How soon does the 23-bit requirement arise? Allowing at most one further unit step brought [6 of 16 eight-bit neural sites](contact/HorizonResults.md) to 23 bits, below the planned minimum of nine. The analytic control also reached six. Across the neural sites the first horizon requiring 23 bits had a median of 3.5 steps. These are code changes in a constructed model. For a [single known starting pair](contact/KnownPair.md) with an initial gap of one, eight bits suffice even after arbitrary shared updates because the gap can only stay at one or disappear, and only surviving pairs require a stored position.
+How soon does the 23-bit requirement arise? Allowing at most one further unit step brought [6 of 16 eight-bit neural sites](contact/HorizonResults.md) to 23 bits, below the planned minimum of nine. The analytic control also reached six. Across the neural sites the first horizon requiring 23 bits had a median of 3.5 steps. These are code changes in a constructed model.
+
+For a [single known starting pair](contact/KnownPair.md) with an initial gap of one, there are 255 possible positions of a surviving gap. All equal pairs can share one more label because identical updates keep them equal. Giving the second branch [one optional extra step](contact/BranchAction.md) after the shared updates changes this. A shift that brings one equal pair to the cap can leave another below it, where the extra step still moves the second branch. The archive must now distinguish all 256 equal pairs, raising the requirement from eight to nine bits.
+
+| Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
+|---|---:|---:|---:|
+| Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |
+| Known pair, initial gap 255 | 8 bits | 15 bits | 16 bits |
+| One record for all starting pairs | 15 bits | 23 bits | 23 bits |
+
+These fixed widths exclude known inputs and branch order. The last two entries in the bottom row differ in the number of labels required, even though both fit in 23 bits.
 
 The pond, exposure, windshield and contact studies answer different questions. Their separate synthetic samples cannot establish end-to-end performance. A [separate recurrent correction](transition/README.md) improved rime but increased weather-order error on 128 development pairs. We retain the physical solver and the fitted material as controls. No result here establishes a learned advantage in a game, transfer to natural ice or a perceptible difference in motion.
 

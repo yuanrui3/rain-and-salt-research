@@ -23,3 +23,5 @@ When F is constant, one label suffices. The immediate state count above is speci
 These are exact fixed-width requirements for a single pair. They exclude the known order, initial gap and decoder. The [implementation](known_pair.py) assigns zero to equality and lists other pairs by gap and then lower endpoint. After equality it uses (0,0) as a representative, so it cannot recover the original common state. A later action applied to just one branch would break that equivalence. For example, (0,0) and (N,N) respond differently to adding one to the second branch when N is positive.
 
 Run `python contact/test_known_pair.py`. It explores both unit changes from each of 120 starting pairs through cap seven. Through cap five it checks every binary table against all reachable continuations. It also checks label round trips for the widest starting pair at cap 255. The calculations use invented dynamics and make no claim about physical recovery or measured storage in the game.
+
+The [one-sided action calculation](BranchAction.md) gives the exact cost of keeping equal pairs distinct when a future action can affect just one branch.

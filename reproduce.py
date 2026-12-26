@@ -803,6 +803,7 @@ def main():
         execute(work, 'contact/horizon_score.py', report='contact/HorizonResults.md')
         execute(work, 'contact/horizon_report_check.py')
         execute(work, 'contact/test_known_pair.py')
+        execute(work, 'contact/test_branch_action.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/joint_score.py', report='contact/JointResults.md')
