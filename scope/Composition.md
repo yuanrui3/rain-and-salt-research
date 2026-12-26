@@ -20,6 +20,6 @@ With fixed weights the same inequality holds after averaging both squares over t
 
 ## Scope
 
-This is a weighted form of the [balanced error decomposition](Margins.md), using only the endpoint mean square. It applies to matched evaluations in the same output coordinates. A state loss alone gives no such factor for the material after quantization. A direct prediction serves as an algebraic anchor here. The [pond experiment](../article/ShortPaper.md) instead measures accuracy against a separate numerical replay and fits a terminal correction. The bound is elementary and makes no claim about the training distribution of another model.
+This is a weighted form of the [balanced error decomposition](Margins.md), using only the endpoint mean square. It applies to matched evaluations in the same output coordinates. A state loss alone gives no such factor for the material after quantization. A [threshold calculation](Quantized.md) gives a bound for a fixed decoder and specified direct inputs. A direct prediction serves as an algebraic anchor here. The [pond experiment](../article/ShortPaper.md) instead measures accuracy against a separate numerical replay and fits a terminal correction. The bound is elementary and makes no claim about the training distribution of another model.
 
 Run `python scope/test_composition.py` for exact rational checks on invented residuals.
