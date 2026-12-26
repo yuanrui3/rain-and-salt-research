@@ -6,6 +6,20 @@ The [study protocol](Plan.md) compares three information settings. An informed e
 
 This study follows the [one-forecast storage bounds](../normal-geometry/RadiusResults.md). The menu is deliberately small. A guarantee over it does not carry over to arbitrary forcing or changing weather within an event.
 
+## What changes when the forecast arrives late?
+
+**One mismatched observation suffices when saving with the forecast. Two are necessary and sufficient when saving before it.** These are worst cases among 721 observations over two hours of synthetic cooling.
+
+With advance knowledge, the most demanding of the three forecasts needs 30,891 liquid codes to guarantee at most one mismatch. A shared save needs at least 48,963 even if the decoder can output any sequence. That exceeds the 45,247 available codes by 3,716. The decoder can learn which weather occurred after loading, but by then the distinctions lost at save time are gone.
+
+Allowing each forecast its own representative heat meets the 48,963 bound exactly. Requiring one consistent restored heat costs 51,574 codes, an extra 2,611. Allow two mismatches and a common heat needs only 27,217 codes. That fits the same two-byte layout with all frozen codes reserved.
+
+This is an information limit under a specified error measure. It says nothing about whether a player would notice either mismatch. It also excludes the cost of storing and searching the codebook.
+
+[Full results](Results.md) · [Scorer](score.py) · [Independent cover checks](audit_cover.py)
+
+Run `python forecast-branch/score.py` to reproduce the tables and `python forecast-branch/check_results.py` to check the reported comparisons.
+
 ## Interfaces
 
 Use discrete changes along the initial heat axis. A transition records a nonempty set of (forecast index, observation index) pairs. Indices 0, 1 and 2 refer to air temperatures −2, −3 and −4 °C. Time indices range from 0 to 720. The number of possible joint paths is the transition count plus one. If many events occur at one heat, they form one transition. No material symbol returns to a previous value at the same coordinate after a change.

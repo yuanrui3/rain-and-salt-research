@@ -12,7 +12,7 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 **[Short paper · When a steadier ice prediction yields less stable shading](article/ShortPaper.md)** follows the effect of weather order from a pond simulation to roughness and surface normals. It includes the failed comparison with the physical solver and the sensitivity to training folds.
 
-[What should a pond remember when you leave?](normal-geometry/RestartGuide.md) follows two identical-looking saves through two hours of cooling and explains when two bytes are enough. The [three-forecast protocol](forecast-branch/README.md) asks what happens when the weather is unknown at save time.
+[What should a pond remember when you leave?](normal-geometry/RestartGuide.md) follows two identical-looking saves through two hours of cooling and explains when two bytes are enough. In the [three-forecast study](forecast-branch/README.md), saving before the weather is known doubles the smallest worst-case error from one mismatched observation to two out of 721.
 
 ## What we found
 
