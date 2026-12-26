@@ -151,7 +151,8 @@ def compare_lines(actual, expected, name):
                 'normal-geometry/PredictedReplayResults.md',
                 'normal-geometry/RestartResults.md','normal-geometry/restart.svg',
                 'normal-geometry/RepeatSaveResults.md','normal-geometry/ContinuousSaveResults.md',
-                'normal-geometry/RestartMaterialResults.md') and actual != expected:
+                'normal-geometry/RestartMaterialResults.md',
+                'normal-geometry/HeatMaterialResults.md','normal-geometry/TraceCapacityResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -551,6 +552,11 @@ def main():
         execute(work, 'normal-geometry/test_heat_material.py')
         execute(work, 'normal-geometry/test_trace_capacity.py')
         execute(work, 'normal-geometry/test_trace_enclosure.py')
+        execute(work, 'normal-geometry/test_heat_material_score.py')
+        execute(work, 'normal-geometry/heat_material_score.py', report='normal-geometry/HeatMaterialResults.md')
+        execute(work, 'normal-geometry/test_trace_capacity_score.py')
+        execute(work, 'normal-geometry/trace_capacity_score.py', report='normal-geometry/TraceCapacityResults.md')
+        execute(work, 'normal-geometry/check_restart_claims.py')
         execute(work, 'normal-geometry/repeat_save_score.py', report='normal-geometry/RepeatSaveResults.md')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
