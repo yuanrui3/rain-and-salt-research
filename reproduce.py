@@ -846,6 +846,7 @@ def main():
         execute(work, 'contact/test_offset_phase_score.py')
         execute(work, 'contact/offset_phase_score.py', report='contact/OffsetPhaseResults.md')
         execute(work, 'contact/offset_phase_figure.py', report='contact/offset_phase.svg')
+        execute(work, 'contact/test_offset_light.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')

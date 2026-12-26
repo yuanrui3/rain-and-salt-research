@@ -21,3 +21,5 @@ The [exact sweep](OffsetPhaseResults.md) missed the 90% criterion. At the usual 
 ![The stamp-first majority passes over 4.91% of the threshold interval, wash-first over 23.24%, and both over 4.91%.](offset_phase.svg)
 
 Run `python contact/offset_phase_figure.py` to reconstruct the primary neural intervals on a common integer scale and check their lengths against the report.
+
+The [diffuse lighting protocol](OffsetLightPlan.md) asks whether rounding normal components introduces more error in a lighting contrast than the signal from the common depth offset.
