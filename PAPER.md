@@ -451,6 +451,8 @@ The offset that disappeared from the depth contrast [changed the stamp effect on
 
 After eight-bit storage, the neural stamp contrast changed in both channels at [37 of 73 sites with stamping first and 41 with washing first](contact/OffsetCodesResults.md). The first count just met the majority criterion. Even the linear control produced roughness changes at 36 and 19 sites respectively. Both binary64 implementations agreed, yet [an exact decimal calculation](contact/OffsetTie.md) gave 49 sites in both orders. At 0.5 mm the exact roughness fell on a rounding boundary and the binary64 value fell just below it.
 
+The majority result depended on the rounding convention. We varied a single threshold t in floor(u + t) for every unrounded byte value u, using the same t across both event orders. The neural criterion held in both orders over [4.91% of the unit interval](contact/OffsetPhaseResults.md), far below the planned 90%. The analytic material passed over about 10% and the linear control over none. These fractions measure sensitivity to threshold placement. They do not estimate the frequency of an effect on real devices.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

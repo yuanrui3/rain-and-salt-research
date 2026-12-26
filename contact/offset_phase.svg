@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Where both stored channels change at a majority of sites</title>
+<desc id="desc">The half-up threshold passes both orders. Only 4.91 percent of all thresholds do.</desc>
+<rect width="960" height="330" fill="#f5f7f5"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#153c41">
+<text x="28" y="38" font-size="23" font-weight="bold">Which thresholds pass the neural majority test?</text>
+<text x="28" y="68" font-size="16">Filled intervals show where at least 37 of 73 stamped sites change in both channels.</text>
+<text x="28" y="123" font-size="18">Stamp first</text>
+<rect x="170" y="104" width="650" height="26" fill="#dae3e2"/>
+<rect x="495.000000" y="104" width="0.607328" height="26" fill="#186e74"/>
+<rect x="497.414133" y="104" width="13.573084" height="26" fill="#186e74"/>
+<rect x="511.825352" y="104" width="1.393807" height="26" fill="#186e74"/>
+<rect x="531.186284" y="104" width="1.350129" height="26" fill="#186e74"/>
+<rect x="538.522294" y="104" width="2.815853" height="26" fill="#186e74"/>
+<rect x="545.500631" y="104" width="3.473407" height="26" fill="#186e74"/>
+<rect x="557.733220" y="104" width="7.989136" height="26" fill="#186e74"/>
+<rect x="566.797570" y="104" width="0.735542" height="26" fill="#186e74"/>
+<text x="932" y="123" font-size="18" text-anchor="end">4.91%</text>
+<text x="28" y="177" font-size="18">Wash first</text>
+<rect x="170" y="158" width="650" height="26" fill="#dae3e2"/>
+<rect x="170.000000" y="158" width="0.198663" height="26" fill="#186e74"/>
+<rect x="227.537982" y="158" width="5.293854" height="26" fill="#186e74"/>
+<rect x="233.659606" y="158" width="6.567122" height="26" fill="#186e74"/>
+<rect x="363.574099" y="158" width="0.874539" height="26" fill="#186e74"/>
+<rect x="423.714343" y="158" width="6.831544" height="26" fill="#186e74"/>
+<rect x="470.030765" y="158" width="11.525752" height="26" fill="#186e74"/>
+<rect x="495.000000" y="158" width="57.734868" height="26" fill="#186e74"/>
+<rect x="553.558472" y="158" width="43.266274" height="26" fill="#186e74"/>
+<rect x="597.164073" y="158" width="1.309164" height="26" fill="#186e74"/>
+<rect x="628.388495" y="158" width="6.979631" height="26" fill="#186e74"/>
+<rect x="637.312847" y="158" width="0.577990" height="26" fill="#186e74"/>
+<rect x="711.741450" y="158" width="1.358884" height="26" fill="#186e74"/>
+<rect x="719.888390" y="158" width="4.684387" height="26" fill="#186e74"/>
+<rect x="747.276147" y="158" width="2.957948" height="26" fill="#186e74"/>
+<rect x="751.450487" y="158" width="0.920093" height="26" fill="#186e74"/>
+<text x="932" y="177" font-size="18" text-anchor="end">23.24%</text>
+<text x="28" y="231" font-size="18">Both orders</text>
+<rect x="170" y="212" width="650" height="26" fill="#dae3e2"/>
+<rect x="495.000000" y="212" width="0.607328" height="26" fill="#163e58"/>
+<rect x="497.414133" y="212" width="13.573084" height="26" fill="#163e58"/>
+<rect x="511.825352" y="212" width="1.393807" height="26" fill="#163e58"/>
+<rect x="531.186284" y="212" width="1.350129" height="26" fill="#163e58"/>
+<rect x="538.522294" y="212" width="2.815853" height="26" fill="#163e58"/>
+<rect x="545.500631" y="212" width="3.473407" height="26" fill="#163e58"/>
+<rect x="557.733220" y="212" width="7.989136" height="26" fill="#163e58"/>
+<rect x="566.797570" y="212" width="0.735542" height="26" fill="#163e58"/>
+<text x="932" y="231" font-size="18" text-anchor="end">4.91%</text>
+<path d="M495 91V245" stroke="#bc4a20" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="170.0" y="267" font-size="16" text-anchor="middle">0</text>
+<text x="332.5" y="267" font-size="16" text-anchor="middle">0.25</text>
+<text x="495.0" y="267" font-size="16" text-anchor="middle">0.5</text>
+<text x="657.5" y="267" font-size="16" text-anchor="middle">0.75</text>
+<text x="820.0" y="267" font-size="16" text-anchor="middle">1</text>
+<text x="495" y="306" font-size="16" text-anchor="middle">Common threshold t in floor(u + t). Dashed line marks round half up.</text></g></svg>

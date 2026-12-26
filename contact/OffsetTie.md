@@ -13,3 +13,11 @@ A separate calculation with exact decimal coefficients yielded 49 changed linear
 Run `python contact/test_offset_tie.py` to reproduce the tie and both sets of linear counts from integer depths.
 
 The [threshold sensitivity protocol](OffsetPhasePlan.md) varies one common rounding threshold across both event orders.
+
+## How much does the threshold matter?
+
+The [exact sweep](OffsetPhaseResults.md) missed the 90% criterion. At the usual half-up threshold both neural comparisons passed. Only 4.91% of the threshold interval passed in both orders. The graph shows where the two orders pass at the same threshold.
+
+![The stamp-first majority passes over 4.91% of the threshold interval, wash-first over 23.24%, and both over 4.91%.](offset_phase.svg)
+
+Run `python contact/offset_phase_figure.py` to reconstruct the primary neural intervals on a common integer scale and check their lengths against the report.
