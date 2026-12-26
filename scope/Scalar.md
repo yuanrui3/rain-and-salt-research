@@ -30,6 +30,8 @@ Consider an ideal affine ramp with unit slope. A nonzero constant slope just sca
 
 Within one history both schedules start at the same anchor. To separate their outputs by one code requires a sum of squared distances of at least 1/16. For a separation d ≥ 2 the two input distances sum to at least d − 1, giving a squared cost of at least (d − 1)²/2 ≥ d²/16. For separations d and e across the two histories the squared contrast is at most (d + e)² ≤ 2(d² + e²). With weights 1/4 this bounds the squared factor by 128. Moving one schedule per history across its nearest threshold with signs chosen to add attains that supremum. The ideal ratio is √2. The [test](test_material_bound.py) checks the exact rational ramp separately from the rounded base decoder.
 
+For finite absolute tolerances, the [range calculation](Radius.md) covers both independent errors and a common offset within each schedule.
+
 ## Checks
 
 Run `python scope/test_scalar_bound.py`. It compares [the envelope implementation](scalar_bound.py) with independent exhaustive enumeration on 96 invented instances. It also tests simultaneous intersections, duplicate slopes and zero-cost jumps.
