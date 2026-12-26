@@ -522,6 +522,7 @@ def main():
         execute(work, 'normal-geometry/test_state_replay_score.py')
         execute(work, 'normal-geometry/state_replay_score.py', report='normal-geometry/StateReplayResults.md')
         execute(work, 'normal-geometry/state_replay_audit.py')
+        execute(work, 'normal-geometry/test_joint_bytes.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')

@@ -56,3 +56,5 @@ The [material input replay protocol](StateReplayPlan.md) asks how much schedule 
 The [replay results](StateReplayResults.md) show why the target precision matters. With byte frost, rounding coverage preserved the drift comparison. With continuous frost, both two-byte records lost accuracy even though they preserved the full-group ranking. The three-byte control also preserved the ranking after removing pair 30.
 
 Run `python normal-geometry/state_replay_score.py` for the tables and `python normal-geometry/state_replay_audit.py` for separate decimal quantization and ring quadrature across 96 RMS triplets and 48 comparisons.
+
+When both bytes depend on the same thickness, the [exact count](JointBytes.md) gives a 15-bit code for the pair. Run `python normal-geometry/test_joint_bytes.py` to check all witnesses and ranks against a second count.
