@@ -279,6 +279,7 @@ def main():
         execute(work, 'scope/test_margins.py')
         execute(work, 'scope/test_composition.py')
         execute(work, 'scope/test_quantized.py')
+        execute(work, 'scope/test_scalar_bound.py')
         execute(work, 'scope/test_reduced.py')
         execute(work, 'scope/reduced.py')
         execute(work, 'penalties/verify.py', report='penalties/results.txt')

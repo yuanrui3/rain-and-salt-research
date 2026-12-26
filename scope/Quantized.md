@@ -28,4 +28,4 @@ The same zero conventions apply. This is the least squared factor when each cell
 
 For the (0, 1, 0) example, set all four direct inputs to 1/2 and all weights to 1/4. The first squared factor is 256. The exact factor is 128. Changing m outputs costs at least m/64 and the contrast magnitude cannot exceed min(m, 2). Taking the first and fourth inputs to 3/4 attains the maximum with m = 2.
 
-Run `python scope/test_quantized.py` for exact small examples. Four full bytes would require 256⁴ tuples by direct enumeration. The first bound needs only one scan per distinct anchor and decoder. Neither calculation estimates human visibility or accounts for changes in a second input such as predicted coverage.
+Run `python scope/test_quantized.py` for exact small examples. Four full bytes would require 256⁴ tuples by direct enumeration. A [scalar envelope calculation](Scalar.md) avoids this enumeration for roughness. The first bound needs only one scan per distinct anchor and decoder. Neither calculation estimates human visibility or accounts for changes in a second input such as predicted coverage.
