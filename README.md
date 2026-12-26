@@ -214,6 +214,9 @@ The [article checks](article/check.py) compare numerical claims with the release
 | Can the last direction explain a rise after traffic? | [Measured volumes and optimal offsets](pass-direction/Results.md) | `python pass-direction/study.py` |
 | Can nightly light choices preserve every material ranking with 95% probability? | [Lower bound on ranking reversals](moments/README.md) | `python moments/measure.py` |
 | Can a coverage match conceal action order? | [Spatial stamp and wash](footprint/README.md) | `python footprint/replay.py` |
+| What if only one branch can take another action? | [Separation horizons](contact/ActionProbeResults.md) · [Archive widths](contact/ActionCountResults.md) | `python contact/action_count_score.py` |
+| How do the labels fit into bytes? | [Encoder and storage costs](contact/ActionCodec.md) · [Sharing across sites](contact/SharedArchive.md) | `python contact/test_action_pack.py` |
+| Can two bytes preserve a nearly flat normal? | [Angular errors](contact/NormalCellsResults.md) · [Two-channel results](contact/TwoChannelResults.md) · [Constant component](contact/ConstantZ.md) | `python contact/test_constant_z.py` |
 | Can a simulated indentation outlast its display record? | [Isolated contact pilot](contact/PilotPlan.md) | [Results from nonpublic logs](contact/PilotResults.md) |
 | Can sparse readings distinguish unloading from release? | [Results from nonpublic logs](contact/SamplingResults.md) · [Sampling protocol](contact/SamplingPlan.md) · [Counting clock phases](contact/Aliasing.md) | `python contact/test_sampling.py` |
 | Can the film disappear in only one branch? | [Contact and omission at a fixed wash time](contact/README.md) | `python contact/compare.py` |

@@ -437,6 +437,8 @@ With no further shared step, allowing a final action on one branch increased the
 
 The [reference encoder](contact/ActionCodec.md) assigns consecutive integers to response classes. Decoding recovers a representative map that answers the permitted queries. It can give the wrong answer after an additional step beyond the agreed horizon. The distinction also matters for storage. At eight-bit neural site 0, packing eight 22-bit terminal records together saves one byte over eight unrestricted 23-bit maps. Storing each separately saves nothing. This comparison excludes index memory and assumes the table is already available.
 
+The [number of sites](contact/SharedArchive.md) alone does not determine archive size. If all sites receive identical clipped updates, one full transfer suffices even when the sites use different observation tables. If each site can independently realize every history, the joint class count is the product of the individual counts. A local action can invalidate the common transfer even when all sites experience the same weather.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

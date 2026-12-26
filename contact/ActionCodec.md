@@ -24,3 +24,5 @@ For m records sharing an index, the payload uses ceil(m × width / 8) bytes. Com
 The implementation rebuilds the index from the table, so no index bytes are written. For cap N it retains N symbol entries, N prior lengths, N+1 offsets, N+1 state labels and up to N+1 representative indices in addition to the table. That is at most 5N+3 entries. Python object overhead, initialization time and working memory are outside the byte calculation. At a 23-bit action width there is no payload advantage over unrestricted maps.
 
 Run `python contact/test_action_pack.py` to compare against integer packing, reject malformed records and replay queries with an independently rebuilt index.
+
+For a collection of sites see [shared and independent updates](SharedArchive.md) and the [comparison protocol](SharedArchivePlan.md).

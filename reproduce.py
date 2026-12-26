@@ -818,6 +818,7 @@ def main():
         execute(work, 'contact/action_count_audit.py')
         execute(work, 'contact/test_action_codec.py')
         execute(work, 'contact/test_action_pack.py')
+        execute(work, 'contact/test_shared_archive.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')
