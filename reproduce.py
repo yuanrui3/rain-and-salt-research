@@ -573,6 +573,8 @@ def main():
         execute(work, 'normal-geometry/test_radius_score.py')
         execute(work, 'normal-geometry/radius_score.py', report='normal-geometry/RadiusResults.md')
         execute(work, 'heat-replay/test_partition.py')
+        execute(work, 'heat-replay/test_bounds.py')
+        execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')
         execute(work, 'normal-geometry/repeat_save_score.py', report='normal-geometry/RepeatSaveResults.md')
