@@ -9,3 +9,5 @@ Consider a history map f. Test adjacent starting states (i+1,i) after the thresh
 The exact number of classes is consequently the [continued state count](ContrastWindow.md), 1 + Σ k² for k from 1 to N, even for a binary observation with only one transition. A constant table instead needs one class. With N = 255 the two cases require 23 and zero fixed-width bits. This assumes arbitrary continuations of unbounded length, unknown starting pairs, identical updates and exact output differences. A bounded forecast horizon or an observation tolerance would change the available tests.
 
 Run `python contact/test_shaded_continuation.py` for invented binary observations. The test enumerates all reachable maps from unit steps, then compares the signatures above with a direct search using every reachable continuation on small chains.
+
+For a bounded number of additional unit changes, the [finite horizon calculation](Horizon.md) distinguishes the first step requiring 23 bits from the first step that separates every nonconstant map.

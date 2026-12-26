@@ -796,6 +796,8 @@ def main():
         execute(work, 'contact/shaded_score.py', report='contact/ShadedResults.md')
         execute(work, 'contact/test_shaded_report.py')
         execute(work, 'contact/test_shaded_continuation.py')
+        execute(work, 'contact/test_horizon.py')
+        execute(work, 'contact/test_horizon_score.py')
         execute(work, 'contact/test_resolution.py')
         execute(work, 'contact/test_status_sets.py')
         execute(work, 'contact/test_rounded_archive.py')
