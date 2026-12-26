@@ -147,7 +147,7 @@ def compare_lines(actual, expected, name):
                 'contact/OffsetPhaseResults.md','contact/offset_phase.svg',
                 'contact/OffsetLightResults.md','contact/OffsetSlopeResults.md',
                 'contact/OffsetFilterResults.md','contact/offset_filter.svg',
-                'normal-geometry/StorageResults.md') and actual != expected:
+                'normal-geometry/StorageResults.md','normal-geometry/StateReplayResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -519,6 +519,9 @@ def main():
         execute(work, 'normal-geometry/test_storage_score.py')
         execute(work, 'normal-geometry/storage_score.py', report='normal-geometry/StorageResults.md')
         execute(work, 'normal-geometry/storage_audit.py')
+        execute(work, 'normal-geometry/test_state_replay_score.py')
+        execute(work, 'normal-geometry/state_replay_score.py', report='normal-geometry/StateReplayResults.md')
+        execute(work, 'normal-geometry/state_replay_audit.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')

@@ -52,3 +52,7 @@ The [storm results](StorageResults.md) failed the joint criterion. The two-byte 
 Run `python normal-geometry/storage_score.py` for the tables and `python normal-geometry/storage_audit.py` for independent decimal rounding and three-lamp integration. The audit checks 48 rows, 24 comparisons and 12 word counts.
 
 The [material input replay protocol](StateReplayPlan.md) asks how much schedule drift survives when a fixed decoder regenerates normals and roughness from frost and reference coverage.
+
+The [replay results](StateReplayResults.md) show why the target precision matters. With byte frost, rounding coverage preserved the drift comparison. With continuous frost, both two-byte records lost accuracy even though they preserved the full-group ranking. The three-byte control also preserved the ranking after removing pair 30.
+
+Run `python normal-geometry/state_replay_score.py` for the tables and `python normal-geometry/state_replay_audit.py` for separate decimal quantization and ring quadrature across 96 RMS triplets and 48 comparisons.
