@@ -4,6 +4,8 @@ A two-byte cell can [reserve 45,247 values for liquid heat](../normal-geometry/H
 
 The [protocol](Plan.md) measures errors after one save over a continuous interval of initial heat. It keeps all 721 observations. The input trace counts apply to a synthetic pond with zero initial rime. The neural decoder uses the same 16 registered sites for every time and heat. The analysis uses no engine data, new fitting or perceptual threshold.
 
+[Saving before the weather is known](../forecast-branch/README.md) extends the question to three possible forecasts.
+
 ## Reusable interfaces
 
 All dependencies are in the sibling `normal-geometry` directory. Put it on the Python search path for these imports. The planned implementation can stream changes rather than retaining full trajectories for every heat.

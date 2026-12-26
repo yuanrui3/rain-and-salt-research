@@ -582,6 +582,7 @@ def main():
         execute(work, 'heat-replay/test_mean_check.py')
         execute(work, 'heat-replay/score_heat.py', report='heat-replay/Results.md')
         execute(work, 'heat-replay/check_results.py')
+        execute(work, 'forecast-branch/test_cover.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')
