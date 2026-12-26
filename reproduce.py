@@ -875,6 +875,7 @@ def main():
         execute(work, 'staf/light_check.py')
         execute(work, 'staf/shared_site.py')
         execute(work, 'staf/active.py')
+        execute(work, 'staf/sensitivity.py')
         execute(work, 'staf/test_two_visits.py')
         execute(work, 'staf/test_three_visits.py')
         execute(work, 'staf/visit_figure.py', report='staf/visits.svg')
