@@ -30,6 +30,8 @@ Three questions lead to different storage decisions.
 
 ![At 20 seconds the maximum grouped count is 43,539 and the raw count is 47,842, on opposite sides of the 45,247-code budget.](cadence.svg)
 
+**What if we allow one timestamp to differ?** A [forecast-specific table](RadiusResults.md) needs only 28,916 grouped records to preserve at least 720 of 721 observations for every initial heat. It can assign each group of three consecutive sequences to the middle sequence. The table itself costs extra space, and one mismatch could still be noticeable.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.
