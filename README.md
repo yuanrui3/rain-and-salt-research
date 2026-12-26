@@ -52,6 +52,8 @@ python reproduce.py
 
 The [runner](reproduce.py) verifies the manifest, refits both models in a temporary directory, checks the resulting arrays, and compares experiment outputs to the reference reports. It leaves the checkout unchanged. A successful run ends with `All CPU checks passed.` For a quick file integrity check, run `python reproduce.py --verify-only`.
 
+The [data notes](DATA.md#generated-tasks) distinguish public replays from checks of published summaries. The isolated contact pilot and its sparse sampling analysis use nonpublic logs. The runner tests the sampling rules on invented traces and checks the paper against the pilot summary. It cannot regenerate the pilot measurements.
+
 The [article checks](article/check.py) compare numerical claims with the released records, including the weather and action contrasts, frost rounding, lighting and registration bounds. The [fault tests](article/test_check.py) change one claim or input record at a time and require a rejection for the expected reason. Separate tests check the [snow comparisons](centroid/test_claims.py), [recovery tables](site-link/test_tables.py) and [shift figure](shift/test_report.py). These tests protect the reported numbers. Scientific interpretation requires separate review.
 
 [What the interaction misses](article/Action.md) uses the two weather orders to measure how much shared error disappears in subtraction. The [reproduction](article/test_action.py) compares the calculation from published means with direct paired predictions.

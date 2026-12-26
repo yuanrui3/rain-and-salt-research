@@ -132,6 +132,13 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-14, 0.
     if name in ('hodge/rank.txt','hodge/swap.txt'):
         atol, rtol = 1e-17, 0.
+    if name in ('materials/CrossResults.md', 'contact/CohortResults.md'):
+        atol, rtol = 1.01e-12, 0.
+    if name == 'coverage/SwitchResults.md':
+        # This table prints differences in millionths.
+        atol, rtol = 1.01e-6, 0.
+    if name == 'coverage/PairResults.md' and actual != expected:
+        raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
     if name == 'offset-sweep/binary.txt':
@@ -1214,6 +1221,7 @@ def main():
         execute(work, 'article/test_check.py')
         execute(work, 'article/test_appendices.py')
         execute(work, 'article/test_pair_text.py')
+        execute(work, 'article/test_report_precision.py')
         execute(work, 'article/test_observations.py')
         execute(work, 'article/test_revisit.py')
         execute(work, 'article/test_summaries.py')
