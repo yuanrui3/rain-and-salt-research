@@ -453,6 +453,8 @@ After eight-bit storage, the neural stamp contrast changed in both channels at [
 
 The majority result depended on the rounding convention. We varied a single threshold t in floor(u + t) for every unrounded byte value u, using the same t across both event orders. The neural criterion held in both orders over [4.91% of the unit interval](contact/OffsetPhaseResults.md), far below the planned 90%. The analytic material passed over about 10% and the linear control over none. These fractions measure sensitivity to threshold placement. They do not estimate the frequency of an effect on real devices.
 
+How much does rounding affect the light reflected from the stamp? We measured the change in diffuse stamp contrast caused by the common depth offset, averaging squared responses over 73 sites and lamp directions within 45° of vertical. With continuous neural normals, the RMS change was 0.000749 with stamping first and 0.000966 with washing first. Storing each normal component in one byte introduced [RMS errors of 0.002453 and 0.002434](contact/OffsetLightResults.md), respectively. The error exceeded the signal in both orders for the analytic material too. Both quantities vanished for the constant-normal control. This comparison measures a small change in contrast. It excludes specular light and does not establish visibility.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

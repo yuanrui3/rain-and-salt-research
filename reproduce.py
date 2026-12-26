@@ -144,7 +144,8 @@ def compare_lines(actual, expected, name):
                 'contact/ActionProbeResults.md','contact/ActionCountResults.md',
                 'contact/SharedArchiveResults.md','contact/WashTransferResults.md',
                 'contact/OffsetMaterialResults.md','contact/OffsetCodesResults.md',
-                'contact/OffsetPhaseResults.md','contact/offset_phase.svg') and actual != expected:
+                'contact/OffsetPhaseResults.md','contact/offset_phase.svg',
+                'contact/OffsetLightResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -847,6 +848,9 @@ def main():
         execute(work, 'contact/offset_phase_score.py', report='contact/OffsetPhaseResults.md')
         execute(work, 'contact/offset_phase_figure.py', report='contact/offset_phase.svg')
         execute(work, 'contact/test_offset_light.py')
+        execute(work, 'contact/test_offset_light_score.py')
+        execute(work, 'contact/offset_light_score.py', report='contact/OffsetLightResults.md')
+        execute(work, 'contact/audit_offset_light.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')
