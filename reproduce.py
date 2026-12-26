@@ -142,7 +142,7 @@ def compare_lines(actual, expected, name):
                 'contact/HorizonResults.md','contact/JointResults.md',
                 'contact/NormalCellsResults.md','contact/TwoChannelResults.md',
                 'contact/ActionProbeResults.md','contact/ActionCountResults.md',
-                'contact/SharedArchiveResults.md') and actual != expected:
+                'contact/SharedArchiveResults.md','contact/WashTransferResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -827,6 +827,10 @@ def main():
         execute(work, 'contact/test_sparse_sites.py')
         execute(work, 'contact/test_sparse_codec.py')
         execute(work, 'contact/test_wash_transfer.py')
+        execute(work, 'contact/test_wash_transfer_score.py')
+        execute(work, 'contact/wash_transfer_score.py', report='contact/WashTransferResults.md')
+        execute(work, 'contact/wash_transfer_audit.py')
+        execute(work, 'contact/test_wash_failure.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')

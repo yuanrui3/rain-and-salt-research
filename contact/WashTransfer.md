@@ -13,3 +13,5 @@ For cap 255, any nontrivial spacing is at most 254. The exponent of a power of t
 Floor halving is exact for an even input in the chosen integer units. It loses half a unit for an odd input relative to real division. Multiple washes can introduce rounding even if the original input was even. Never infer exact agreement with a continuous simulator from closure of the integer algebra.
 
 Run `python contact/test_wash_transfer.py` to check reachable functions and all ordered compositions on small chains.
+
+The [synthetic replay](WashTransferResults.md) failed the full depth check. The [diagnostic](WashTransferFailure.md) explains why the stamp contrast missed the discrepancy.

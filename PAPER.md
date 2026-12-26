@@ -445,6 +445,8 @@ For unrestricted resumption, a shared transfer with one exceptional site among 1
 
 A wash that halves the film can introduce plateaus between successive unit increases. For clipped integer additions and floor halving, the [composed transfer](contact/WashTransfer.md) has equally spaced unit jumps. Storing the lowest value, first jump, number of jumps and spacing exponent takes at most 27 bits at cap 255. We checked 170,914 ordered compositions through cap eight. Exact integer composition still loses half a unit relative to real division when the wash input is odd.
 
+The [archive replay](contact/WashTransferResults.md) matched all 31,824 vector depth checks but failed the requirement to match every reference. At seven seconds, one second before drying started, the original scalar helper added 0.0625 mm to both branches at every site. Its original evaluation began at eight seconds. The extension to seven seconds produced [884 depth mismatches](contact/WashTransferFailure.md) that canceled in the signed stamp contrast. Checking both absolute depths exposed the error.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |
