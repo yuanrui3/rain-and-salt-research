@@ -26,6 +26,10 @@ Three questions lead to different storage decisions.
 
 **What if we ignore input changes that leave the same material?** [Grouping equivalent inputs](EffectiveTraceResults.md) reduced the count to 86,748 sequences. Both implementations distinguished every remaining representative numerically. Exact storage still needs 17 bits for this fixed forecast.
 
+**What if we only look every 20 seconds?** With the [observation schedule](CadenceResults.md) fixed in advance, the grouped sequences fit the liquid allocation at either offset. The original bytes still needed more records. If the player can visit at either offset without deciding beforehand, both sets of observations must survive together.
+
+![At 20 seconds the maximum grouped count is 43,539 and the raw count is 47,842, on opposite sides of the 45,247-code budget.](cadence.svg)
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.

@@ -29,10 +29,10 @@ def check(paper,baseline,material,continuous,heat,trace):
     (a,n),(b,m) = both
     assert f'at {a:,} seconds under continuous dynamics and {b:,} seconds under ten-second stepping' in paper
     assert f'at {n} and {m} of the 721 observations' in paper
-    for channel,label in [('Normal','normal chord'),('Roughness','roughness')]:
+    for channel,label in [('Normal','Normal chord'),('Roughness','Roughness')]:
         r = one(late,['Exact','Byte',channel],7)
         assert abs(D(r[3])-2*D(r[4]))<=D('0.000000002')
-        assert f'{D(r[4]):.6f} RMS {label} error' in paper
+        assert f'{label} error across 16 registered sites is at least {D(r[4]):.6f} RMS' in paper
     def percentage(policy):
         r = one(rows(continuous),['10',policy],7)
         assert abs(D(r[2])+D(r[3])-D(r[4]))<=D('0.000000002')
