@@ -20,6 +20,8 @@ This is an information limit under a specified error measure. It says nothing ab
 
 Run `python forecast-branch/score.py` to reproduce the tables and `python forecast-branch/check_results.py` to check the reported comparisons.
 
+The [finite table protocol](../finite-save/README.md) tests whether rounding the stored boundaries or representative heats breaks the guarantee.
+
 ## Interfaces
 
 Use discrete changes along the initial heat axis. A transition records a nonempty set of (forecast index, observation index) pairs. Indices 0, 1 and 2 refer to air temperatures −2, −3 and −4 °C. Time indices range from 0 to 720. The number of possible joint paths is the transition count plus one. If many events occur at one heat, they form one transition. No material symbol returns to a previous value at the same coordinate after a change.
