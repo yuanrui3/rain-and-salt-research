@@ -66,6 +66,8 @@ Three questions lead to different storage decisions.
 
 **Can the player change the heat after loading?** A shared table fits both choices with two bytes per saved cell. On the original 2,218 intervals, the separate and paired tests found 1,690 and 24,968 violating combinations of interval and key, respectively. The [paired test](../heat-action/Results.md) counts changes in the two outcomes together. A violation can leave their visible difference unchanged. The test covers one pulse immediately after loading.
 
+**Do more choices always cost more per block?** The original and separate-action tables both fit 32 ranks in 58 bytes with fixed widths. The paired-action table needs 60. A [byte accounting and prefix code](../heat-action/ActionBlocks.md) separates shared costs from per-block costs and explains why the shortest individual phase codes can conflict. For 1,048,576 cells in the separate-action layout, [indexing the variable widths](../heat-action/IndexedActions.md) costs 4,862 bytes. The index pays for itself only if enough blocks contain exclusively liquid cells.
+
 The [first failing interval](../heat-action/FirstChanges.md) shows how the two tests differ. At one observation time, the pulsed and unmodified trajectories take turns changing their material inputs.
 
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
