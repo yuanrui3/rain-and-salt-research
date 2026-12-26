@@ -39,7 +39,11 @@ Each row compares the predicted change between branches to the change in an anal
 
 The [fitted table](../lookup/README.md) had lower errors than the network here. It exploits knowledge of the analytic material family. The base envelope has flat normals and varying roughness. Omitting contact also predicted zero normal change, which explains the matching normal errors. When the model drops contact, the positive mask on the stamped branch alone cannot restore thickness because the external multiplier is mask times film amount.
 
-On the same 19 affected sites carrying film in both branches at both 8 and 10 seconds, neural roughness response error fell from 0.000648 to 0.000504 and normal response error from 0.001219 to 0.000915. The shared set has no continuation to the 12-second measurement. The report marks unavailable comparisons as `NA`. A [follow-up protocol](Cohort.md) separates the effect of changing membership from changes at fixed sites.
+On the same 19 affected sites carrying film in both branches at both 8 and 10 seconds, neural roughness response error fell from 0.000648 to 0.000504 and normal response error from 0.001219 to 0.000915. The shared set has no continuation to the 12-second measurement. The report marks unavailable comparisons as `NA`.
+
+The [follow-up](CohortResults.md) found a reversal in **seven of ten method and channel combinations**. Their errors rose when measured on the jointly wet sites at each time, yet fell when measured on either fixed set of sites. Both fixed sets gave the same direction in all ten comparisons. Under all three scoring rules, normal error fell for the network with its internal input fixed and rose for the base and omitted-action controls.
+
+For example, on the 56 sites still jointly wet at 10 s, the network’s mean normal error fell by 0.000103. Restricting the earlier measurement from 119 sites to those same 56 raised the earlier mean by 0.000121. Together these give the apparent increase of 0.000018. The [protocol](Cohort.md) specifies both ways to split the change. These ten summaries share the same replay and cannot estimate how often this happens elsewhere.
 
 ## Checks and scope
 

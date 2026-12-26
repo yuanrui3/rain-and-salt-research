@@ -753,6 +753,8 @@ def main():
         execute(work, 'contact/test_sampling.py')
         execute(work, 'contact/test_clocks.py')
         execute(work, 'contact/test_cohort.py')
+        execute(work, 'contact/cohort_score.py', report='contact/CohortResults.md')
+        execute(work, 'contact/cohort_audit.py')
         execute(work, 'contact/test_aliasing.py')
         execute(work, 'contact/test_resolution.py')
         execute(work, 'contact/test_status_sets.py')
