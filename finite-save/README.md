@@ -2,6 +2,8 @@
 
 A [two-byte pond save](../forecast-branch/Results.md) can restore a single representative heat for three possible forecasts and guarantee at most two mismatched material observations in each forecast. The construction assumes exact table entries. The [protocol](Plan.md) asks what happens when endpoints or restored heats must be stored at a fixed precision.
 
+The separate [grid design study](../grid-cover/README.md) asks whether choosing representable values from the start changes the minimum record count.
+
 ## Why a very small movement can matter
 
 Consider six paths in increasing initial heat. At each of five boundaries, a different observation changes once. A code restoring path 1 covers paths 0 through 2 with at most one mismatch. A second code restoring path 4 covers paths 3 through 5. Place the boundary between the records at heat 0.49, exactly where path 2 changes to path 3.
