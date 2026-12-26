@@ -44,3 +44,5 @@ Thus the transported arc distance A satisfies C ≤ A ≤ M C. Together with the
 These inequalities do not guarantee agreement of the two rankings. In particular a large allowance for one predictor can dominate the gap between two fixed-frame scores.
 
 Run `python normal-geometry/test_bounds.py` for constructed cases only. No prediction files are read. This is a geometric sensitivity check and makes no claim to a new transport algorithm.
+
+The [storage protocol](StoragePlan.md) tests whether two-byte normal encodings preserve the schedule ranking and the magnitude of the diffuse response on the original storms.

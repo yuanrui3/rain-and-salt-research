@@ -513,6 +513,7 @@ def main():
         execute(work, 'normal-geometry/test_local_report.py')
         execute(work, 'normal-geometry/fixed_figure.py', report='normal-geometry/fixed.svg')
         execute(work, 'normal-geometry/test_fixed_report.py')
+        execute(work, 'normal-geometry/test_storage.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')
