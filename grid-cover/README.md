@@ -2,6 +2,37 @@
 
 The [rounding study](../finite-save/Plan.md) fixes the blocks before rounding. Here the available endpoints and reconstructed heats constrain the design from the start. We want to distinguish three possible failures. The storage grid may be too coarse for even one interval. The minimum number of records may exceed the available budget. Or a usable design may exist even when rounding another design loses its guarantee.
 
+## A smaller table can give a stronger guarantee
+
+**Choosing a 32-bit table directly restored the two-observation guarantee.** Simply rounding the earlier table to 48 bits per entry still allowed a third observation to differ. The optimized table uses 80,818 fewer bytes, about 25% less shared storage. Both designs use two bytes per liquid cell. Neither figure includes search code or alignment.
+
+| Design | Records | Shared table bytes | Worst mismatches out of 721 |
+|---|---:|---:|---:|
+| Rounded, 32 bits | 27,217 | 217,732 | 3 |
+| Rounded, 48 bits | 27,217 | 326,598 | 3 |
+| Designed on grid, 32 bits | 30,723 | 245,780 | 2 |
+| Designed on grid, 48 bits | 30,723 | 368,670 | 2 |
+
+The 32-bit design uses more records than the rounded 32-bit table. What it buys is a worst-case guarantee over every initial heat under three constant forecasts. The guarantee concerns changes in material inputs. The [rounding study](../finite-save/Results.md) found that the third mismatch at 48 bits was confined to a tiny range. The table comparison establishes no perceptual benefit.
+
+The unrestricted optimum was 27,217 records. The edge constraint below raises it by 3,506 records whenever no transition coincides with a grid point. This explains the entire increase at 32 and 48 bits. Ten paths contain no grid point at 32 bits, yet the design still reaches that lower bound.
+
+[Full counts and certificates](Results.md) · [Frozen protocol](Plan.md) · [Scoring code](evaluate_grid.py)
+
+The [shading protocol](../shading-floor/README.md) separately tests what the grid implies for normal and roughness errors.
+
+## One cell that defeats a 24-bit table
+
+With grid denominator 16,777,215, cell 36,504 contains all heats strictly above 36,503/16,777,215 through 36,504/16,777,215 inclusive. Under the −3 °C forecast, [direct replay](test_witness.py) of the two endpoints gives different material symbols at 1,670, 4,140 and 6,410 seconds. The earlier endpoint has the same trace as inputs just inside the cell because no cut falls exactly on a grid point.
+
+There is no available reconstruction strictly between the endpoints. Any grid point at or below the earlier endpoint misses at least those three observations at the upper end. Any point at or above the upper endpoint misses at least those three just inside the lower end. Moving farther away cannot undo a symbol change in this monotone model. Even an unlimited number of records cannot cure this particular failure without changing the grid or the rules.
+
+## Additional checks after scoring
+
+The three distinct blocked cells were replayed at 90-digit precision. For each feasible design the [storage check](storage_check.py) writes all internal upper endpoints, then all reconstructed heats as unsigned little-endian words. A separate reader recovers the records and checks the first and last grid cells assigned to each. The last endpoint is implicit. For the 32-bit radius-two design we also compare the recovered representative with both ends of every block under all three forecasts. Endpoint checks suffice because the symbols are monotone and there are no exact grid coincidences.
+
+Run `python grid-cover/evaluate_grid.py` to regenerate the [report](Results.md), `python grid-cover/check_grid.py` to verify its tables and `python grid-cover/test_witness.py` for the additional direct checks. All widths refer to unsigned integer grids, including the endpoints 0 and 1. The input before selection is an exact real number. A floating-point implementation would need its own rounding analysis.
+
 ## Elementary cells
 
 Let M be a positive integer. A table can store each endpoint and reconstruction as q/M with 0 ≤ q ≤ M. Its first endpoint at or above the input selects the record. The encoder can never distinguish two inputs inside the same elementary cell. Cell 0 is {0}. Cell k, for k from 1 to M, is ((k−1)/M,k/M]. The special cell at zero lets a table use zero as the first endpoint without losing that record.

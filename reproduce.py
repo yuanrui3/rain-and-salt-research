@@ -157,7 +157,7 @@ def compare_lines(actual, expected, name):
                 'normal-geometry/CadenceResults.md','normal-geometry/cadence.svg',
                 'normal-geometry/RadiusResults.md','heat-replay/Results.md',
                 'forecast-branch/Results.md','finite-save/Results.md',
-                'finite-save/rounding.svg') and actual != expected:
+                'finite-save/rounding.svg','grid-cover/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -613,6 +613,18 @@ def main():
         execute(work, 'grid-cover/test_construct.py')
         execute(work, 'grid-cover/test_precision.py')
         execute(work, 'grid-cover/test_edge_cover.py')
+        execute(work, 'grid-cover/test_check_grid.py')
+        execute(work, 'grid-cover/test_grid_report.py')
+        execute(work, 'grid-cover/test_solve.py')
+        execute(work, 'grid-cover/test_storage_check.py')
+        execute(work, 'grid-cover/test_text.py')
+        execute(work, 'grid-cover/test_witness.py')
+        execute(work, 'grid-cover/evaluate_grid.py', report='grid-cover/Results.md')
+        execute(work, 'grid-cover/check_grid.py')
+        execute(work, 'shading-floor/test_bounds.py')
+        execute(work, 'shading-floor/test_floor.py')
+        execute(work, 'shading-floor/test_audit_floor.py')
+        execute(work, 'shading-floor/test_extrema.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')

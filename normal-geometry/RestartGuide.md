@@ -38,6 +38,8 @@ Three questions lead to different storage decisions.
 
 **Does that guarantee survive a finite lookup table?** [Rounding the table](../finite-save/README.md) to 48 bits per entry let a third difference appear over a tiny range of starting heats. The lookup boundary determined which record was restored there. Rounding only the reconstructed heats to the same precision kept the original guarantee. The largest shading errors were unchanged to the reported precision.
 
+**Can the table be designed for its actual storage precision?** Yes. The [grid-constrained construction](../grid-cover/README.md) met the two-observation guarantee with a 245,780-byte shared table and two bytes per cell. Rounding the old table to 48 bits per entry used 326,598 bytes and missed the guarantee. Both designs assume the input heat is available exactly when selecting a record.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.
