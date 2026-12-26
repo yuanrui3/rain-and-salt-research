@@ -786,6 +786,7 @@ def main():
         execute(work, 'contact/cohort_score.py', report='contact/CohortResults.md')
         execute(work, 'contact/cohort_audit.py')
         execute(work, 'contact/test_aliasing.py')
+        execute(work, 'contact/test_window_summary.py')
         execute(work, 'contact/test_resolution.py')
         execute(work, 'contact/test_status_sets.py')
         execute(work, 'contact/test_rounded_archive.py')

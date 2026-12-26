@@ -20,3 +20,5 @@ At 12 s, the full sum still measured 252 units. The jointly wet set was empty, s
 Keep the original site coordinates through the skip. At each return time, compare the action and omission at every site, including sites that have dried. Report the physical difference, the material difference and the number of sites visible in both views separately. If no sites remain in view together, mark the image comparison unavailable. Record eviction, camera selection and loss of physical response each need their own timestamp.
 
 The [film replay](results.txt) is reproducible from synthetic inputs. The contact pilot used nonpublic logs. Its reported checks cover solver contact and a separate deformation state. They do not establish that a production game changes the terrain on impact.
+
+If every solver tick is available before storage, a [summary of consecutive windows](Windows.md) preserves the load endpoints, loaded count, interruption count and sustained clearance tick. This requires a separate stream for each run, object and site.
