@@ -441,6 +441,8 @@ The [number of sites](contact/SharedArchive.md) alone does not determine archive
 
 For the eight-bit neural roughness tables, each site's terminal query with the optional action fit in 22 bits or fewer. Together the 16 sites required [23 bits for 5,559,935 classes](contact/SharedArchiveResults.md). The only indistinguishable pair consisted of the [two constant maps to opposite endpoints](contact/SharedArchive.md#which-two-histories-remained-indistinguishable). One shared positive step before the action separated them. The base control still required only 21 bits with one shared step. These results assume one common transfer. Allowing independent histories across sites raises the eight-bit neural terminal requirement to 345 bits because many more inputs become possible.
 
+For unrestricted resumption, a shared transfer with one exceptional site among 16 needs [49 bits](contact/SparseSites.md) including its location. Two successive windows can each satisfy this limit while their composition violates it. In a [constructed example](contact/SparseCodec.md), the encoder switched to independent transfers and preserved all 4,096 site and starting-state combinations. A later saturation step restored sharing. With a format tag and byte alignment the two formats take seven and 45 bytes per record. We have no estimate of how often either format would apply in a game.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

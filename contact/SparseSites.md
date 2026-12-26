@@ -13,3 +13,5 @@ Every tuple is distinguishable because a reader can select a differing site and 
 The strict majority condition matters. With two sites and one exception, either entry of a mismatched pair could be called the common map. The formula would double count those pairs. A second limitation is physical feasibility. If a local disturbance can change only one particular update, some of the alternatives counted above may be impossible. The count is then an upper bound. It cannot establish that real sites follow a shared trajectory or that a small exception limit suffices.
 
 For 16 sites and cap 255 there are 5,559,936 possible transfers. One common map requires 23 bits. Allowing up to one exception raises the requirement to 49 bits, and two raise it to 75 bits. Independent unrestricted transfers require 359 bits when ranked jointly. These fixed widths already account for the choice of exceptional sites. They exclude initial conditions and index construction. Run `python contact/test_sparse_sites.py` to check the arithmetic and enumerate smaller examples.
+
+The [encoder and fallback](SparseCodec.md) show why the exception limit can fail when two time windows are combined.

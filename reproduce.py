@@ -825,6 +825,7 @@ def main():
         execute(work, 'contact/shared_archive_audit.py')
         execute(work, 'contact/test_shared_endpoints.py')
         execute(work, 'contact/test_sparse_sites.py')
+        execute(work, 'contact/test_sparse_codec.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')
