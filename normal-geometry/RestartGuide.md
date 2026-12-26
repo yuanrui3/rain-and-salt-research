@@ -1,0 +1,29 @@
+# What should a pond remember when you leave?
+
+Two ponds look identical at the save. One spent an hour at 3 °C and then an hour at 8 °C. The other experienced the same temperatures in reverse. Both are liquid. Both now face two hours at −3 °C. Saving the same appearance for both ponds loses a fact that matters when the player returns. The pond that warmed last still holds more heat.
+
+![A coverage byte first appears after 63 minutes for the pond warmed last and 51 minutes for the other. Resetting stored heat to zero gives 3 minutes 10 seconds.](restart.svg)
+
+## From the first ice to a change in shading
+
+The table follows the [continuous simulation](RestartResults.md) every ten seconds. Times are minutes and seconds after the save. The last column requires both a positive coverage mask and a positive frost byte. Until then the [registered material](RestartMaterialResults.md) returns its base surface.
+
+| First warm hour | First ice | First coverage byte | Positive mask | Active byte material |
+|---|---:|---:|---:|---:|
+| 3 °C | 59:50 | 63:00 | 74:40 | 78:50 |
+| 8 °C | 47:50 | 51:00 | 62:50 | 66:50 |
+| Heat reset to zero | 0:10 | 3:10 | 15:00 | 19:00 |
+
+A viewer returning after 70 minutes would encounter one active material and one base surface in this simulation. We have measured a numerical difference in the normals and roughness. Whether a viewer could tell the two apart would depend on the lighting, camera and display.
+
+## How much information is enough?
+
+Three questions lead to different storage decisions.
+
+* **When will coverage first register?** With a fixed future and observation clock, [aligning bins to the sampling grid](AlignedClock.md) can preserve the exact observation index. A weather change can invalidate this prediction.
+* **Can two bytes reproduce the two example histories closely?** Yes for the tested material. [Saving liquid heat](HeatMaterialResults.md) in the spare codes changed the byte-frost output above the numerical threshold at one of 1,442 observations. The decoder, geometry and shared parameters are outside the two-byte record.
+* **Can two bytes preserve every sampled input exactly?** No for the full initial heat interval. There are [95,333 distinct sequences](TraceCapacityResults.md) of coverage and frost bytes under this single forecast. A fixed two-byte record has 65,536 patterns. Even assigning all of them to liquid would leave some sequences indistinguishable.
+
+One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
+
+This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.

@@ -557,6 +557,8 @@ def main():
         execute(work, 'normal-geometry/test_trace_capacity_score.py')
         execute(work, 'normal-geometry/trace_capacity_score.py', report='normal-geometry/TraceCapacityResults.md')
         execute(work, 'normal-geometry/check_restart_claims.py')
+        execute(work, 'normal-geometry/test_restart_guide.py')
+        execute(work, 'normal-geometry/test_effective_trace.py')
         execute(work, 'normal-geometry/repeat_save_score.py', report='normal-geometry/RepeatSaveResults.md')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')

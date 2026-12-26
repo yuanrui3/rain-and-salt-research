@@ -12,6 +12,8 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 **[Short paper · When a steadier ice prediction yields less stable shading](article/ShortPaper.md)** follows the effect of weather order from a pond simulation to roughness and surface normals. It includes the failed comparison with the physical solver and the sensitivity to training folds.
 
+[What should a pond remember when you leave?](normal-geometry/RestartGuide.md) follows two identical-looking saves through two hours of cooling and explains when two bytes are enough.
+
 ## What we found
 
 **One bit for weather order helped more than finer frost bins.** In a [five-bit comparison](forecast/README.md), saving which event happened first reduced error in the predicted response to idling with defrost by 61.8% relative to uniform bins. Adaptive bins reduced it by 3.9%. We excluded each night from its own fit within the 512 simulated training pairs.
