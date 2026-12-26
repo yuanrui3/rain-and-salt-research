@@ -4,6 +4,8 @@
 
 [Protocol fixed before scoring](https://github.com/yuanrui3/rain-and-salt-research/blob/97c0d20111eddafb56ce6c175a3b93b4857aad61/coverage/Plan.md) · [All scores](results.txt) · [Independent calculation](independent.py)
 
+A [pairwise comparison](PairPlan.md) asks whether individual storms preserve the ranking when the pooled result does.
+
 ## What changed?
 
 Earlier predictions used each history’s reference coverage under both schedules. Here each prediction supplies its own coverage, derived from its own ice thickness. We kept the same frost codes, weather histories and update schedules. The analytic reference stayed fixed. Drift measures how much moving an update changes the wet-first minus dry-first response at 16 registered sites. Each entry is RMS, with three normal components contributing one vector per site.
