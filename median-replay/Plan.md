@@ -1,0 +1,21 @@
+# One physical replay on the same partition as the display
+
+Freeze before evaluating this decoder on the pond. This question arose after seeing the [weighted display comparison](../return-risk/Results.md), in which the single-heat control also had a finer partition. The present comparison isolates the effect of choosing a single in-record history in the display design with 2,218 records and 2,217 interior boundaries.
+
+## Decision and population
+
+Use all 2,218 intervals from the sampled display, uniform real initial heat in [0,1], zero initial rime, the same three constant cooling forecasts with equal weights, 721 observations including zero, sixteen registered sites, canonical symbols and both original evaluators. Retain the two-byte liquid cell save and 8,868 shared boundary bytes. Decode each interval at its exact rational midpoint using denominator 2(2³²−1). Charge one replay per requested forecast. Do not store representatives or weights. Check that every midpoint lies inside its record. Use no information about the future branch in selecting that heat.
+
+For each channel separately ask whether returning the median has smaller pooled RMS than the equal display blend by more than 10⁻¹². Also compare against the 4-bit weighted display and the 30,723-record single-heat control at the same margin. These are accuracy comparisons only. Report all peak costs even if a mean improves. Include the unconstrained unit-normal or scalar prediction from the earlier Free row as a lower reference for each channel. Do not extend the theorem to the finer control.
+
+## Verification
+
+Rebuild and verify the sampled partition, canonical histories, cut enclosures and prior results. Each changed coordinate must switch exactly once inside its interval. Require its enclosure strictly to one side of the midpoint. If unresolved, retain the first ambiguous forecast, record and timestamp and make no decision. Check all midpoint symbols with direct forward replay, including unchanged times. Verify that every changed coordinate agrees with the unprojected 1-bit weight choice. Distinguish this comparison from the published 1-bit display after enforcing the peak constraint.
+
+For a switch with enclosed left probability p and squared target distance d² at one site, the in-record median risk is min(p,1−p)d². Integrate these contributions by record width across the full heat range. The maximum at this coordinate is d. Separately integrate the physical replay by the two substitution sweeps in the earlier study using the new partition and midpoint representatives. Require both sweeps to agree exactly on the total substituted lengths by ordered symbol pair. Require direct minority-length aggregation to agree with them as well. Average squared errors before taking roots. Compare both field evaluators within 10⁻¹² in RMS and peak. Treat any disagreement beyond tolerance as a failed check.
+
+As a check, accumulate the ambient mean loss p(1−p)d² for each site. Verify this is no greater than the median risk and at least half of it, allowing 10⁻¹⁴ numerical slack in squared losses. Recompute the earlier controls from unrounded values and require their printed RMS and peaks to agree with their published tables to 10⁻¹². Check the median RMS against √2 times Free, with 10⁻¹² slack. Require a total cut width below 10⁻¹⁵. Carry through the [earlier cut uncertainty bounds](../return-risk/Plan.md) for both sides before deciding. A switch moving within its bracket changes the integrated median squared loss by at most four times the bracket length for normals and once its length for roughness. Report unresolved decisions if either interval crosses the decision threshold.
+
+## Outputs and limits
+
+Report branch and pooled RMS and peak to twelve decimal places. Give the decision for each named comparison using the unrounded pooled values and enclosure limits. Report every failure. Run test_median.py and independent integration tests on invented examples first. Keep the original experimental reports unchanged. This evaluates an exact rational midpoint decoder, with no claim about rounding to engine precision, unseen actions, arbitrary return times, calibration on real weather or visible improvement.

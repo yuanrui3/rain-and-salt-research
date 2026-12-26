@@ -50,6 +50,8 @@ Three questions lead to different storage decisions.
 
 **Are extra weights worth storing?** One bit per changed observation improved both averages over equal weights. No tested width beat the single-heat table on average in either channel. Use the [two-history display](../return-risk/Results.md) when limiting the largest shading error matters most. Keep a single heat when a later action needs one consistent state.
 
+**Can we omit the stored weights?** Yes, on the certified observation grid. For four bits, grouping times by heat required 97,433 interior heats compared with 99,810 for a full grid. Including the 9,595,068 endpoint observations common to both methods, the total number of individual symbol evaluations fell by 20.2% at four bits and 83.9% at eight bits. These [query counts](../quantile-replay/Results.md) do not predict frame time. For a single restored state, the [median heat](../median-replay/README.md) needs only one replay and gives up the blended display’s peak guarantee.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.

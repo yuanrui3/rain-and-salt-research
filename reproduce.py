@@ -160,7 +160,8 @@ def compare_lines(actual, expected, name):
                 'finite-save/rounding.svg','grid-cover/Results.md',
                 'shading-floor/Results.md','endpoint-replay/Results.md',
                 'ordered-save/Results.md','free-clock/Results.md',
-                'return-risk/Results.md') and actual != expected:
+                'return-risk/Results.md',
+                'quantile-replay/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -700,6 +701,23 @@ def main():
         execute(work, 'quantile-replay/test_shared_draw.py')
         execute(work, 'quantile-replay/test_query_cost.py')
         execute(work, 'quantile-replay/test_reload_text.py')
+        execute(work, 'quantile-replay/test_query_records.py')
+        execute(work, 'quantile-replay/test_query_study.py')
+        execute(work, 'quantile-replay/test_stream_check.py')
+        execute(work, 'quantile-replay/test_query_report.py')
+        execute(work, 'quantile-replay/test_direct_query.py')
+        execute(work, 'quantile-replay/evaluate_queries.py', report='quantile-replay/Results.md')
+        execute(work, 'quantile-replay/check_query_report.py')
+        execute(work, 'median-replay/test_median.py')
+        execute(work, 'median-replay/test_minority.py')
+        execute(work, 'median-replay/test_audit_minorities.py')
+        execute(work, 'median-replay/test_normal_cost.py')
+        execute(work, 'median-replay/test_projection.py')
+        execute(work, 'median-replay/test_asymmetric.py')
+        execute(work, 'quantile-replay/test_query_text.py')
+        execute(work, 'quantile-replay/check_query_text.py')
+        execute(work, 'quantile-replay/test_tradeoff.py')
+        execute(work, 'quantile-replay/check_tradeoff.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')
