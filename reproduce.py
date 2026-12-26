@@ -1213,6 +1213,7 @@ def main():
         execute(work, 'article/check.py')
         execute(work, 'article/test_check.py')
         execute(work, 'article/test_appendices.py')
+        execute(work, 'article/test_pair_text.py')
         execute(work, 'article/test_observations.py')
         execute(work, 'article/test_revisit.py')
         execute(work, 'article/test_summaries.py')
