@@ -104,4 +104,23 @@ for control in ('main','coarse'):
         assert all(min(a,b)>100 for a,b in pairs)
 assert 'At 93% early updates it won all four' in paper
 assert 'every response at every mixture' in paper
+# The separate contact comparison uses one replay and two fixed site sets.
+film = rows('contact/results.txt')
+counts = {int(r[0]): int(r[4]) for r in film[2:11]}
+assert (counts[8], counts[10]) == (119, 56)
+assert f'fell from {counts[8]} to {counts[10]}' in paper
+methods = {'neural', 'table', 'frozen', 'base', 'omitted'}
+fields = {'roughness', 'normal'}
+values = {}
+for line in (root / 'contact/CohortResults.md').read_text().splitlines():
+    cells = [item.strip() for item in line.split('|')[1:-1]]
+    if len(cells) == 7 and cells[0] in methods:
+        key = tuple(cells[:2])
+        assert key not in values
+        values[key] = tuple(float(cells[j]) for j in (2, 3, 5))
+assert set(values) == {(m, f) for m in methods for f in fields}
+assert sum(change > 1e-12 and max(a, b) < -1e-12
+           for change, b, a in values.values()) == 7
+assert 'seven of ten comparisons across five methods and two material channels' in paper
+assert 'All ten comparisons share one replay' in paper
 print('PASS short paper tables, stages, deletions, folds and bends')

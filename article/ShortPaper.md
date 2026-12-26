@@ -90,6 +90,8 @@ We selected these bends using the inspected inputs to challenge a universal rank
 
 For a time skip, test the signed change between histories under each schedule, compare it to a shared reference and repeat the test after the actual material conversion. Keep the uncorrected solver in the comparison. In this experiment it was the strongest of those four options on thickness accuracy.
 
+A changing set of sites can reverse an error trend. In a [separate synthetic experiment](../contact/CohortResults.md), we compared a surface with a stamp against one without it. Between 8 and 10 seconds, the number of sites wet on both surfaces fell from 119 to 56. In seven of ten comparisons across five methods and two material channels, mean error in the stamp’s effect rose on the shrinking set but fell when we tracked either fixed set. All ten comparisons share one replay. In the pond study, [reference coverage stays fixed](../penalties/stages.py) across schedules for each history, ruling out this change in membership. When predicting coverage, we would also score sites where only one history retains film.
+
 The data were synthetic and previously inspected. Cross-fitting keeps a pair out of its own fit but cannot undo prior inspection. We measured material parameters at known coordinates. Whether the differences survive lighting, filtering, motion and human viewing requires a separate image or observer study.
 
 [Complete scores](../penalties/weather.txt) · [Reproduction entry point](../reproduce.py) · [Extended paper](../PAPER.md)
