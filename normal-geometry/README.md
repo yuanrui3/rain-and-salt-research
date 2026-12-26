@@ -75,4 +75,4 @@ Run `python normal-geometry/restart_score.py` to reproduce the report, `python n
 
 The [liquid heat layout](HeatReserve.md) reserves unused pair codes for heat while the surface is liquid. Run `python normal-geometry/test_heat_reserve.py` to check all 65,536 patterns and the single-restart timing bound.
 
-The [repeated reload protocol](RepeatSavePlan.md) compares rounding heat once, rounding after each interval and storing a countdown under known constant cooling.
+The [repeated reload protocol](RepeatSavePlan.md) compares rounding heat once, rounding after each interval and storing a countdown under known constant cooling. Run `python normal-geometry/test_repeat_save_score.py` for invented controls and `python normal-geometry/repeat_save_score.py` for the [results](RepeatSaveResults.md). A direct binary64 simulation checks each graph transition and every sampled crossing.
