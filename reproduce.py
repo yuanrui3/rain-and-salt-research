@@ -836,6 +836,7 @@ def main():
         execute(work, 'contact/test_offset_material_score.py')
         execute(work, 'contact/offset_material_score.py', report='contact/OffsetMaterialResults.md')
         execute(work, 'contact/test_offset_report.py')
+        execute(work, 'contact/test_offset_codes.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')

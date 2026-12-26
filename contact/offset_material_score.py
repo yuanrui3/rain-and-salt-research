@@ -43,7 +43,7 @@ def films(replay,ref,first):
     return data
 
 
-def collect():
+def collect(observer=None):
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'footprint'))
     import replay
     import reference as ref
@@ -69,6 +69,9 @@ def collect():
             r,n,joint = verify(fields,other,inside,emerged)
             if mode=='base':
                 assert max(r[1],n[1])<=TOL
+            if observer is not None:
+                observer('wash first' if first else 'stamp first',name,
+                         depths.copy(),fields.copy(),other.copy(),inside.copy(),emerged.copy())
             results['wash first' if first else 'stamp first',name] = (
                 int(inside.sum()),int(emerged.sum()),r,n,joint)
     return results
