@@ -159,7 +159,8 @@ def compare_lines(actual, expected, name):
                 'forecast-branch/Results.md','finite-save/Results.md',
                 'finite-save/rounding.svg','grid-cover/Results.md',
                 'shading-floor/Results.md','endpoint-replay/Results.md',
-                'ordered-save/Results.md','free-clock/Results.md') and actual != expected:
+                'ordered-save/Results.md','free-clock/Results.md',
+                'return-risk/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -684,6 +685,21 @@ def main():
         execute(work, 'return-risk/test_regret.py')
         execute(work, 'return-risk/test_normal_regret.py')
         execute(work, 'return-risk/test_scoring.py')
+        execute(work, 'return-risk/test_decide_risk.py')
+        execute(work, 'return-risk/test_one_heat.py')
+        execute(work, 'return-risk/test_weights_table.py')
+        execute(work, 'return-risk/test_integrate.py')
+        execute(work, 'return-risk/test_risk_evaluation.py')
+        execute(work, 'return-risk/test_risk_report.py')
+        execute(work, 'return-risk/evaluate_risk.py', report='return-risk/Results.md')
+        execute(work, 'return-risk/check_risk_report.py')
+        execute(work, 'return-risk/test_check_risk_text.py')
+        execute(work, 'return-risk/check_risk_text.py')
+        execute(work, 'quantile-replay/test_search_weights.py')
+        execute(work, 'quantile-replay/test_verify_queries.py')
+        execute(work, 'quantile-replay/test_shared_draw.py')
+        execute(work, 'quantile-replay/test_query_cost.py')
+        execute(work, 'quantile-replay/test_reload_text.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')
