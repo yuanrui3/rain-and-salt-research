@@ -161,7 +161,8 @@ def compare_lines(actual, expected, name):
                 'shading-floor/Results.md','endpoint-replay/Results.md',
                 'ordered-save/Results.md','free-clock/Results.md',
                 'return-risk/Results.md',
-                'quantile-replay/Results.md') and actual != expected:
+                'quantile-replay/Results.md',
+                'return-risk/tradeoff.svg','median-replay/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -718,6 +719,22 @@ def main():
         execute(work, 'quantile-replay/check_query_text.py')
         execute(work, 'quantile-replay/test_tradeoff.py')
         execute(work, 'quantile-replay/check_tradeoff.py')
+        execute(work, 'median-replay/test_median_loss.py')
+        execute(work, 'median-replay/test_median_study.py')
+        execute(work, 'median-replay/test_median_pipeline.py')
+        execute(work, 'median-replay/test_median_report.py')
+        execute(work, 'median-replay/test_median_text.py')
+        execute(work, 'median-replay/test_integer_midpoints.py')
+        execute(work, 'phase-blocks/test_blocks.py')
+        execute(work, 'phase-blocks/test_indexed.py')
+        execute(work, 'phase-blocks/test_uniform.py')
+        execute(work, 'phase-blocks/test_validation.py')
+        execute(work, 'quantile-replay/test_accounting.py')
+        execute(work, 'return-risk/tradeoff_figure.py', report='return-risk/tradeoff.svg')
+        execute(work, 'return-risk/test_tradeoff_figure.py')
+        execute(work, 'median-replay/evaluate_median.py', report='median-replay/Results.md')
+        execute(work, 'median-replay/check_median_report.py')
+        execute(work, 'median-replay/check_median_text.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')

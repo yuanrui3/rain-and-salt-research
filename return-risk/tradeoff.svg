@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="570" viewBox="0 0 1220 570" role="img" aria-labelledby="title desc">
+<title id="title">Shared storage and shading error after a saved pond reloads</title>
+<desc id="desc">Five layouts on three synthetic cooling forecasts. The packed single heat has the smallest RMS and the largest peak errors. Bars start at zero, with lower values better.</desc>
+<rect width="100%" height="100%" fill="#f7faf9"/>
+<g font-family="Arial, Helvetica, sans-serif" font-variant-numeric="tabular-nums">
+<text x="32" y="36" text-anchor="start" font-size="14" fill="#006e69" font-weight="700">SYNTHETIC POND   /   3 FORECASTS   /   721 RETURN TIMES</text>
+<text x="32" y="79" text-anchor="start" font-size="32" fill="#102c3d" font-weight="700">Which error matters after a reload?</text>
+<text x="32" y="108" text-anchor="start" font-size="18" fill="#405968" font-weight="400">Every layout saves two bytes per liquid cell. Bars start at zero and use a separate scale in each column.</text>
+<text x="32" y="180" text-anchor="start" font-size="17" fill="#102c3d" font-weight="700">Layout</text>
+<text x="202" y="149" text-anchor="start" font-size="14" fill="#405968" font-weight="700">STORAGE</text>
+<text x="471" y="149" text-anchor="start" font-size="14" fill="#405968" font-weight="700">NORMAL CHORD  ×  10⁶</text>
+<text x="842" y="149" text-anchor="start" font-size="14" fill="#405968" font-weight="700">ROUGHNESS  ×  10⁶</text>
+<text x="202" y="180" text-anchor="start" font-size="17" fill="#102c3d" font-weight="700">Shared bytes</text>
+<text x="471" y="180" text-anchor="start" font-size="17" fill="#102c3d" font-weight="700">RMS</text>
+<text x="656" y="180" text-anchor="start" font-size="17" fill="#102c3d" font-weight="700">Peak</text>
+<text x="842" y="180" text-anchor="start" font-size="17" fill="#102c3d" font-weight="700">RMS</text>
+<text x="1027" y="180" text-anchor="start" font-size="17" fill="#102c3d" font-weight="700">Peak</text>
+<text x="32" y="219" text-anchor="start" font-size="18" fill="#006e69" font-weight="700">Equal blend</text>
+<rect x="202" y="206" width="174" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="202" y="206" width="5.935" height="12" rx="2" fill="#006e69"/>
+<text x="456" y="218" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">8,868</text>
+<rect x="471" y="206" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="471" y="206" width="90.113" height="12" rx="2" fill="#006e69"/>
+<text x="635" y="218" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">7.922</text>
+<rect x="656" y="206" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="656" y="206" width="43.385" height="12" rx="2" fill="#006e69"/>
+<text x="820" y="218" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">262.22</text>
+<rect x="842" y="206" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="842" y="206" width="83.422" height="12" rx="2" fill="#006e69"/>
+<text x="1006" y="218" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">45.836</text>
+<rect x="1027" y="206" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="1027" y="206" width="44.485" height="12" rx="2" fill="#006e69"/>
+<text x="1191" y="218" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">1075.46</text>
+<text x="32" y="271" text-anchor="start" font-size="18" fill="#006e69" font-weight="700">1-bit weights</text>
+<rect x="202" y="258" width="174" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="202" y="258" width="26.265" height="12" rx="2" fill="#006e69"/>
+<text x="456" y="270" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">39,247</text>
+<rect x="471" y="258" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="471" y="258" width="82.805" height="12" rx="2" fill="#006e69"/>
+<text x="635" y="270" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">7.280</text>
+<rect x="656" y="258" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="656" y="258" width="43.385" height="12" rx="2" fill="#006e69"/>
+<text x="820" y="270" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">262.22</text>
+<rect x="842" y="258" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="842" y="258" width="76.183" height="12" rx="2" fill="#006e69"/>
+<text x="1006" y="270" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">41.859</text>
+<rect x="1027" y="258" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="1027" y="258" width="44.485" height="12" rx="2" fill="#006e69"/>
+<text x="1191" y="270" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">1075.46</text>
+<text x="32" y="323" text-anchor="start" font-size="18" fill="#006e69" font-weight="700">4-bit weights</text>
+<rect x="202" y="310" width="174" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="202" y="310" width="87.257" height="12" rx="2" fill="#006e69"/>
+<text x="456" y="322" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">130,384</text>
+<rect x="471" y="310" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="471" y="310" width="76.800" height="12" rx="2" fill="#006e69"/>
+<text x="635" y="322" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">6.752</text>
+<rect x="656" y="310" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="656" y="310" width="43.385" height="12" rx="2" fill="#006e69"/>
+<text x="820" y="322" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">262.22</text>
+<rect x="842" y="310" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="842" y="310" width="71.745" height="12" rx="2" fill="#006e69"/>
+<text x="1006" y="322" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">39.420</text>
+<rect x="1027" y="310" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="1027" y="310" width="44.485" height="12" rx="2" fill="#006e69"/>
+<text x="1191" y="322" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">1075.46</text>
+<text x="32" y="375" text-anchor="start" font-size="18" fill="#006e69" font-weight="700">8-bit weights</text>
+<rect x="202" y="362" width="174" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="202" y="362" width="168.579" height="12" rx="2" fill="#006e69"/>
+<text x="456" y="374" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">251,899</text>
+<rect x="471" y="362" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="471" y="362" width="76.759" height="12" rx="2" fill="#006e69"/>
+<text x="635" y="374" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">6.748</text>
+<rect x="656" y="362" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="656" y="362" width="43.385" height="12" rx="2" fill="#006e69"/>
+<text x="820" y="374" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">262.22</text>
+<rect x="842" y="362" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="842" y="362" width="71.712" height="12" rx="2" fill="#006e69"/>
+<text x="1006" y="374" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">39.402</text>
+<rect x="1027" y="362" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="1027" y="362" width="44.485" height="12" rx="2" fill="#006e69"/>
+<text x="1191" y="374" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">1075.46</text>
+<rect x="18" y="396" width="1184" height="50" rx="2" fill="#fbeee4"/>
+<text x="32" y="427" text-anchor="start" font-size="18" fill="#a34518" font-weight="700">Single heat</text>
+<rect x="202" y="414" width="174" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="202" y="414" width="92.864" height="12" rx="2" fill="#a34518"/>
+<text x="456" y="426" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">138,763</text>
+<rect x="471" y="414" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="471" y="414" width="23.656" height="12" rx="2" fill="#a34518"/>
+<text x="635" y="426" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">2.080</text>
+<rect x="656" y="414" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="656" y="414" width="86.770" height="12" rx="2" fill="#a34518"/>
+<text x="820" y="426" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">524.43</text>
+<rect x="842" y="414" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="842" y="414" width="21.888" height="12" rx="2" fill="#a34518"/>
+<text x="1006" y="426" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">12.027</text>
+<rect x="1027" y="414" width="91" height="12" rx="2" fill="#dbe4e5"/>
+<rect x="1027" y="414" width="88.970" height="12" rx="2" fill="#a34518"/>
+<text x="1191" y="426" text-anchor="end" font-size="16" fill="#102c3d" font-weight="600">2150.93</text>
+<text x="32" y="484" text-anchor="start" font-size="16" fill="#405968" font-weight="400">Single heat uses 30,723 losslessly packed records. Blends use 2,218 intervals. Weighted rows include the stored weights.</text>
+<text x="32" y="511" text-anchor="start" font-size="16" fill="#405968" font-weight="400">RMS takes the square root after averaging squared errors over initial heat, time, sites and forecasts. Peak is the maximum.</text>
+<text x="32" y="538" text-anchor="start" font-size="16" fill="#405968" font-weight="400">These numerical errors do not establish visibility. The layouts also differ in how they reconstruct a state.</text>
+</g>
+</svg>

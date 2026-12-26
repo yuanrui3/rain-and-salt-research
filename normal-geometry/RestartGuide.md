@@ -16,6 +16,16 @@ The table follows the [continuous simulation](RestartResults.md) every ten secon
 
 A viewer returning after 70 minutes would encounter one active material and one base surface in this simulation. We have measured a numerical difference in the normals and roughness. Whether a viewer could tell the two apart would depend on the lighting, camera and display.
 
+## Storage, average error and peak error
+
+![The packed single-heat table has the smallest RMS and the largest peak in both channels. Four-bit weights use 130,384 bytes and the packed table uses 138,763 bytes.](../return-risk/tradeoff.svg)
+
+The [weighted displays](../return-risk/Results.md) use a coarser partition than the [packed single heat](../ordered-save/Results.md). The plot substitutes the verified packed size for the original table because decoding recovered every byte. The original eligibility test still uses the uncompressed ceiling of 245,780 bytes.
+
+For weights reconstructed on demand, [counting work including both endpoints](../quantile-replay/Accounting.md) gives two different estimates. A complete history per start and an individual symbol per query have different costs. The storage chart assumes the weights are already available.
+
+The figure keeps the two-byte cell layout fixed. A separate [32-cell packing example](../phase-blocks/README.md) stores those same ranks in 45 to 63 bytes per block depending on the table and the mixture of phases. When every block is mixed, fixed-length blocks avoid the cost of a separate index.
+
 ## How much information is enough?
 
 Three questions lead to different storage decisions.
@@ -51,6 +61,8 @@ Three questions lead to different storage decisions.
 **Are extra weights worth storing?** One bit per changed observation improved both averages over equal weights. No tested width beat the single-heat table on average in either channel. Use the [two-history display](../return-risk/Results.md) when limiting the largest shading error matters most. Keep a single heat when a later action needs one consistent state.
 
 **Can we omit the stored weights?** Yes, on the certified observation grid. For four bits, grouping times by heat required 97,433 interior heats compared with 99,810 for a full grid. Including the 9,595,068 endpoint observations common to both methods, the total number of individual symbol evaluations fell by 20.2% at four bits and 83.9% at eight bits. These [query counts](../quantile-replay/Results.md) do not predict frame time. For a single restored state, the [median heat](../median-replay/README.md) needs only one replay and gives up the blended display’s peak guarantee.
+
+**What changes if we restore one heat?** With the same 8,868 shared bytes and two bytes per cell, [replaying the midpoint](../median-replay/Results.md) gives one simulated history per forecast. For normals, the median beat only the equal blend. For roughness, the median beat only the equal blend. Those comparisons use pooled RMS. The largest error in each channel was about twice the equal blend’s. An exact midpoint can take [one more bit](../median-replay/IntegerMidpoints.md) than either endpoint. Rounding it can select a different history.
 
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
