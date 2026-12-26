@@ -1,0 +1,9 @@
+# Does an optional action increase the terminal archive width?
+
+The [horizon comparison](ActionProbeResults.md) found that the two tasks reached their respective maximum class counts at the same depth at all eight-bit neural sites. That finding does not establish equal storage requirements at shorter horizons. Freeze before measuring any new counts on the calibration grid.
+
+Use the same 16 sites, three decoders, both output precisions and [rounding checks](ShadedPlan.md). Keep all inputs. Compare the shared-only query with the optional action query at h = 0 and h = 1. At zero the action can still happen immediately. At one, a shared −1 or +1 can precede the action. Arbitrary ordered input pairs, including equal inputs, must all be supported. Count exact difference responses. The fixed-width cost for C classes is (C−1).bit_length().
+
+The primary criterion is a strict increase in fixed-width bits at h = 0 at nine or more of the 16 eight-bit neural sites. Report both depths for each decoder and precision separately. Include counts of strict class increases, strict width increases and widths reaching 23 bits with and without the action. Report all site counts and widths. Preserve negative outcomes. These are abstract archive requirements, excluding table storage and decoding.
+
+Compute optional-action counts by [symbol blocks](ActionCount.md), comparing direct words and prefix counting. Independently count using the uncompressed sequence of state labels and edge responses for each candidate block, including its initial state label. For that check compute labels directly by evaluating every allowed word. Check both shared-only counts against the prior horizon calculation. Require nondecreasing counts under adding queries or allowing the extra shared step, and at most 5,559,936 classes. Stop on disagreement. Do not pool precision groups or treat sites as independent replicates.

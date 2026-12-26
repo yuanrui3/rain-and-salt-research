@@ -31,3 +31,5 @@ The [paired results](ActionProbeResults.md) agree at every eight-bit site. Both 
 Consider two histories that send every input to zero and one respectively. Each history leaves the branches equal until the final action. The first 32 successive roughness increments in the neural table and the first 88 in the analytic table all equal five. The next increment in each is six. With fewer than 31 or 87 shared steps respectively, both histories must stay inside the corresponding run of fives. No sequence that short distinguishes them. Repeating +1 exactly 31 or 87 times reaches the last five and the first six. The action now distinguishes the two histories. This proves a lower bound matching the full state search in each case.
 
 The shared-only calculation never needs to distinguish two constant maps. Its horizons of 27 and 44 cannot substitute for 31 and 87 here. Run `python contact/test_action_prefix.py` to check the rounded values and enumerate the pairs reachable at each shorter length.
+
+For shorter continuations, see the [exact class count](ActionCount.md) and [planned archive width comparison](ActionCountPlan.md).

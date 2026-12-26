@@ -812,6 +812,7 @@ def main():
         execute(work, 'contact/action_probe_score.py', report='contact/ActionProbeResults.md')
         execute(work, 'contact/action_probe_audit.py')
         execute(work, 'contact/test_action_prefix.py')
+        execute(work, 'contact/test_action_count.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')

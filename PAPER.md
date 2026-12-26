@@ -431,6 +431,8 @@ When one archive must answer for every starting pair, [the extra action can sepa
 
 The two tasks first reached their respective maximum class counts after [the same number of shared steps at all 16 eight-bit neural sites](contact/ActionProbeResults.md). At twelve bits the shared-only horizon underestimated the steps needed with the extra action at site 7 in the neural and analytic decoders. The neural horizon rose from 27 to 31 and the analytic horizon from 44 to 87. At this site [a long run of identical roughness increments](contact/ActionProbe.md#two-misses-at-the-same-site) concealed the difference between two histories that mapped all inputs to zero and one respectively. These horizons describe exact queries in the synthetic model.
 
+At shorter horizons, the [exact count](contact/ActionCount.md) depends on two responses. The first measures the difference between adjacent inputs after a shared continuation. The second measures how much the final action changes the output at each input. Even where the shared difference vanishes, a change in the action response can distinguish histories. We tested the count against direct enumeration on 967 combinations of invented tables and horizons.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |
