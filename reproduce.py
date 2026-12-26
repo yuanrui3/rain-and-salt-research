@@ -158,7 +158,8 @@ def compare_lines(actual, expected, name):
                 'normal-geometry/RadiusResults.md','heat-replay/Results.md',
                 'forecast-branch/Results.md','finite-save/Results.md',
                 'finite-save/rounding.svg','grid-cover/Results.md',
-                'shading-floor/Results.md','endpoint-replay/Results.md') and actual != expected:
+                'shading-floor/Results.md','endpoint-replay/Results.md',
+                'ordered-save/Results.md','free-clock/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -659,6 +660,30 @@ def main():
         execute(work, 'free-clock/test_windows_all.py')
         execute(work, 'free-clock/test_grid_windows.py')
         execute(work, 'free-clock/test_audit_windows.py')
+        execute(work, 'ordered-save/test_layout_check.py')
+        execute(work, 'ordered-save/test_layout_report.py')
+        execute(work, 'ordered-save/test_layout_validation.py')
+        execute(work, 'ordered-save/test_packet.py')
+        execute(work, 'ordered-save/test_layout_guide.py')
+        execute(work, 'ordered-save/evaluate_ordered.py', report='ordered-save/Results.md')
+        execute(work, 'ordered-save/check_layout_report.py')
+        execute(work, 'free-clock/test_age_path.py')
+        execute(work, 'free-clock/test_continuous_peak.py')
+        execute(work, 'free-clock/test_forecast_clock.py')
+        execute(work, 'free-clock/test_clock_report.py')
+        execute(work, 'free-clock/test_check_clock_report.py')
+        execute(work, 'free-clock/test_translated_cell.py')
+        execute(work, 'free-clock/test_clock_guide.py')
+        execute(work, 'free-clock/evaluate_clock.py', report='free-clock/Results.md')
+        execute(work, 'free-clock/check_clock_report.py')
+        execute(work, 'free-clock/check_hidden.py')
+        execute(work, 'return-risk/test_cap_mean.py')
+        execute(work, 'return-risk/test_probability.py')
+        execute(work, 'return-risk/test_batch_loss.py')
+        execute(work, 'return-risk/test_direct_risk.py')
+        execute(work, 'return-risk/test_regret.py')
+        execute(work, 'return-risk/test_normal_regret.py')
+        execute(work, 'return-risk/test_scoring.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')

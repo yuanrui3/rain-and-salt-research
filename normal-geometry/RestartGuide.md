@@ -44,6 +44,10 @@ Three questions lead to different storage decisions.
 
 **Can we make the worst error smaller?** [Running both endpoints](../endpoint-replay/Results.md) and blending their surfaces nearly halved the largest normal and roughness errors. The shared table fell from 245,780 to 8,868 bytes. But in one −3 °C case the blended surface differed from the target at 88 observations. Saving one heat had guaranteed at most two changed observations. The blend also gives no unique heat to use if the player intervenes.
 
+**Can we save space and still restore one heat?** Yes. [Alternating the table columns](../ordered-save/README.md) and packing the ordered integers reduced storage from 245,780 to 138,763 bytes. Decoding recovered every original decision. Loading an expanded copy can still require the original memory.
+
+**What if I come back between ticks?** Even when two replays cover every sampled target, another target can appear [between observations](../free-clock/README.md). Covering every return time during two hours took 8,082 records and 32,324 shared bytes under the same one-change rule. The result assumes constant cooling.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.
