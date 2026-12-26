@@ -15,3 +15,11 @@ The archive matched all 31,824 vector depths. Repeated time partitions reuse the
 Run `python contact/test_wash_failure.py` and `python contact/wash_transfer_audit.py` to verify the discrepancy and published counts.
 
 The [material comparison protocol](OffsetMaterialPlan.md) asks whether this cancellation survives nonlinear shading.
+
+## Why shading can expose the discrepancy
+
+Write F for one site's depth-to-material function, d for the unstamped depth, a for the depth added by the stamp and b for the common offset. The change in stamp contrast is
+
+    F(d+a+b) − F(d+b) − F(d+a) + F(d).
+
+Every affine F gives zero. A nonlinear F can give a different increment at the shifted depth. In the [material results](OffsetMaterialResults.md), both the analytic and neural materials changed in both channels at all 73 stamped sites in each order. This includes the 30 sites that were dry without stamping and the 43 where both branches were already wet. Changes therefore extend beyond sites where the offset changes the wet mask. No changes above tolerance occurred outside the stamp. The linear control canceled throughout.
