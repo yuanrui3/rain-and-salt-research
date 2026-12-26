@@ -46,3 +46,7 @@ These inequalities do not guarantee agreement of the two rankings. In particular
 Run `python normal-geometry/test_bounds.py` for constructed cases only. No prediction files are read. This is a geometric sensitivity check and makes no claim to a new transport algorithm.
 
 The [storage protocol](StoragePlan.md) tests whether two-byte normal encodings preserve the schedule ranking and the magnitude of the diffuse response on the original storms.
+
+The [storm results](StorageResults.md) failed the joint criterion. The two-byte slope encoding preserved the primary ranking but its errors exceeded the original drift at both weights. The full-range and restricted transverse controls also missed both accuracy thresholds. The study uses the original 164 previously inspected storm pairs.
+
+Run `python normal-geometry/storage_score.py` for the tables and `python normal-geometry/storage_audit.py` for independent decimal rounding and three-lamp integration. The audit checks 48 rows, 24 comparisons and 12 word counts.
