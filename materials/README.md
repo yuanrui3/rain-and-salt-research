@@ -23,6 +23,24 @@ The exact procedural reference remains available and is a stronger alternative h
 
 A [similarly sized table](../lookup/README.md) subsequently achieved lower error than the network on the paired weather experiment.
 
+## What a relighting score can tell us
+
+Fixing the network’s internal frost input gave smaller normal errors than the quadratic fit on **all four surfaces**. It also gave larger errors in both roughness and roughness change on every surface. The full network improved all three measures over the quadratic fit.
+
+These ranges show the smallest and largest paired error differences across surfaces 100–103. Negative values favor the first method. This retrospective check uses the [rounded per-surface results](results.txt). Run `python materials/tradeoffs.py` to verify the ranges.
+
+| First minus second | Angle (degrees) | Roughness | Roughness change |
+|---|---:|---:|---:|
+| Fixed frost − quadratic | -0.1369446 to -0.1268244 | +0.0009009 to +0.0012155 | +0.0157676 to +0.0174596 |
+| Quadratic − linear | -0.0035824 to -0.0023172 | -0.0028249 to -0.0010774 | -0.0053717 to +0.0003791 |
+| Network − quadratic | -0.3741110 to -0.3557582 | -0.0122168 to -0.0115590 | -0.0231270 to -0.0224156 |
+
+The quadratic fit improved on the linear fit in mean roughness-change error, yet lost on surface 101. These four phase combinations share one synthetic material model. The ranges describe those surfaces only.
+
+The [registered lighting comparison](../normal-geometry/LampResults.md) measures how much a weather-order contrast changes across update schedules. Its clamped cosine response ignores roughness. It averages squared changes across light directions. The same wrong contrast under both schedules would give zero drift. For a fixed light, even the contrast itself can disappear when the lamp misses the tilt direction, as the [two-history examples](../relighting/README.md) show.
+
+A [six-light stress test](../staf/Sensitivity.md) adds a second concern. Even when the retained lights determine every component in exact arithmetic, noise can obscure the component that matters under a different light. When material references are available, report their errors alongside lighting errors. When only images are available, describe which light was predicted and what the retained lights could resolve. The synthetic examples give no uncertainty estimate for a measured surface.
+
 ## What stays fixed
 
 The caller supplies stable surface coordinates, a detail seed, scalar frost and an independent spatial support mask. The product of frost and mask multiplies the two local slope corrections, the roughness correction and the base frost roughness. This makes full thaw and removal from support exact by construction. The output has just a unit tangent-space normal and bounded roughness. It cannot edit contacts, geometry or simulation state.

@@ -263,6 +263,7 @@ def main():
                                ('shelter/check.py', 'shelter/results.txt'),
                                ('lookup/trial.py', 'lookup/results.txt')]:
             execute(work, script, report=report)
+        execute(work, 'materials/tradeoffs.py')
         execute(work, 'scope/check.py', report='scope/results.txt')
         execute(work, 'scope/test_margins.py')
         execute(work, 'scope/test_reduced.py')
