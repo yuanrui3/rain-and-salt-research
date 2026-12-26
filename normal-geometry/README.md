@@ -72,3 +72,5 @@ The [restart results](RestartResults.md) separate two histories with identical s
 ![The first nonzero coverage byte appeared at 63 or 51 minutes. Resetting heat gave 3 minutes 10 seconds.](restart.svg)
 
 Run `python normal-geometry/restart_score.py` to reproduce the report, `python normal-geometry/restart_audit.py` to check the trajectories using decimal arithmetic and `python normal-geometry/restart_figure.py` to rebuild the timeline.
+
+The [liquid heat layout](HeatReserve.md) reserves unused pair codes for heat while the surface is liquid. Run `python normal-geometry/test_heat_reserve.py` to check all 65,536 patterns and the single-restart timing bound.
