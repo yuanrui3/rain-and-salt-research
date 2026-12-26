@@ -64,6 +64,10 @@ Three questions lead to different storage decisions.
 
 **What changes if we restore one heat?** With the same 8,868 shared bytes and two bytes per cell, [replaying the midpoint](../median-replay/Results.md) gives one simulated history per forecast. For normals, the median beat only the equal blend. For roughness, the median beat only the equal blend. Those comparisons use pooled RMS. The largest error in each channel was about twice the equal blend’s. An exact midpoint can take [one more bit](../median-replay/IntegerMidpoints.md) than either endpoint. Rounding it can select a different history.
 
+**Can the player change the heat after loading?** A shared table fits both choices with two bytes per saved cell. On the original 2,218 intervals, the separate and paired tests found 1,690 and 24,968 violating combinations of interval and key, respectively. The [paired test](../heat-action/Results.md) counts changes in the two outcomes together. A violation can leave their visible difference unchanged. The test covers one pulse immediately after loading.
+
+The [first failing interval](../heat-action/FirstChanges.md) shows how the two tests differ. At one observation time, the pulsed and unmodified trajectories take turns changing their material inputs.
+
 One practical distinction is whether saving also replaces the live state. [Reloading rounded heat every ten seconds](ContinuousSaveResults.md) moved the first coverage observation on about 1.50% of the initial heat interval. Rounding once moved it on about 0.25%. These fractions describe a mathematical interval. Gameplay frequencies remain unknown.
 
 This example uses a synthetic cell with zero initial rime and a known cooling law. It does not measure storage cost or image quality in a game engine.

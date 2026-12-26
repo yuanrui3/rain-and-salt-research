@@ -162,7 +162,8 @@ def compare_lines(actual, expected, name):
                 'ordered-save/Results.md','free-clock/Results.md',
                 'return-risk/Results.md',
                 'quantile-replay/Results.md',
-                'return-risk/tradeoff.svg','median-replay/Results.md') and actual != expected:
+                'return-risk/tradeoff.svg','median-replay/Results.md',
+                'heat-action/Results.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -743,6 +744,14 @@ def main():
         execute(work, 'heat-action/test_reverse_choices.py')
         execute(work, 'heat-action/test_range_cover.py')
         execute(work, 'heat-action/test_incidence.py')
+        execute(work, 'heat-action/test_action_symbols.py')
+        execute(work, 'heat-action/test_choice_text.py')
+        execute(work, 'heat-action/test_chord_interval.py')
+        execute(work, 'heat-action/test_action_bounds.py')
+        execute(work, 'texture/test_response_loss.py')
+        execute(work, 'heat-action/evaluate_choices.py', report='heat-action/Results.md')
+        execute(work, 'heat-action/check_choice_text.py')
+        execute(work, 'heat-action/test_first_choice.py')
         execute(work, 'normal-geometry/check_trace_claims.py')
         execute(work, 'normal-geometry/test_transport_sign.py')
         execute(work, 'normal-geometry/cadence_figure.py', report='normal-geometry/cadence.svg')
