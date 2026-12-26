@@ -536,6 +536,7 @@ def main():
         execute(work, 'normal-geometry/restart_audit.py')
         execute(work, 'normal-geometry/restart_figure.py', report='normal-geometry/restart.svg')
         execute(work, 'normal-geometry/test_heat_reserve.py')
+        execute(work, 'normal-geometry/test_repeat_save.py')
         execute(work, 'normal-geometry/test_loop.py')
         execute(work, 'normal-geometry/test_cap.py')
         execute(work, 'normal-geometry/test_frame.py')

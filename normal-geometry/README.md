@@ -74,3 +74,5 @@ The [restart results](RestartResults.md) separate two histories with identical s
 Run `python normal-geometry/restart_score.py` to reproduce the report, `python normal-geometry/restart_audit.py` to check the trajectories using decimal arithmetic and `python normal-geometry/restart_figure.py` to rebuild the timeline.
 
 The [liquid heat layout](HeatReserve.md) reserves unused pair codes for heat while the surface is liquid. Run `python normal-geometry/test_heat_reserve.py` to check all 65,536 patterns and the single-restart timing bound.
+
+The [repeated reload protocol](RepeatSavePlan.md) compares rounding heat once, rounding after each interval and storing a countdown under known constant cooling.
