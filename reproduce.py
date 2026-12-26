@@ -805,6 +805,8 @@ def main():
         execute(work, 'contact/horizon_report_check.py')
         execute(work, 'contact/test_known_pair.py')
         execute(work, 'contact/test_branch_action.py')
+        execute(work, 'contact/test_action_probe.py')
+        execute(work, 'contact/test_action_distance.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
         execute(work, 'contact/test_normal_cells.py')

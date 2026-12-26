@@ -427,6 +427,8 @@ How soon does the 23-bit requirement arise? Allowing at most one further unit st
 
 For a [single known starting pair](contact/KnownPair.md) with an initial gap of one, there are 255 possible positions of a surviving gap. All equal pairs can share one more label because identical updates keep them equal. Giving the second branch [one optional extra step](contact/BranchAction.md) after the shared updates changes this. A shift that brings one equal pair to the cap can leave another below it, where the extra step still moves the second branch. The archive must now distinguish all 256 equal pairs, raising the requirement from eight to nine bits.
 
+When one archive must answer for every starting pair, [the extra action can separate all update maps](contact/ActionProbe.md) even if we observe only a nonconstant table of rounded roughness values. Choose an input on which two maps disagree and give both branches that input. Shift the smaller output to the last state where a unit step changes roughness. The larger output lands above it. Only one map then produces a change when the second branch takes the extra step. At cap 255 this takes at most 254 shared steps plus the action. The proof assumes exact differences and freely chosen updates.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

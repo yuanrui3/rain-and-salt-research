@@ -17,3 +17,5 @@ The position of the extra action matters. If it must happen immediately after th
 When the encoder does not know the initial pair, [shared continuations](ContrastWindow.md) distinguish all nonconstant window maps. To separate two constant maps, apply the same construction above to any starting pair. The extra action therefore restores the full [map count](RecoveryWindow.md). For N = 255, the number of classes rises by 255, from 5,559,681 to 5,559,936. Both fit in 23 bits. Losing distinctions can matter even when it saves no fixed-width bits.
 
 Run `python contact/test_branch_action.py` to check the counts against explicit reachable maps and ordered pairs on short chains. The tests include the timing restriction on the extra action.
+
+For a nonconstant shaded table, see the [state separation proof](ActionProbe.md) and the [planned comparison of horizons](ActionProbePlan.md).

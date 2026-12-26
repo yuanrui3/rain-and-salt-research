@@ -1,0 +1,9 @@
+# Can the shared-only horizon predict when the extra action identifies every map?
+
+The [invented examples](ActionProbe.md) show that either horizon can be larger. This retrospective comparison uses previously published [shared-only results](HorizonResults.md). Freeze before computing any action horizons on the fitted tables.
+
+Reuse the [roughness inputs and rounding](ShadedPlan.md) with every site, state and independent shader check. For neural, analytic and base outputs at eight and twelve bits, compute two first horizons per site, starting at zero. E is the first shared-only horizon reaching 5,559,681 classes. S is the first horizon reaching all 5,559,936 classes with an optional final +1 on the second branch after the shared steps. That action costs no shared step. Keep every table and stop on a constant or invalid input. The two targets are mathematically different even when their fixed-width bit counts agree.
+
+Test the practical shortcut of reusing E as an exact prediction of S. The primary criterion is equality at nine or more of the 16 eight-bit neural sites. Report the counts of S below, equal to and above E, and the minimum, median and maximum of E, S and paired S minus E in each group. Average the middle two observations. Publish all site horizons with zero-based indices. Do not pool groups or infer statistical independence. These are worst-case horizons in an invented model, without elapsed time or visual thresholds.
+
+Use [state refinement](action_probe.py) for S. Independently check every S with the [reverse search](action_distance.py) and replay a longest shortest witness on both states. Ties use the lexicographically first ordered pair with smaller state first. For E use the [edge search](horizon_distance.py) and compare with the full separation depth under [edge refinement](horizon.py). Check the E summaries against the published table. Require all horizons in 0 through 254. Stop on any disagreement.
