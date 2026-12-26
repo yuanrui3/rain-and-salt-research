@@ -25,3 +25,5 @@ This includes maps whose entire slope is silent. It counts abstract labels and e
 The [site results](ActionCountResults.md) show why the baseline matters. At eight-bit neural site 0, when no shared step is allowed, the optional action increases the class count from 781,815 to 2,976,317. That changes the width from 20 to 22 bits. Allowing up to one shared step raises the baseline to 4,538,223 classes. The extra action now increases it to 4,597,771. Both counts already exceed 2²² and fit in 23 bits. Equality of widths does not allow the original labels to be reused unchanged.
 
 Run `python contact/action_count_audit.py` to verify all paired widths, summaries and the decision against the published integers.
+
+The [reference encoder and byte layout](ActionCodec.md) show how to attain the count and when packing saves space.

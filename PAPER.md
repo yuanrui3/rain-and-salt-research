@@ -435,6 +435,8 @@ At shorter horizons, the [exact count](contact/ActionCount.md) depends on two re
 
 With no further shared step, allowing a final action on one branch increased the archive width by [one or two bits at all 16 eight-bit neural sites](contact/ActionCountResults.md). When both archives already supported up to one further shared step, the action increased the number of distinguishable histories at all 16 of those sites without increasing any of their widths. At twelve bits, only one neural site required more bits at each horizon. These widths assume exact roughness differences for every starting pair and exclude the decoder.
 
+The [reference encoder](contact/ActionCodec.md) assigns consecutive integers to response classes. Decoding recovers a representative map that answers the permitted queries. It can give the wrong answer after an additional step beyond the agreed horizon. The distinction also matters for storage. At eight-bit neural site 0, packing eight 22-bit terminal records together saves one byte over eight unrestricted 23-bit maps. Storing each separately saves nothing. This comparison excludes index memory and assumes the table is already available.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |
