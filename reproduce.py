@@ -140,7 +140,7 @@ def compare_lines(actual, expected, name):
     if name in ('coverage/PairResults.md','scope/MaterialBoundResults.md','scope/OffsetResults.md',
                 'scope/CompatibilityResults.md','contact/ShadedResults.md',
                 'contact/HorizonResults.md','contact/JointResults.md',
-                'contact/NormalCellsResults.md') and actual != expected:
+                'contact/NormalCellsResults.md','contact/TwoChannelResults.md') and actual != expected:
         raise ValueError(f'{name} changed')
     if name == 'coverage/results.txt':
         atol, rtol = 1e-10, 0.
@@ -810,6 +810,10 @@ def main():
         execute(work, 'contact/test_normal_cells.py')
         execute(work, 'contact/test_normal_cells_score.py')
         execute(work, 'contact/test_two_channel.py')
+        execute(work, 'contact/test_two_channel_score.py')
+        execute(work, 'contact/two_channel_score.py', report='contact/TwoChannelResults.md')
+        execute(work, 'contact/two_channel_audit.py')
+        execute(work, 'contact/test_constant_z.py')
         execute(work, 'contact/normal_cells_score.py', report='contact/NormalCellsResults.md')
         execute(work, 'contact/normal_cells_audit.py')
         execute(work, 'contact/joint_score.py', report='contact/JointResults.md')
