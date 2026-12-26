@@ -457,6 +457,8 @@ How much does rounding affect the light reflected from the stamp? We measured th
 
 The synthetic shaders limit each slope to ±0.21. Storing two slopes over ±0.25 and reconstructing the unit normal used [16 bits per direction](contact/OffsetSlopeResults.md) and reduced the neural RMS errors to 0.000513 and 0.000556 in the same order. Both fell below their corresponding signals. The analytic material also passed. Both evaluators agreed on all 15,912 packed words across the three tested widths. A [supplementary bound](contact/SlopeConeBound.md) guarantees an error below these two neural signals at 20 packed bits under exact arithmetic. The 16-bit result is empirical. Neither result establishes savings for arbitrary normals or filtered game textures.
 
+With [bilinear sampling](contact/OffsetFilterResults.md), most of the improvement came from narrowing the encoded range. At two bytes per direction, restricting the two transverse components to ±0.25 reduced neural RMS error from 0.000692 to 0.000208 with stamping first and from 0.000746 to 0.000215 with washing first. Switching to slopes at that range lowered the errors further to 0.000202 and 0.000207. Both were below the corresponding signals. For the analytic material, bounded transverse components beat slopes when washing came first. We averaged over 768 synthetic samples, including cells outside the stamp. The reference interpolates and normalizes continuous directions. This test omits mipmaps and hardware sampling.
+
 | Exact signed state difference at cap 255 | At the end of the recorded updates | After any shared continuation | Also allow a final +1 on the second branch |
 |---|---:|---:|---:|
 | Known pair, initial gap 1 | 1 bit | 8 bits | 9 bits |

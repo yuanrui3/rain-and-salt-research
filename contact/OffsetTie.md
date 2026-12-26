@@ -31,3 +31,9 @@ The [bounded slope protocol](OffsetSlopePlan.md) tests whether two signed slope 
 The [two-byte results](OffsetSlopeResults.md) passed in both neural orders. A [supplementary calculation](SlopeConeBound.md) derived before scoring uses the lamp distribution to bound RMS error. It gives a sufficient width without fitting additional codes. Run `python contact/audit_offset_slope.py` to reproduce all 36 RMS triplets with decimal rounding and three lamps.
 
 The [bilinear sampling protocol](OffsetFilterPlan.md) compares slopes with transverse components at the same byte count. A restricted-range control separates the choice of coordinates from the choice of range.
+
+The [filtered results](OffsetFilterResults.md) show a large effect of range and a smaller effect of coordinates in both neural orders. The analytic comparison reverses the coordinate ranking when washing comes first.
+
+![In both orders the two bounded encodings fall below the signal while full-range components exceed it.](offset_filter.svg)
+
+Run `python contact/audit_offset_filter.py` for the independent decimal and three-lamp check and `python contact/offset_filter_figure.py` to rebuild the figure.
