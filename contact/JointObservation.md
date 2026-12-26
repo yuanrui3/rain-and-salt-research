@@ -19,3 +19,5 @@ The [comparison](JointResults.md) missed the planned minimum of nine neural site
 For each decoder one site's stored normal stayed constant over all 256 inputs. It therefore needed zero bits to answer a normal difference there. This does not imply that its continuous normal was constant. At zero input the x and y components were exactly zero at all sites and rounded to code 128. Both shader implementations gave the same integer codes, including those ties.
 
 The [report audit](joint_report_check.py) checks the sites in pairs, counts crossings of powers of two, locates exact ties and checks the roughness rows against the [previous scalar results](ShadedResults.md). It shares the original shader inputs and tuple counter with the scorer.
+
+The [normal encoding protocol](NormalCellsPlan.md) tests how far apart the original directions can be when their three stored bytes agree.

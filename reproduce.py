@@ -806,6 +806,7 @@ def main():
         execute(work, 'contact/test_branch_action.py')
         execute(work, 'contact/test_joint_observation.py')
         execute(work, 'contact/test_joint_score.py')
+        execute(work, 'contact/test_normal_cells.py')
         execute(work, 'contact/joint_score.py', report='contact/JointResults.md')
         execute(work, 'contact/joint_report_check.py')
         execute(work, 'contact/test_resolution.py')
