@@ -4,7 +4,7 @@
 
 [Protocol fixed before scoring](https://github.com/yuanrui3/rain-and-salt-research/blob/97c0d20111eddafb56ce6c175a3b93b4857aad61/coverage/Plan.md) · [All scores](results.txt) · [Independent calculation](independent.py)
 
-A [pairwise comparison](PairPlan.md) asks whether individual storms preserve the ranking when the pooled result does.
+The [individual storm comparison](PairResults.md) found one strict reversal among 164 pairs. On the first pair in replay order, higher minus lower normal drift went from +7.22 to -16.60 millionths for the neural material and from +8.55 to -15.64 millionths for the analytic material. Predicted coverage favored the higher weight on that pair. No roughness comparison reversed. In each channel and material, five ties became decisive. The [protocol](PairPlan.md) counts these separately. Run `python coverage/pair_audit.py` to check the tables and margins with the independent shader.
 
 ## What changed?
 

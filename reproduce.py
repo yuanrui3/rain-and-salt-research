@@ -372,6 +372,8 @@ def main():
         execute(work, 'coverage/test_render.py')
         execute(work, 'coverage/measure.py', report='coverage/results.txt')
         execute(work, 'coverage/test_pair_metrics.py')
+        execute(work, 'coverage/pair_score.py', report='coverage/PairResults.md')
+        execute(work, 'coverage/pair_audit.py')
         execute(work, 'coverage/test_tables.py')
         execute(work, 'visibility/test_inputs.py')
         execute(work, 'visibility/test_steps.py')
