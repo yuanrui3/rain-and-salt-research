@@ -8,7 +8,7 @@ A numerical update can change how much of a weather history survives a time skip
 
 ## 1. Which effect should survive a time skip?
 
-Consider a pond after two spells of weather. It rained before a dry interval in one history and after it in the other. Both histories now experience the same weather. A player who pauses midway and a player who skips ahead should see the same consequence of that earlier difference. Moving the simulation update should introduce no new physical event.
+Consider a pond after two spells of weather. One history has a wet spell followed by a dry spell. The other experiences the same spells in reverse. Both histories now experience the same weather. A player who pauses midway and a player who skips ahead should see the same consequence of that earlier difference. Moving the simulation update should introduce no new physical event.
 
 Surface processes can store water and deposits in [spatial maps](https://graphics.cs.yale.edu/sites/default/files/dorsey_flow.pdf) and derive [shading detail from material amounts](https://www2.in.tu-clausthal.de/~cgstore/publications/old/MaterialAging.pdf).
 
@@ -51,7 +51,7 @@ The percentages in the abstract use the lower weight as the baseline and the [hi
 
 All columns concern the signed effect of weather order. The last two use eight-bit frost. Roughness is dimensionless. Normal drift uses Euclidean distance in unit-vector coordinates, with no conversion to degrees. The coarse solver had smaller thickness contrast error than every learned correction. Its frost code stayed fixed across schedules on every branch. Its roughness error was still 0.00030610. The design required simultaneous improvements in thickness drift and response accuracy, with no losses on the specified endpoint, shading drift or ice detection checks. The higher weight failed the [joint decision rule](../penalties/README.md) against all three controls. Switching to a two-second reference preserved the direction of the thickness error comparison between weights.
 
-Roughness illustrates why accuracy needs its own column in an evaluation. Although roughness drift rose, mean roughness error fell from 0.00042919 to 0.00041382. Normal error rose from 0.00008774 to 0.00008824. Both comparisons use the same analytic target.
+Roughness illustrates why accuracy needs its own column in an evaluation. Although roughness drift rose, mean roughness error fell from 0.00042919 to 0.00041382. Normal error rose from 0.00008774 to 0.00008824. Both comparisons use the same analytic target. A [check using squared errors](../material-modes/Alignment.md#does-cancellation-also-explain-the-weather-experiment) gives the same accuracy rankings. Thickness errors cancelled more strongly across schedules at the higher weight, while roughness errors cancelled less.
 
 How often the simulation updates early also matters for accuracy. In a [retrospective reweighting](Schedules.md), we kept each fitted prediction fixed and used the same early-update probability for every storm and method. With equal schedule weights, the higher penalty beat the lower one on one of four response errors. At 93% early updates it won all four, counting thickness against two reference resolutions, roughness and normal error. The uncorrected solver still beat the higher penalty on every response at every mixture. Reweighting changes the expected error without changing the drift between the two schedules.
 
@@ -95,6 +95,8 @@ Both slopes are positive on covered sites. Changing only the bend t gave the fol
 | 0.501761 | 229.99 | 161.98 |
 
 We selected these bends using the inspected inputs to challenge a universal ranking. They carry no physical calibration. The exercise demonstrates that even monotonicity and bounded slopes leave the ranking undetermined.
+
+Can a more accurate material also miss the change? In a [separate comparison](../material-modes/Results.md), we held the frost inputs fixed across materials and used squared Euclidean error against an analytic target. Across 6,906,894 combinations of frost codes, the fitted table reduced mean squared error in individual normals by 17.5% relative to the network. It reduced error in the contrast between histories by 25.4%, yet increased error in the change of that contrast across schedules by 21.5%. The network’s errors [cancelled more strongly](../material-modes/Alignment.md) when we subtracted contrasts. The table won all three roughness comparisons. These percentages describe the code grid. They cannot estimate how often players would see a difference.
 
 ## 5. Implications and limits
 

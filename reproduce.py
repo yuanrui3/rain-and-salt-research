@@ -1056,6 +1056,8 @@ def main():
         execute(work, 'material-modes/study.py', report='material-modes/results.txt')
         execute(work, 'material-modes/report.py', report='material-modes/Results.md')
         execute(work, 'material-modes/check_report.py')
+        execute(work, 'material-modes/check_alignment.py')
+        execute(work, 'material-modes/weather_check.py')
         execute(work, 'normal-geometry/test_cap_area.py')
         execute(work, 'normal-geometry/test_pair_share.py')
         execute(work, 'hodge/test_circle_field.py')
