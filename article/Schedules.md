@@ -52,4 +52,26 @@ Both assignments preserve the four schedule-specific error means. They do not re
 
 This analysis cannot identify the effect of a player who pauses preferentially during certain storms. That would require the joint distribution of the storm and the update time. The comparison gives no reason to change the game clock.
 
+## Can choosing the schedule rescue a fitted correction?
+
+**For thickness, even a separate choice on every storm pair cannot do it.** Give a fitted method its better timing on every pair and the uncorrected solver its worse timing. The fitted method still has higher mean thickness error. This holds for each of the six fixed fits. It follows from the [published means and drifts](../penalties/weather.txt) without knowing which storms benefited from an early update.
+
+| Loss in mm | Upper bound for coarse | Lower bound for every fit |
+|---|---:|---:|
+| Endpoint thickness, ten-second reference | 0.000386 | 0.001982 |
+| Thickness contrast, ten-second reference | 0.000526 | 0.000795 |
+| Thickness contrast, two-second reference | 0.000528 | 0.000797 |
+
+For one method let M be its equally weighted mean error across both schedules. Choosing one schedule on each pair changes M by at most half the mean absolute difference between the two errors. By the reverse triangle inequality, the difference in absolute errors on a pair cannot exceed the absolute change in the prediction when the reference stays fixed. The mean absolute change cannot exceed the root mean square change D. Thus every selection has mean error in **[M − D/2, M + D/2]**. The same bounds hold for randomized choices. The two histories in each contrast share the same timing.
+
+For a contrast, D is the reported thickness contrast drift. Switching the common reference changes M but cancels out of D. For endpoint thickness, average over both histories as well as pairs. The [decomposition](../penalties/study.py) gives D/2 = √(S² + I²), using the schedule and interaction columns of the ice row. The [check](test_solver_bounds.py) tests the identities on all 625 four-cell residual arrays with entries from −2 to 2. It expands printed means and drifts by half a unit in their last decimal and rounds table bounds outward. The limits are conservative. We did not run an adaptive policy.
+
+**What about shading?** The drift intervals overlap for roughness and normal contrast. This argument cannot establish their ordering under unrestricted storm-dependent timing. For probabilities fixed across storms, the smallest fitted error across twelve combinations of fit and timing exceeds the largest coarse error in every one of the ten columns. Both the aligned 60-second replay and the continuous solution also beat the coarse solver in each column. We did not measure their computational cost.
+
+**All ten mean errors stay lower for the coarse solver when the early probability is between 43% and 57% on every pair.** To see this, write the early probability as ½ + u. If |u| ≤ 0.07, the argument above bounds the change in mean loss by 0.07D instead of D/2. For the material outputs, apply the same inequality to Euclidean errors, averaging over sites before taking the final bound. Every fitted shading error remains above the corresponding coarse error. For example, on the normal contrast of the schedule fit the mean gap is 0.00000792926 and 0.07 times its drift is less than 0.00000731. The coarse normal contrast stays fixed.
+
+For heat, rime and the small-contrast subset we only need nonnegative errors. Let A sum the two schedule means of a fit and B those of the coarse solver. The expected fitted error is at least 0.43A and the expected coarse error is at most 0.57B. The former exceeds the latter in all three columns for each fit.
+
+The ten columns comprise five endpoint errors, three contrast errors, a second thickness contrast reference and a thickness contrast on 120 pairs with absolute reference contrast at most 0.02 mm. Each comparison uses its own units and population. The three table bounds use all 164 pairs. Changing fits across storms or combining predictions before scoring falls outside this argument. A mean advantage need not hold on every pair.
+
 Run `python -B article/schedule.py` and `python -B article/test_schedule.py`, then verify the tables with `python -B article/test_schedule_text.py` from the repository root.

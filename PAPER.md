@@ -103,6 +103,8 @@ The higher weight reduced thickness drift relative to both weighting controls. I
 
 The uncorrected solver had lower thickness response error than all six fits. Its zero material drift has a different explanation. In a [replay of all 328 histories](visibility/Results.md), reversing the steps changed thickness and rime in six histories. Each change reached continuous frost. Rounding erased all six changes, and reference coverage independently masked all six. Zero drift therefore coexisted with nonzero shading error.
 
+The 7.9% reduction corresponds to 0.101 µm of RMS drift. The mean absolute error in the thickness contrast rose by 0.00128 µm against the ten-second reference and by the same amount to this precision against the two-second reference. Even giving each fixed fit its better timing on every pair and the coarse solver its worse timing cannot close the gap in mean thickness contrast error. The [short paper](article/ShortPaper.md#3-stability-and-accuracy-diverge) gives the timing bounds and shows why a small common thickness shift can change a frost byte even when the continuous frost contrast stays exactly fixed. A [planned comparison](inheritance/Plan.md) asks how the error changes when the earlier weather events also use coarse updates.
+
 #### The increase began before shading
 
 At the [material input](penalties/Path.md), rime drift rose by 0.30% despite the improvement in thickness. Frost drift rose by 0.82% before rounding and 21.58% after rounding. Omitting pair 30 reversed the continuous change at the input to the network. Both shading measures followed the direction of the frost input in all four comparisons across precision and inclusion of pair 30.

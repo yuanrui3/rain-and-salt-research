@@ -53,9 +53,15 @@ Roughness illustrates why accuracy needs its own column in an evaluation. Althou
 
 How often the simulation updates early also matters for accuracy. In a [retrospective reweighting](Schedules.md), we kept each fitted prediction fixed and used the same early-update probability for every storm and method. With equal schedule weights, the higher penalty beat the lower one on one of four response errors. At 93% early updates it won all four, counting thickness against two reference resolutions, roughness and normal error. The uncorrected solver still beat the higher penalty on every response at every mixture. Reweighting changes the expected error without changing the drift between the two schedules.
 
+Could a better choice of timing rescue the fitted thickness predictions? Even choosing the better schedule for each fit on each pair and the worse one for the coarse solver leaves the coarse solver ahead on average. For the ten-second reference, the [drift bounds](Schedules.md#can-choosing-the-schedule-rescue-a-fitted-correction) put mean thickness contrast error at most 0.000526 mm for the coarse solver and at least 0.000795 mm for every fixed fit. This ordering also holds with the two-second reference. The same argument leaves the shading comparisons unresolved.
+
 ### Where does the discrepancy begin?
 
 Continuous frost is 0.85 times rime fraction times a smoothstep of thickness divided by 1.6 mm. The material uses either that value or its nearest eight-bit representation, with reference coverage fixed for each history. The same fitted network supplies local corrections for roughness and the tangent-space normal. This isolates the response at fixed sites while excluding prediction of coverage itself.
+
+In absolute terms the 7.9% reduction in thickness contrast drift was **0.101 µm**, from 1.279 µm to 1.178 µm. That difference between two RMS values gives no threshold for seeing a change.
+
+A [constructed example](test_frost_scale.py) isolates rounding. Center two thicknesses at one third and two thirds of 1.6 mm. Move both from 0.05 µm below their centers to 0.05 µm above. This shared 0.10 µm shift preserves their thickness difference. Smoothstep has equal slopes at mirrored points, so the continuous frost difference also stays fixed when both rime fractions equal 18/289. On the byte scale the centers map to 3.5 and 10. The first code jumps from 3 to 4 while the second stays at 10. Doubling rime to 36/289 removes the jump. This example concerns the material input before masking. It gives no frequency for actual storms or evidence of a visible image change.
 
 Coverage was positive for both histories in 84 pairs, for one in 17 and for neither in 63. A closed gate returns the same base material. Those 63 pairs contribute zero to shading drift by construction. We retain them in the denominator because the design measures the whole sample. The eight-bit frost code changed between schedules on 57 of 328 branches at the lower weight and 67 at the higher weight.
 

@@ -1,0 +1,15 @@
+# Where did the weather error enter?
+
+A time skip starts with a saved state. Repairing its calculation can leave the main error untouched if that error entered before the save. The [design](Plan.md) compares repairing the state at the boundary and repairing the update after it. The primary comparison is the final error in the signed wet-first minus dry-first thickness difference. This is a protocol and a test of the arithmetic on invented arrays. No storm results are reported here.
+
+From the repository root run `python -B inheritance/test_metrics.py`, `python -B inheritance/test_trace_check.py` and `python -B inheritance/test_replay_paths.py`. The [scalar checks](test_metrics.py) use direct distances and squared sums to verify the [reductions](metrics.py).
+
+The [replay](replay_paths.py) accepts explicit arrays. A [separate check](trace_check.py) compares the recorded states, weather, step lengths, frost bytes and gates against the intended inputs. The tests inject faults and exercise the solver on two invented pairs. They never load the generator. Passing these checks does not validate any storm result.
+
+## Interfaces for reproducing the design
+
+* [Generator](../transition/rollout.py) returns initial state and events with shapes (1024, 2) and (1024, 5, 11) for train. Consecutive rows form a pair. Columns 1, 2 and 8 of each event give fetch, seconds and precipitation, with zero-based indexing.
+* [advance](../transition/cell.py) takes a matrix of states, a matrix of events and a maximum step in seconds. Zero requests the continuous solution. State is signed heat and rime. Thickness in mm is max(0, −heat). The [scalar check](../integration/audit.py) takes one state, one event with fetch removed, then fetch.
+* [packed](../shelter/check.py) converts states to cover, depth and frost bytes. Unrounded frost is 0.85 times rime times smoothstep(thickness / 1.6). Smoothstep clamps to [0,1] before applying 3x² − 2x³. Pass frost byte divided by 255 and target gate of matching shape to material in neural mode. The last output axis holds normal XYZ then roughness.
+* For each output, measure(paths, reference) expects path order FF, CF, FC, CC and schedule order early, late. Axes are path, schedule, pair, history, site, component. The unsplit reference omits the first two axes. Use singleton dimensions for one site or one component. Returned counts are CF better, FC better and tied. The six signed accounting terms are PP, SS, II, 2PS, 2PI and 2SI, using mean inner products.
+* Pass only the three hourly comparisons to classify, in reference order ten seconds, two seconds and continuous. Average the two thickness contrast errors per path before classification. The decision compares repairs, with savings in prefix then suffix order.
