@@ -32,3 +32,5 @@ The table groups all eleven [planned faults](ContactJoinPlan.md). “Pass” mea
 In a separate occlusion control, losing sight of the site in one branch made the image comparison unavailable. The physical readings stayed available. This fixture holds geometry fixed and supplies no images. It checks bookkeeping, not real contact, surface recovery or visual quality. It is distinct from the [numerical pilot](../contact/PilotResults.md).
 
 Run `python -B observability/test_contact_join.py`. The [output](contact_join.txt) lists the assignment counts followed by each fault and the acceptance flags in table order by column. The tests also check reordered inputs, both shader bindings, initial levels, integer clocks and zero film.
+
+A [separate check of applied commands](Dispatch.md) tests whether a press occurred on schedule even when total duration and endpoint state agree.

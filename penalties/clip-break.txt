@@ -1,0 +1,9 @@
+60 nonpositive 4 94 120 84 91 difference -2.105108550812e-10
+range -2.105108550812e-10 1.630102935464e-10 uniform-nonpositive 0
+60 negative 4 94 120 84 91 difference -2.105108550812e-10
+range -2.105108550812e-10 1.630102935464e-10 uniform-nonpositive 0
+64 nonpositive 5 94 120 84 86 91 difference -1.954119123561e-10
+range -5.511586151560e-10 -1.752882769143e-10 uniform-nonpositive 1
+64 negative 5 94 120 84 86 91 difference -1.954119123561e-10
+range -5.511586151560e-10 -1.752882769143e-10 uniform-nonpositive 1
+lower bound on sum through 3 deletions 5.837831076094e-06

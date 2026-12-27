@@ -22,3 +22,5 @@ This is a selected synthetic case with a single view and ideal directional light
 [Calculation](patch_light.py) · [Independent check](test_patch_light.py) · [Results](patch-light.txt)
 
 Rows list material, pipeline, varying channels, guarded RMS and peak, original RMS and peak, then worse, tied and better counts. Joint rows append phase, zero-based site, direction (overhead first, then rings in plan order), and maximum guarded minus original absolute error. A negative maximum means every case improved. We also [widened the overhead light](PatchDisk.md) at the shared packed peak.
+
+[Local sensitivity](PatchPanel.md) compares the four rings as measurements of normal slopes and roughness.

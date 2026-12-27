@@ -1,0 +1,62 @@
+neural
+gain 0.0625 boundary 0 excluded 0 ties 0 all-low 0 different-set 0 excludes-5 0
+5 0 0 0 2.40116639e-01 192
+15 0 0 0 5.04268603e-03 0
+30 0 0 0 1.77985886e-04 0
+60 0 0 0 6.01664597e-06 0
+gain 0.25 boundary 0 excluded 0 ties 0 all-low 0 different-set 0 excludes-5 0
+5 0 0 0 9.60466556e-01 192
+15 0 0 0 2.01707441e-02 0
+30 0 0 0 7.11943543e-04 0
+60 0 0 0 2.40665839e-05 0
+gain 1 boundary 0 excluded 0 ties 0 all-low 0 different-set 0 excludes-5 0
+5 8 0 0 3.84186623e+00 192
+15 0 0 0 8.06829764e-02 0
+30 0 0 0 2.84777417e-03 0
+60 0 0 0 9.62663356e-05 0
+gain 4 boundary 0 excluded 0 ties 0 all-low 0 different-set 34 excludes-5 34
+5 712 31 31 2.96716692e+00 158
+15 0 0 0 3.22731906e-01 34
+30 0 0 0 1.13910967e-02 0
+60 0 0 0 3.85065342e-04 0
+gain 16 boundary 0 excluded 0 ties 0 all-low 0 different-set 192 excludes-5 192
+5 1536 192 192 0.00000000e+00 0
+15 0 0 0 1.29092762e+00 192
+30 0 0 0 4.55643868e-02 0
+60 0 0 0 1.54026137e-03 0
+gain 64 boundary 0 excluded 0 ties 0 all-low 0 different-set 192 excludes-5 192
+5 1536 192 192 0.00000000e+00 0
+15 0 0 0 5.16371049e+00 192
+30 0 0 0 1.82257547e-01 0
+60 0 0 0 6.16104548e-03 0
+reference
+gain 0.0625 boundary 0 excluded 0 ties 0 all-low 0 different-set 0 excludes-5 0
+5 0 0 0 2.39426324e-01 192
+15 0 0 0 5.03294385e-03 0
+30 0 0 0 1.77827834e-04 0
+60 0 0 0 6.01125855e-06 0
+gain 0.25 boundary 0 excluded 0 ties 0 all-low 0 different-set 0 excludes-5 0
+5 0 0 0 9.57705296e-01 192
+15 0 0 0 2.01317754e-02 0
+30 0 0 0 7.11311334e-04 0
+60 0 0 0 2.40450342e-05 0
+gain 1 boundary 0 excluded 0 ties 0 all-low 0 different-set 0 excludes-5 0
+5 9 0 0 3.83082118e+00 192
+15 0 0 0 8.05271016e-02 0
+30 0 0 0 2.84524534e-03 0
+60 0 0 0 9.61801368e-05 0
+gain 4 boundary 0 excluded 0 ties 0 all-low 0 different-set 34 excludes-5 34
+5 711 31 31 2.97265370e+00 158
+15 0 0 0 3.22108406e-01 34
+30 0 0 0 1.13809813e-02 0
+60 0 0 0 3.84720547e-04 0
+gain 16 boundary 0 excluded 0 ties 0 all-low 0 different-set 192 excludes-5 192
+5 1536 192 192 0.00000000e+00 0
+15 0 0 0 1.28843363e+00 192
+30 0 0 0 4.55239254e-02 0
+60 0 0 0 1.53888219e-03 0
+gain 64 boundary 0 excluded 0 ties 0 all-low 0 different-set 192 excludes-5 192
+5 1536 192 192 0.00000000e+00 0
+15 0 0 0 5.15373450e+00 192
+30 0 0 0 1.82095702e-01 0
+60 0 0 0 6.15552876e-03 0

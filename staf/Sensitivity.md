@@ -22,3 +22,5 @@ For any target vector q, the variance divided by σ² is qᵀ(AᵀA)⁻¹q. Taki
 Run `python staf/sensitivity.py`. The code computes prediction weights by singular value decomposition and checks both variances independently with exact arithmetic. Adding q as a row multiplies the Gram determinant by one plus the scaled variance. Expanding by squared three-row determinants, the increase is the sum over triples containing the new row. Scaling both the design and the query by 25 cancels in this ratio.
 
 This calculation assumes linear observations with fixed visibility and no clipping after noise. The noise multipliers are hypothetical. No rock images, calibrated noise, neural estimates or roughness measurements enter the test.
+
+[Losing another observation](LostLight.md) can reverse which missing light matters most for prediction and lateral uncertainty.

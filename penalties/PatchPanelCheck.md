@@ -1,0 +1,5 @@
+# Additional derivative check after a numerical disagreement
+
+The first check of the [ring diagnostic](PatchPanelPlan.md) stopped on a centered-difference discrepancy. In the first failing block, one of 6,336 entries exceeded the allowance, by an absolute difference of about 2.32 × 10⁻⁶ between methods. The original steps and tolerance remain fixed. Count and list all violations before interpreting comparisons.
+
+Add two checks. First, use the same real central differences and steps with a cancellation-resistant distribution denominator ‖n × h‖² + r⁴(n·h)² for unit vectors. Second, differentiate the log signal by hand and compare the resulting ordinary derivatives with complex steps, retaining absolute plus relative tolerance 10⁻⁷. Compare each centered-difference method with the complex derivative using the latter as the relative reference. Confirm that both real signal evaluations match the original response at the planned precision. Report all mismatches. Record the analytic check independently of whether a change in real arithmetic removes disagreements. Keep any panel rankings descriptive and preserve the failure of the original check.
