@@ -1,0 +1,5 @@
+# Sensitivity to intermediate frost goals
+
+Keep the same two fixed grids and stable binary classes. For nested uniform goal alphabets with 2, 4 and 8 equal subdivisions of the interval (including both endpoints), recompute the stable partition. Report class count, stabilization horizon, fixed state bits and bytes for the two-byte boundary and transition array using one byte per target up to 256 classes and two otherwise. Report packed total versus raw at 4096 and 65536 cells without conversion array. This is a counting comparison.
+
+For the original binary classes count classes whose members disagree immediately under at least one new goal, and those whose successors land in different original classes under some new goal. The latter implies some binary suffix can expose the difference. Give the lexicographically first adjacent pair and goal for each nonempty failure category. Independently check all boundaries by backward propagation with separate tie handling and replay a separating suffix for each reported witness. No measured weather or speed claims.

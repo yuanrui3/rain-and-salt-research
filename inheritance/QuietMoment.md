@@ -1,6 +1,6 @@
 # Identical marginal weather probabilities, different mean material contrasts
 
-All three synthetic weather laws give a high goal half the time in expectation at every step. What changes is how often a goal repeats. With exact states, increasing the repeat probability from 1/8 to 7/8 reduced the RMS roughness contrast of an 18-reading average from 0.000797 to 0.000442. This is one controlled example.
+All three synthetic weather laws give a high goal half the time in expectation at every step. What changes is how often a goal repeats. With exact states, increasing the repeat probability from 1/8 to 7/8 reduced the RMS roughness contrast of an 18-reading average from 0.000797 to 0.000442. This is one controlled example. [Matching all transition counts](QuietOrder.md) still leaves uncertainty in individual histories.
 
 ## Counting pairs of readings
 

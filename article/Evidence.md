@@ -14,6 +14,12 @@ Where does the memory live? In this test, the weather simulator supplies frost a
 
 The comparison also supplied a finely computed state at the start of the skip. A [separate solver test](../inheritance/Results.md) relaxed that assumption. Refining the earlier weather reduced the thickness error in the contrast more than refining the skip alone. This [held after removing any 20 pairs](../inheritance/Omissions.md) at the hourly coarse setting.
 
+What must a time skip preserve? In a separate [synthetic frost test](../inheritance/QuietOrder.md), two weather sequences shared every transition count and both endpoints. The two starting states produced different bytes at three readings under one sequence and ten under the other. Their bytes agreed at the end of both sequences.
+
+For a known cell on a grid with 12 fractional bits, [971 classes](../inheritance/QuietFuture.md) preserve every future byte under either allowed goal. An [implementation](../inheritance/QuietCodec.md) saves space at 65,536 cells but costs extra at 4,096. Encoding the weather block for arbitrary starts still takes all 17 bits in a fixed-length index. These guarantees cover a single code interval and exclude physical state recovery.
+
+How much survives a different encoding or weather law? [Packing 64 cells together](../inheritance/QuietRadix.md) reduces the binary example’s saving from 20,690 to 13,138 bytes at 65,536 sites, including the transition table. With [five evenly spaced goals](../inheritance/QuietGoals.md), 1,297 state classes suffice. [Moving the three interior goals](../inheritance/QuietAlignment.md) up by two grid units makes all 4,097 starts distinguishable. These are worst-case guarantees over allowed continuations. Under [independent uniform goals](../inheritance/QuietRisk.md) after the two-unit shift, a uniformly chosen adjacent pair previously merged by the aligned partition has only a 0.0873% chance of displaying different bytes within nine steps.
+
 Only 12 of 164 pairs showed all three drift changes together. The aggregate directions survived every single-pair deletion from scoring alone. When we [also refitted without that pair](../deletion/Results.md), at least one shading comparison reversed in 38 of 164 deletions. Each deletion reused most of the same storms. See §3.1.
 
 In [32 alternative assignments of the same storms to training folds](../fold-choice/Results.md), thickness drift fell every time. With eight-bit frost, both shading drifts rose in 18 assignments and fell in 14. These assignments reuse every pair.
@@ -27,6 +33,8 @@ Why such different gains? About 99% of the reduction in endpoint error came from
 Can a better image tell us which exposure preserves the effect of weather order? In a [synthetic camera comparison](../acquisition/Proxy.md), the 90- and 120-second exposures ended at the same instant. For six of 12 weather pairs, the exposure with smaller pooled image error at that instant gave a worse estimate of how the weather effect changed across update schedules. When we compared each camera with its own continuous exposure average, the rankings disagreed on five pairs. Both materials used the same 12 pairs.
 
 Could a small calibration error change which exposure wins at closing time? One pair tied. For each of the other 11, [some pattern of gains within 0.1% of unity](../acquisition/WindowGain.md) could reverse the interaction ranking. Requiring [one pattern across all pairs](../acquisition/SharedWindow.md) reduced the maximum to six. The same four gains reversed those six for both materials. This is a sensitivity bound on synthetic images.
+
+What if one lighting sweep is lost in just one of the four histories and schedules? In a [separate synthetic replay](../acquisition/SweepMissing.md), we either kept every available reading or removed the corresponding sweep from the other three branches. With continuous frost, matching the losses lowered the worst error for all 78 designs but raised the error in half the individual cases. With eight-bit frost at full offsets, matching made all 192 cases worse for the 12 designs that [sampled every lamp at every time](../acquisition/SweepSlots.md). Both materials showed this pattern on the same weather pair.
 
 ## 3. Does a more accurate prediction get the direction of an action right?
 

@@ -23,7 +23,7 @@ Subtract the B-first image from the A-first image at each site and light. Subtra
 | Reverse | Forward | 0.00140960 | 0.00043191 | 0.00140638 | 0.00043064 |
 | Average of the two crossed differences | | 0.00131373 | 0.00000106 | 0.00131228 | 0.00000106 |
 
-The average uses signed entries before the RMS. It equals the average of the two same-order differences because each schedule occurs once with each light order. It had smaller error than either crossed difference, with a residual above zero. **No entry reversed sign and no entry tied** at the specified tolerance in either mode. We did not demonstrate a false reversal. Against the continuous solution, simultaneous neural response error fell from 0.001688 to 0.000376 as the solver took more steps. The analytic errors were 0.001690 and 0.000377.
+The average uses signed entries before the RMS. A [weight sensitivity check](SweepBalance.md) quantifies the effect of unequal averaging. It equals the average of the two same-order differences because each schedule occurs once with each light order. It had smaller error than either crossed difference, with a residual above zero. **No entry reversed sign and no entry tied** at the specified tolerance in either mode. We did not demonstrate a false reversal. Against the continuous solution, simultaneous neural response error fell from 0.001688 to 0.000376 as the solver took more steps. The analytic errors were 0.001690 and 0.000377.
 
 ## Scope and verification
 

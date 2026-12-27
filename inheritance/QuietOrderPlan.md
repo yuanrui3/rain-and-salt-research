@@ -1,0 +1,7 @@
+# What do weather transition counts lose?
+
+Use the QuietMoment start pair, 17 binary common updates, 18 stamps including the start and exact, 3-bit and 12-bit storage. Enumerate every word once with equal mass. For k=1 through 5, give a predictor the first and last k−1 goals and the histogram of every contiguous length-k block. At k=1 this keeps totals only. At k=2 it includes endpoints and all four transition counts, sufficient for the likelihood of any homogeneous first-order binary Markov model. It does not necessarily determine the response.
+
+For each storage and k, report number of groups, number of words in groups with varying split count, largest within-group count range, minimum mean squared error for predicting the 18-stamp split count and minimum number of errors in predicting a split at stamp 17. Use conditional means and majority vote within each group. Give the lexicographically earliest exact pair attaining the largest k=2 range, with smaller count first. Retain zeros. No held-out generalization, engine claim or perceptual threshold.
+
+Check group refinement, both risks nonincreasing, and verify the scores with an independent representation using centered integer states, separate rounding, literal bit strings and a within-group sum of pairwise differences or frequency equivalent. Check witness agreement on transition counts and endpoints, and compare aggregate stamp-17 and mean split counts to QuietChance. Freeze before enumeration.
