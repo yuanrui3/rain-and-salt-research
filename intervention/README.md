@@ -20,6 +20,8 @@ The reference thickness falls from 1 to 0.25 mm at the eligible point. With no r
 
 **Two invented stale predictions were invisible after masking.** Adding 0.5 mm to the raw predictions on two of the three clear endpoints left the joint comparison perfect. Mean absolute error in the signed thickness effect across all eight locations rose to 0.125 mm. Both false positives vanished under the supplied mask. A separate fault allowed one through. The checker counts the reported post-mask values separately. A real test still requires independently recorded shading buffers to verify that masking happened.
 
+A [separate material check](ClearMaterial.md) holds thickness and light readings fixed and examines normal and roughness errors on each clear endpoint before and after masking. It includes a case where the number of errors stays fixed while the affected site changes.
+
 ## What could invalidate the comparison?
 
 The eligible set was fixed before considering any of ten candidate variants. Missing, nonfinite and clipped predictions at the eligible point withheld the joint average and retained the failure. Missing a hidden state withheld the all-anchor physical score while leaving the visible-point comparison possible. Full washout, missing depth and no effect each produced an unavailable joint score. None was scored as zero error. Twenty-seven mismatched or invalid pairs were rejected, including an extra action, a reordered forcing history and an altered integration schedule.
