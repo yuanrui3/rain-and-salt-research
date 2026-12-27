@@ -85,6 +85,8 @@ These are fixed-width costs for describing a sequence’s effect across all allo
 
 A reader who [knows both initial depths before saving](../contact/FixedPair.md) can use a smaller record. With 16 past ticks and up to five future ticks, starting depths 128 and 127 always give a difference of one. The same initial difference at depths 1 and 0 needs three bits to answer all the allowed questions. The worst case over all starts needs seven bits, excluding the shared starting depths and decoder.
 
+Knowing the depth difference does not determine the [roughness difference](../contact/Interior.md). In the eight-bit neural example, two common displacements give identical current answers at 15 sites. [Only site 13 separates them](../contact/Fault.md). This is a test on rounded synthetic values with a shared update history. A [six-site choice](../contact/PanelTransfer.md) that worked across paths spanning two units failed that test on three other synthetic surfaces.
+
 ## Which record can check a location?
 
 If the reference is the exact input to a deterministic compressor, [reproducing its stored bytes](../hodge/Replay.md) can expose a location error. A sensor reading can disagree with a prediction precisely where the prediction fails. Keep independent observations and [check timing, location, support and quantity](../PROTOCOL.md) before scoring.
