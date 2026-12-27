@@ -34,6 +34,10 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
+    if name == 'material-modes/Results.md':
+        if actual != expected:
+            raise ValueError('Material mode table or wording changed')
+        return
     if name == 'inheritance/target_radius.txt':
         if actual != expected:
             raise ValueError('Target displacement bounds changed')
@@ -248,6 +252,8 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-12, 0.
     if name == 'inheritance/results.txt':
         atol, rtol = 1e-11, 1e-9
+    if name == 'material-modes/results.txt':
+        atol, rtol = 1e-15, 0.
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
         # Numeric library versions are informational.
@@ -1039,6 +1045,17 @@ def main():
         execute(work, 'inheritance/check_target_radius.py')
         execute(work, 'inheritance/check_article.py')
         execute(work, 'material-modes/test_modes.py')
+        execute(work, 'heat-gap/test_gap.py')
+        execute(work, 'heat-gap/test_cell_gap.py')
+        execute(work, 'known-heat/test_cold.py')
+        execute(work, 'known-heat/test_uncertainty.py')
+        execute(work, 'material-modes/test_weights.py')
+        execute(work, 'material-modes/test_diagonal.py')
+        execute(work, 'material-modes/test_score.py')
+        execute(work, 'material-modes/test_report.py')
+        execute(work, 'material-modes/study.py', report='material-modes/results.txt')
+        execute(work, 'material-modes/report.py', report='material-modes/Results.md')
+        execute(work, 'material-modes/check_report.py')
         execute(work, 'normal-geometry/test_cap_area.py')
         execute(work, 'normal-geometry/test_pair_share.py')
         execute(work, 'hodge/test_circle_field.py')

@@ -111,7 +111,7 @@ Despite the ties, [a retrospective bound](inheritance/Omissions.md) shows that r
 
 The schedule change produced zero measured drift in the roughness and normal contrasts under eight-bit frost. The errors relative to a shared neural material still differed. A [geometric check](inheritance/TargetRadius.md) bounds how far that reference would need to move to change each ranking.
 
-A [planned comparison](material-modes/Plan.md) holds the frost inputs and error metric fixed to ask whether a fitted table can beat a neural material on individual normals while missing more of the change across schedules.
+We held the frost inputs and metric fixed to compare a fitted table and a neural material. Each of the [6,906,894 cases](material-modes/Results.md) supplies four frost codes, two histories under two schedules. We measured squared Euclidean error against an analytic target at 16 fixed sites. Relative to the network, the table reduced mean squared error in individual normals by 17.5% and in the difference between histories by 25.4%. But its error in how that difference changed across schedules was 21.5% higher. The table had lower roughness error on all three measures. The same rankings held in the one-code subset. The [endpoint weights](material-modes/Weights.md) follow from counting allowed code combinations. They do not estimate how often those inputs occur in storms.
 
 #### The increase began before shading
 
@@ -144,6 +144,10 @@ The joint code check established feasibility only. All 656 predicted pairs at ea
 #### What does a save need to remember?
 
 Two [synthetic ponds](normal-geometry/RestartGuide.md) experienced the same warm hours in opposite orders. Both were liquid at the save, with zero coverage, thickness and frost codes. The pond that warmed last retained more heat. Under identical cooling, [both solvers](normal-geometry/RestartResults.md) first recorded coverage at 63 minutes in that history and 51 minutes in the other. Any deterministic forecast using only those shared codes, time and future weather must miss at least one onset by six minutes or more.
+
+An [exact heat balance](heat-gap/README.md) explains why a zero thickness contrast can hide a remaining difference in heat. In the exact synthetic equations, a positive heat separation persists for every finite interval of shared bounded weather. When the common additive input can vary freely, a forward and backward calculation gives the possible separation at each visit, even if some thickness readings are missing. For a prescribed weather path these intervals give outer bounds.
+
+If the colder branch’s exact thickness is available at every step and damping is known, [at most two contrast readings](known-heat/README.md) suffice to certify the feasible interval of initial heat differences. These readings are selected after processing the whole record. With unknown common heating and even slight uncertainty in the cold thicknesses, [every contrast can matter](known-heat/Uncertainty.md) in a constructed inconsistency. The example requires increasingly precise measurements.
 
 The [neural material](normal-geometry/RestartMaterialResults.md) changes only when both frost and the coverage mask are positive. With byte frost, normals and roughness first differed together at 4,010 seconds under continuous dynamics and 4,020 seconds under ten-second stepping. They differed together at 320 and 319 of the 721 observations. With continuous frost both solvers first separated at 3,770 seconds. For byte frost and continuous dynamics, the triangle inequality gives these lower bounds for a single forecast shared by both histories.
 

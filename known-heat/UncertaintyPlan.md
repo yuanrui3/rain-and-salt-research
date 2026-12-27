@@ -1,0 +1,5 @@
+# Stress test of the two-reading result
+
+This follow-up was motivated by the exact-trace result. Keep the complete colder thickness intervals and initial gap fixed. Only remove contrast readings. Does a bounded number of contrast readings still witness every infeasible sequence if each cold thickness can have an arbitrarily small interval of uncertainty?
+
+Use nonnegative discrete damping and arbitrary common additive pulses. Vary the pulse sequence across possible explanations while always sharing it between the two histories within an explanation. Do not claim the result for a single prescribed sequence of pulses. Construct an infeasible family of growing length if possible. For each record keep the support and numeric bounds fixed across all deletions. For every single deletion construct both absolute heat paths directly, retain all other contrast readings and check each interval. Compare with the zero-width case. Verify the first few cases independently by resolving the exact scalar conditions over all subsets. Report numerical precision needed as the horizon increases. No material data, weather sampling, private evidence or changes to the fixed comparison.
