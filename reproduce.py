@@ -860,6 +860,7 @@ def main():
         execute(work, 'development/figure.py', report='development/shared.svg')
         execute(work, 'observability/test_validate.py', report='observability/results.txt')
         execute(work, 'observability/test_quartet.py')
+        execute(work, 'observability/test_matched_views.py')
         execute(work, 'observability/hidden.py')
         execute(work, 'observability/test_trace.py')
         execute(work, 'observability/test_trace_sensitivity.py')
