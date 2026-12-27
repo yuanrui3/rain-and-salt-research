@@ -1,0 +1,22 @@
+neural lookup cover 2 25 13
+neural lookup frost 0 0 0
+neural lookup ice 8 25 13
+neural lookup heat 0 0 0
+neural lookup rime 0 0 0
+neural lookup both 0 0 0
+neural restart identity 0 13 0 0 0.000000000 13 0
+neural restart copy 0 0 13 30 14.846153846 0 30
+neural restart zero 0 12 13 37 15.692307692 0 26
+neural restart mean 1 12 10 13 5.307692308 0 25
+neural restart inverse 0 13 6 14 5.692307692 0 20
+reference lookup cover 2 26 13
+reference lookup frost 0 0 0
+reference lookup ice 8 26 13
+reference lookup heat 0 0 0
+reference lookup rime 0 0 0
+reference lookup both 0 0 0
+reference restart identity 0 13 0 0 0.000000000 13 0
+reference restart copy 0 0 13 30 14.923076923 0 30
+reference restart zero 0 12 13 37 15.692307692 0 26
+reference restart mean 1 12 10 13 5.307692308 0 26
+reference restart inverse 0 13 6 14 5.692307692 0 20

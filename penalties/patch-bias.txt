@@ -1,0 +1,36 @@
+rough 0 local 1 5 2
+neural 733 5 0,5 938 5 0,5
+reference 730 5 0,5 942 5 0,5
+rough 0 shared 1 5 2
+neural 21 5 4,9 938 5 0,5
+reference 15 5 4,9 942 5 0,5
+normal 0 local 3 1 1,8,12
+neural 7915 56 155,211 7927 56 155,211
+reference 7837 55 155,210 7867 55 155,210
+normal 0 shared 3 2 1,6,9
+neural 383 16 1,17 925 17 1,18
+reference 407 16 1,17 869 16 1,17
+joint 0 local 1 5 2
+neural 733 5 0,5 938 5 0,5
+reference 730 5 0,5 942 5 0,5
+joint 0 shared 1 5 2
+neural 10 5 4,9 938 5 0,5
+reference 11 5 4,9 942 5 0,5
+rough 1 local 4 6 1,12,14,15
+neural 0 0 - 0 0 -
+reference 0 0 - 0 0 -
+rough 1 shared 2 5 2,14
+neural 0 0 - 0 0 -
+reference 0 0 - 0 0 -
+normal 1 local 4 1 1,5,8,12
+neural 983 53 156,209 3404 53 156,209
+reference 1260 53 156,209 3572 53 156,209
+normal 1 shared 3 2 1,6,9
+neural 168 14 2,16 541 15 2,17
+reference 180 14 2,16 470 14 2,16
+joint 1 local 4 11 1,7,11,14
+neural 0 0 - 0 0 -
+reference 0 0 - 0 0 -
+joint 1 shared 2 5 2,14
+neural 0 0 - 0 0 -
+reference 0 0 - 0 0 -

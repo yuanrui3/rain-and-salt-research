@@ -1,0 +1,24 @@
+small 0 0 1 1
+small 0 1 1 1
+small 0 2 1 1
+small 1 0 3 3
+small 1 1 9 5
+small 1 2 27 7
+small 2 0 8 8
+small 2 1 64 35
+small 2 2 512 150
+small 3 0 18 18
+small 3 1 324 168
+small 3 2 5832 1620
+fields neural 142 rough 715 1039
+fields neural 142 normal 295 325
+fields neural 142 joint 751 1057
+fields neural 251 rough 901 1045
+fields neural 251 normal 259 379
+fields neural 251 joint 943 1063
+fields reference 142 rough 715 1039
+fields reference 142 normal 295 319
+fields reference 142 joint 751 1069
+fields reference 251 rough 895 1045
+fields reference 251 normal 259 361
+fields reference 251 joint 949 1069

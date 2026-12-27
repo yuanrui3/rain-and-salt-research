@@ -1,0 +1,10 @@
+thaw neural 0 - - - 0 0 0 0 0 0
+step10 0 0 0
+thaw reference 0 - - - 0 0 0 0 0 0
+step10 0 0 0
+both 0
+cold neural 13 2 12.0 19 12 3 30 3 7 3
+step10 13 0 0
+cold reference 13 2 12.0 19 12 3 30 3 7 3
+step10 13 0 0
+both 13

@@ -1,0 +1,15 @@
+different 98
+actual neural current 16 triple 13
+gates 3 7 3 same_byte 2
+gap 0.0000000000 0.0275446160 0.1110577162 3
+precision 10 9 5
+shift 0.7010855239 0.9724553840 1.0000000000 3
+actual reference current 16 triple 13
+gates 3 7 3 same_byte 2
+gap 0.0000000000 0.0275295119 0.1111036688 3
+precision 10 9 5
+shift 0.7007514705 0.9724704881 1.0000000000 3
+actual intersection 13
+unit neural current 6 triple 0
+unit reference current 6 triple 0
+unit intersection 0

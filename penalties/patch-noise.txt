@@ -1,0 +1,48 @@
+rough 0 0
+both 5 1 0,2,7,10,13 1 2
+neural 2 1 2 1
+reference 2 1 2 1
+rough 0 1
+both 9 1 0,2,4,7,8,9,10,11,13 5 2
+neural 733 5 768 5
+reference 730 5 768 5
+rough 1 0
+both 1 11 0 0 0
+neural 0 0 0 0
+reference 0 0 0 0
+rough 1 1
+both 7 2 0,2,4,7,9,11,13 4 2
+neural 683 4 835 5
+reference 680 4 835 5
+normal 0 0
+both 16 1 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 23 1
+neural 381 16 381 16
+reference 407 16 407 16
+normal 0 1
+both 4 1 1,6,8,12 62 1
+neural 7915 56 7915 56
+reference 7837 55 7837 55
+normal 1 0
+both 14 1 0,1,2,5,6,7,8,9,10,11,12,13,14,15 21 1
+neural 168 14 168 14
+reference 180 14 180 14
+normal 1 1
+both 4 1 1,6,8,12 60 1
+neural 7603 54 7603 54
+reference 7526 53 7526 53
+joint 0 0
+both 5 1 0,2,7,10,13 1 2
+neural 1 1 1 1
+reference 1 1 1 1
+joint 0 1
+both 9 1 0,2,4,7,8,9,10,11,13 5 2
+neural 733 5 768 5
+reference 730 5 768 5
+joint 1 0
+both 1 11 0 0 0
+neural 0 0 0 0
+reference 0 0 0 0
+joint 1 1
+both 7 2 0,2,4,7,9,11,13 4 2
+neural 683 4 835 5
+reference 680 4 835 5

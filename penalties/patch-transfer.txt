@@ -1,0 +1,37 @@
+clean 142 neural 0 0 0 0 19 1
+clean 142 reference 0 0 0 0 19 1
+clean 251 neural 0 0 0 0 8 1
+clean 251 reference 0 0 0 0 8 1
+clean both 6 9 5
+clean 0 4 0
+clean 2 4 0
+clean 4 2 1
+clean 6 3 1
+clean 7 4 0
+clean 8 4 0
+clean 9 0 1
+clean 10 2 1
+clean 11 2 1
+clean 13 2 1
+clean 15 4 0
+shared 142 neural 0 0 102 6 263 7
+shared 142 reference 0 0 101 6 242 7
+shared 251 neural 0 0 104 4 258 7
+shared 251 reference 0 0 113 4 299 7
+shared both 0 0 0
+shared 2,14 0 6
+shared 9,14 0 7
+shared 11,14 0 7
+shared 13,14 0 7
+shared 14,15 0 6
+local 142 neural 0 0 46 4 56 4
+local 142 reference 0 0 43 4 60 4
+local 251 neural 0 0 25 3 55 4
+local 251 reference 0 0 23 6 43 6
+local both 0 0 0
+local 1,12,14,15 0 6
+local 3,12,14,15 0 4
+local 5,10,14,15 0 4
+local 6,7,14,15 0 4
+local 6,12,14,15 0 4
+local 10,12,14,15 0 6
