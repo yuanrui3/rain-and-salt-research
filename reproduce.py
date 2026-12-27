@@ -34,6 +34,8 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
+    if name in ('texture/aligned.txt','texture/AlignmentResponseResults.md') and actual!=expected:
+        raise ValueError('Alignment response output changed')
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt', 'hodge/visit.svg',
                 'hodge/strip.txt', 'hodge/strip.svg', 'hodge/seek.svg', 'observations/probe.svg',
                 'normal-geometry/fixed.txt', 'normal-geometry/fixed.svg',
@@ -871,6 +873,14 @@ def main():
         execute(work, 'texture/test_aligned_response.py')
         execute(work, 'texture/test_alignment_summary.py')
         execute(work, 'texture/test_aligned_pipeline.py')
+        execute(work, 'article/test_normal_actions.py')
+        execute(work, 'contact/test_yield_archive.py')
+        execute(work, 'contact/test_yield_real.py')
+        execute(work, 'contact/test_yield_codec.py')
+        execute(work, 'contact/test_yield_precision.py')
+        execute(work, 'contact/test_yield_jitter.py')
+        execute(work, 'texture/alignment_summary.py', report='texture/aligned.txt')
+        execute(work, 'texture/check_alignment.py', report='texture/AlignmentResponseResults.md')
         execute(work, 'heat-action/test_action_blocks.py')
         execute(work, 'heat-action/test_indexed_actions.py')
         execute(work, 'contact/test_pressure_totals.py')

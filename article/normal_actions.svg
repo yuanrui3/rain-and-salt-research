@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+<title>Two ways to miss the defrost response</title>
+<desc>The same six degree overshoot in both histories cancels in their difference. Two degree misses in opposite directions give smaller action loss and larger interaction loss.</desc>
+<rect width="960" height="440" fill="#F9FAF6"/>
+<g font-family="Arial, sans-serif" fill="#153849">
+<text x="32" y="43" font-size="26" font-weight="700" fill="#153849" text-anchor="start">A shared error can disappear in the comparison</text>
+<text x="32" y="75" font-size="17" font-weight="400" fill="#153849" text-anchor="start">Both models start at the correct parked angle. The true normal after defrost points straight up.</text>
+<text x="32" y="119" font-size="15" font-weight="700" fill="#153849" text-anchor="start">Predicted tilt</text>
+<text x="193" y="119" font-size="15" font-weight="700" fill="#153849" text-anchor="start">Weather</text>
+<text x="747" y="119" font-size="15" font-weight="700" fill="#153849" text-anchor="middle">Action</text>
+<text x="876" y="119" font-size="15" font-weight="700" fill="#153849" text-anchor="middle">Interaction</text>
+<text x="312" y="119" font-size="14" font-weight="400" fill="#153849" text-anchor="middle">−12°</text>
+<path d="M312 130V334" stroke="#D3DFDF" stroke-width="1"/>
+<text x="380" y="119" font-size="14" font-weight="400" fill="#153849" text-anchor="middle">−8°</text>
+<path d="M380 130V334" stroke="#D3DFDF" stroke-width="1"/>
+<text x="448" y="119" font-size="14" font-weight="400" fill="#153849" text-anchor="middle">−4°</text>
+<path d="M448 130V334" stroke="#D3DFDF" stroke-width="1"/>
+<text x="516" y="119" font-size="14" font-weight="700" fill="#153849" text-anchor="middle">0°</text>
+<path d="M516 130V334" stroke="#153849" stroke-width="2"/>
+<text x="550" y="119" font-size="14" font-weight="400" fill="#153849" text-anchor="middle">2°</text>
+<path d="M550 130V334" stroke="#D3DFDF" stroke-width="1"/>
+<text x="618" y="119" font-size="14" font-weight="400" fill="#153849" text-anchor="middle">6°</text>
+<path d="M618 130V334" stroke="#D3DFDF" stroke-width="1"/>
+<path d="M32 230H926" fill="none" stroke="#B4C6C4" stroke-width="1"/>
+<text x="32" y="185" font-size="16" font-weight="700" fill="#A3431F" text-anchor="start">Shared miss</text>
+<text x="193" y="165" font-size="15" font-weight="400" fill="#153849" text-anchor="start">Rain first</text>
+<path d="M312 160H618" fill="none" stroke="#A3431F" stroke-width="3"/>
+<circle id="park00" cx="312" cy="160" r="5" fill="#F9FAF6" stroke="#A3431F" stroke-width="2"/>
+<circle id="idle00" cx="618" cy="160" r="6" fill="#A3431F"/>
+<text x="193" y="205" font-size="15" font-weight="400" fill="#153849" text-anchor="start">Cold first</text>
+<path d="M380 200H618" fill="none" stroke="#A3431F" stroke-width="3"/>
+<circle id="park01" cx="380" cy="200" r="5" fill="#F9FAF6" stroke="#A3431F" stroke-width="2"/>
+<circle id="idle01" cx="618" cy="200" r="6" fill="#A3431F"/>
+<text x="747" y="186" font-size="17" font-weight="700" fill="#A3431F" text-anchor="middle">0.010956</text>
+<text x="876" y="186" font-size="17" font-weight="700" fill="#A3431F" text-anchor="middle">0.000000</text>
+<text x="32" y="288" font-size="16" font-weight="700" fill="#006761" text-anchor="start">Opposite misses</text>
+<text x="193" y="268" font-size="15" font-weight="400" fill="#153849" text-anchor="start">Rain first</text>
+<path d="M312 263H550" fill="none" stroke="#006761" stroke-width="3"/>
+<circle id="park10" cx="312" cy="263" r="5" fill="#F9FAF6" stroke="#006761" stroke-width="2"/>
+<circle id="idle10" cx="550" cy="263" r="6" fill="#006761"/>
+<text x="193" y="308" font-size="15" font-weight="400" fill="#153849" text-anchor="start">Cold first</text>
+<path d="M380 303H482" fill="none" stroke="#006761" stroke-width="3"/>
+<circle id="park11" cx="380" cy="303" r="5" fill="#F9FAF6" stroke="#006761" stroke-width="2"/>
+<circle id="idle11" cx="482" cy="303" r="6" fill="#006761"/>
+<text x="747" y="289" font-size="17" font-weight="700" fill="#006761" text-anchor="middle">0.001218</text>
+<text x="876" y="289" font-size="17" font-weight="700" fill="#006761" text-anchor="middle">0.004872</text>
+<text x="32" y="375" font-size="16" font-weight="400" fill="#153849" text-anchor="start">Open circle = parked. Filled circle = predicted after defrost. The dark vertical line marks the target at 0°.</text>
+<text x="32" y="405" font-size="16" font-weight="400" fill="#153849" text-anchor="start">Losses use squared vector lengths. Smaller is better. All angles are invented.</text>
+</g></svg>

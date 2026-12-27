@@ -17,6 +17,16 @@ Apply this first to errors in the two endpoints (idle and park) within each orde
 
 These are magnitudes in unitless frost. They give neither the frequency of matching signs nor the direction of bias. An error of zero in one branch contributes zero overlap. The calculation requires paired scalar errors on the same nights with the same weights. It does not apply directly to angles, vector distances or separately filtered samples.
 
+## What changes for a shading normal?
+
+The scalar formula above uses absolute errors. For a normal, form a vector by subtracting the parked normal from the normal after defrost. Compare that change with the reference change in each order. Call the two error vectors x and y. The action loss averages their squared lengths. The interaction loss is the squared length of x−y.
+
+![Two invented rotations of unit normals show opposite rankings for action and interaction.](normal_actions.svg)
+
+In this example a normal at angle θ has coordinates (sin θ, 0, cos θ). Both predictors start correctly at −12° after rain first and −8° after cold first. Both true endpoints after defrost are vertical. The first predictor overshoots by 6° in both orders. Subtracting the errors cancels the entire mistake. The second misses by only 2° in each order, but in opposite directions. It wins on the individual responses and loses on the interaction.
+
+The [synthetic tile results](../texture/ResponseResults.md) report these losses separately. The angles in the drawing are illustrative. The experiment does not establish that a player would see the difference.
+
 ## What the archived scores imply
 
 We used the [overall rows](../chronology/results.txt) from the [four-fold training comparison](../chronology/README.md), including unresolved signs. Both models receive weather and order. Combined adds four bits of arrival frost. Each replay uses the same 512 nights. This is a retrospective calculation.
