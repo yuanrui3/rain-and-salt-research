@@ -1420,6 +1420,7 @@ def main():
         execute(work, 'sampling/test_law.py')
         execute(work, 'sampling/evaluate.py', report='sampling/results.txt')
         execute(work, 'sampling/verify.py')
+        execute(work, 'sampling/grid_audit.py')
         execute(work, 'moments/witness.py')
         execute(work, 'traffic/test_support.py')
         execute(work, 'return-grid/test_centre.py')
