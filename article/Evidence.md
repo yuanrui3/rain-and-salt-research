@@ -1,6 +1,6 @@
 # Which comparison answers your question?
 
-A pond freezes, a windshield clears and a wet footprint dries. Each experiment changes one part of the problem. The [working paper](../PAPER.md) asks whether a simulator keeps the effect of an earlier event when time advances differently between visits. The checks below use **synthetic references**. They measure errors in state and shading. None establishes what a player can see.
+A pond freezes, a windshield clears and a wet footprint dries. Each experiment changes one part of the problem. The [working paper](../PAPER.md) asks whether a simulator keeps the effect of an earlier event when time advances differently between visits. The checks below use **synthetic references**. They measure errors in state and shading or count the records needed to answer a specified question. None establishes what a player can see.
 
 ## 1. Does a steadier ice prediction give steadier shading?
 
@@ -70,6 +70,18 @@ On either channel considered separately, the ordering of the two materials depen
 On the same simulated surface, different drying histories could explain the same readings. We compared averaging the responses at the two extreme feasible histories with using the feasible history nearest the middle. After one further second of drying, averaging reduced worst-case error in the change of the normal with the analytic material and increased it with the neural material at all 13 primary probe positions. Those positions represented just four distinct sets of histories. We used the analytic material as the reference in both comparisons.
 
 The largest neural increase was below one millionth in RMS vector distance. This comparison concerns a particular use of memory. It does not establish a visible cost or a minimum storage requirement. See [the analytic comparison](../contact/ContinuationResults.md), [the fitted comparison](../contact/TransferResults.md) and §3.5.
+
+### How long must the saved difference remain useful?
+
+In a [separate integer model](../contact/BudgetContrast.md), each tick adds one, subtracts one or leaves the depth unchanged, with limits of 0 and 255. We record 16 ticks. After saving, a reader can specify any two initial depths and ask for their final difference. The reader knows both the recorded length and the number of future ticks allowed.
+
+| What the reader may ask | Distinct records needed | Minimum bits |
+|---|---:|---:|
+| Difference immediately after the recorded sequence | 108 | 7 |
+| Difference after up to four more shared ticks | 511 | 9 |
+| Difference after up to five more shared ticks | 525 | 10 |
+
+These are fixed-width costs for describing a sequence’s effect across all allowed queries. The [numerical contact pilot](../contact/PilotResults.md) tested a different question. Sustained clearance began at tick 1507. The smaller queue dropped its record at tick 2700. The model explicitly retained the indentation through tick 3999. The pilot measured neither a recovery rate nor the storage cost of a game.
 
 ## Which record can check a location?
 
