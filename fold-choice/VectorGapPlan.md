@@ -1,0 +1,11 @@
+# Does removing timing variation leave a gap in registered shading?
+
+This is a retrospective extension of the [scalar midpoint calculation](Midpoint.md). The original material errors and new thickness results are known. Freeze this comparison before computing the registered decompositions. Use the same 164 synthetic storm pairs, two schedules, 16 fixed sites, original reference coverage, eight-bit frost and neural predictions against the analytic ten-second material target in the [penalty study](../penalties/Plan.md). Retain all closed sites. Keep draw 18023 with partition 0 and the coarse solver as separate controls. Cross draws 18024 through 18039 with partitions 0 through 3. Fit no new model family and use no excluded weather groups.
+
+For a site and channel let x,y be the early and late errors of the wet-first minus dry-first contrast. Roughness is scalar. Normal errors are three-vectors in the original frame. Define E = (‖x‖ + ‖y‖)/2, M = ‖x+y‖/2 and H = ‖x−y‖/2. Average the three terms of
+
+    E = M + max(H−M,0) + [E−max(M,H)]
+
+separately over sites and storms. Call them midpoint, excess separation and remainder. Report mean H too. The bracket is nonnegative by the triangle inequality. It vanishes for a scalar but can be positive for vectors. Compare each mean M with the full coarse E (primary) and full E with coarse E per arm and channel. Count changes in each term and E under higher interaction weight. For each channel count how often full error and midpoint error move in opposite strict directions. Report the number of combinations with both full material errors below coarse for each arm. Use 10⁻⁹ absolute sign tolerance for all rankings. Record every combination. Do not pool channels or infer perceptual differences, valid replacement normals, or new-weather frequencies.
+
+Check zero, collinear, orthogonal, swapped and scaled fabricated errors before fitting. Verify every site by reconstructing M and H from dot products of the two errors, compare E to an independent contrast calculation with subtractions reordered, and verify the identity, triangle bounds and zero scalar remainder to absolute tolerance 10⁻¹¹. Confirm original and coarse E against the existing table within 10⁻¹⁰. Match the five archived drift changes for all 64 combinations within 10⁻¹². Do not change a fitted prediction to meet a check.

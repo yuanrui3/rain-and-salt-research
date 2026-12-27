@@ -1,0 +1,7 @@
+# How much contrast change is necessary to catch the coarse solver?
+
+The [material](VectorGap.md) and [thickness](Midpoint.md) tables already show that keeping both schedule outputs centered at their current midpoint cannot suffice. This retrospective calculation uses only their rounded mean scores. No replays, new conditions or tuned parameters.
+
+For each channel, arm, draw and partition, let M be mean midpoint error and E full mean error. Report the smallest guaranteed fraction M/E retained if both schedule contrasts move to their midpoint. Let C be full coarse error. Also report the smallest guaranteed mean displacement M−C of predicted contrast midpoints necessary to reach C. Compare the extrema across the same 64 combinations in each arm. Keep the original draw separate. Treat each stored score independently as an interval with radius 10⁻¹⁴ in its native units. Verify all denominators, strict gaps and interval bounds by exact rational arithmetic. Round lower bounds toward zero to one tenth of a percentage point and to millionths of the original units respectively. Use an independent decimal check. Report all three channels even if a bound is weak.
+
+These bounds concern contrasts in the scoring coordinates. They do not bound parameter changes, frame differences or perceived quality. Show by construction that the displacement bound is sharp with unconstrained contrast outputs and access to the reference, and explain why this provides no usable prediction rule.

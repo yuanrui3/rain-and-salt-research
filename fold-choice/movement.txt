@@ -1,0 +1,13 @@
+arm channel sample retained_percent minimum_shift_x1e6
+main ice original 98.4 1285
+main ice grid 93.9 910
+main rough original 98.1 114
+main rough grid 91.2 28
+main normal original 97.0 8
+main normal grid 94.1 0
+both ice original 98.5 1288
+both ice grid 95.0 899
+both rough original 97.0 95
+both rough grid 92.4 38
+both normal original 95.6 8
+both normal grid 94.9 1

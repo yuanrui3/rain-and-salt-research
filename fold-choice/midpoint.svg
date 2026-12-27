@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 434" role="img" aria-labelledby="title desc">
+<title id="title">The fitted midpoints still miss the reference</title>
+<desc id="desc">Mean absolute thickness contrast error in micrometres across 64 fits per weight. Every midpoint error exceeds the coarse error.</desc>
+<rect width="960" height="434" fill="#fafaf7"/>
+<g font-family="sans-serif" fill="#182e39">
+<text x="32" y="40" font-size="26" text-anchor="start">Even perfect agreement at the midpoint leaves a gap</text>
+<text x="32" y="72" font-size="17" text-anchor="start">Mean absolute error in the ice thickness contrast (µm)   ·   Range over 16 draws × 4 partitions</text>
+<path d="M238 123 V354" stroke="#d9dfde"/>
+<text x="238" y="380" font-size="15" text-anchor="middle">0.0</text>
+<path d="M407.0 123 V354" stroke="#d9dfde"/>
+<text x="407.0" y="380" font-size="15" text-anchor="middle">0.5</text>
+<path d="M576 123 V354" stroke="#d9dfde"/>
+<text x="576" y="380" font-size="15" text-anchor="middle">1.0</text>
+<path d="M745.0 123 V354" stroke="#d9dfde"/>
+<text x="745.0" y="380" font-size="15" text-anchor="middle">1.5</text>
+<path d="M914 123 V354" stroke="#d9dfde"/>
+<text x="914" y="380" font-size="15" text-anchor="middle">2.0</text>
+<text x="346.27895846118000" y="110" font-size="16" text-anchor="middle">Coarse solver  0.320</text>
+<path id="coarse" d="M346.27895846118000 121 V354" stroke="#994218" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="32" y="151" font-size="17" text-anchor="start">Lower weight</text>
+<path id="range0" d="M664.51413406940000 145 H833.82498903928000" stroke="#365778" stroke-width="8"/>
+<text x="652.51413406940000" y="151" font-size="16" text-anchor="end">1.262</text>
+<text x="845.82498903928000" y="151" font-size="16" text-anchor="start">1.763</text>
+<text x="32" y="204" font-size="17" text-anchor="start">Lower midpoint</text>
+<path id="range1" d="M654.07406986444000 198 H827.42412044776000" stroke="#007664" stroke-width="8"/>
+<text x="642.07406986444000" y="204" font-size="16" text-anchor="end">1.231</text>
+<text x="839.42412044776000" y="204" font-size="16" text-anchor="start">1.744</text>
+<text x="32" y="279" font-size="17" text-anchor="start">Higher weight</text>
+<path id="range2" d="M657.99628154848000 273 H830.60456432502000" stroke="#365778" stroke-width="8"/>
+<text x="645.99628154848000" y="279" font-size="16" text-anchor="end">1.243</text>
+<text x="842.60456432502000" y="279" font-size="16" text-anchor="start">1.753</text>
+<text x="32" y="332" font-size="17" text-anchor="start">Higher midpoint</text>
+<path id="range3" d="M650.39291539654000 326 H824.60351649796000" stroke="#007664" stroke-width="8"/>
+<text x="638.39291539654000" y="332" font-size="16" text-anchor="end">1.220</text>
+<text x="836.60351649796000" y="332" font-size="16" text-anchor="start">1.736</text>
+<text x="32" y="414" font-size="15" text-anchor="start">Midpoint rows replace each pair’s two scheduled contrasts by their mean. The original draw is excluded.</text>
+</g>
+</svg>
