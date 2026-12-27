@@ -1,0 +1,7 @@
+k tried successful normal_ties rough_ties
+0 1 0 0 0
+1 164 8 0 0
+2 13366 1193 0 0
+3 721764 89587 0 0
+revoked 84 1304
+rerender 0.145533722 0.741925630

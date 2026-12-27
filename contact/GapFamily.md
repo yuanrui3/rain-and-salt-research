@@ -10,7 +10,7 @@ This example is minimal in three respects. Two worlds already constitute one pai
 
 At time t, intersect the code range with all intervals of radius R about the candidate codes. For each transition, intersect all intervals of radius D about the candidates' code increments. An empty intersection rejects the family. Otherwise add the allowed increment interval to the previous feasible reading interval, then intersect with the current reading interval. All endpoints are integers. Every intermediate integer in a sum of two integer intervals is attainable, so this propagation is exact. Starting at the last interval, choose a predecessor in the previous interval consistent with the step bounds to reconstruct a witness.
 
-A failed propagation can also be checked locally. For example, a lower bound on the reading at an earlier time plus the sum of subsequent minimum increments may exceed a later upper bound. The reverse inequality checks excessive downward movement.
+A failed propagation can also be checked locally. For example, a lower bound on the reading at an earlier time plus the sum of subsequent minimum increments may exceed a later upper bound. The reverse inequality checks excessive downward movement. A [tight certificate bound](GapCertificate.md) limits how many signals are needed to explain a conflict.
 
 | Cap | Probe count | Triples tested | Pairwise compatible | Jointly compatible |
 |---|---:|---:|---:|---:|

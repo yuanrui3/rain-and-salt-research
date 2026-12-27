@@ -1,0 +1,32 @@
+training
+format payload mean_bytes peak_bytes mean_lines peak_lines
+raw 7616 21.0000 21 1.3125 2
+separate 6266 23.3293 35 6.8210 10
+block1 6512 15.1524 24 2.1995 4
+block2 6348 16.7927 25 2.3057 4
+block4 6266 18.2988 29 2.5030 4
+block8 6226 21.1037 33 2.8771 5
+zero
+format payload mean_bytes peak_bytes mean_lines peak_lines
+raw 7616 21.0000 21 1.3125 2
+separate 5359 17.2317 22 5.9533 8
+block1 5605 9.4878 10 2.1110 4
+block2 5441 10.7256 12 2.1673 4
+block4 5359 11.9512 14 2.2799 4
+block8 5319 14.8293 20 2.5067 4
+max
+format payload mean_bytes peak_bytes mean_lines peak_lines
+raw 7616 21.0000 21 1.3125 2
+separate 7942 33.7317 39 8.1647 12
+block1 8188 24.9878 25 2.3532 4
+block2 8024 25.4756 26 2.5267 4
+block4 7942 26.9512 29 2.8893 5
+block8 7902 29.8293 35 3.1694 6
+alternating
+format payload mean_bytes peak_bytes mean_lines peak_lines
+raw 7616 21.0000 21 1.3125 2
+separate 6651 25.4817 38 7.0515 11
+block1 6897 17.3659 26 2.2341 4
+block2 6733 18.8415 27 2.4153 4
+block4 6651 20.0671 29 2.6529 4
+block8 6611 22.7012 35 2.9921 5

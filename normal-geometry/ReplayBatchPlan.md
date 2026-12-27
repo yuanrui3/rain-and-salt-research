@@ -1,0 +1,5 @@
+# Where does the cold-row ranking stop holding?
+
+Use the previously inspected synthetic replay and all six layouts from ReplayLocalityPlan.md. Count distinct 64-byte lines covering all requested encoded bytes, ignoring shared parameters, uniformly over byte alignments. Within a batch each line counts once. Compare cyclic batches of lengths 1, 4, 16, 64 and 164 from every starting row, with steps 1 and 37 modulo 164. These are storage-order traversals, not measured requests. No claim about timing.
+
+Compute exact expectations from successive gaps in sorted unique byte addresses. Confirm by enumerating phases on every single row, all batch sizes for starts 0, 1, 81 and 163 and every full-sweep layout. Independently check all subsets of addresses 0 through 9 at line lengths 1 through 8, including empty sets. Require full-sweep direction invariance. Compare mean, minimum and maximum phase-averaged lines over starts. Report the smallest tested batch where a compressed layout beats raw in mean, if any, retaining nonmonotone rankings. No tuning the step or sizes.

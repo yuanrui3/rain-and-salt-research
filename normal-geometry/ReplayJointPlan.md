@@ -1,0 +1,7 @@
+# One weighting for both channels
+
+Follow ReplayMargin.md using the same synthetic data. At each frozen depth 12, 13, 14, 16 compare the continuous target and own-coverage binary32 replay. Test whether one set of storm multipliers can reverse both replay rankings while both original rankings are unchanged. No mixing of precision-specific witnesses.
+
+For the two replay vectors of signed squared contributions divide by their respective positive totals, obtaining a and b. Minimize the L1 norm of λa+(1−λ)b over [0,1] by checking endpoints and all sign changes. Its reciprocal is a candidate minimum box radius for making both replay sums nonpositive, without constraints on original signs. Confirm this by producing a matching primal witness at that radius, independently solving a two-inequality linear program, and evaluating both direct RMS scores. Test each radius against the smaller of the original thresholds. If smaller, use the midpoint as a strict example. If larger, report that this uniform guarantee is unavailable and do not infer that a joint reversal is impossible with additional constraints.
+
+Validate on identical, disjoint and competing three-coordinate controls with positive sums. Check nonnegative weights, bounds, feasibility and primal-dual agreement to 1e−8. Report threshold and strict gaps in millionths where applicable. Limit to numerical sensitivity of these two channels on these already inspected data.

@@ -1,0 +1,8 @@
+size nodes status
+0 1 infeasible
+1 165 infeasible
+2 320 infeasible
+3 2347 infeasible
+4 22 feasible
+bytes error_N error_R margin_N margin_R
+7632 0.2185018390 0.2544928911 0.0093856070 0.0066259839

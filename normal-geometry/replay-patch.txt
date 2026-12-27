@@ -1,0 +1,8 @@
+oracle 8 base 0
+family extra_bits bytes successes shared_oracle lost_from_previous gained mean_error peak_error
+replace 1 15 8 6 0 8 9.00558492e-06 3.04844143e-05
+replace 2 16 8 8 2 2 4.81831510e-06 1.52566200e-05
+replace 3 17 8 8 0 0 2.36279303e-06 7.61860597e-06
+add 1 2 8 6 0 8 1.53687956e-05 3.04843063e-05
+add 2 3 7 7 2 1 7.65166668e-06 1.52559148e-05
+add 3 4 8 8 0 1 3.80044501e-06 7.63014029e-06

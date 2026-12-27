@@ -1,0 +1,6 @@
+size tested valid
+0 1 0
+1 164 0
+2 13366 0
+3 721764 0
+minimum exceeds three

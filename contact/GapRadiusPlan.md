@@ -1,0 +1,5 @@
+# How much amplitude uncertainty is needed for the stride-two example?
+
+Restrict to two constant signals and one isolated two-code ramp on each edge, with individually chosen integer baselines. Keep stride two, D=1, cap N=4T and M=2T. Hypothesis before checking: a minimal conflict involving all T+1 rows requires and admits R=ceil((T−1)/2) for T≥2. Removing either constant leaves every step constrained to rise by one and one constant still present, giving necessity.
+
+At that R try high M+R, low M−R+T−2 and baseline M+max(T−3−R,k−1−R) for the ramp into time k. Check the same three deletion witnesses as GapReach.md. For lengths 2…128 verify all deletions directly and by propagation, the full conflict, code domain and both controls (dense and doubled drift). For lengths 2…5 compare literal reachable states on the sparse case. At every smaller radius test the impossibility of even one remaining constant plus all ramps using only the required total rise. Retain failed constructions. Do not infer minimal radius outside this family.
