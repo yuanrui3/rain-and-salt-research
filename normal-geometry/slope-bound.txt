@@ -1,0 +1,2 @@
+corner and tie cases 194481 peak 0.0094457440
+old bound 0.0103062554 new bound 0.0096703206

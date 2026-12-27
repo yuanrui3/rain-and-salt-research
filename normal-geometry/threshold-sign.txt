@@ -1,0 +1,2 @@
+lower equal higher min max
+581 34 880 -1/2 1/2

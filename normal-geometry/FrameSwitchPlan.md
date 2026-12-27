@@ -1,0 +1,5 @@
+# When the tile header changes
+
+After testing the five rotations, stress the first positive x header boundary for each of the four smallest passing formats. Use every 16-site tile from each inspected field separately, both schedules (328 tiles per field). This is a constructed sensitivity check. It does not estimate boundary-crossing frequency.
+
+Let x,z be components of the sum of a tile's 32 normals. For header width f and n=2^(f−1)−1 rotate the entire tile about y by atan(0.5/n)−atan2(x,z) ± 1e−8 radians. Require x codes 0 and 1. Count y code changes and reject any range failure. Compare adaptive coding against holding the lower header fixed for both rotations. Decode each side and undo its exact rotation before comparison. The underlying untilted inputs are identical. Compute pooled Euclidean RMS and maximum jump of endpoint vectors and of the signed ordered chords separately, and counts of tiles with any jump exceeding 1e−6 in each quantity. Check the no-quantization control within 1e−12. Report all methods, directions and failures. The frozen header is a paired diagnostic only. It is not a sequential policy.

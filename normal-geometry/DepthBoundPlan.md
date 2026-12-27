@@ -1,0 +1,3 @@
+# A sufficient depth and a measured crossing
+
+After seeing the 16-bit maximum relative vector error of 0.196786, extend the identical fixed synthetic ring comparison to all depths 17 through 20. Keep the earlier criteria, signs and Gram check. Compute a data-independent absolute per-site error upper bound 4/(2^b−1) from four endpoints and the least singular value. Compare its implication for 10% relative vector error using the smallest of the four unrounded RMS values. Report the first sufficient depth, all observed passes and failures. Check all 8–20 sign decisions independently using scalar projections, tie-to-even integer rounding and an integer sum of the inverse Gram quadratic form. Report failures. No generalization beyond the original predictions.
