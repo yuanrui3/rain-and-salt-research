@@ -52,6 +52,8 @@ The [stage analysis](Path.md) traces the change to the frost signal before neura
 
 ## Reproduce
 
+The [site analysis](StormSites.md) compares fixed and changing selections of the same surface locations. Run `python -B penalties/test_storm_sites.py` for all site checks, including the [minimum number of changes](StormSwitch.md).
+
 From the repository root run `python -B penalties/verify.py`, `python -B penalties/study.py` and `python -B penalties/audit.py`. The [objective checks](results.txt) preceded the weather comparison. The [two solvers](verify.py) implement the same [ridge objective](objective.py) using transformed rows and direct cell differences. A consistent relabeling preserves the fit. Swapping just the late labels in the constructed history example changes its cost from 20 to 4.
 
 The [study](study.py) excluded whole pairs in four folds of 45, 42, 39 and 38, refitting feature statistics inside each training fold. All 24 fits passed the independent prediction checks before clipping. A separate scalar solver checked 20 physical endpoints. The [report audit](audit.py) checks the earlier physical controls, arithmetic and decision lists. The reused training examples remain exploratory.

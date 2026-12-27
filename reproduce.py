@@ -438,6 +438,7 @@ def main():
         execute(work, 'state-metric/test_report.py')
         execute(work, 'penalties/paired_figure.py', report='penalties/paired.svg')
         execute(work, 'penalties/test_scores.py')
+        execute(work, 'penalties/test_storm_sites.py')
         execute(work, 'schedule-pairs/test_budget.py')
         execute(work, 'schedule-pairs/test_inputs.py')
         execute(work, 'schedule-pairs/inputs.py')

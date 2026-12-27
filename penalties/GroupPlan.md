@@ -1,0 +1,7 @@
+# Can a weather category alone index a reversing selection?
+
+The shortest reversal used pair IDs chosen after seeing errors. Test a smaller selection class on the same 164 eligible training pairs, continuous frost and shading normals only. All outcomes of the preceding site studies are known. No refitting, validation claim or simulation of a camera.
+
+Choose one of the six locations to omit per group. Share that choice across every pair in the group and both orders, schedules and methods. Give every pair equal weight. Group by the duration of the common block in minutes (24, 32, 40, 48, 56), by whether the wet block starts with a negative input air temperature, and by their joint categories. These are the existing fold strata. Check the group counts and original four fold sizes first. Generate training inputs only.
+
+For each partition, report the minimum and maximum signed mean squared drift difference, the corresponding RMS differences and omitted sites in ascending group order, ties by smaller site. Count strict negative, exact zero and positive mean-square differences among all 6^g mappings, using integer sums of binary64 energy terms and a two-half enumeration with sorted sums. Verify extrema with the second arithmetic order and verify counts for the first two partitions by direct enumeration. Flag RMS witnesses within 1e-9. The mapping can use all outcomes in its design. Counts describe a finite class of rules, without assigning frequencies to weather or visibility. Preserve failures to reverse.
