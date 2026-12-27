@@ -2,6 +2,8 @@
 
 A pond freezes, a windshield clears and a wet footprint dries. Each experiment changes one part of the problem. The [working paper](../PAPER.md) asks whether a simulator keeps the effect of an earlier event when time advances differently between visits. The checks below use **synthetic references**. They measure errors in state and shading or count the records needed to answer a specified question. None establishes what a player can see.
 
+[Follow one pond through a return visit](ReturnVisit.md) to see when a difference in stored heat reaches the coverage byte, the mask and finally the material.
+
 ## 1. Does a steadier ice prediction give steadier shading?
 
 **It did not in the pond comparison.** Take the predicted thickness after a wet interval followed by a dry one and subtract the thickness after the opposite order. Move an intermediate update without changing the physical weather. The change in that difference is drift. A simulator that always forgets the order has zero drift, so we also measure accuracy against the same reference for both schedules.
@@ -26,6 +28,8 @@ In [32 alternative assignments of the same storms to training folds](../fold-cho
 
 ## 2. When does a longer record help?
 
+On the windshield, the forecast inputs also affected how consistently we could rank two materials. With replay states, the lookup table won under [every pairing of four surface patterns with four sampling grids](../availability/FullCross.md). With forecast states, each material won on some pairings. We compared errors in the shaded response to defrost after reversing the weather order.
+
 In [96 development storms](../development/README.md), a physical estimator inferred wind exposure from one reading or three hourly readings. With wind, the three readings reduced mean absolute error in final thickness by 67.37% and in the weather-order difference by 11.95%. The two versions tied in calm air. Both used 4,096 possible exposures and the continuous reference.
 
 Why such different gains? About 99% of the reduction in endpoint error came from errors shared by the two weather histories. Subtraction already removes that part. The endpoint uncertainty interval cannot establish the precision of the smaller gain. See [the decomposition](../development/Shared.md) and §3.2.
@@ -34,7 +38,13 @@ Can a better image tell us which exposure preserves the effect of weather order?
 
 Could a small calibration error change which exposure wins at closing time? One pair tied. For each of the other 11, [some pattern of gains within 0.1% of unity](../acquisition/WindowGain.md) could reverse the interaction ranking. Requiring [one pattern across all pairs](../acquisition/SharedWindow.md) reduced the maximum to six. The same four gains reversed those six for both materials. This is a sensitivity bound on synthetic images.
 
-What if one lighting sweep is lost in just one of the four histories and schedules? In a [separate synthetic replay](../acquisition/SweepMissing.md), we either kept every available reading or removed the corresponding sweep from the other three branches. With continuous frost, matching the losses lowered the worst error for all 78 designs but raised the error in half the individual cases. With eight-bit frost at full offsets, matching made all 192 cases worse for the 12 designs that [sampled every lamp at every time](../acquisition/SweepSlots.md). Both materials showed this pattern on the same weather pair.
+What if one lighting sweep is lost in just one of the four histories and schedules? In a [separate synthetic replay](../acquisition/SweepMissing.md), we either kept every available reading or removed the corresponding sweep from the other three branches. With continuous frost, matching the losses lowered the worst error for all 78 designs but raised the error in half the individual cases. With eight-bit frost at full offsets, matching made all 192 cases worse for the 12 designs that [sampled every lamp at every time](../acquisition/SweepSlots.md). Both materials showed this pattern on the same weather pair. A [time-weighted average](../acquisition/SweepRepair.md) beat both rules in all 1,248 continuous cases per material and speed. It lost to the available-data average in 426 of 1,248 neural cases with eight-bit frost at full offsets.
+
+[Shared measurement errors](../acquisition/SweepNoise.md) can cancel in a signed contrast. We derived [weights for all four branches](../acquisition/SweepJoint.md) that preserve the target time for a linear response and minimize variance under a specified noise ratio. In the full-offset neural example, weights designed for equal private and shared noise reduced the maximum noiseless RMS error from 2.879 to 1.991 millionths with continuous frost. With byte frost the maximum stayed at 522.685 millionths to this precision. These results use hypothetical noise and a single simulated pair.
+
+Does the setting chosen on that pair [transfer to other event durations](../acquisition/SweepTransfer.md)? We measured [worst regret](../acquisition/SweepRobust.md), the largest excess mean squared error over the best setting for each possible share of common noise. With byte frost the transferred setting lost to both fixed alternatives on 10 of 12 pairs. With continuous frost it beat the variance-only rule on 7 pairs and the equal-component rule on all 12. The analytic and neural materials gave the same comparisons. These durations come from one synthetic family.
+
+A [different calibration](../acquisition/SweepBracket.md) used all four off-center images for each condition. It assumed the target intensity lay between the two inner readings. The calibrated choice beat the variance-only rule on nine of 12 byte pairs per material, tied once and lost twice. The interval assumption failed in three continuous cases including one control. An [exact decomposition](../acquisition/SweepCurvature.md) shows why the missing target can affect the preferred weight even after averaging over losses.
 
 ## 3. Does a more accurate prediction get the direction of an action right?
 

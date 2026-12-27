@@ -2,7 +2,7 @@
 
 With continuous frost, discarding the corresponding sweep from the three intact branches lowered the worst error for **all 78 designs** at every tested speed and in both materials. Across individual losses it helped exactly half the time and hurt exactly half the time. A lower maximum therefore says little about a particular loss.
 
-The result changed with byte frost. In the 12 designs covering every lamp and time combination at full offsets, common deletion made **all 192 isolated losses worse** in each material. At quarter offsets the two policies tied throughout. This example supports no universal deletion rule.
+The result changed with byte frost. In the 12 designs covering every lamp and time combination at full offsets, common deletion made **all 192 isolated losses worse** in each material. At quarter offsets the two policies tied throughout. This example supports no universal deletion rule. A [weighted estimator](SweepRepair.md) keeps intact data while balancing the surviving times.
 
 ## Comparison
 
