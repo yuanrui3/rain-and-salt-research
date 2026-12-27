@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="664" viewBox="0 0 1080 664" role="img" aria-labelledby="title desc">
+<title id="title">The scoring target changes the preferred material</title>
+<desc id="desc">For all eight forecasts the table is closer to analytic shading at the supplied frost. At the replay frost level the network wins four times under the original assignment and six times under all combinations. Panels have different scales.</desc>
+<rect width="1080" height="664" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="44" font-size="30" fill="#192f3b" font-weight="700" text-anchor="start">The scoring target changes the preferred material</text>
+<text x="32" y="77" font-size="19" fill="#415968" font-weight="400" text-anchor="start">Neural minus lookup error in the shaded response to defrost, in millionths of signal</text>
+<rect x="34.000" y="106" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<text x="55" y="117" font-size="16" fill="#192f3b" font-weight="400" text-anchor="start">Original assignment</text>
+<circle cx="260.000" cy="111" r="6.5" fill="#00746c"/>
+<text x="275" y="117" font-size="16" fill="#00746c" font-weight="600" text-anchor="start">All combinations, lookup wins</text>
+<circle cx="580.000" cy="111" r="6.5" fill="#aa4022"/>
+<text x="595" y="117" font-size="16" fill="#aa4022" font-weight="600" text-anchor="start">All combinations, network wins</text>
+<line x1="32" y1="139" x2="1048" y2="139" stroke="#d9e1e3" stroke-width="1"/>
+<text x="32" y="179" font-size="16" fill="#415968" font-weight="700" text-anchor="start">Step</text>
+<text x="105" y="179" font-size="16" fill="#415968" font-weight="700" text-anchor="start">Lights</text>
+<text x="206" y="179" font-size="16" fill="#415968" font-weight="700" text-anchor="start">Frost input</text>
+<text x="482" y="178" font-size="21" fill="#192f3b" font-weight="700" text-anchor="middle">Supplied-state target</text>
+<text x="870" y="178" font-size="21" fill="#192f3b" font-weight="700" text-anchor="middle">Replay target</text>
+<line x1="324.0" y1="217" x2="324.0" y2="579" stroke="#415968" stroke-width="1.6"/>
+<text x="324.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">0</text>
+<line x1="394.0" y1="217" x2="394.0" y2="579" stroke="#d9e1e3" stroke-width="1"/>
+<text x="394.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">100</text>
+<line x1="464.0" y1="217" x2="464.0" y2="579" stroke="#d9e1e3" stroke-width="1"/>
+<text x="464.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">200</text>
+<line x1="534.0" y1="217" x2="534.0" y2="579" stroke="#d9e1e3" stroke-width="1"/>
+<text x="534.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">300</text>
+<line x1="604.0" y1="217" x2="604.0" y2="579" stroke="#d9e1e3" stroke-width="1"/>
+<text x="604.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">400</text>
+<line x1="707.0" y1="217" x2="707.0" y2="579" stroke="#d9e1e3" stroke-width="1"/>
+<text x="707.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">−30</text>
+<line x1="772.0" y1="217" x2="772.0" y2="579" stroke="#d9e1e3" stroke-width="1"/>
+<text x="772.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">−20</text>
+<line x1="837.0" y1="217" x2="837.0" y2="579" stroke="#d9e1e3" stroke-width="1"/>
+<text x="837.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">−10</text>
+<line x1="902.0" y1="217" x2="902.0" y2="579" stroke="#415968" stroke-width="1.6"/>
+<text x="902.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">0</text>
+<line x1="967.0" y1="217" x2="967.0" y2="579" stroke="#d9e1e3" stroke-width="1"/>
+<text x="967.0" y="206" font-size="15" fill="#415968" font-weight="400" text-anchor="middle">10</text>
+<text x="32" y="245" font-size="17" fill="#192f3b" font-weight="700" text-anchor="start">2 s</text>
+<text x="105" y="245" font-size="16" fill="#192f3b" font-weight="600" text-anchor="start">Plane</text>
+<text x="206" y="245" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Omitted</text>
+<line x1="495.682" y1="232" x2="534.565" y2="246" stroke="#415968" stroke-width="1.6"/>
+<rect x="490.682" y="227" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="534.565" cy="246" r="6.5" fill="#00746c"/>
+<text x="694" y="245" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+300.8</text>
+<line x1="930.615" y1="232" x2="818.161" y2="246" stroke="#415968" stroke-width="1.6"/>
+<rect x="925.615" y="227" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="818.161" cy="246" r="6.5" fill="#aa4022"/>
+<text x="1047" y="245" font-size="16" fill="#aa4022" font-weight="700" text-anchor="end">−12.9</text>
+<text x="206" y="289" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Included</text>
+<line x1="32" y1="305" x2="1048" y2="305" stroke="#d9e1e3" stroke-width="1"/>
+<line x1="492.694" y1="276" x2="524.319" y2="290" stroke="#415968" stroke-width="1.6"/>
+<rect x="487.694" y="271" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="524.319" cy="290" r="6.5" fill="#00746c"/>
+<text x="694" y="289" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+286.2</text>
+<line x1="977.033" y1="276" x2="929.575" y2="290" stroke="#415968" stroke-width="1.6"/>
+<rect x="972.033" y="271" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="929.575" cy="290" r="6.5" fill="#00746c"/>
+<text x="1047" y="289" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+4.2</text>
+<text x="105" y="333" font-size="16" fill="#192f3b" font-weight="600" text-anchor="start">Outside</text>
+<text x="206" y="333" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Omitted</text>
+<line x1="568.614" y1="320" x2="601.705" y2="334" stroke="#415968" stroke-width="1.6"/>
+<rect x="563.614" y="315" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="601.705" cy="334" r="6.5" fill="#00746c"/>
+<text x="694" y="333" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+396.7</text>
+<line x1="829.334" y1="320" x2="723.267" y2="334" stroke="#415968" stroke-width="1.6"/>
+<rect x="824.334" y="315" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="723.267" cy="334" r="6.5" fill="#aa4022"/>
+<text x="1047" y="333" font-size="16" fill="#aa4022" font-weight="700" text-anchor="end">−27.5</text>
+<text x="206" y="377" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Included</text>
+<line x1="32" y1="398" x2="1048" y2="398" stroke="#d9e1e3" stroke-width="2"/>
+<line x1="563.707" y1="364" x2="591.590" y2="378" stroke="#415968" stroke-width="1.6"/>
+<rect x="558.707" y="359" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="591.590" cy="378" r="6.5" fill="#00746c"/>
+<text x="694" y="377" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+382.3</text>
+<line x1="871.340" y1="364" x2="865.917" y2="378" stroke="#415968" stroke-width="1.6"/>
+<rect x="866.340" y="359" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="865.917" cy="378" r="6.5" fill="#aa4022"/>
+<text x="1047" y="377" font-size="16" fill="#aa4022" font-weight="700" text-anchor="end">−5.6</text>
+<text x="32" y="431" font-size="17" fill="#192f3b" font-weight="700" text-anchor="start">10 s</text>
+<text x="105" y="431" font-size="16" fill="#192f3b" font-weight="600" text-anchor="start">Plane</text>
+<text x="206" y="431" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Omitted</text>
+<line x1="498.174" y1="418" x2="537.161" y2="432" stroke="#415968" stroke-width="1.6"/>
+<rect x="493.174" y="413" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="537.161" cy="432" r="6.5" fill="#00746c"/>
+<text x="694" y="431" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+304.5</text>
+<line x1="932.286" y1="418" x2="822.597" y2="432" stroke="#415968" stroke-width="1.6"/>
+<rect x="927.286" y="413" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="822.597" cy="432" r="6.5" fill="#aa4022"/>
+<text x="1047" y="431" font-size="16" fill="#aa4022" font-weight="700" text-anchor="end">−12.2</text>
+<text x="206" y="475" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Included</text>
+<line x1="32" y1="491" x2="1048" y2="491" stroke="#d9e1e3" stroke-width="1"/>
+<line x1="495.021" y1="462" x2="526.739" y2="476" stroke="#415968" stroke-width="1.6"/>
+<rect x="490.021" y="457" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="526.739" cy="476" r="6.5" fill="#00746c"/>
+<text x="694" y="475" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+289.6</text>
+<line x1="994.045" y1="462" x2="934.137" y2="476" stroke="#415968" stroke-width="1.6"/>
+<rect x="989.045" y="457" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="934.137" cy="476" r="6.5" fill="#00746c"/>
+<text x="1047" y="475" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+4.9</text>
+<text x="105" y="519" font-size="16" fill="#192f3b" font-weight="600" text-anchor="start">Outside</text>
+<text x="206" y="519" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Omitted</text>
+<line x1="571.339" y1="506" x2="604.879" y2="520" stroke="#415968" stroke-width="1.6"/>
+<rect x="566.339" y="501" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="604.879" cy="520" r="6.5" fill="#00746c"/>
+<text x="694" y="519" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+401.3</text>
+<line x1="821.847" y1="506" x2="724.299" y2="520" stroke="#415968" stroke-width="1.6"/>
+<rect x="816.847" y="501" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="724.299" cy="520" r="6.5" fill="#aa4022"/>
+<text x="1047" y="519" font-size="16" fill="#aa4022" font-weight="700" text-anchor="end">−27.3</text>
+<text x="206" y="563" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Included</text>
+<line x1="566.571" y1="550" x2="594.678" y2="564" stroke="#415968" stroke-width="1.6"/>
+<rect x="561.571" y="545" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="594.678" cy="564" r="6.5" fill="#00746c"/>
+<text x="694" y="563" font-size="16" fill="#00746c" font-weight="700" text-anchor="end">+386.7</text>
+<line x1="887.309" y1="550" x2="866.943" y2="564" stroke="#415968" stroke-width="1.6"/>
+<rect x="882.309" y="545" width="10" height="10" fill="white" stroke="#192f3b" stroke-width="2.4"/>
+<circle cx="866.943" cy="564" r="6.5" fill="#aa4022"/>
+<text x="1047" y="563" font-size="16" fill="#aa4022" font-weight="700" text-anchor="end">−5.4</text>
+<line x1="32" y1="595" x2="1048" y2="595" stroke="#d9e1e3" stroke-width="1"/>
+<text x="32" y="621" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Panels use different scales. Numbers show means across all 16 pattern and grid combinations.</text>
+<text x="32" y="646" font-size="16" fill="#415968" font-weight="400" text-anchor="start">Both forecasts know the weather and event order. All rows reuse the same 512 synthetic nights.</text>
+</g>
+</svg>

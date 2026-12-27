@@ -1,0 +1,12 @@
+separate level_only joined 40320 1440 1
+state True True False
+level True True False
+absent True True False
+duplicate True True False
+run True True False
+time True False False
+site True True False
+contact False True False
+capacity True False False
+shift True True False
+swap True True False

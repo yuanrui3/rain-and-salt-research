@@ -1,6 +1,6 @@
 # A different assignment of the same four surfaces reversed a shading comparison
 
-On the windshield, consider the forecast that knows the weather and which event came first, but has no frost reading. Under eight lights in the viewing plane, the lookup table had slightly smaller error than the network on the [original assignment](../sensitivity/Lighting.md). Giving **every night all four original surfaces** reversed that ranking at both replay resolutions. The reversal happened before we separated the surface patterns from their sampling locations.
+On the windshield, consider the forecast that knows the weather and which event came first, but has no frost reading. Under eight lights in the viewing plane, the lookup table had slightly smaller error than the network on the [original assignment](../sensitivity/Lighting.md). Giving **every night all four original surfaces** reversed that ranking at both replay resolutions. The reversal happened before we separated the surface patterns from their sampling locations. An [error decomposition](CrossOffset.md) traces both reversals to a change in how much material error canceled forecast error.
 
 ## What changed?
 

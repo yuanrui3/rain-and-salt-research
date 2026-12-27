@@ -1,0 +1,5 @@
+key orders wrong unavailable stale disagree both_wrong_equal
+neither 720 720 360 360 0 720
+branch 720 720 540 540 360 360
+origin 720 0 0 0 0 0
+both 720 0 0 0 0 0

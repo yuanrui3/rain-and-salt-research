@@ -17,7 +17,7 @@ At 12 s, the full sum still measured 252 units. The jointly wet set was empty, s
 
 ## A test for a return visit
 
-Keep the original site coordinates through the skip. At each return time, compare the action and omission at every site, including sites that have dried. Report the physical difference, the material difference and the number of sites visible in both views separately. If no sites remain in view together, mark the image comparison unavailable. Record eviction, camera selection and loss of physical response each need their own timestamp.
+Keep the original site coordinates through the skip. At each return time, compare the action and omission at every site, including sites that have dried. Report the physical difference, the material difference and the number of sites visible in both views separately. If no sites remain in view together, mark the image comparison unavailable. Record eviction, camera selection and loss of physical response each need their own timestamp. A [constructed join](../observability/ContactJoin.md) shows why even identical final levels cannot identify which physical stream belongs with a frame.
 
 The [film replay](results.txt) is reproducible from synthetic inputs. The contact pilot used nonpublic logs. Its reported checks cover solver contact and a separate deformation state. They do not establish that a production game changes the terrain on impact.
 

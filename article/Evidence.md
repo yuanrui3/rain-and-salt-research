@@ -28,7 +28,7 @@ In [32 alternative assignments of the same storms to training folds](../fold-cho
 
 ## 2. When does a longer record help?
 
-On the windshield, the forecast inputs also affected how consistently we could rank two materials. With replay states, the lookup table won under [every pairing of four surface patterns with four sampling grids](../availability/FullCross.md). With forecast states, each material won on some pairings. We compared errors in the shaded response to defrost after reversing the weather order.
+On the windshield, the forecast inputs also affected how consistently we could rank two materials. With replay states, the lookup table won under [every pairing of four surface patterns with four sampling grids](../availability/FullCross.md). With forecast states, each material won on some pairings. We compared errors in the shaded response to defrost after reversing the weather order. Across three surface weightings, [changing the scoring target](../availability/CrossOffset.md) changed which material won in 16 of 24 forecast comparisons. The network sometimes came closer to replay by offsetting a forecast error.
 
 In [96 development storms](../development/README.md), a physical estimator inferred wind exposure from one reading or three hourly readings. With wind, the three readings reduced mean absolute error in final thickness by 67.37% and in the weather-order difference by 11.95%. The two versions tied in calm air. Both used 4,096 possible exposures and the continuous reference.
 

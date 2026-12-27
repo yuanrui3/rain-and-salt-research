@@ -37,6 +37,15 @@ The [decision table](SUPPLEMENT.md#411-which-decisions-does-the-evidence-support
 
 These are exploratory results on synthetic data. They do not establish improved photorealism, real-time performance, or the accuracy of natural ice forecasts.
 
+## How to read a return visit
+
+At 60 minutes, [two simulated ponds](article/ReturnVisit.md) already differed in their coverage bytes. Their registered normals and roughness still matched. Ten minutes later both material channels differed. Distinguishing a state change from a shading change matters in two other tests.
+
+* **Which frost level is the target?** In the [windshield study](availability/FullCross.md), the lookup table came closer to analytic shading at the supplied frost levels in all 24 forecast comparisons. When we scored the same predictions against replay instead, the network won in 16 of those same comparisons by [offsetting forecast errors](availability/CrossOffset.md). The comparisons reuse 512 synthetic nights.
+* **Which run supplied the measurement?** In [invented records](observability/ContactJoin.md), eight of eleven deliberately introduced faults passed separate physical and view checks. Matching the records to each other caught all eight. The [isolated contact pilot](contact/PilotResults.md) used nonpublic logs and produced no images.
+
+With all 16 pattern and grid combinations, all twelve rankings including replay controls survived [switching the reference step for every night](availability/CrossReference.md). One could reverse if the reference step varied selectively by night. These are tests of measurement choices on simulated data.
+
 ## Reproduce on a CPU
 
 To check the [worst-case drift comparisons](penalties/Archive.md) using only the Python standard library, run `python -B penalties/archive.py` from the repository root. Compare the output with [these nine rows](penalties/archive.txt). This checks the arithmetic from stored scores. The full run below also verifies those scores against the fitted models.
