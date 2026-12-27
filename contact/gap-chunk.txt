@@ -1,0 +1,6 @@
+length assignments feasible false_positives_without_differences
+1 9 9 -
+2 324 310 -
+3 11664 10702 -
+4 419904 369426 32
+lengths 3-128: exact rejects 126, central marginals accept 126

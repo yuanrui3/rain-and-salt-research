@@ -1,0 +1,11 @@
+cap types 2 7
+cap types 3 7
+cap types 16 7
+cap types 255 7
+depth new_states new_relations
+1 7 5
+2 76 50
+3 49 9
+4 0 0
+nonempty_states relations_with_empty bits 132 65 7
+including_two_byte_codes 23

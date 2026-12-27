@@ -1,0 +1,5 @@
+candidate local propagation spans True False False
+length assignments local_ok false_positive last_local last_false equal_local equal_false
+2 324 310 0 310 0 152 0
+3 11664 10710 8 5254 0 2578 0
+4 419904 369954 528 89102 0 43718 0

@@ -1,0 +1,6 @@
+pairs nonempty max_entries pooled_over_1_2 pooled_over_1_3
+6561 4585 15 1400 984
+material phase entries transcripts exact_half exact_third pooled_half pooled_third
+neural 251 0 0 0 0 0 0
+reference 142 16 96 1115/53747712 1945/107495424 11825/429981696 26875/1289945088
+reference 251 19 256 775/20155392 1325/40310784 34375/644972544 78125/1934917632

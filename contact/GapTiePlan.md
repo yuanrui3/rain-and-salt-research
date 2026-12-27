@@ -1,0 +1,5 @@
+# Why did a tighter test sometimes keep more entries?
+
+GapTailPlan.md returned 192 failures of size nesting on the equal-prior length-four sweep. Preserve those results. Hypothesis: two paths with identical current exponent and error pair can arrive carrying different irreversible labels when the current Bayes comparison is tied. Try disjoint tail conventions. Commit to first mass if first ≤ second throughout the remaining interval, and to second only if second < first throughout. Leave everything else unmerged. No change in the actual minimum at equality.
+
+Before testing, repeat the exact GapTail.md workloads and checks. Classify original violations by which adjacent size inequality failed, record the lexicographically first witness and the sizes at each stamp. Independently trace possible decision labels per exponent and error pair by enumerating common prefixes at that witness. Require exact error probabilities and counts, including the unmodified reference. Check that new counts nest at every stamp and prove or refute this property for arbitrary interior signals. Count any increase over the old variants as well. No claim of global minimality.

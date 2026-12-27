@@ -1,6 +1,6 @@
 # Calibration order helped on the original examples only
 
-With a limit of one code of error change per reading, moving calibration level 8 to the end separated all three [earlier cases](AnchorBias.md). **The next 128 phases per material yielded no unrestricted ambiguous pairs.** Both orders passed trivially there. That comparison gives no evidence for an advantage on new conflicts.
+With a limit of one code of error change per reading, moving calibration level 8 to the end separated all three [earlier cases](AnchorBias.md). **The next 128 phases per material yielded no unrestricted ambiguous pairs.** Both orders passed trivially there. That comparison gives no evidence for an advantage on new conflicts. A [shorter calibration](AnchorShort.md) leaves more conflicts to compare and exposes sensitivity to order.
 
 On the earlier examples, level 8 had a gap of two codes in the opposite direction to the target. The required gap jump of four exceeds the maximum combined error change of two. Ending at level 2 or any level from 4 through 13 also separated all three cases by the final transition alone. Ascending order left 96 and 256 feasible transcripts for the two analytic examples. Reverse order admitted 48, 48 and 128 transcripts for the neural and two analytic examples respectively.
 

@@ -1,0 +1,4 @@
+products triples compatible_joins 169 2197 56203
+group width words 4 15 28561
+blocks raw_bytes packed_bytes 1024 512 480
+blocks raw_bytes packed_bytes 1024 512 480

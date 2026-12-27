@@ -1,0 +1,13 @@
+mode order independent step_limited failed_phases
+neural 15 5 822 0 0
+neural 5 15 822 194 47
+neural 5 13 1055 97 52
+neural 13 5 1055 195 90
+neural 15 5 shared forward_only reverse_only 0 0 194
+neural 5 13 shared forward_only reverse_only 55 42 140
+reference 15 5 698 0 0
+reference 5 15 698 135 36
+reference 5 13 965 82 43
+reference 13 5 965 198 95
+reference 15 5 shared forward_only reverse_only 0 0 135
+reference 5 13 shared forward_only reverse_only 45 37 153

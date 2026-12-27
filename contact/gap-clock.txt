@@ -1,0 +1,29 @@
+mean 1 1/2 275/1458 937/4374 2159/19683
+decrease tie increase B-A 90 81 558
+decrease tie increase C-B 624 105 0
+decrease tie increase C-A 440 141 148
+example -1 (1, 1, 1) (1, 2, 1) 1/2 1/2 5/27
+example 1 (1, 1, 1) (1, 1, 2) 5/18 31/108 31/108
+mean 1 1/3 301/2187 1070/6561 1628/19683
+decrease tie increase B-A 162 81 486
+decrease tie increase C-B 684 45 0
+decrease tie increase C-A 456 125 148
+example -1 (1, 1, 1) (1, 2, 1) 1/3 1/3 25/162
+example 1 (1, 1, 1) (1, 1, 2) 5/27 37/162 31/162
+mean 2 1/2 361/1458 361/1458 6859/39366
+decrease tie increase B-A 0 729 0
+decrease tie increase C-B 486 243 0
+decrease tie increase C-A 486 243 0
+example -1 (1, 1, 1) (1, 2, 1) 1/2 1/2 1/3
+mean 2 1/3 361/2187 361/2187 6859/59049
+decrease tie increase B-A 0 729 0
+decrease tie increase C-B 486 243 0
+decrease tie increase C-A 486 243 0
+example -1 (1, 1, 1) (1, 2, 1) 1/3 1/3 2/9
+material phase prior A B C
+neural 251 1/2 1/18 7254218049091/50779978334208 0
+neural 251 1/3 1/27 14508565238345/152339935002624 0
+reference 142 1/2 1/18 7254218049091/50779978334208 1115/53747712
+reference 142 1/3 1/27 14508565238345/152339935002624 1945/107495424
+reference 251 1/2 1/18 7254218049091/50779978334208 775/20155392
+reference 251 1/3 1/27 14508565238345/152339935002624 1325/40310784
