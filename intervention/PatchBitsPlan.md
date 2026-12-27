@@ -1,0 +1,7 @@
+# How many extra bits preserve the roughness decision?
+
+Follow-up after inspecting the registered patch counts. Keep the same four storage arms and two methods. Assume both sides know the format, arm, tolerance, row-major sequence and stored values. The encoder can also read both source values before rounding. Reconstruct the original threshold flags only. Do not claim recovery of materials, later threshold changes, GPU cost or a smaller game.
+
+Transmit one original flag per deferred row, in order. Verify exact recovery, reject noncanonical lengths and nonzero padding, and check individual bit changes at least once per nonempty message. Report bits, byte-rounded length per method and arm, and a reference cost of one raw flag per comparison. No index list or fitted compressor. Explicitly exclude base storage, framing, decoder, integrity and protocol identification costs.
+
+Test necessity only for independent source choices in the actual preimages of the supplied codes, with exact reference fixed where specified. A conservative closure can defer on a tie that is unattainable. For every deferred position, seek two strictly interior rational witnesses with matching storage but opposite source decisions. If successful for all positions, give the conditional fixed-length lower bound for these stored arrays. Otherwise report the unresolved rows and only bound proven choices. Shared model outputs may impose dependencies, so do not claim this minimum for the fitted model. No new scoring or fitting to the outcomes.

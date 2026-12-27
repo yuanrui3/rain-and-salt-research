@@ -30,3 +30,5 @@ The same approach gives little relief for binary16. The ordinary decoded test ma
 Run `python -B intervention/test_roughness.py` from the repository root. The [integer counter](roughness.py) groups contiguous source intervals by their code. It counts pairs on either side of the threshold by summing integer ramps. The [independent check](test_roughness.py) casts the grid with NumPy and visits every passing source pair. Every ambiguous group contains a pass. Multiplying the two code frequencies gives the full size of each visited group. A separate search counts decoded passes, including misses in groups containing no source pass. The check also verifies the four ambiguous UNORM16 code pairs and the table above.
 
 A [follow-up across 13 grids](Resolution.md) shows why the UNORM16 result depends on source resolution. With one extra source bit, the minimum rises from four to 131,048 errors on the larger grid.
+
+The [registered patch check](PatchDecision.md) removes the assumption of a known input grid. It uses the full rounding intervals to determine which decisions remain certain.
