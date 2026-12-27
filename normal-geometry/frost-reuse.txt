@@ -1,0 +1,3 @@
+anchors params cov_anchor cov_mask cov_index cov_exc frost_anchor frost_mask frost_index frost_exc count bytes saved masks_including_current
+2 4172 328 123 40 71 533 123 40 836 514 6266 600 16
+4 4172 328 123 40 71 1066 82 40 576 354 6498 368 16

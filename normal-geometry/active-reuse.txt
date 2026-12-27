@@ -1,0 +1,20 @@
+stratum pairs unique_early unique_total same headers sites raw dictionary combined indexed
+empty-active control
+inactive 164 1 1 164 0 0 45100 139 159 528
+global split 528 549
+both-byte
+inactive 63 1 1 63 0 0 17325 139 147 288
+active 101 95 142 53 0 768 27775 19728 19795 20022
+global split 20227 20331
+both-continuous
+inactive 63 1 1 63 0 0 17325 139 147 288
+active 101 95 186 10 0 1233 27775 25778 23839 24066
+global split 24271 24375
+main-byte
+inactive 63 1 1 63 0 0 17325 139 147 288
+active 101 95 132 63 0 608 27775 18353 18414 18641
+global split 18846 18950
+main-continuous
+inactive 63 1 1 63 0 0 17325 139 147 288
+active 101 95 186 10 0 1243 27775 25778 23924 24151
+global split 24356 24460

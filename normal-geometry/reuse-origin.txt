@@ -1,0 +1,14 @@
+arm frost reconstruction continuous selected product material packed first_counts nesting_breaks near new above_tol peak_rough peak_normal single_closed
+both byte 1 0 53 53 53 53 first 0 53 0 0 0 breaks 0 0 0 0 near 53 new 0 0 0 0 single_closed 17
+both byte 2 0 53 53 53 53 first 0 53 0 0 0 breaks 0 0 0 0 near 53 new 0 0 0 0 single_closed 17
+disagreement 0 0 0 0 0 0
+both continuous 1 0 0 0 0 10 first 0 0 0 0 10 breaks 0 0 0 0 near 0 new 10 10 4.55048476268e-06 1.25146162331e-06 single_closed 17
+both continuous 2 0 0 0 0 10 first 0 0 0 0 10 breaks 0 0 0 0 near 0 new 10 10 4.55048476268e-06 1.25146162331e-06 single_closed 17
+disagreement 0 0 0 0 0 0
+main byte 1 0 63 63 63 63 first 0 63 0 0 0 breaks 0 0 0 0 near 63 new 0 0 0 0 single_closed 17
+main byte 2 0 63 63 63 63 first 0 63 0 0 0 breaks 0 0 0 0 near 63 new 0 0 0 0 single_closed 17
+disagreement 0 0 0 0 0 0
+main continuous 1 0 0 0 0 10 first 0 0 0 0 10 breaks 0 0 0 0 near 0 new 10 10 5.08294786757e-06 1.39789063773e-06 single_closed 17
+main continuous 2 0 0 0 0 10 first 0 0 0 0 10 breaks 0 0 0 0 near 0 new 10 10 5.08294786757e-06 1.39789063773e-06 single_closed 17
+disagreement 0 0 0 0 0 0
+PASS zero and tiny gate controls

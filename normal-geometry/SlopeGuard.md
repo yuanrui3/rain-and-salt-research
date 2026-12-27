@@ -1,6 +1,6 @@
 # A peak-angle guarantee for pairs that fit
 
-After [four motions missed the angle target](MotionTransfer.md), we reduced the slope interval from ±1/8 to ±15/128. The 46-bit transported pair still uses two 10-bit center slopes and two 13-bit tangent components. Each tile shares a 12-bit header across 16 pairs. **If the coordinates fit**, the maximum endpoint angle error is below 0.01° in real arithmetic. The narrower interval can reject inputs that the old one accepted.
+After [four motions missed the angle target](MotionTransfer.md), we reduced the slope interval from ±1/8 to ±15/128. The 46-bit transported pair still uses two 10-bit center slopes and two 13-bit tangent components. Each tile shares a 12-bit header across 16 pairs. **If the coordinates fit**, the maximum endpoint angle error is below 0.01° in real arithmetic. The narrower interval can reject inputs that the old one accepted. On the same training fields, [roughness](RoughPair.md) took another 22 bits per pair at the narrowest tested range.
 
 All 40 previously inspected motion, policy and field combinations fit. The largest observed angle was 0.009413° rounded upward and relative drift stayed below 5.72%. Compared with the original transported result, chord jump RMS fell in 31 comparisons and rose in nine. Peaks fell in 25 and rose in seven, with eight unchanged at reported precision. Sixteen retained paths ended with a nonzero return discrepancy. This adjustment addresses endpoint accuracy. It does not ensure continuity.
 

@@ -1,0 +1,21 @@
+Python 3.12.14 zlib 1.2.12
+codec input total index max_pairs saved_vs_input
+zlib parameters 3854 0 0 318
+zlib whole 5714 0 164 1902
+zlib two 5692 0 164 574
+zlib group164 5985 0 164 1631
+zlib group8 6321 40 8 1295
+zlib group1 7895 326 1 -279
+bzip2 parameters 4502 0 0 -330
+bzip2 whole 6426 0 164 1190
+bzip2 two 6394 0 164 -128
+bzip2 group164 6349 0 164 1267
+bzip2 group8 7587 40 8 29
+bzip2 group1 13816 326 1 -6200
+xz parameters 3928 0 0 244
+xz whole 5744 0 164 1872
+xz two 5700 0 164 566
+xz group164 6024 0 164 1592
+xz group8 7612 40 8 4
+xz group1 16930 326 1 -9314
+PASS exact round trips and reverse reads for all three codecs

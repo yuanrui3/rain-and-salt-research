@@ -1,0 +1,12 @@
+triples 3 5832
+triples 4 68921
+triples 5 389017
+triples 6 3137251
+sites shared_bits bytes local_bits bytes independent_bits bytes naive_excess_bits labeled_bits
+1 25 4 25 4 25 4 0 25
+2 46 6 49 7 49 7 1 51
+3 68 9 72 9 73 10 0 73
+4 90 12 94 12 97 13 0 95
+8 180 23 184 23 194 25 0 185
+16 359 45 364 46 388 49 0 366
+64 1435 180 1442 181 1551 194 0 1443

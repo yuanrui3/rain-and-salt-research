@@ -1,0 +1,3 @@
+exceptions 71 affected 31 histogram 133 5 18 2 6 0 0
+mask 8 bytes 6907 saved 709 extra 275 max_prior_masks 7
+mask 6 bytes 6866 saved 750 extra 234 max_prior_masks 7
