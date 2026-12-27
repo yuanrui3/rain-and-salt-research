@@ -12,7 +12,7 @@ The answer can range from zero to one half. Draw a uniform magnitude U between 0
 
 Each marginal gives probability one half to the central interval, so the joint event cannot exceed that. All three cases have the same marginal distributions and covariance. This example asks whether the two errors are small together.
 
-The [experiment](Plan.md) asks how much this distinction matters for [the contact maps](../shared-shift/Results.md). Those maps measure changes in shading normals and roughness after a stamp. The earlier area bounds describe independent uniform offsets. Here we allow the same uniform marginals to occur together in other ways. [Results and figure](Results.md) show two explicit distributions with the same marginals.
+The [experiment](Plan.md) asks how much this distinction matters for [the contact maps](../shared-shift/Results.md). Those maps measure changes in shading normals and roughness after a stamp. The earlier area bounds describe independent uniform offsets. Here we allow the same uniform marginals to occur together in other ways. [Results and figure](Results.md) show two explicit distributions with the same marginals. A [follow-up construction](ZeroCov.md) retains both win rates while forcing the correlation to zero.
 
 The [expected error design](Risk.md) asks whether the pairing can also reverse the sign of the mean loss difference. [All four expected errors](Means.md) favour the network even under a pairing with zero simultaneous wins. The report includes exact checks and reproduction commands.
 

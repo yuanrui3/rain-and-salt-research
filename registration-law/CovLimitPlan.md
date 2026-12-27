@@ -1,0 +1,7 @@
+# A bound for every narrow density with uniform marginals
+
+The [block construction](BoundedCov.md) leaves a question open. For the same registered four-way event can any joint density between one half and three halves of independent move the probability by at least ten percentage points? Retain the original continuous uniform marginals. Try to exclude such a change even without fixing correlation. No new fields or holdout data.
+
+Before computing the bounds use the published certificates with 64 and 128 bins on each half-axis. Report the trivial, row-only and column-only bounds using absolute deviations from constant or stripwise predictions of the event. Then subtract the sum of a row and a column potential. Fit integer potentials by alternating lower medians from zero, starting with rows or columns, at most 20 full sweeps each. Keep the smallest valid bound including the single-axis controls. On an unresolved cell use the larger absolute deviation at zero or one. Validate every final bound independently with tent interpolation and direct integer summation.
+
+If the ten-point change cannot be excluded, retain the unresolved conclusion. Do not infer existence from an upper bound. Include a synthetic example where a nonzero shift is attainable, and verify on small grids that the certificate covers all balanced two-level density patterns. Interpret only as a restriction on registration laws.

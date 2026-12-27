@@ -1,6 +1,6 @@
 # A repeating frost difference can be possible and still have probability zero
 
-Under the [deliberately selected sequence](QuietReplay.md), the 12-bit grid produced 1,170 different readings in 17,520. Replace that sequence with independent fair choices of the shared goal. On every tested grid the two stored values eventually become identical with probability one. The probability of different bytes at stamp 127 on the 12-bit grid is about 2.65 × 10⁻¹⁶. Fair choices are a control. Real weather has persistence.
+Under the [deliberately selected sequence](QuietReplay.md), the 12-bit grid produced 1,170 different readings in 17,520. Replace that sequence with independent fair choices of the shared goal. On every tested grid the two stored values eventually become identical with probability one. The probability of different bytes at stamp 127 on the 12-bit grid is about 2.65 × 10⁻¹⁶. Fair choices are a control. Real weather has persistence. A [follow-up](QuietMoment.md) varies how often each goal repeats.
 
 ## Match the weather before averaging
 

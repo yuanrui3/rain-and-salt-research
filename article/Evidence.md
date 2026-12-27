@@ -67,6 +67,8 @@ The cylinder row above searches over all bends and all world directions. The lam
 
 On either channel considered separately, the ordering of the two materials depended on that translation. Detecting the effect required less precise registration than choosing a winner. See [the translation test](../shift/Plan.md) and §3.4.
 
+Even knowing the horizontal and vertical error distributions and their correlation can leave the ranking uncertain. With the same uniform marginals, [two distributions with zero correlation](../registration-law/ZeroCov.md) gave the network four-way win rates of 0% and 48.05%. A four-way win requires smaller error on both channels at both eight and twelve seconds. [Bounding the joint density](../registration-law/CovRefine.md) limits how far these probabilities can move from independence.
+
 ## 5. How many drying histories should we retain?
 
 On the same simulated surface, different drying histories could explain the same readings. We compared averaging the responses at the two extreme feasible histories with using the feasible history nearest the middle. After one further second of drying, averaging reduced worst-case error in the change of the normal with the analytic material and increased it with the neural material at all 13 primary probe positions. Those positions represented just four distinct sets of histories. We used the analytic material as the reference in both comparisons.
