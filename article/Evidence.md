@@ -26,6 +26,8 @@ Why such different gains? About 99% of the reduction in endpoint error came from
 
 Can a better image tell us which exposure preserves the effect of weather order? In a [synthetic camera comparison](../acquisition/Proxy.md), the 90- and 120-second exposures ended at the same instant. For six of 12 weather pairs, the exposure with smaller pooled image error at that instant gave a worse estimate of how the weather effect changed across update schedules. When we compared each camera with its own continuous exposure average, the rankings disagreed on five pairs. Both materials used the same 12 pairs.
 
+Could a small calibration error change which exposure wins at closing time? One pair tied. For each of the other 11, [some pattern of gains within 0.1% of unity](../acquisition/WindowGain.md) could reverse the interaction ranking. Requiring [one pattern across all pairs](../acquisition/SharedWindow.md) reduced the maximum to six. The same four gains reversed those six for both materials. This is a sensitivity bound on synthetic images.
+
 ## 3. Does a more accurate prediction get the direction of an action right?
 
 On [512 windshield nights](../chronology/README.md) we measured how reversing weather order changed the difference in frost between idling with automatic defrost and parking. With the two-second reference, adding a four-bit frost reading reduced mean absolute error in this interaction from 0.3014 to 0.1906. But on the 508 nights with a resolved sign, it recovered 14 negative signs and lost 21 positive ones.
@@ -86,6 +88,16 @@ These are fixed-width costs for describing a sequence’s effect across all allo
 A reader who [knows both initial depths before saving](../contact/FixedPair.md) can use a smaller record. With 16 past ticks and up to five future ticks, starting depths 128 and 127 always give a difference of one. The same initial difference at depths 1 and 0 needs three bits to answer all the allowed questions. The worst case over all starts needs seven bits, excluding the shared starting depths and decoder.
 
 Knowing the depth difference does not determine the [roughness difference](../contact/Interior.md). In the eight-bit neural example, two common displacements give identical current answers at 15 sites. [Only site 13 separates them](../contact/Fault.md). This is a test on rounded synthetic values with a shared update history. A [six-site choice](../contact/PanelTransfer.md) that worked across paths spanning two units with one fixed missing location failed that test on three other synthetic surfaces. [Changing which site is lost](Readings.md) can break the guarantee on the original surface too.
+
+### Why can one extra channel matter?
+
+Consider two possible past shifts, −15 and +15, on synthetic surface 102. Start at offset zero and move down twice. Each column below shows the signed difference of rounded material components at depths 128 and 127 after applying the shift and motion to both depths.
+
+![Normal x at site 0 and roughness at site 15 distinguish the shifts on the first visit. On the second visit all readings match. On the third, only roughness at site 4 differs.](../contact/panel.svg)
+
+**Two differences at the same visit protect against one missing site when they occur at distinct sites.** Without normal x, losing site 15 at the start and site 4 at the end hides every distinction. The middle visit adds no information about this pair.
+
+This example separates one pair. For [all 132 phase and shift combinations](../contact/PanelFrontier.md), ten signed readings at eight sites suffice even when the surface label is hidden. A ninth site allows nine roughness readings alone. This is a comparison of exact material values. It does not tell us whether a person could see the differences.
 
 ## Which record can check a location?
 

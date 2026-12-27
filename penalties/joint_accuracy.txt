@@ -1,0 +1,93 @@
+D A rough normal 10s_byte 10s_continuous 2s_byte 2s_continuous
+L L L L 6 17 6 17
+L L L T 0 1 0 1
+L L L H 0 2 0 2
+L L T L 0 0 0 0
+L L T T 21 3 21 3
+L L T H 0 0 0 0
+L L H L 0 0 0 0
+L L H T 0 1 0 1
+L L H H 9 12 9 12
+L T L L 0 0 0 0
+L T L T 0 0 0 0
+L T L H 0 0 0 0
+L T T L 0 0 0 0
+L T T T 0 0 0 0
+L T T H 0 0 0 0
+L T H L 0 0 0 0
+L T H T 0 0 0 0
+L T H H 0 0 0 0
+L H L L 1 11 1 11
+L H L T 0 0 0 0
+L H L H 1 0 1 0
+L H T L 0 0 0 0
+L H T T 26 5 26 5
+L H T H 0 0 0 0
+L H H L 0 1 0 1
+L H H T 0 0 0 0
+L H H H 3 14 3 14
+T L L L 0 0 0 0
+T L L T 0 0 0 0
+T L L H 0 0 0 0
+T L T L 0 0 0 0
+T L T T 0 0 0 0
+T L T H 0 0 0 0
+T L H L 0 0 0 0
+T L H T 0 0 0 0
+T L H H 0 0 0 0
+T T L L 0 0 0 0
+T T L T 0 0 0 0
+T T L H 0 0 0 0
+T T T L 0 0 0 0
+T T T T 53 53 53 53
+T T T H 0 0 0 0
+T T H L 0 0 0 0
+T T H T 0 0 0 0
+T T H H 0 0 0 0
+T H L L 0 0 0 0
+T H L T 0 0 0 0
+T H L H 0 0 0 0
+T H T L 0 0 0 0
+T H T T 0 0 0 0
+T H T H 0 0 0 0
+T H H L 0 0 0 0
+T H H T 0 0 0 0
+T H H H 0 0 0 0
+H L L L 0 6 0 6
+H L L T 0 0 0 0
+H L L H 0 1 0 1
+H L T L 0 0 0 0
+H L T T 13 3 13 3
+H L T H 0 0 0 0
+H L H L 0 1 0 1
+H L H T 0 0 0 0
+H L H H 1 3 1 3
+H T L L 0 0 0 0
+H T L T 0 0 0 0
+H T L H 0 0 0 0
+H T T L 0 0 0 0
+H T T T 0 0 0 0
+H T T H 0 0 0 0
+H T H L 0 0 0 0
+H T H T 0 0 0 0
+H T H H 0 0 0 0
+H H L L 1 9 1 9
+H H L T 0 0 0 0
+H H L H 1 1 1 1
+H H T L 0 0 0 0
+H H T T 23 3 23 3
+H H T H 0 0 0 0
+H H H L 0 1 0 1
+H H H T 0 0 0 0
+H H H H 5 16 5 16
+pattern 10s byte L 9 of 36 total 164 range 0 12
+pattern 10s byte H 3 of 31 total 164 range 0 12
+pattern 10s continuous L 12 of 36 total 164 range 0 26
+pattern 10s continuous H 14 of 31 total 164 range 0 26
+pattern 2s byte L 9 of 36 total 164 range 0 12
+pattern 2s byte H 3 of 31 total 164 range 0 12
+pattern 2s continuous L 12 of 36 total 164 range 0 26
+pattern 2s continuous H 14 of 31 total 164 range 0 26
+primary 9 also_continuous 4 changed_reference 0
+changed_all byte 0
+changed_all continuous 0

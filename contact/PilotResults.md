@@ -6,6 +6,8 @@ The isolated numerical pilot passed its [frozen checks](PilotPlan.md). This test
 
 One millisecond separated successive ticks. In both hit runs, the first loaded interval began at tick 554 and the last at 1499. There were 843 loaded intervals with 103 one-tick interruptions. Neither miss loaded the tile. The interruptions matter because the first zero-force reading would give a premature release time.
 
+After the final loaded interval, both hits had seven unloaded ticks before sustained clearance. One of those seven still had a contact manifold. The largest gap over the seven was 98.226 µm. The minimum throughout the subsequent clear interval was 128.109 µm. The reporting threshold was 100 µm. These are summaries of the archived numerical runs. No image was rendered, so eviction says nothing about when a visible mark disappeared.
+
 | Event | Tick and phase | Observation |
 |---|---|---|
 | Last loaded interval | 1499, post-update | Hit minus miss indentation was 209.903 µm under both policies |

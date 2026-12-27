@@ -2,6 +2,8 @@
 
 A time skip starts with a saved state. Repairing its calculation can leave the main error untouched if that error entered before the save. The [design](Plan.md) compares repairing the state at the boundary and repairing the update after it. The primary comparison is the final error in the signed wet-first minus dry-first thickness difference. The [results](Results.md) use only the 164 previously inspected synthetic training pairs. They compare the same decoder on all four paths. See [the raw measurements](results.txt) and [table checks](check_tables.py).
 
+In a [comparison of individual events](EventRepair.md), the dry spell was the best single event to refine under the hourly step limit. Under the one-minute limit only the initial preparation reduced error when refined alone.
+
 A [retrospective sensitivity analysis](Omissions.md) bounds the effect of omitting entire pairs using only the saved thickness summaries. A [separate geometric bound](TargetRadius.md) asks how far the shared reference contrast must move to change the material ranking while predictions stay fixed.
 
 ## Reading the measurements
@@ -11,6 +13,8 @@ The leading numbers after each row type give the fine and coarse limits in secon
 For each output and path, errors list branch MAE early and late, contrast MAE early and late, then RMS contrast drift. Counts give CF better, FC better and tied for each timing. CF fixes the suffix. FC fixes the prefix. Terms give the six signed accounting terms in the order below. Repair lists the prefix and suffix savings, averaging early and late thickness contrast errors equally.
 
 Run `python -B inheritance/study.py` to print the numeric rows. The [archive verifier](verify_summary.py) checks the earlier FC thickness scores. Run `python -B inheritance/report.py` to regenerate the tables from the saved rows. The full repository reproduction checks both outputs.
+
+A [source check](SourceRoute.md) maps all 328 selected histories to the training batch and verifies 2,624 state returns using the scalar solver.
 
 ## Invented input checks
 

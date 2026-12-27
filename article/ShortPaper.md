@@ -19,7 +19,7 @@ Let Cₛ be the wet-first value minus the dry-first value under schedule s. Let 
     drift = RMS(C_late − C_early)
     error = [mean ‖C_early − C★‖ + mean ‖C_late − C★‖] / 2.
 
-Drift uses a root mean square. Error averages absolute distances for scalars and Euclidean distances for vectors. Both weight storms equally and average material scores over 16 registered sites, including sites with zero coverage. The reference combines a ten-second physical replay with an analytic material. A model that always returns the same surface has zero drift even when it erases the entire effect.
+Drift uses a root mean square. Error averages absolute distances for scalars and Euclidean distances for vectors. Both weight storms equally and average material scores over 16 registered sites, including sites with zero coverage. For each material contrast we pair the same surface coordinate across the two histories and both update schedules before averaging over sites. The reference combines a ten-second physical replay with an analytic material. A model that always returns the same surface has zero drift even when it erases the entire effect.
 
 ![Two histories enter a common block. The intermediate update moves while the physical endpoint stays fixed.](../penalties/design.svg)
 
@@ -73,7 +73,31 @@ The first warning appears [before neural shading](../penalties/Stages.md). Rime 
 
 With an absolute tie tolerance of 10⁻⁹, thickness drift fell in 67 pairs, tied in 53 and rose in 44. Among the 67 decreases, both shading drifts tied in 47 with eight-bit frost. With continuous frost both shading drifts fell in 28 and rose in 26. A few large changes can dominate a squared average.
 
-[Omitting one pair from scoring](../penalties/Concentration.md) preserved the pooled eight-bit directions every time. [Refitting after deletion](../deletion/Results.md) reversed at least one shading comparison in 38 of 164 cases. Under [32 reassignments of folds](../fold-choice/Results.md), both byte-based shading drifts rose in 18 and fell in 14. These comparisons repeatedly use the same storms. Their counts measure sensitivity to training composition and cannot estimate population frequencies.
+Did the same storms also have larger errors? Among the 67 steadier pairs, the [thickness contrast error](../penalties/StormInterval.md) fell on 36 and rose on 31. Of the 36 that improved on both measures, [nine had higher drift in both material channels](../penalties/JointAccuracy.md) with eight-bit frost. Within those nine, [both material errors increased on five](../penalties/AccuracyTransfer.md), decreased on three and moved in opposite directions on one. We compared the same registered sites to an analytic target. The five examples establish that stability and accuracy can both improve in thickness while both worsen downstream. The [same five pairs](../penalties/Membership.md) qualified with neural and analytic shading, each under reference and predicted coverage. When we removed frost rounding from both predictions and targets, [two of those five remained and two other pairs joined them](../penalties/EncodingMembership.md) across all four conditions.
+
+The five eight-bit examples give equal weight to early and late errors. Only [one pair](../penalties/TimingIdentity.md) retained all six directions under every weighting of those errors in all four conditions. On that pair the [uncorrected solver](../penalties/SolverTiming.md) had lower thickness drift and smaller thickness contrast errors at both schedules than either fitted correction. Both corrections still gave smaller normal contrast errors at the early update. With [continuous frost on both sides](../penalties/TimingPrecision.md), no storm retained all six directions under every weighting across all four conditions.
+
+### Does the ranking depend on which storms count most?
+
+Keep the fits fixed and ask how the higher interaction weight changes drift. The first two rows agree. In the third, moving 0.483% of total weight between two storms in the same fold reverses both continuous shading results. Every pair still contributes. For scale, one pair originally carries 1/164, about 0.610%.
+
+| Scoring weights | Thickness | Roughness, byte | Normal, byte | Roughness, continuous | Normal, continuous |
+|---|---|---|---|---|---|
+| Equal per pair | Lower | Higher | Higher | Higher | Higher |
+| Equal per fold | Lower | Higher | Higher | Higher | Higher |
+| One transfer within a fold | Lower | Higher | Higher | Lower | Lower |
+
+[Equalizing fold totals](../penalties/FoldMass.md) preserves the mix within each fold. [Moving weight inside a fold](../penalties/PairMass.md) changes that mix. We selected the example by [searching 6,590 transfers](../penalties/SharedMass.md). Just 36 could reverse both continuous rankings while preserving the other three directions. The [rounded example](../penalties/MassTolerance.md) clears the reporting tolerance.
+
+Changing training data is a different test. [Omitting one pair from scoring](../penalties/Concentration.md) always preserved both eight-bit directions. [Refitting after deletion](../deletion/Results.md) reversed at least one in 38 of 164 cases. Under [32 fold reassignments](../fold-choice/Results.md), both eight-bit shading drifts rose in 18 and fell in 14. These counts describe sensitivity on reused storms.
+
+### Does finer rounding preserve a ranking?
+
+In a [precision sweep](../penalties/FrostDepth.md) we held the neural material and reference coverage fixed. For each storm pair we classified the effect of increasing the interaction weight on each shading drift as lower, tied within 10⁻⁹, or higher. Compared with continuous frost, rounding changed at least one label on 84 of 164 pairs at eight bits and nine at sixteen bits. Four pairs that agreed at fifteen bits disagreed at sixteen.
+
+![Measured ranking changes and unresolved comparisons across nine frost precisions](frost_precision.svg)
+
+[Signed intervals and exact cancellations](../penalties/FrostShared.md) settled whether either label changed for every pair at both endpoint precisions. On the seven intermediate grids [24 comparisons remained unresolved](../penalties/FrostTransfer.md) across 20 distinct pairs. Every definite decision matched replay, although one [numerical interval missed zero](../penalties/FrostGapAudit.md) inside the tie band. These retrospective counts measure ranking sensitivity on reused synthetic inputs. They cannot establish a visible difference or a storage target.
 
 ## 4. A material can reverse the ranking
 
@@ -103,6 +127,10 @@ Can a more accurate material also miss the change? In a [separate comparison](..
 For a time skip, test the signed change between histories under each schedule, compare it to a shared reference and repeat the test after the actual material conversion. Keep the uncorrected solver in the comparison. In this experiment it was the strongest of those four options on thickness accuracy.
 
 What if the saved state already contains error? In a [separate solver test](../inheritance/Results.md) on the same pairs, mean thickness contrast error was 14.751 µm with steps capped at one hour throughout. Using ten-second steps only before the skip reduced it to 0.320 µm. Using them only during the skip gave 14.798 µm. The [ranking of the earlier repair](../inheritance/Omissions.md) survives removal of any 20 pairs. All three paths gave zero schedule drift in the roughness and normal contrasts despite different errors against a shared neural decoder with reference coverage. This test isolates the input state. The main comparison uses an analytic material target.
+
+The choice of stage was more stable than the choice of a single weather event. With hourly steps, [replaying individual pairs](../inheritance/RepairSynthesis.md) showed that refining the full prefix still beat refining only the skip or doing neither after any 42 omissions. If we could refine only one event, [one omission](../inheritance/EventInfluence.md) could put preparation ahead of the dry spell. These comparisons hold the predictions fixed.
+
+A [selective update](../inheritance/FrozenSkip.md) used hourly steps when the model kept the surface frozen and half-hour steps otherwise. Compared with a uniform half-hour limit, it preserved thickness within numerical precision but changed shading parameters in 218 of 656 history and schedule combinations. It saved 1,302 active updates and no padded batch updates. A [product of relaxation factors](../inheritance/FrozenProduct.md) saved 1,990 active updates with the same padded count and matched all final materials here within tolerance.
 
 A changing set of sites can reverse an error trend. In a [separate synthetic experiment](../contact/CohortResults.md), we compared a surface with a stamp against one without it. Between 8 and 10 seconds, the number of sites wet on both surfaces fell from 119 to 56. In seven of ten comparisons across five methods and two material channels, mean error in the stamp’s effect rose on the shrinking set but fell when we tracked either fixed set. All ten comparisons share one replay. On the [63 sites that left the jointly wet set](../contact/CohortExit.md), both mean errors rose slightly for the neural material and fell for the fitted table. In the pond study, [reference coverage stays fixed](../penalties/stages.py) across schedules for each history, ruling out this change in membership.
 

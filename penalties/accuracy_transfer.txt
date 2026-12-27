@@ -1,0 +1,7 @@
+reference_coverage both one neither
+original_nine 9 0 0
+material coverage LL LT LH TL TT TH HL HT HH retained_drift retained_six new_six all_six
+neural reference 3 0 1 0 0 0 0 0 5 9 5 0 5
+neural predicted 3 0 1 0 0 0 0 0 5 9 5 0 5
+analytic reference 4 0 0 0 0 0 0 0 5 9 5 0 5
+analytic predicted 4 0 0 0 0 0 0 0 5 9 5 0 5

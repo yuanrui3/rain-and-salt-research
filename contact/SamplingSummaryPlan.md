@@ -1,0 +1,9 @@
+# Which sampling claims follow from the public pilot summaries?
+
+This is a retrospective check. The [pilot totals](PilotResults.md), [sampling results](SamplingResults.md) and [sampling design](SamplingPlan.md) are known. Freeze before attempting reconstruction. No new solver run or inference about the engine.
+
+Use only the first and last loaded ticks, the loaded count, the 9 ms phase that observed no more load starting at 574, the first post-load clear tick from the dense sampling rule and the reported sustained suffix through 3999. Infer how many interruptions are forced by that phase. If any unassigned gaps remain, report underdetermination and stop the full replay. Do not assume a periodic process. The clearance cutoff for evaluating the dense pilot and the sampled reader are different. Establish which tick flags the reader actually needs, including whether initial clearance matters. Do not infer unobserved force magnitudes or missing geometry.
+
+For a determined pattern derive the three reported estimates and interruption flag at every phase of the eight published spacings by integer arithmetic. Compare to the existing sampling reader using constructed records with two different pre-load clear histories. Verify every printed row, the dense baseline, the reported example and all miss outputs. Include a control that preserves the dense summary but breaks the 9 ms premise. Retain any disagreement and do not adjust the published figures.
+
+Separately check that the implied post-load flags match both archived hit streams and that neither miss loaded. Validate the archived manifest first. Verify the first threshold crossing after unloading using the signed gap, manifold and reaction rather than the load flag alone. Retain all captures privately. The public reconstruction must run without them. Distinguish what the summaries logically imply from independent physical evidence, displayed visibility and release between sampled ticks.

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="562" viewBox="0 0 1120 562">
+<title>Two sites distinguish the shifts at the first visit</title>
+<desc>On phase 102, roughness at site 15 and normal x at site 0 differ at offset zero. At least one survives a single site loss.</desc>
+<rect width="1120" height="562" fill="#faf9f4"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#123445">
+<text x="38" y="46" font-size="31" font-weight="700" text-anchor="start" fill="#123445">One missing site cannot hide both differences</text>
+<text x="38" y="81" font-size="20" font-weight="400" text-anchor="start" fill="#123445">Each cell compares two shifts on surface 102. Left value for −15, right value for +15.</text>
+<text x="518" y="129" font-size="16" font-weight="700" text-anchor="middle" fill="#006760">ROUGHNESS</text>
+<text x="970" y="129" font-size="16" font-weight="700" text-anchor="middle" fill="#a34220">NORMAL</text>
+<text x="38" y="166" font-size="18" font-weight="700" text-anchor="start" fill="#123445">Offset</text>
+<text x="203" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">0</text>
+<text x="293" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">1</text>
+<text x="383" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">2</text>
+<text x="473" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">3</text>
+<text x="563" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">4</text>
+<text x="653" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">5</text>
+<text x="743" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">13</text>
+<text x="833" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">15</text>
+<text x="923" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">0 · x</text>
+<text x="1013" y="166" font-size="18" font-weight="700" text-anchor="middle" fill="#123445">4 · y</text>
+<text x="38" y="224" font-size="23" font-weight="700" text-anchor="start" fill="#123445">0</text>
+<rect x="162" y="184" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="203" y="224" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="252" y="184" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="293" y="224" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="342" y="184" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="383" y="224" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="432" y="184" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="473" y="224" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="522" y="184" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="563" y="224" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="612" y="184" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="653" y="224" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="702" y="184" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="743" y="224" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="792" y="184" width="82" height="64" rx="6" fill="#006760"/>
+<text x="833" y="224" font-size="21" font-weight="700" text-anchor="middle" fill="#ffffff">1 | 0</text>
+<rect x="882" y="184" width="82" height="64" rx="6" fill="#a34220"/>
+<text x="923" y="224" font-size="21" font-weight="700" text-anchor="middle" fill="#ffffff">−1 | 0</text>
+<rect x="972" y="184" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="1013" y="224" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<text x="38" y="299" font-size="23" font-weight="700" text-anchor="start" fill="#123445">−1</text>
+<rect x="162" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="203" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="252" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="293" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="342" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="383" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="432" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="473" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="522" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="563" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="612" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="653" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="702" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="743" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="792" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="833" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="882" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="923" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="972" y="259" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="1013" y="299" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<text x="38" y="374" font-size="23" font-weight="700" text-anchor="start" fill="#123445">−2</text>
+<rect x="162" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="203" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="252" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="293" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="342" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="383" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="432" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="473" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="522" y="334" width="82" height="64" rx="6" fill="#006760"/>
+<text x="563" y="374" font-size="21" font-weight="700" text-anchor="middle" fill="#ffffff">0 | 1</text>
+<rect x="612" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="653" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="702" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="743" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="792" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="833" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">1 | 1</text>
+<rect x="882" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="923" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<rect x="972" y="334" width="82" height="64" rx="6" fill="#e4e9e7"/>
+<text x="1013" y="374" font-size="21" font-weight="400" text-anchor="middle" fill="#123445">0 | 0</text>
+<text x="38" y="452" font-size="22" font-weight="700" text-anchor="start" fill="#123445">At offset 0, site 15 differs in roughness and site 0 differs in normal x.</text>
+<text x="38" y="491" font-size="19" font-weight="400" text-anchor="start" fill="#123445">Omit normal x and the two shifts can look identical. Lose site 15 on the first visit and site 4</text>
+<text x="38" y="520" font-size="19" font-weight="400" text-anchor="start" fill="#123445">on the last. The middle visit already agrees everywhere in this panel.</text>
+</g></svg>

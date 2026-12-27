@@ -1,0 +1,7 @@
+# Can a known omission clarify an anonymous observation?
+
+After the [identity comparison](Identity.md), the aggregate class counts and two examples are known. The comparison did not test whether a specific deletion can split a class. Freeze this diagnostic before inspecting such changes. The labeled control must never split a class. For anonymous readings, a known deletion may implicitly supply information about which value came from a particular site.
+
+Use exactly the same phases, shifts, panel, three observation rules and the three span-two intervals. At each phase, interval and known deletion, compare the partitions before and after omitting the same site at all visits. Count the 18 conditions per phase separately by readout where any previously ambiguous pair splits, where total class count increases, where it decreases and where it stays equal. Include the count where both a split and a merger occur. Report one example of a strict count increase for each anonymous mode if available, taking the first phase, lowest left endpoint, lowest site index and lexicographically first newly separated shift pair. Verify by explicit matching or multiset counts using independently reconstructed codes. Retain zero results.
+
+Compare observing the five remaining sites alone with observing all six anonymously. No simultaneous access to both panels. The dropped site's identity is known in the five-site condition. This changes the observation rule. The result cannot justify discarding a measured value from an unlabeled sample when its origin is unknown.

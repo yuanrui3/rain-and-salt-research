@@ -1,0 +1,7 @@
+# What survives an unknown tone curve?
+
+The [nominal DTU analysis](DTULights.md) and [offset calculation](DTUOffset.md) rely on linear measurement. Keep the static geometry and stable additive illumination of the seven pattern diagram, one fixed camera, one site and one channel. Now pass every reading through the same unknown strictly increasing function after adding a common background. Assume nonnegative contributions. Consider only strict rankings of all seven readings. No ties, clipping, quantization or per-image gain changes. No measured frames.
+
+Enumerate all strict low-to-high orders allowed by inclusion of active lamps. Compare this necessary test with the exact realizable orders under the nominal additive pattern model. Give an explicit construction with nonnegative band responses for every accepted order and a proof for each rejection. Test whether inclusion plus the shared difference identity between patterns 1 and 2 and patterns 7 and 6 suffices. Keep all failures.
+
+Remove one pattern at a time and give counts of distinct feasible orderings of the remaining six, how many of those specify a unique insertion rank for the missing pattern, and the largest number of ranks compatible with a single retained order. Compare to the inclusion-only rule. Treat these as counts of possible orders, without a probability model. Check witnesses and exclusions by a separate method and verify insertion counts by direct permutation. This diagnostic tests compatibility at one site. A consistent order cannot validate radiometry or establish photorealism.

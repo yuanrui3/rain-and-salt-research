@@ -1,0 +1,10 @@
+# Does a step budget change the event choice?
+
+Retrospective calculation after the [16 error measurements](EventRepair.md). Restrict to the primary ten-second fine and one-hour coarse comparison. Keep the same 164 pairs, both schedules, equal weighting and fixed global event subsets. No adaptive selection per storm. The question is how many numerical steps different policies require under two explicit execution assumptions. No timing runs or new weather inputs.
+
+Count both histories and both schedules from the initial state independently. Include all three earlier events and both pieces of the final interval. Do not count evaluation of the target. Never count the final thaw. No reuse across schedules, caching or sharing prefix states. Use consistent event identity across histories.
+
+1. Active steps count one per branch whenever the solver takes a strictly positive duration. For an interval of d seconds with step limit h, count ceil(d/h).
+2. Padded steps assume one batch per history order and schedule, with 164 lanes in each batch. For each interval, multiply the maximum iteration count within that batch by 164, including lanes that finish early. Do not count assembling arrays, computing rates, memory access or decoding.
+
+Report both totals for all 16 choices. Verify by counting iterations from actual duration vectors for every batch with an independent subtraction loop. Check the original per-policy losses. For each count definition report the nondominated policies, minimizing both work and mean absolute thickness contrast error, using a 1e−9 mm error tie band and exact integer costs. Dominance requires no greater cost, no larger error outside tolerance and a strict improvement in at least one. Also report the lowest error choice under 2, 5, 10 and 25 times the corresponding all-coarse work. Break ties by lower count then smaller P=1, W=2, D=4, S=8 bit sum. Check by pairwise enumeration. Retain equalities, failures and different rankings between work definitions. No runtime, energy, GPU, other precision settings or new sample inference.

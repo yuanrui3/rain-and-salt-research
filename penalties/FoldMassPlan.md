@@ -1,0 +1,7 @@
+# How much fold weight must move to erase a pooled ranking?
+
+Use the published decimal fold RMS entries from [the influence table](influence.txt) as exact inputs. The pooled results and some fold values have already been inspected. This is a retrospective sensitivity calculation. Keep the fitted functions, 164 synthetic pairs, their four fold assignments and every within-fold weight fixed. Do not confuse this with changing the training folds.
+
+For ice and both roughness and normal at continuous and byte frost, square the two RMS entries per fold and subtract lower from higher interaction weight. Compare the sign of the resulting weighted mean under the published pair counts and under equal weight per fold. Count exact equality as a tie. Confirm the pair-count sign agrees with the published pooled direction. Use the square root only after pooling each arm's squared scores.
+
+For each channel separately, find the least total variation distance from the original fold masses to any nonnegative unit-sum vector giving an exact tie. Return unavailable if no such vector exists. Use exact rational arithmetic throughout. Verify a feasible witness and compare a greedy mass transfer against exhaustive vertex enumeration in the four-fold simplex. Include zero, one-sided, duplicated and multi-transfer examples. Report the distance to equal weights for scale. No probability interpretation, new fitting, common adversarial shift across channels or visibility claim.

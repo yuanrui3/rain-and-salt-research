@@ -1,0 +1,7 @@
+# Which missing or invalid materials reach the joint score?
+
+Audit the published [heater pair](Plan.md) without changing the evaluator. Use the eight invented anchors, both branches and the original calibration. Keep the raw and masked thickness channels fixed. Separate validation of supplied material from whether the score uses it.
+
+For reference records use every anchor except absent, which already lacks both materials. In turn corrupt one of the two materials with NaN, positive infinity or negative infinity in roughness, light or the first normal component. Cross each injection with an unchanged opposite material and an opposite material replaced by None. Compare rejection, accepted reference targets and number of joint entries to the same opposite state without corruption. Include missing-only controls. Test a separate precheck which validates each supplied material before matching.
+
+For candidate records start with the original reference and exact copy. At every anchor and on both arms test the same nine corruptions and a missing material. At absent, make a supplied invalid record from a valid shared template for the nine injections and leave None as a no-op control. Record visible completeness, missing keys, joint score availability, state error and an independent list of bad supplied values. Compare by joint eligibility and visibility. A missing reference and a supplied nonfinite value are distinct. No reclassification of unsupported anchors as joint and no claim of physical measurement or general error rates.

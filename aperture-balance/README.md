@@ -6,6 +6,8 @@ The [earlier check](../receiver/Results.md) allowed two recorded views to use di
 
 For example, a detector with 75% of its sensitivity at one point and 25% at the opposite point has half its mass in a balanced pair. The unmatched half is free. Its total variation distance from its reflection is 1/2. A detector with all its weight on the central ray has distance zero.
 
+A [separate sensitivity check](Gain.md) asks whether one pair of view corrections could allow all three specimens to fit.
+
 Run the probability checks from the repository root.
 
 ```sh

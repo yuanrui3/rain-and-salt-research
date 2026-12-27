@@ -1,0 +1,9 @@
+# How much calibration uncertainty can change a ranking?
+
+This constructed follow-up uses the known two-site vectors of the [scale example](RegisteredAppearance.md). Treat the four nominal reference images as measurements subject to external gain uncertainty. The same corrected reference must be used for both predictors. No fitted gain on the predictions. No clipping, missing pixels, correspondence error or model outputs from experiments.
+
+Order the images A1, B1, A2, B2. Their nominal values are A = (1, 2), B = (2, 1), A, B. Compare a predictor that repeats these nominal observations against one that adds (1/10, 0) to A2 only. Both use fixed linear units. For each predicted quartet compute (A2 − B2) − (A1 − B1). Score squared Euclidean error against the same contrast of the corrected references. Report the second predictor's loss minus the first predictor's loss. Positive favours repetition.
+
+Multiply each reference image by a scalar in [1−e, 1+e]. Compare a single shared gain, gains shared within history, gains shared within schedule and four free gains. All choices are shared across predictors. For each grouping report the exact range of the paired loss difference for e = 0, 1%, 2%, 5%, 10% and the first tie budget in [0,1], or prove none exists. Report ties separately from reversals. Check endpoints against direct enumeration of gain corners. Prove why corners suffice for the paired difference. Compare with the looser range obtained by allowing a different corner for each predictor, explicitly restricted to corners for this control. Check swapping predictors negates and exchanges extrema.
+
+This is a deterministic sensitivity question about a shared instrument. Budgets are hypothetical. No empirical ranking, calibration estimate or new optimization method is claimed.

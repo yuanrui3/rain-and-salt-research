@@ -1,0 +1,7 @@
+# Does an unknown constant background change the DTU lighting test?
+
+The [nominal pattern analysis](DTULights.md) treated each response as a linear sum with zero offset. Now give every image of the same point, camera and channel an identical unknown additive background. Keep the original seven binary rows and every leave-one-pattern-out split. No image data. Use an augmented column of ones to include the background.
+
+For each target report both rank tests, with and without background, and give exact affine coefficients using retained observations only when possible. For each failure construct two nonnegative lamp and background assignments agreeing on retained observations and differing by one on the target. Then add one independent reading with every lamp switched off and the same background. Report the recoverable patterns and explicit coefficients again. Do not assume the all-on reading is a dark measurement.
+
+For each recoverable target in each of the three settings, report the smallest possible worst-case amplification of equal bounded errors in the available readings. Count error in the dark reading when present. Exclude measurement error in the target. Use the sum of absolute reconstruction weights and verify minimality with matching dual bounds. Confirm all coefficients and witnesses independently using the direct lighting bands. The comparison concerns linear estimates and the nominal matrix, without a claim about actual DTU exposures, noise or recovered materials.

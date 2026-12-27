@@ -22,6 +22,10 @@ Each storm supplies two histories. Both start from the same state and receive th
 
 Every state source feeds the same frozen neural material, including the ten-second state control. The appearance target uses the analytic material with that ten-second state. We evaluate the same 16 UV centres at seed 100 and use the reference coverage gate separately for each branch. This isolates one way state errors can reach the surface. It does not measure an engine rendering or model the visibility of the entire pond.
 
+The [ranking switch persists](SupportMix.md) when we change the proportions of pairs with one or two active histories. Keeping only pairs with neither history active produces a tie.
+
+The [registration controls](Registration.md) show how two schedules can agree while both sample the wrong sites.
+
 ## Separating a shared shift from a changed response
 
 For each storm subtract the one-call response from the eight-call response. Take the root mean square (RMS) over storms and, for surface measures, UV samples. Sum squared components before averaging vectors. This equals four times the RMS of the [history-by-schedule interaction](../scope/README.md). A common offset to both histories cancels.

@@ -43,7 +43,7 @@ We tested every subset of the 16 locations. The six-site columns count successfu
 | 103 | 0 | 0 | 7 | 41 | 0 1 3 4 5 13 15 |
 | All | 0 | 0 | 9 | 111 | 0 1 2 3 4 5 9 13 15 |
 
-Across all four phases, the minimum increased from [eight sites with a fixed loss](PanelTransfer.md) to nine. These counts concern exact synthetic contrasts and known paths. They give no estimate of camera visibility or success on a new material.
+Across all four phases, the minimum increased from [eight sites with a fixed loss](PanelTransfer.md) to nine. These counts concern exact synthetic contrasts and known paths. When the [surface label is hidden](HiddenPhase.md), only 11 of the 111 minimum panels still identify every shift. They give no estimate of camera visibility or success on a new material.
 
 Run `python -B contact/test_changing_loss.py`. The [plan](ChangingLossPlan.md) fixes the earlier examples and the new loss rule. The [search](changing_loss.py) uses per-visit masks. The [independent check](test_changing_loss.py) reconstructs the codes, finds pairs of distinguishing locations on each visit and checks every panel. It also projects every deletion pattern on each reported witness path.
 

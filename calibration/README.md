@@ -8,7 +8,7 @@ A change in surface state can remain invisible in the image. A visible change ca
 
 Twelve invented reference pairs exercised the decision. Two sustained a joint comparison, one with an increase in state and one with a decrease. One pair had a state and material change with no image contrast beyond the instrument bound. A different pair had an image difference alone. The checker kept a change in ice coverage separate from shared-film comparisons. When both masks were clear it sent the pair to a leakage check. It withheld joint scores when samples were missing, clipped or occluded. The counts describe chosen examples and supply no estimate of how often this happens in a game.
 
-The six channels were tested with 34 isolated calibration faults, 18 boundary and missing-value probes and 29 malformed or overlapping inputs. In each case only usable evidence survived. The software also recovered the known synthetic bounds when group order was reversed. The dyadic input values make equality tests exact. No real tolerances were inferred.
+The six channels were tested with 34 isolated calibration faults, 18 boundary and missing-value probes and 29 malformed or overlapping inputs. In each case only usable evidence survived. The software also recovered the known synthetic bounds when group order was reversed. The dyadic input values make equality tests exact. No real tolerances were inferred. A [combined fault check](ControlFaults.md) found that a missing control could hide a nonfinite value in the same record. The channel remained unavailable. A separate entry point rejects the malformed input.
 
 ## How to use the decision rule
 

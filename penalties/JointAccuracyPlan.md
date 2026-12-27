@@ -1,0 +1,13 @@
+# Did a more accurate ice contrast also become less stable in both shading channels?
+
+Retrospective join of previously analyzed predictions. The [timing audit](StormInterval.md) found 36 pairs with both lower thickness drift and smaller average contrast error and 31 with lower drift but larger error. The [material analysis](Concentration.md) found 12 and 26 of the 164 pairs with lower thickness drift and both shading drifts higher for byte and continuous frost respectively. These marginals leave open whether the same pairs show both patterns. Freeze this join before computing it. No new groups, sites, masks, thresholds, fit settings or schedules.
+
+## Primary and secondary counts
+
+Use the higher interaction weight minus the lower weight, primary ten-second contrast reference and eight-bit frost. For the same 164 pairs, classify each change as lower, tied or higher with a 10⁻⁹ absolute tie band in its own units. The four coordinates are thickness drift D, average absolute thickness contrast error A across early and late schedules, roughness drift and normal drift. Use the same RMS over all 16 sites including closed gates with summed squared components for normals. Report all 81 counts, including empty cells.
+
+The primary count is lower D, lower A and both shading drifts higher. Give the denominator among 36 pairs with both physical measures lower and among all 164. Report the corresponding count with higher A among 31 steadier but less accurate pairs. Contrast observed counts with possible ranges implied solely by the marginals within the 67 steadier pairs. Repeat for continuous frost and the two-second reference. Report how many of the primary pairs recur at continuous precision and how many change category with the second reference. Neither precision nor reference provides independent replication.
+
+## Verification
+
+Use the original training-only audited trace. Extract predictions, references and material inputs from the same invocation and keep storm order fixed. Confirm every previously reported three-direction count and the full D by A table for each reference. An independent path must verify the four labels by scalar calculations on the four original cells, computing signed changes by weather order before schedule differencing. Check pair identity and order using the original input trace, never by matching outcomes. Verify that shuffling a single channel without its keys is prohibited by the join or observable through keyed integrity checks. No label is a measure of image quality or an independent physical measurement. A zero primary count would rule out a within-pair example of this combination only on the specified cohort.
