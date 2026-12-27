@@ -1,0 +1,7 @@
+channel better worse safe_contrast safe_endpoint tie_upper (millionths)
+rough FC CC 2824.577 1412.288 3104.106
+rough FC CF 2922.823 1461.411 3202.352
+rough CC CF 98.245 49.122 6026.929
+normal FC CC 381.239 190.619 417.636
+normal FC CF 393.547 196.773 429.944
+normal CC CF 12.308 6.154 811.184

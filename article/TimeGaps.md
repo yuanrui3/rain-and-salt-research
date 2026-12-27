@@ -15,6 +15,8 @@ The [warming flag](../frost-line/TrendResults.md) illustrates the second. With t
 
 In the [constructed contact test](../contact/Evidence.md), an independent physical reading remained available after the record was displaced. Without that reading the disappearance of a mark from storage could be confused with physical recovery.
 
+An [isolated contact simulation](../contact/PilotResults.md) also shows why one force reading is insufficient. The load dropped out for one tick 103 times before the final release. The surface retained its indentation after the display queue lost the record because the model explicitly preserves plastic deformation. This tests the separation of the two records. Real soil recovery remains unmeasured.
+
 The [lighting test](../normal-geometry/LocalResults.md) isolates the last mechanism. Every high direction shared across the full eight-bit sample gave the same ranking. Different directions at different sites could reverse it, even though each site's direction stayed fixed throughout the replay. This establishes a possible measurement effect on synthetic fields. It does not establish that anyone could see the change.
 
 These examples use different datasets. Together they motivate separate logs for observation timestamps, committed updates, eviction events and lighting at registered sites. They cannot attribute a discrepancy in a particular game capture without those controls.

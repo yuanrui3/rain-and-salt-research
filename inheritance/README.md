@@ -2,6 +2,8 @@
 
 A time skip starts with a saved state. Repairing its calculation can leave the main error untouched if that error entered before the save. The [design](Plan.md) compares repairing the state at the boundary and repairing the update after it. The primary comparison is the final error in the signed wet-first minus dry-first thickness difference. The [results](Results.md) use only the 164 previously inspected synthetic training pairs. They compare the same decoder on all four paths. See [the raw measurements](results.txt) and [table checks](check_tables.py).
 
+A [retrospective sensitivity analysis](Omissions.md) bounds the effect of omitting entire pairs using only the saved thickness summaries. A [separate geometric bound](TargetRadius.md) asks how far the shared reference contrast must move to change the material ranking while predictions stay fixed.
+
 ## Reading the measurements
 
 The leading numbers after each row type give the fine and coarse limits in seconds. Zero denotes the continuous solution. The pairs and decision rows apply to the whole report. The scalar row gives the number of selected branches and checked returns. Gates count zero, one and two active branches per pair. Boundary rows give mean absolute branch and contrast errors before the skip.

@@ -10,7 +10,9 @@ Across [164 previously examined storm pairs](../penalties/Plan.md), increasing o
 
 ![The higher weight reduced thickness drift but increased shading drift. The uncorrected solver had lower drift and error on all six measures.](response.svg)
 
-Where does the memory live? In this test, the weather simulator supplies frost and the reference supplies ice coverage. The [material recomputes the shading](../normal-geometry/test_frame.py) at fixed locations. It carries no direction from the last visit. This comparison therefore leaves open how errors in the predicted extent of the ice would affect the result.
+Where does the memory live? In this test, the weather simulator supplies frost and the reference supplies ice coverage. The [material recomputes the shading](../normal-geometry/test_frame.py) at fixed locations. It carries no direction from the last visit. When each prediction instead [supplied its own ice coverage](../coverage/Results.md), both pooled shading drifts still rose. The normal ranking [reversed on one storm pair](../coverage/PairResults.md).
+
+The comparison also supplied a finely computed state at the start of the skip. A [separate solver test](../inheritance/Results.md) relaxed that assumption. Refining the earlier weather reduced the thickness error in the contrast more than refining the skip alone. This [held after removing any 20 pairs](../inheritance/Omissions.md) at the hourly coarse setting.
 
 Only 12 of 164 pairs showed all three drift changes together. The aggregate directions survived every single-pair deletion from scoring alone. When we [also refitted without that pair](../deletion/Results.md), at least one shading comparison reversed in 38 of 164 deletions. Each deletion reused most of the same storms. See §3.1.
 

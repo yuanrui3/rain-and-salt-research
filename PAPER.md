@@ -107,6 +107,12 @@ The 7.9% reduction corresponds to 0.101 µm of RMS drift. The mean absolute erro
 
 How much accuracy did the reference starting states supply? In a [separate comparison](inheritance/Results.md), we used steps of at most an hour before and during the skip. Against a ten-second reference, mean absolute error in the thickness contrast was 14.751 µm. Replaying only the earlier weather at finer resolution reduced it to 0.320 µm. Refining only the skip increased it to 14.798 µm. For each update schedule the earlier repair won on 51 pairs, lost on one and tied on 112. It also won on average against the two-second and continuous references. The stages differed in duration, and we did not measure their computational costs.
 
+Despite the ties, [a retrospective bound](inheritance/Omissions.md) shows that removing any 20 of the 164 synthetic pairs still leaves the earlier repair ahead of both alternatives on average for each hourly comparison. This guarantee applies only to this sample.
+
+The schedule change produced zero measured drift in the roughness and normal contrasts under eight-bit frost. The errors relative to a shared neural material still differed. A [geometric check](inheritance/TargetRadius.md) bounds how far that reference would need to move to change each ranking.
+
+A [planned comparison](material-modes/Plan.md) holds the frost inputs and error metric fixed to ask whether a fitted table can beat a neural material on individual normals while missing more of the change across schedules.
+
 #### The increase began before shading
 
 At the [material input](penalties/Path.md), rime drift rose by 0.30% despite the improvement in thickness. Frost drift rose by 0.82% before rounding and 21.58% after rounding. Omitting pair 30 reversed the continuous change at the input to the network. Both shading measures followed the direction of the frost input in all four comparisons across precision and inclusion of pair 30.

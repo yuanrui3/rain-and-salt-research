@@ -34,6 +34,14 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
+    if name == 'inheritance/target_radius.txt':
+        if actual != expected:
+            raise ValueError('Target displacement bounds changed')
+        return
+    if name == 'inheritance/omissions.txt':
+        if actual != expected:
+            raise ValueError('Omission bounds changed')
+        return
     if name == 'texture/lamp_laws.txt':
         if actual != expected:
             raise ValueError('Exact lamp distributions changed')
@@ -1023,6 +1031,14 @@ def main():
         execute(work, 'inheritance/study.py', report='inheritance/results.txt')
         execute(work, 'inheritance/report.py', report='inheritance/Results.md')
         execute(work, 'inheritance/check_tables.py')
+        execute(work, 'inheritance/test_omissions.py')
+        execute(work, 'inheritance/omissions.py', report='inheritance/omissions.txt')
+        execute(work, 'inheritance/check_omissions.py')
+        execute(work, 'inheritance/test_target_radius.py')
+        execute(work, 'inheritance/target_radius.py', report='inheritance/target_radius.txt')
+        execute(work, 'inheritance/check_target_radius.py')
+        execute(work, 'inheritance/check_article.py')
+        execute(work, 'material-modes/test_modes.py')
         execute(work, 'normal-geometry/test_cap_area.py')
         execute(work, 'normal-geometry/test_pair_share.py')
         execute(work, 'hodge/test_circle_field.py')
