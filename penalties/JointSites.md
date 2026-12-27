@@ -35,3 +35,5 @@ The four bounds below use the same column order as above and original RMS units.
 The [extension check](ExtensionPlan.md) fixes sites 0, 1, 4, 7, 11 and 13. On phase 100 no single addition worked. Nine pairs of additions worked, starting with 2 and 12. For displacement on all four phases no two additions worked. Seventeen triples worked, starting with 2, 8 and 12.
 
 Run `python -B penalties/test_storm_sites.py`. The [search](joint_sites.py) requires two distinguishing sites for every displacement pair before deletion. The [independent check](test_joint_sites.py) deletes sites directly and scores every omission using separately regrouped weather errors. The results describe design on these synthetic inputs. Weather transfer to other phases and performance on new storms remain untested.
+
+[Variable site counts](PoolSites.md) explain why complete pairs and incomplete pairs should receive equal weight when estimating the average across pairs.

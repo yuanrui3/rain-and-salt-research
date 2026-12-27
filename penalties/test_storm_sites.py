@@ -97,3 +97,5 @@ if __name__=='__main__':
     root=Path(__file__).resolve().parents[1]
     joint(root,details)
     extensions(root,details)
+    from test_pool_sites import validate as pooling
+    pooling(root,details)
