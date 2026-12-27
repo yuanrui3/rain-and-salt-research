@@ -1,0 +1,21 @@
+# Does a smaller normal error predict a smaller change in light error?
+
+We already know the [normal response comparison](AlignmentResponseResults.md) on these synthetic training nights. The compact method beat sixteen maps at every tested origin when both weather orders had equal weight within each tile. Squared vector length adds errors in three coordinates. A lamp measures one projection, and a surface facing away from it receives no direct light.
+
+## Question and decision
+
+Does the compact method have lower pooled squared error in the defrost response for **every one of 16 origins under each of nine lamps**? Require all 144 compact minus full differences strictly below −10⁻¹². Differences above +10⁻¹² count as higher and the remainder as ties. Report counts for each lamp, the largest difference and the origin and lamp attaining it. A tie prevents a positive answer. Retain every cell regardless of the result.
+
+Fix unit directions in tile coordinates. Use zenith Z and four compass directions +X, +Y, −X, −Y at each of 45° and 75° from zenith. Use each lamp separately, fixed across histories, actions, tiles, sites, origins and methods. For normal n and direction l the response is max(0, n·l). Ignore color, shadows from other surfaces, roughness, specular reflection and camera processing. No inference to untested directions, visibility to a player, actual windshields or new storms.
+
+Reuse the [exact alignment inputs](AlignmentResponsePlan.md), both actions including automatic defrost, two-second replay only. Each tile has 512 training nights, 64 registered sites and two weather orders. Retain clear states. At each site, night and order subtract the parked response from the idling response separately for the prediction and the reference. Square the difference between those changes. Average uniformly over sites, nights, orders and the eight tiles. Compare pooled losses without taking square roots. Also report the same gaps with signed dot products and count strictly negative lamp projections separately for the full, compact and reference endpoints. The signed calculation diagnoses the clamp and cannot replace the primary test.
+
+## Verification before any ranking
+
+Publish this plan and constructed tests before evaluating the lamps on existing histories. Leave the earlier normal and interaction decisions unchanged. No new fitting or tuning. Use both reconstruction paths and branch label checks from the alignment study. Verify per-tile per-order normal loss differences against all 128 archived rows, including repair counts. Recheck 512 nights, all tiles and all origins exactly once. Require unit normals and finite values. Both paths use absolute tolerance 10⁻¹², including on losses, with identical preferences and negative counts. Stop on any mismatch. Report grazing ambiguities if a dot product lies within 10⁻¹² of zero.
+
+On the first path project endpoints and then form action changes. On the second use independently constructed directions, take prediction minus reference at each endpoint, then difference actions. For signed responses also compute quadratic forms from the second moment of the vector change error. Verify that the signed squared errors under the four 45° lamps sum to the normal loss plus the zenith loss. Indeed each opposing pair contributes one horizontal squared component plus the vertical squared component. Verify zenith needs no clamping. Reject missing, duplicate or inconsistent rows. Repeat the complete score and require byte-identical reports before release.
+
+Run [constructed checks](test_defrost_light.py) before the archive is used. All follow-up results remain descriptive. Nine lamps and sixteen origins reuse the same observations.
+
+The [synthetic pipeline check](test_defrost_grid.py) exercises the [scorer](defrost_score.py) and [report reader](defrost_report.py) without accessing any original histories. The published protocol runs only these invented tests and the direction checks before the first measurement. Save losses in scientific notation with 17 digits after the decimal and calculate the reported differences as exact fractions of the saved values. Report all positions attaining the largest clamped gap. Check the sign categories on both paths before serialization and require that the serialized categories agree with them.

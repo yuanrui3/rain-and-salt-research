@@ -96,6 +96,10 @@ A changing set of sites can reverse an error trend. In a [separate synthetic exp
 
 Coverage also enters the shading calculation. In a [second pond analysis](../coverage/Results.md), we kept every site in the score and let each prediction supply its own ice coverage from thickness. Moving the update changed coverage in 27 of 328 histories at the lower weight and 32 at the higher weight. Raising the weight increased neural roughness drift by 16.34% and normal drift by 17.84%. Mean error in the roughness contrast fell while error in the normal contrast rose. Both endpoint errors rose.
 
-The data were synthetic and previously inspected. Cross-fitting keeps a pair out of its own fit but cannot undo prior inspection. We measured material parameters at known coordinates. Whether the differences survive lighting, filtering, motion and human viewing requires a separate image or observer study.
+How much does this affect reflected light? With reference coverage and eight-bit frost, [diffuse drift](../normal-geometry/LampResults.md) rose from 58.53 to 69.08 millionths of a unit lamp response. We averaged squared changes over the upper hemisphere before taking the square root. A [single shared lamp](../normal-geometry/FixedResults.md) anywhere within 45° of vertical gave the same ranking after pooling the 164 pairs.
+
+With continuous frost and pair 30 omitted from scoring without refitting, hemisphere drift fell from 30.13 to 29.95 millionths. An overhead lamp gave the opposite ranking. Directions giving an increase occupied only [1.71% of the solid angle](../normal-geometry/CapArea.md) within that 45° cap. Restoring just 0.10% of the total weight to that pair reversed the hemisphere ranking again, even while two high lamps still disagreed. This describes a selected sensitivity case. It gives no estimate of how often the effect occurs outdoors.
+
+The data were synthetic and previously inspected. Cross-fitting keeps a pair out of its own fit but cannot undo prior inspection. We measured material parameters at known coordinates. Visibility under realistic lighting, filtering and motion still requires an image or observer study.
 
 [Complete scores](../penalties/weather.txt) · [Reproduction entry point](../reproduce.py) · [Extended paper](../PAPER.md)

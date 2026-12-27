@@ -30,3 +30,5 @@ The [codec](action_blocks.py) attains this minimum under these length restrictio
 The [integer checks](test_action_blocks.py) verify the capacity inequality on both sides of the minimum, exhaust small alphabets and round-trip concatenated blocks including both sides of the change in width. The construction preserves existing ranks. It cannot recover detail discarded while choosing a rank. Variable widths cost direct addressing unless offsets or an equivalent index are available. Wide-integer reference code gives no runtime or GPU performance guarantee.
 
 For partial blocks and indexed lookup, see the [archive size calculation](IndexedActions.md).
+
+A [frozen-count code](CountBlocks.md) reduces the one-frozen-cell case from 58 bytes to 48. It uses 47 bytes for all-liquid blocks and can reverse which traversal saves more space on the same patch.
