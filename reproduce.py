@@ -34,6 +34,8 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
+    if name in ('texture/defrost_light.txt','texture/DefrostLightResults.md') and actual!=expected:
+        raise ValueError('Diffuse response output changed')
     if name in ('texture/aligned.txt','texture/AlignmentResponseResults.md') and actual!=expected:
         raise ValueError('Alignment response output changed')
     if name in ('hodge/scores.txt', 'hodge/spatial.svg', 'hodge/normal_bound.txt', 'hodge/visit.svg',
@@ -885,6 +887,9 @@ def main():
         execute(work, 'heat-action/test_count_blocks.py')
         execute(work, 'texture/test_defrost_light.py')
         execute(work, 'texture/test_defrost_grid.py')
+        execute(work, 'texture/defrost_score.py', report='texture/defrost_light.txt')
+        execute(work, 'texture/defrost_report.py', report='texture/DefrostLightResults.md')
+        execute(work, 'texture/test_defrost_crosscheck.py')
         execute(work, 'texture/test_lamp_scalar.py')
         execute(work, 'heat-action/test_action_blocks.py')
         execute(work, 'heat-action/test_indexed_actions.py')
@@ -1077,6 +1082,12 @@ def main():
         execute(work, 'contact/cohort_audit.py')
         execute(work, 'contact/test_aliasing.py')
         execute(work, 'contact/test_window_summary.py')
+        execute(work, 'contact/test_window_rank.py')
+        execute(work, 'contact/test_window_detail.py')
+        execute(work, 'contact/test_window_risk.py')
+        execute(work, 'contact/test_cohort_exit.py')
+        execute(work, 'contact/test_stamp_shift.py')
+        execute(work, 'contact/test_shift_figure.py')
         execute(work, 'contact/test_window_text.py')
         execute(work, 'contact/test_pressure_bounds.py')
         execute(work, 'contact/test_recovery_window.py')
