@@ -1,0 +1,115 @@
+mode bits region radius sets scalar_pass joint_pass wide_pass scalar_pairs joint_pairs wide_pairs
+differences neural 4 0 0 0 0
+neural 4 known 0 221 0 0 221 2474 2204 0
+neural 4 known 1 221 0 0 221 16407 16404 0
+neural 4 near 0 221 0 0 114 10661 5871 150
+neural 4 near 1 221 0 0 10 22490 22324 671
+neural 4 global 0 1 0 0 0 69 69 55
+neural 4 global 1 1 0 0 0 116 116 57
+differences neural 6 0 0 0 0
+neural 6 known 0 221 221 221 221 0 0 0
+neural 6 known 1 221 0 0 221 3690 3688 0
+neural 6 near 0 221 0 136 218 5845 154 3
+neural 6 near 1 221 0 0 213 12117 7272 8
+neural 6 global 0 1 0 0 0 61 55 13
+neural 6 global 1 1 0 0 0 76 76 44
+differences neural 8 0 0 0 0
+neural 8 known 0 221 221 221 221 0 0 0
+neural 8 known 1 221 221 221 221 0 0 0
+example neural known none
+neural 8 near 0 221 4 219 221 2033 2 0
+neural 8 near 1 221 0 116 221 6502 258 0
+example neural near 0 1 2 13 0 32 128 129 34 126 130 33 127 129
+neural 8 global 0 1 0 0 1 60 16 0
+neural 8 global 1 1 0 0 0 62 60 2
+example neural global 0 1 2 1 67 30 132 128 32 130 126 31 131 127
+differences neural 10 0 0 0 0
+neural 10 known 0 221 221 221 221 0 0 0
+neural 10 known 1 221 221 221 221 0 0 0
+neural 10 near 0 221 23 221 221 569 0 0
+neural 10 near 1 221 4 219 221 2480 2 0
+neural 10 global 0 1 0 0 1 57 1 0
+neural 10 global 1 1 0 0 1 60 19 0
+differences neural 12 0 0 0 0
+neural 12 known 0 221 221 221 221 0 0 0
+neural 12 known 1 221 221 221 221 0 0 0
+neural 12 near 0 221 114 221 221 150 0 0
+neural 12 near 1 221 10 221 221 671 0 0
+neural 12 global 0 1 0 1 1 55 0 0
+neural 12 global 1 1 0 0 1 57 1 0
+differences reference 4 0 0 0 0
+reference 4 known 0 221 0 0 221 2480 2243 0
+reference 4 known 1 221 0 0 221 16425 16424 0
+reference 4 near 0 221 0 0 113 10754 5975 158
+reference 4 near 1 221 0 0 12 22539 22369 715
+reference 4 global 0 1 0 0 0 69 69 56
+reference 4 global 1 1 0 0 0 116 116 59
+differences reference 6 0 0 0 0
+reference 6 known 0 221 221 221 221 0 0 0
+reference 6 known 1 221 0 0 221 3683 3681 0
+reference 6 near 0 221 0 138 217 5889 153 4
+reference 6 near 1 221 0 0 210 12139 7355 11
+reference 6 global 0 1 0 0 0 61 58 21
+reference 6 global 1 1 0 0 0 76 76 45
+differences reference 8 0 0 0 0
+reference 8 known 0 221 221 221 221 0 0 0
+reference 8 known 1 221 221 221 221 0 0 0
+example reference known none
+reference 8 near 0 221 3 221 221 2014 0 0
+reference 8 near 1 221 0 116 221 6560 262 0
+example reference near 0 1 2 13 0 32 128 129 34 126 130 33 127 129
+reference 8 global 0 1 0 0 1 61 13 0
+reference 8 global 1 1 0 0 0 62 61 2
+example reference global 0 1 2 1 67 30 132 127 32 130 126 31 131 126
+differences reference 10 0 0 0 0
+reference 10 known 0 221 221 221 221 0 0 0
+reference 10 known 1 221 221 221 221 0 0 0
+reference 10 near 0 221 19 221 221 612 0 0
+reference 10 near 1 221 3 221 221 2520 0 0
+reference 10 global 0 1 0 1 1 58 0 0
+reference 10 global 1 1 0 0 1 61 19 0
+differences reference 12 0 0 0 0
+reference 12 known 0 221 221 221 221 0 0 0
+reference 12 known 1 221 221 221 221 0 0 0
+reference 12 near 0 221 113 221 221 158 0 0
+reference 12 near 1 221 12 221 221 715 0 0
+reference 12 global 0 1 0 1 1 56 0 0
+reference 12 global 1 1 0 0 1 59 1 0
+differences base 4 0 0 0 0
+base 4 known 0 221 0 0 221 2652 2652 0
+base 4 known 1 221 0 0 221 17680 17680 0
+base 4 near 0 221 0 0 221 2652 2652 0
+base 4 near 1 221 0 0 221 17680 17680 0
+base 4 global 0 1 0 0 1 12 12 0
+base 4 global 1 1 0 0 1 80 80 0
+differences base 6 0 0 0 0
+base 6 known 0 221 221 221 221 0 0 0
+base 6 known 1 221 0 0 221 3536 3536 0
+base 6 near 0 221 221 221 221 0 0 0
+base 6 near 1 221 0 0 221 3536 3536 0
+base 6 global 0 1 1 1 1 0 0 0
+base 6 global 1 1 0 0 1 16 16 0
+differences base 8 0 0 0 0
+base 8 known 0 221 221 221 221 0 0 0
+base 8 known 1 221 221 221 221 0 0 0
+example base known none
+base 8 near 0 221 221 221 221 0 0 0
+base 8 near 1 221 221 221 221 0 0 0
+example base near none
+base 8 global 0 1 1 1 1 0 0 0
+base 8 global 1 1 1 1 1 0 0 0
+example base global none
+differences base 10 0 0 0 0
+base 10 known 0 221 221 221 221 0 0 0
+base 10 known 1 221 221 221 221 0 0 0
+base 10 near 0 221 221 221 221 0 0 0
+base 10 near 1 221 221 221 221 0 0 0
+base 10 global 0 1 1 1 1 0 0 0
+base 10 global 1 1 1 1 1 0 0 0
+differences base 12 0 0 0 0
+base 12 known 0 221 221 221 221 0 0 0
+base 12 known 1 221 221 221 221 0 0 0
+base 12 near 0 221 221 221 221 0 0 0
+base 12 near 1 221 221 221 221 0 0 0
+base 12 global 0 1 1 1 1 0 0 0
+base 12 global 1 1 1 1 1 0 0 0

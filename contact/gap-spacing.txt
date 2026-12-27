@@ -1,0 +1,24 @@
+2 fixed 02 1 1 0
+2 fixed 012 1 1 1
+gain 1
+witness 000 222 012 111
+loss 0
+2 distance 02 1 1 1
+2 distance 012 1 1 1
+gain 0
+loss 0
+3 fixed 03 816 623 610
+3 fixed 013 816 611 604
+3 fixed 023 816 611 604
+3 fixed 0123 816 586 586
+gain 37
+witness 0000 0012 2222 1111
+loss 61
+witness 0001 0011 1233 02
+3 distance 03 816 650 650
+3 distance 013 816 611 611
+3 distance 023 816 611 611
+3 distance 0123 816 586 586
+gain 0
+loss 64
+witness 0001 0011 1233 02

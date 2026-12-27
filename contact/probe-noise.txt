@@ -1,0 +1,181 @@
+mode bits region radius passing sets collisions
+neural 4 known 0 0 221 2474
+neural 4 known 1 0 221 16407
+neural 4 near 0 0 221 10661
+neural 4 near 1 0 221 22490
+neural 4 global 0 0 1 69
+neural 4 global 1 0 1 116
+neural 5 known 0 55 221 516
+neural 5 known 1 0 221 8209
+neural 5 near 0 0 221 8612
+neural 5 near 1 0 221 16448
+neural 5 global 0 0 1 64
+neural 5 global 1 0 1 92
+neural 6 known 0 221 221 0
+neural 6 known 1 0 221 3690
+neural 6 near 0 0 221 5845
+neural 6 near 1 0 221 12117
+neural 6 global 0 0 1 61
+neural 6 global 1 0 1 76
+neural 7 known 0 221 221 0
+neural 7 known 1 129 221 306
+neural 7 near 0 2 221 3649
+neural 7 near 1 0 221 9008
+neural 7 global 0 0 1 61
+neural 7 global 1 0 1 67
+neural 8 known 0 221 221 0
+neural 8 known 1 221 221 0
+witness neural known none
+neural 8 near 0 4 221 2033
+neural 8 near 1 0 221 6502
+witness neural near 0 1 2 13 0 32 34 33
+neural 8 global 0 0 1 60
+neural 8 global 1 0 1 62
+witness neural global 0 1 2 1 11 30 32 31
+neural 9 known 0 221 221 0
+neural 9 known 1 221 221 0
+neural 9 near 0 4 221 1100
+neural 9 near 1 2 221 4198
+neural 9 global 0 0 1 58
+neural 9 global 1 0 1 61
+neural 10 known 0 221 221 0
+neural 10 known 1 221 221 0
+neural 10 near 0 23 221 569
+neural 10 near 1 4 221 2480
+neural 10 global 0 0 1 57
+neural 10 global 1 0 1 60
+neural 11 known 0 221 221 0
+neural 11 known 1 221 221 0
+neural 11 near 0 62 221 298
+neural 11 near 1 4 221 1347
+neural 11 global 0 0 1 56
+neural 11 global 1 0 1 59
+neural 12 known 0 221 221 0
+neural 12 known 1 221 221 0
+neural 12 near 0 114 221 150
+neural 12 near 1 10 221 671
+neural 12 global 0 0 1 55
+neural 12 global 1 0 1 57
+minimum neural known 6 8
+minimum neural near - -
+minimum neural global - -
+reference 4 known 0 0 221 2480
+reference 4 known 1 0 221 16425
+reference 4 near 0 0 221 10754
+reference 4 near 1 0 221 22539
+reference 4 global 0 0 1 69
+reference 4 global 1 0 1 116
+reference 5 known 0 54 221 521
+reference 5 known 1 0 221 8217
+reference 5 near 0 0 221 8668
+reference 5 near 1 0 221 16477
+reference 5 global 0 0 1 65
+reference 5 global 1 0 1 93
+reference 6 known 0 221 221 0
+reference 6 known 1 0 221 3683
+reference 6 near 0 0 221 5889
+reference 6 near 1 0 221 12139
+reference 6 global 0 0 1 61
+reference 6 global 1 0 1 76
+reference 7 known 0 221 221 0
+reference 7 known 1 128 221 313
+reference 7 near 0 2 221 3678
+reference 7 near 1 0 221 9040
+reference 7 global 0 0 1 61
+reference 7 global 1 0 1 67
+reference 8 known 0 221 221 0
+reference 8 known 1 221 221 0
+witness reference known none
+reference 8 near 0 3 221 2014
+reference 8 near 1 0 221 6560
+witness reference near 0 1 2 13 0 32 34 33
+reference 8 global 0 0 1 61
+reference 8 global 1 0 1 62
+witness reference global 0 1 2 1 11 30 32 31
+reference 9 known 0 221 221 0
+reference 9 known 1 221 221 0
+reference 9 near 0 6 221 1146
+reference 9 near 1 3 221 4232
+reference 9 global 0 0 1 58
+reference 9 global 1 0 1 61
+reference 10 known 0 221 221 0
+reference 10 known 1 221 221 0
+reference 10 near 0 19 221 612
+reference 10 near 1 3 221 2520
+reference 10 global 0 0 1 58
+reference 10 global 1 0 1 61
+reference 11 known 0 221 221 0
+reference 11 known 1 221 221 0
+reference 11 near 0 53 221 307
+reference 11 near 1 6 221 1385
+reference 11 global 0 0 1 58
+reference 11 global 1 0 1 60
+reference 12 known 0 221 221 0
+reference 12 known 1 221 221 0
+reference 12 near 0 113 221 158
+reference 12 near 1 12 221 715
+reference 12 global 0 0 1 56
+reference 12 global 1 0 1 59
+minimum reference known 6 8
+minimum reference near - -
+minimum reference global - -
+base 4 known 0 0 221 2652
+base 4 known 1 0 221 17680
+base 4 near 0 0 221 2652
+base 4 near 1 0 221 17680
+base 4 global 0 0 1 12
+base 4 global 1 0 1 80
+base 5 known 0 0 221 663
+base 5 known 1 0 221 8619
+base 5 near 0 0 221 663
+base 5 near 1 0 221 8619
+base 5 global 0 0 1 3
+base 5 global 1 0 1 39
+base 6 known 0 221 221 0
+base 6 known 1 0 221 3536
+base 6 near 0 221 221 0
+base 6 near 1 0 221 3536
+base 6 global 0 1 1 0
+base 6 global 1 0 1 16
+base 7 known 0 221 221 0
+base 7 known 1 221 221 0
+base 7 near 0 221 221 0
+base 7 near 1 221 221 0
+base 7 global 0 1 1 0
+base 7 global 1 1 1 0
+base 8 known 0 221 221 0
+base 8 known 1 221 221 0
+witness base known none
+base 8 near 0 221 221 0
+base 8 near 1 221 221 0
+witness base near none
+base 8 global 0 1 1 0
+base 8 global 1 1 1 0
+witness base global none
+base 9 known 0 221 221 0
+base 9 known 1 221 221 0
+base 9 near 0 221 221 0
+base 9 near 1 221 221 0
+base 9 global 0 1 1 0
+base 9 global 1 1 1 0
+base 10 known 0 221 221 0
+base 10 known 1 221 221 0
+base 10 near 0 221 221 0
+base 10 near 1 221 221 0
+base 10 global 0 1 1 0
+base 10 global 1 1 1 0
+base 11 known 0 221 221 0
+base 11 known 1 221 221 0
+base 11 near 0 221 221 0
+base 11 near 1 221 221 0
+base 11 global 0 1 1 0
+base 11 global 1 1 1 0
+base 12 known 0 221 221 0
+base 12 known 1 221 221 0
+base 12 near 0 221 221 0
+base 12 near 1 221 221 0
+base 12 global 0 1 1 0
+base 12 global 1 1 1 0
+minimum base known 6 7
+minimum base near 6 7
+minimum base global 6 7

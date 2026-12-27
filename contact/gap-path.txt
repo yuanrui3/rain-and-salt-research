@@ -1,0 +1,11 @@
+R D input_pairs feasible cost_mismatches
+0 0 69904 340 0
+0 1 69904 340 0
+0 2 69904 340 0
+1 0 69904 640 0
+1 1 69904 25806 0
+1 2 69904 41370 0
+2 0 69904 648 0
+2 1 69904 30316 0
+2 2 69904 62678 0
+PASS three gap series, 18 orders and three step limits

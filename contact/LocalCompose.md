@@ -2,7 +2,7 @@
 
 On four sites, halve only the first site during one interval and only the second during the next. Both intervals fit the [one-exception record](LocalRecord.md). Their composition has strides (2, 2, 1, 1) at byte cap 255. Removing any one site still leaves two distinct strides. Three sites also suffice if the second operation divides by three, giving (2, 3, 1).
 
-This is a failure of closure under composition. Every site still has an exact response function. A system combining skips must check whether the new tile fits. It can retain separate intervals or fall back to independent site records. The fallback here checks function recovery only. Any deployed format would also need to signal which layout was used.
+This is a failure of closure under composition. Every site still has an exact response function. A system combining skips must check whether the new tile fits. It can retain separate intervals or fall back to independent site records. The fallback here checks function recovery only. Any deployed format would also need to signal which layout was used. A [dry observation](WashAlias.md) can miss a discarded interval. [Adaptive depth probes](WashProbe.md) identify the response under an exact oracle. [Quantized roughness](ShadeProbe.md) can sometimes supply that oracle on a smaller grid.
 
 ## Why two exceptions suffice
 
