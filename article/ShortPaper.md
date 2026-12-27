@@ -51,7 +51,19 @@ The percentages in the abstract use the lower weight as the baseline and the [hi
 
 All columns concern the signed effect of weather order. The last two use eight-bit frost. Roughness is dimensionless. Normal drift uses Euclidean distance in unit-vector coordinates, with no conversion to degrees. The coarse solver had smaller thickness contrast error than every learned correction. Its frost code stayed fixed across schedules on every branch. Its roughness error was still 0.00030610. The design required simultaneous improvements in thickness drift and response accuracy, with no losses on the specified endpoint, shading drift or ice detection checks. The higher weight failed the [joint decision rule](../penalties/README.md) against all three controls. Switching to a two-second reference preserved the direction of the thickness error comparison between weights.
 
-Roughness illustrates why accuracy needs its own column in an evaluation. Although roughness drift rose, mean roughness error fell from 0.00042919 to 0.00041382. Normal error rose from 0.00008774 to 0.00008824. Both comparisons use the same analytic target. A [check using squared errors](../material-modes/Alignment.md#does-cancellation-also-explain-the-weather-experiment) gives the same accuracy rankings. Thickness errors cancelled more strongly across schedules at the higher weight, while roughness errors cancelled less.
+### Which quantity improved?
+
+The higher penalty moved the three measures of roughness in different directions. Individual predictions became less accurate, yet subtracting the two histories canceled enough error to improve the weather contrast. That contrast also became more sensitive to update timing. Both the endpoint increase and contrast decrease occurred together in [10 of 164 pairs](../penalties/PatchCancellation.md). Those ten contributed a decrease of 52.12 millionths to the mean contrast error. The remaining pairs contributed an increase of 36.75 millionths.
+
+| Change from lower to higher penalty | Contrast drift | Contrast error | Endpoint error |
+|---|---:|---:|---:|
+| Ice thickness | −7.88% | +0.08% | −1.09% |
+| Roughness | +16.55% | −3.58% | +6.25% |
+| Surface normal | +18.06% | +0.57% | +1.85% |
+
+Negative values indicate a decrease in the measured quantity. Drift is the RMS change in contrast across schedules. Errors average absolute distances from the reference, using Euclidean distance for normals. Endpoint error scores the two histories separately. Each percentage uses the corresponding [lower-penalty score](../penalties/weather.txt) as its denominator.
+
+Mean roughness contrast error fell from 0.00042919 to 0.00041382. Normal contrast error rose from 0.00008774 to 0.00008824. Both comparisons use the same analytic target. A [check using squared errors](../material-modes/Alignment.md#does-cancellation-also-explain-the-weather-experiment) gives the same accuracy rankings. Thickness errors cancelled more strongly across schedules at the higher weight, while roughness errors cancelled less.
 
 How often the simulation updates early also matters for accuracy. In a [retrospective reweighting](Schedules.md), we kept each fitted prediction fixed and used the same early-update probability for every storm and method. With equal schedule weights, the higher penalty beat the lower one on one of four response errors. At 93% early updates it won all four, counting thickness against two reference resolutions, roughness and normal error. The uncorrected solver still beat the higher penalty on every response at every mixture. Reweighting changes the expected error without changing the drift between the two schedules.
 
@@ -128,11 +140,15 @@ Can a more accurate material also miss the change? In a [separate comparison](..
 
 For a time skip, test the signed change between histories under each schedule, compare it to a shared reference and repeat the test after the actual material conversion. Keep the uncorrected solver in the comparison. In this experiment it was the strongest of those four options on thickness accuracy.
 
+### Where did the error enter?
+
 What if the saved state already contains error? In a [separate solver test](../inheritance/Results.md) on the same pairs, mean thickness contrast error was 14.751 µm with steps capped at one hour throughout. Using ten-second steps only before the skip reduced it to 0.320 µm. Using them only during the skip gave 14.798 µm. The [ranking of the earlier repair](../inheritance/Omissions.md) survives removal of any 20 pairs. All three paths gave zero schedule drift in the roughness and normal contrasts despite different errors against a shared neural decoder with reference coverage. This test isolates the input state. The main comparison uses an analytic material target.
 
 The choice of stage was more stable than the choice of a single weather event. With hourly steps, [replaying individual pairs](../inheritance/RepairSynthesis.md) showed that refining the full prefix still beat refining only the skip or doing neither after any 42 omissions. If we could refine only one event, [one omission](../inheritance/EventInfluence.md) could put preparation ahead of the dry spell. These comparisons hold the predictions fixed.
 
 A [selective update](../inheritance/FrozenSkip.md) used hourly steps when the model kept the surface frozen and half-hour steps otherwise. Compared with a uniform half-hour limit, it preserved thickness within numerical precision but changed shading parameters in 218 of 656 history and schedule combinations. It saved 1,302 active updates and no padded batch updates. A [product of relaxation factors](../inheritance/FrozenProduct.md) saved 1,990 active updates with the same padded count and matched all final materials here within tolerance.
+
+### What can a reading tell us about an action?
 
 A changing set of sites can reverse an error trend. In a [separate synthetic experiment](../contact/CohortResults.md), we compared a surface with a stamp against one without it. Between 8 and 10 seconds, the number of sites wet on both surfaces fell from 119 to 56. In seven of ten comparisons across five methods and two material channels, mean error in the stamp’s effect rose on the shrinking set but fell when we tracked either fixed set. All ten comparisons share one replay. On the [63 sites that left the jointly wet set](../contact/CohortExit.md), both mean errors rose slightly for the neural material and fell for the fitted table. In the pond study, [reference coverage stays fixed](../penalties/stages.py) across schedules for each history, ruling out this change in membership.
 
@@ -144,11 +160,15 @@ A [decision after a failed match](../contact/ActionFallback.md) had a large effe
 
 An [action inside the skip](../contact/Marked.md) can cost little to retain even when moving it to the end changes the result. Consider a depth from 0 to 255 updated by clipped unit shifts. An exact fixed-width record that returns the final depth for any starting byte needs 23 bits. Returning both outcomes with and without a one-unit addition at a marked point needs 25 bits. The reader gets the starting depth but neither the shifts nor the marked time. These counts exclude the shared decoder. Allowing either [unit direction](../contact/MarkedBoth.md) needs 26 bits. Allowing [any signed dose](../contact/MarkedDose.md) at that same boundary needs 39 bits, compared with 45 for jointly encoding independent transfers before and after the action. With [64 choices](../contact/MarkedSequence.md), the final-response record takes 1,053 bits versus 1,457 for independent transfers. It does not preserve intermediate depths. Allowing the reader to [choose any intermediate visit](../contact/MarkedVisits.md) after encoding raises the requirement back to 1,457 bits. The [standalone analysis](SkipRecords.md) extends the counting argument to final material labels.
 
+### Which sites and coverage values enter the score?
+
 In a [separate check of missing observations](Readings.md), 24 of 164 pairs kept seven sites and the rest kept six. For normals with continuous frost, changing only the weights reversed the comparison. Higher interaction weight gave higher drift when we weighted pairs equally and lower drift when we weighted readings equally. We chose this example after inspecting the errors.
 
 Coverage also enters the shading calculation. In a [second pond analysis](../coverage/Results.md), we kept every site in the score and let each prediction supply its own ice coverage from thickness. Moving the update changed coverage in 27 of 328 histories at the lower weight and 32 at the higher weight. Raising the weight increased neural roughness drift by 16.34% and normal drift by 17.84%. Mean error in the roughness contrast fell while error in the normal contrast rose. Both endpoint errors rose.
 
 A [storage test](../normal-geometry/ReplayGuarantee.md) separated agreement on model ranking from agreement on the size of the difference. We used predicted coverage, binary32 network and site arrays, and a continuous frost target. We let each storm's weight vary by up to 13.4% before normalization. A 13-bit frost replay [reversed both rankings](../normal-geometry/ReplaySource.md) at one such weighting. Refining one selected storm for four extra bytes kept both rankings correct for every such weighting, yet increased the worst discrepancy in the roughness comparison. For each channel we compared the models’ weighted sums of squared drift. We measured how much replay changed the gap, relative to the target gap at equal weights. Reducing the worst discrepancy in each channel while protecting both rankings required at least four storm refinements in this format. Four sufficed, taking the replay from 7,616 to 7,632 bytes. We chose these storms after inspecting the target.
+
+### What reaches the reflected light?
 
 How much does this affect reflected light? With reference coverage and eight-bit frost, [diffuse drift](../normal-geometry/LampResults.md) rose from 58.53 to 69.08 millionths of a unit lamp response. We averaged squared changes over the upper hemisphere before taking the square root. A [single shared lamp](../normal-geometry/FixedResults.md) anywhere within 45° of vertical gave the same ranking after pooling the 164 pairs.
 
@@ -158,12 +178,18 @@ What changes when two lamps shine together? Return to all 164 pairs and the [0.4
 
 ![Tilted light fractions where simultaneous and separately scored lamps rank the two training weights differently](../penalties/sky_figure.svg)
 
+With the original eight-bit frost and equal storm weights, we also combined normals and roughness in a [specular response](../penalties/PatchDrift.md). Across 33 equally weighted directions scored separately, the higher training weight increased RMS drift from 0.03021 to 0.04298. The increase survived every single storm deletion. Without the overhead light, RMS drift rose from 0.00193 to 0.00219. The choice of lighting strongly affected the scale. A [deliberately chosen simultaneous mixture](../penalties/PatchSupport.md) reversed the ranking by only about 10⁻¹² in squared units.
+
+### How long can a difference stay hidden?
+
 How long must two frost codes agree before we can discard their different histories? In a [constructed freeze](../inheritance/QuietShade.md), two rime values moved toward the same goal. Both cells produced identical frost bytes for 100 consecutive readings at half-hour intervals. At hour 50 one cell crossed a rounding threshold first. Roughness and normals differed at all 16 sites for one reading. In [exact arithmetic](../inheritance/QuietWindow.md) we can delay this difference arbitrarily by choosing the shared goal. [Finite precision](../inheritance/QuietLimit.md) limits that construction. A run of equal outputs alone gives little guidance about when to discard the underlying state.
 
 The distinction also runs in reverse. In a separate [two-goal construction](../inheritance/QuietSpacing.md), a frost difference is possible at every stamp. Yet after stamp 10 no single history can produce two differences in four consecutive readings. Allowing intermediate goals gives the same worst single-reading contrast and four times the worst four-reading mean contrast. This calculation averages raw material parameters.
 
 Rounding the stored state can make a difference recur indefinitely under a [cyclic input](../inheritance/QuietStorage.md). Under a [selected repeating sequence](../inheritance/QuietReplay.md), exact states produced four frost differences in 17,520 readings. A grid with 12 fractional bits produced 1,170. With [independent fair goal choices](../inheritance/QuietChance.md) the rounded states eventually coincide with probability one. These controls separate what some sequence can produce from what a specified forcing law predicts. Neither establishes the frequency of such effects in the field.
 
-The data were synthetic and previously inspected. Cross-fitting keeps a pair out of its own fit but cannot undo prior inspection. We measured material parameters at known coordinates. Visibility under realistic lighting, filtering and motion still requires an image or observer study.
+### Scope of the evidence
+
+The data were synthetic and previously inspected. Cross-fitting keeps a pair out of its own fit but cannot undo prior inspection. We measured material parameters at known coordinates and evaluated idealized lighting. The training pairs came from a simulator. The additional stamp and storage tests use their own synthetic inputs. None measures a player’s ability to see a difference. Visibility under realistic lighting, filtering and motion still requires an image or observer study.
 
 [Complete scores](../penalties/weather.txt) · [Reproduction entry point](../reproduce.py) · [Extended paper](../PAPER.md)

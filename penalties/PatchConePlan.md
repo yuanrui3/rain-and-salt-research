@@ -1,0 +1,5 @@
+# Can three or more lights reverse the comparison?
+
+Keep the exact floating predictor inputs, 33 directions, shared illumination weights, normalization and 1e−12 tie rule of PatchMixturePlan.md. Use nonnegative weights summing to one. Test whether any simultaneous mixture has higher-minus-lower squared drift below −1e−12. Separate this from whether it is below zero. The previously found two-light minimum already establishes a negative raw value.
+
+Try to certify that Q + 1e−12 times the all-ones matrix has nonnegative quadratic form on the nonnegative orthant by subtracting positive semidefinite rank-one terms and leaving only nonnegative entries. Alternatively exhibit a feasible violating mixture and verify it by mixing directional responses before contrasts. A failed certificate is inconclusive. Bound arithmetic error on the published numerical matrix and check conclusions against independent scalar material replay. A certificate about that finite matrix is not a statement about all lighting directions or physical truth. Report the procedure, candidate and verification tolerances, including negative findings.

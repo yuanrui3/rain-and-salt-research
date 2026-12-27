@@ -1,0 +1,9 @@
+# How much does the lighting distribution matter?
+
+Use only the original floating higher and lower training penalty outputs under the 33 directions of PatchDrift.md. Keep all training pairs, sites, phase and masks. No new fit or adaptive choice of storms. Let each row of X be the 33 signed changes of wet-minus-dry response from early to late at one site in one storm. Compute Q = (X_highᵀ X_high − X_lowᵀ X_low)/2624. Check the mean diagonal against the prior change of squared RMS.
+
+A random single source with probability vector p gives expected squared drift difference diag(Q)·p. A fixed simultaneous mixture with the same total directional strength gives pᵀ Q p. Evaluate every individual source, equal weights over all sources, equal weights without overhead and equal weights within each nonzero polar ring. Report signs of the single-source differences using 1e−12 as a numerical tie band in squared units.
+
+Find the smallest value among all one- and two-source simultaneous mixtures using endpoints and stationary points on all 528 segments. Repeat restricted to pairs where both individual differences exceed the tie band. Check whether any such pair strictly reverses after mixing. For each minimum report directions and weights, the two RMS drifts, the random-source difference, and the simultaneous difference. Include the same analysis with the signs swapped for individual negative directions. Report an empty subset if needed. Treat the extrema as sensitivity analyses, not advised illumination. Do not claim a bound for three or more directions.
+
+Validate independently by reconstructing the scalar materials and directional responses, evaluating mixtures before taking contrasts, and checking the optimum with endpoint and midpoint quadratic interpolation. Retain negative findings.

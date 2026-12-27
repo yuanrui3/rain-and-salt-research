@@ -21,3 +21,5 @@ The deficit then lies between 323.28 and 368.48125 Pa summed over ticks. In part
 Use the printed values exactly and zero unloaded force. For each k from 1 through 812 give k loaded ticks pressure 1000 − 338.125/k Pa. Assign one other tick the printed peak. Share the remaining required positive excess equally over the other 842−k ticks, adding the threshold to each. Each constructed tick passes the force threshold. All sequences have identical impulse, peak, final depth and loaded count. They can use the same loaded positions because this prescribed-pressure calculation is insensitive to order. It makes no claim about reproducing trajectories or manifold records.
 
 The [exact checks](test_pressure_totals.py) reconstruct every example and check both bounds. To recover the count from an actual run, record the number of loaded ticks whose projected pressure falls below the threshold. For final depth alone the [positive excess sum](PressureBounds.md) suffices in this model.
+
+A [retrospective check of the individual pressures](PressureAudit.md) resolves the count for this numerical pilot and measures the effect of averaging before thresholding.

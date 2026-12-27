@@ -17,4 +17,4 @@ Each sample uses two eight-bit fields plus eight-bit roughness. All comparisons 
 
 [Plan](PatchZeroPlan.md) · [Calculation](patch_zero.py) · [Independent check](test_patch_zero.py) · [Results](patch-zero.txt)
 
-Rows give material, coordinates, range magnitude and grid convention. The next three columns give maximum normal angle in degrees, response RMS and peak absolute response error. These repeat after dropping code zero. The final two columns give RMS excluding overhead light and the absolute overhead error at zero frost.
+Rows give material, coordinates, range magnitude and grid convention. The next three columns give maximum normal angle in degrees, response RMS and peak absolute response error. These repeat after dropping code zero. The final two columns give RMS excluding overhead light and the absolute overhead error at zero frost. A [paired weather test](PatchEffects.md) compares endpoint and contrast errors.
