@@ -24,6 +24,8 @@ In [96 development storms](../development/README.md), a physical estimator infer
 
 Why such different gains? About 99% of the reduction in endpoint error came from errors shared by the two weather histories. Subtraction already removes that part. The endpoint uncertainty interval cannot establish the precision of the smaller gain. See [the decomposition](../development/Shared.md) and §3.2.
 
+Can a better image tell us which exposure preserves the effect of weather order? In a [synthetic camera comparison](../acquisition/Proxy.md), the 90- and 120-second exposures ended at the same instant. For six of 12 weather pairs, the exposure with smaller pooled image error at that instant gave a worse estimate of how the weather effect changed across update schedules. When we compared each camera with its own continuous exposure average, the rankings disagreed on five pairs. Both materials used the same 12 pairs.
+
 ## 3. Does a more accurate prediction get the direction of an action right?
 
 On [512 windshield nights](../chronology/README.md) we measured how reversing weather order changed the difference in frost between idling with automatic defrost and parking. With the two-second reference, adding a four-bit frost reading reduced mean absolute error in this interaction from 0.3014 to 0.1906. But on the 508 nights with a resolved sign, it recovered 14 negative signs and lost 21 positive ones.
