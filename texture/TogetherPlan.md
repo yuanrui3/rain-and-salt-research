@@ -1,0 +1,9 @@
+# Does lighting all nine directions together preserve the uniform ranking?
+
+This algebraic follow-up uses the [same single-lamp archive](defrost_light.txt) after inspecting the [random-lamp result](LampMix.md). The overhead ranking and the absence of negative projections are already known. Balanced opposite lamps suggest the overhead ranking could return. Do not treat the analysis as an independent experiment.
+
+Compare a uniformly random unit lamp with all nine lamps illuminated at once, each at 1/9 intensity. Use exactly the existing directions and both actions, linear additive diffuse light and the same paired histories. No intensity normalization after summing. For each method and grid position, average the nine directional squared response errors for the random lamp. For simultaneous lamps, square the average signed response error before pooling. Only apply the reduction to the overhead error if all published negative and near-zero endpoint counts are zero and clamped and signed losses match. Report no simultaneous estimate if these checks fail.
+
+Report the two compact minus full gaps at each position and the change in the variance of signed error over directions. Check that both variance terms are nonnegative. Use the same ±10⁻¹² margin for each gap. Count positions in each category and reversals. Compute an interval for the simultaneous multiplier by enclosing the square roots with integer arithmetic. Account for half a last printed unit on each source loss. Abstain from a category when an interval overlaps a decision boundary.
+
+Check the algebra against directly illuminated invented action pairs using both existing direction constructors before computing the table. Include a case with a clipped negative endpoint where the reduction fails. Do not replay the weather or infer the ranking under other directions or a real sky.

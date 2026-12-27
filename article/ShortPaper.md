@@ -47,6 +47,8 @@ Twice the last projection equals the signed drift before taking RMS because the 
 | Scaled lower | 0.00130163 | 0.00163189 | 0.00069781 | 0.00010608 |
 | Coarse solver | 0.00041013 | 0.00032035 | 0.00000000 | 0.00000000 |
 
+The percentages in the abstract use the lower weight as the baseline and the [higher-precision scores](../penalties/stages.txt). The roughness increase is 16.54974%, which rounds directly to 16.5%.
+
 All columns concern the signed effect of weather order. The last two use eight-bit frost. Roughness is dimensionless. Normal drift uses Euclidean distance in unit-vector coordinates, with no conversion to degrees. The coarse solver had smaller thickness contrast error than every learned correction. Its frost code stayed fixed across schedules on every branch. Its roughness error was still 0.00030610. The design required simultaneous improvements in thickness drift and response accuracy, with no losses on the specified endpoint, shading drift or ice detection checks. The higher weight failed the [joint decision rule](../penalties/README.md) against all three controls. Switching to a two-second reference preserved the direction of the thickness error comparison between weights.
 
 Roughness illustrates why accuracy needs its own column in an evaluation. Although roughness drift rose, mean roughness error fell from 0.00042919 to 0.00041382. Normal error rose from 0.00008774 to 0.00008824. Both comparisons use the same analytic target.

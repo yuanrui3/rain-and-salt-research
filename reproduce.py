@@ -34,6 +34,14 @@ def check_files():
 
 
 def compare_lines(actual, expected, name):
+    if name == 'texture/lamp_laws.txt':
+        if actual != expected:
+            raise ValueError('Exact lamp distributions changed')
+        return
+    if name == 'inheritance/Results.md':
+        if actual != expected:
+            raise ValueError('Inheritance table or wording changed')
+        return
     if name in ('texture/defrost_light.txt','texture/DefrostLightResults.md') and actual!=expected:
         raise ValueError('Diffuse response output changed')
     if name in ('texture/aligned.txt','texture/AlignmentResponseResults.md') and actual!=expected:
@@ -230,6 +238,8 @@ def compare_lines(actual, expected, name):
     if name in ('cancellation/results.txt', 'schedule-pairs/results.txt',
                 'flag-reliability/results.txt', 'flag-reliability/spatial.txt'):
         atol, rtol = 1e-12, 0.
+    if name == 'inheritance/results.txt':
+        atol, rtol = 1e-11, 1e-9
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
         # Numeric library versions are informational.
@@ -890,6 +900,11 @@ def main():
         execute(work, 'texture/defrost_score.py', report='texture/defrost_light.txt')
         execute(work, 'texture/defrost_report.py', report='texture/DefrostLightResults.md')
         execute(work, 'texture/test_defrost_crosscheck.py')
+        execute(work, 'texture/test_lamp_mass.py')
+        execute(work, 'texture/lamp_laws.py', report='texture/lamp_laws.txt')
+        execute(work, 'texture/test_lamp_laws.py')
+        execute(work, 'texture/test_together.py')
+        execute(work, 'texture/check_together.py')
         execute(work, 'texture/test_lamp_scalar.py')
         execute(work, 'heat-action/test_action_blocks.py')
         execute(work, 'heat-action/test_indexed_actions.py')
@@ -1003,6 +1018,11 @@ def main():
         execute(work, 'inheritance/test_metrics.py')
         execute(work, 'inheritance/test_trace_check.py')
         execute(work, 'inheritance/test_replay_paths.py')
+        execute(work, 'inheritance/test_select.py')
+        execute(work, 'inheritance/test_summary.py')
+        execute(work, 'inheritance/study.py', report='inheritance/results.txt')
+        execute(work, 'inheritance/report.py', report='inheritance/Results.md')
+        execute(work, 'inheritance/check_tables.py')
         execute(work, 'normal-geometry/test_cap_area.py')
         execute(work, 'normal-geometry/test_pair_share.py')
         execute(work, 'hodge/test_circle_field.py')

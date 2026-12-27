@@ -1,6 +1,16 @@
 # Where did the weather error enter?
 
-A time skip starts with a saved state. Repairing its calculation can leave the main error untouched if that error entered before the save. The [design](Plan.md) compares repairing the state at the boundary and repairing the update after it. The primary comparison is the final error in the signed wet-first minus dry-first thickness difference. This is a protocol and a test of the arithmetic on invented arrays. No storm results are reported here.
+A time skip starts with a saved state. Repairing its calculation can leave the main error untouched if that error entered before the save. The [design](Plan.md) compares repairing the state at the boundary and repairing the update after it. The primary comparison is the final error in the signed wet-first minus dry-first thickness difference. The [results](Results.md) use only the 164 previously inspected synthetic training pairs. They compare the same decoder on all four paths. See [the raw measurements](results.txt) and [table checks](check_tables.py).
+
+## Reading the measurements
+
+The leading numbers after each row type give the fine and coarse limits in seconds. Zero denotes the continuous solution. The pairs and decision rows apply to the whole report. The scalar row gives the number of selected branches and checked returns. Gates count zero, one and two active branches per pair. Boundary rows give mean absolute branch and contrast errors before the skip.
+
+For each output and path, errors list branch MAE early and late, contrast MAE early and late, then RMS contrast drift. Counts give CF better, FC better and tied for each timing. CF fixes the suffix. FC fixes the prefix. Terms give the six signed accounting terms in the order below. Repair lists the prefix and suffix savings, averaging early and late thickness contrast errors equally.
+
+Run `python -B inheritance/study.py` to print the numeric rows. The [archive verifier](verify_summary.py) checks the earlier FC thickness scores. Run `python -B inheritance/report.py` to regenerate the tables from the saved rows. The full repository reproduction checks both outputs.
+
+## Invented input checks
 
 From the repository root run `python -B inheritance/test_metrics.py`, `python -B inheritance/test_trace_check.py` and `python -B inheritance/test_replay_paths.py`. The [scalar checks](test_metrics.py) use direct distances and squared sums to verify the [reductions](metrics.py).
 
