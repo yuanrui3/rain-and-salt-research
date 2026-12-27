@@ -1,6 +1,6 @@
 # When a record must restart the physics
 
-The [midpoint calculation](PatchBits.md) permits a different optimal prediction for each output. We now require one admitted initial state per message and run that state through the same 184-minute cold event. With an error cap of one level the maximum rose from 20 to 29 messages. Both fit in five bits. Eight of the 26 families individually needed an extra bit.
+The [midpoint calculation](PatchBits.md) permits a different optimal prediction for each output. We now require one admitted initial state per message and run that state through the same 184-minute cold event. With an error cap of one level the maximum rose from 20 to 29 messages. Both fit in five bits. Eight of the 26 families individually needed an extra bit. A [normal check](PatchNormal.md) asks what the same representatives preserve in another channel.
 
 | Error cap | Physical centres min / median / max | Maximum bits | More messages | More bits |
 |---:|---:|---:|---:|---:|

@@ -1,0 +1,86 @@
+summary 0 0 0 21 30 0 21 24
+summary 0 1 0 21 15 0 21 9
+summary 0 2 0 21 8 0 21 3
+summary 0 3 0 21 4 0 21 3
+summary 0 4 0 21 2 0 21 2
+summary 0 5 0 21 1 0 20 1
+summary 0 6 0 21 1 0 20 1
+summary 0 7 0 21 1 0 16 1
+summary 0 8 0 21 1 0 12 1
+summary 0 9 0 21 1 0 7 1
+summary 0 10 0 21 1 0 9 1
+summary 0 11 0 20 1 0 4 1
+summary 0 12 0 12 1 0 3 1
+summary 0 13 0 9 1 0 1 1
+summary 0 14 0 1 1 0 0 0
+summary 0 15 0 0 0 0 0 0
+summary 0 16 0 0 0 0 0 0
+family 0 0 0 0 0 0 0
+family 0 1 10 12 2 8 0
+family 0 2 0 0 0 0 0
+family 0 3 12 14 4 11 3
+family 0 4 11 13 3 9 2
+family 0 5 12 14 4 9 2
+family 0 6 11 12 3 7 1
+family 0 7 0 0 0 0 0
+family 0 8 10 12 2 7 2
+family 0 9 10 11 2 7 0
+family 0 10 12 14 4 8 1
+family 0 11 0 0 0 0 0
+family 0 12 11 13 3 8 2
+family 0 13 12 14 4 9 1
+family 0 14 10 12 2 8 1
+family 0 15 0 0 0 0 0
+family 0 16 10 12 2 7 0
+family 0 17 10 12 2 9 0
+family 0 18 12 14 4 8 1
+family 0 19 12 14 4 6 4
+family 0 20 11 13 3 8 0
+family 0 21 13 14 5 9 3
+family 0 22 13 15 5 10 4
+family 0 23 12 14 4 9 0
+family 0 24 10 12 2 5 1
+family 0 25 10 12 2 7 0
+summary 1 0 20 21 77 20 21 73
+summary 1 1 18 21 39 17 21 33
+summary 1 2 13 21 20 11 21 20
+summary 1 3 15 21 10 13 21 10
+summary 1 4 15 21 5 4 21 5
+summary 1 5 13 21 3 3 21 3
+summary 1 6 16 21 2 1 21 2
+summary 1 7 15 21 1 0 21 1
+summary 1 8 17 21 1 1 21 1
+summary 1 9 13 21 1 0 21 1
+summary 1 10 16 21 1 0 18 1
+summary 1 11 12 21 1 0 15 1
+summary 1 12 14 21 1 0 12 1
+summary 1 13 13 21 1 0 11 1
+summary 1 14 15 21 1 0 7 1
+summary 1 15 8 21 1 0 3 1
+summary 1 16 0 0 0 0 0 0
+family 1 0 0 0 0 0 0
+family 1 1 10 16 7 11 5
+family 1 2 0 0 0 0 0
+family 1 3 12 16 7 13 4
+family 1 4 11 16 7 12 3
+family 1 5 12 16 7 12 6
+family 1 6 11 16 7 12 2
+family 1 7 0 0 0 0 0
+family 1 8 10 16 7 10 4
+family 1 9 10 16 7 11 4
+family 1 10 12 16 7 13 4
+family 1 11 0 0 0 0 0
+family 1 12 11 16 7 10 5
+family 1 13 12 16 7 11 5
+family 1 14 10 16 7 12 4
+family 1 15 0 0 0 0 0
+family 1 16 10 16 7 11 4
+family 1 17 10 16 7 14 6
+family 1 18 12 16 7 11 4
+family 1 19 12 16 7 10 2
+family 1 20 11 16 7 12 5
+family 1 21 13 16 7 12 5
+family 1 22 13 16 7 12 5
+family 1 23 12 16 7 12 3
+family 1 24 10 16 7 13 4
+family 1 25 10 16 7 11 1

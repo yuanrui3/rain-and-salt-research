@@ -1,0 +1,8 @@
+rough 1 1015.5 6355 13
+normal 1 613.5 3890 12
+joint 1 1015.5 6355 13
+increase 5 0 nonmonotone 0
+0 neural 5 1 0.0211333420 21
+0 reference 5 1 0.0215956708 21
+1 neural 21 1 0.0620961491 21
+1 reference 21 1 0.0618502835 21
