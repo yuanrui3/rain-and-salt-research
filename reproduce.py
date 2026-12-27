@@ -1721,6 +1721,7 @@ def main():
         execute(work, 'article/test_schedule_text.py')
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
+        execute(work, 'article/test_reading.py')
     print('All CPU checks passed.')
 
 
