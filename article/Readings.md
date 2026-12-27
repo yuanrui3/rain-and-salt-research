@@ -8,7 +8,7 @@ In the [displacement experiment](../contact/ChangingLoss.md), two starting depth
 
 ![Six columns show the same roughness comparisons over three visits. Hiding site 4 throughout leaves two distinctions. Hiding 4, then 0 twice, removes every distinction.](reading.svg)
 
-To withstand the loss of one fixed site, two sites must distinguish a given pair of shifts. They may do so on different visits. With a changing loss, two sites must distinguish that pair **at the same visit**. The visit can depend on the pair. In this example site 4 distinguishes the shifts only at the start. Site 0 distinguishes them only later.
+To withstand the loss of one fixed site, two sites must distinguish a given pair of shifts. They may do so on different visits. With a changing loss, two sites must distinguish that pair **at the same visit**. The visit can depend on the pair. The [pairwise test and its precedents](ObservationContext.md) explain how this depends on the allowed loss patterns. In this example site 4 distinguishes the shifts only at the start. Site 0 distinguishes them only later.
 
 On the four known surfaces, [eight locations](../contact/PanelTransfer.md) suffice when the missing location stays fixed. [Nine are necessary and sufficient](../contact/ChangingLoss.md) when it can change. Both results assume the phase and missing indices are known and the walk spans at least two units within 16 ticks. If we can continue the example walk instead, [two more downward moves](../contact/ContinuationLoss.md) suffice on the original surface. The moves change both depths. Moving the camera alone supplies no such guarantee.
 

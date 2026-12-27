@@ -1722,6 +1722,7 @@ def main():
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
         execute(work, 'article/test_reading.py')
+        execute(work, 'article/test_observation_context.py')
     print('All CPU checks passed.')
 
 
