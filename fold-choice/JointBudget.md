@@ -2,7 +2,7 @@
 
 A blend can improve the wet-first prediction and the dry-first prediction separately yet make their difference less accurate. Can we improve all three at once, for both roughness and normals?
 
-**Three of 128 fitted models admit such a construction** under a deliberately permissive rule. A separate weight can be chosen for each storm, site, weather order and material channel, using the reference. Each blended prediction must serve both its own endpoint score and the wet-first minus dry-first contrast. All four endpoint scores and both contrast scores must beat the unblended coarse solver by more than 10⁻⁹. These are mean scores across the same 164 synthetic pairs and 16 registered sites. We require no improvement at every site.
+**Three of 128 fitted models admit such a construction** under a deliberately permissive rule. A separate weight can be chosen for each storm, site, weather order and material channel, using the reference. Each blended prediction must serve both its own endpoint score and the wet-first minus dry-first contrast. All four endpoint scores and both contrast scores must beat the unblended coarse solver by more than 10⁻⁹. These are mean scores across the same 164 synthetic pairs and 16 registered sites. We require no improvement at every site. With [one time weight per storm](StormChoice.md), a [subsequent bound](StormResolution.md) leaves exactly one success.
 
 * The [endpoint bounds](EndpointFloor.md) rule out 123 fits, plus both original controls outside the grid.
 * Two more fail on roughness alone. Even with both endpoint error allowances fully spent, their best possible contrast errors are about 0.000344 and 0.000353. The coarse score is 0.000306.

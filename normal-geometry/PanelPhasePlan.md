@@ -1,0 +1,5 @@
+# Does the ring drift survive a threshold shift?
+
+After observing the default ring drift, keep all four training fields and the same decoded contrast. Replace nearest rounding of a scaled intensity x by floor(x+u) with u uniform in [0,1). Use one phase per lamp shared across all sites, histories and schedules, with phases independent between lamps. Compare a second case using independent lamp phases across schedules while still sharing within each weather-order pair. These are idealized quantizers. No dithering claim.
+
+Compute expected squared RMS across all 2624 sites by exact interval lengths on the floating inputs. Report square root after expectation, the original RMS and the default byte RMS. Test whether expected squared drift exceeds original in every row and whether sharing phases lowers it relative to independent schedules in every row. Cross-check via covariance of threshold indicators, absolute tolerance 1e−14 for squared scores. Include a fixture with identical pairs and a nonintegral byte gap. Shared phases must give zero drift there. No additional observations.

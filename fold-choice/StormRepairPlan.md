@@ -1,0 +1,7 @@
+# Is the unresolved fit really impossible?
+
+This secondary check follows inspection of the [first shared-weight search](storm-normals.txt). Only draw 18027 partition 2 at lower weight remains unresolved. All new calculations are restricted to that fit. At its roughness optimum, only the normal contrast misses the required baseline. Freeze the following search before inspecting candidate results.
+
+Keep all six thresholds, normalized material outputs and sites unchanged. Enumerate 101 possible late weights per storm. Record the six errors per storm for each candidate. For each integer j from 0 to 200 inclusive, choose the first candidate minimizing a weighted sum separately in each storm. Give the three roughness errors their previously reported supporting weights, plus 0.01 each to avoid exactly flat objectives. Give the normal contrast weight j/20. Assign the two normal endpoint errors zero weight in the search, but retain both as acceptance criteria.
+
+Check these 201 assignments and 101 equally spaced interpolations between each assignment and the earlier roughness optimum. Recompute the six normalized scores using actual interpolated weights. Require at least 10⁻¹¹ margin beyond the existing 10⁻⁹ tolerance. Stop at the first strict pass in increasing j then interpolation order, independently verify its six means, and record its parameter values and all 164 coefficients. Verify the original point before searching. If none passes report unresolved without changing the grid. This certifies existence only with reference access.

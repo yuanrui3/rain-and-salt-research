@@ -1,0 +1,9 @@
+panel pairs distinct ambiguous linear_errors max_squared_error
+axes 93025 92401 0 0 0
+omit0 93025 92345 52 - -
+omit1 93025 92345 52 - -
+omit2 93025 92345 52 - -
+omit3 93025 92345 52 - -
+omit4 93025 92369 32 - -
+high 4761 4545 0 0 0
+high 93025 92277 28 80444 3825704/1901641

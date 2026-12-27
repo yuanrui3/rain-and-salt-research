@@ -1,6 +1,6 @@
 # A change in the angle and a change in its frame
 
-When two weather histories tilt the shading normal in different directions, a change of update time can rotate both normals together. A fixed lamp can respond to that rotation. A comparison that moves with the two normals can give a different answer. The [study plan](Plan.md) keeps the two questions separate.
+When two weather histories tilt the shading normal in different directions, a change of update time can rotate both normals together. A fixed lamp can respond to that rotation. A comparison that moves with the two normals can give a different answer. The [study plan](Plan.md) keeps the two questions separate. A [two-site counterexample](Oblique.md) shows why complete agreement on aggregate scores cannot verify registration. Even [equal distances at every key](Mirror.md) can hide a directional lighting change. In an ideal diffuse model, [five fixed lights](Five.md) recover the signed normal difference at arbitrary upward tilts. For smaller tilts, a [three-light ring](PanelQuant.md) reduced error after rounding but still lost faint differences.
 
 ## A reversal with small tilts
 

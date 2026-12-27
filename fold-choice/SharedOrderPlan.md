@@ -1,0 +1,7 @@
+# Does the joint construction survive a shared time choice?
+
+The [joint check](JointBudget.md) found three witnesses that choose separately by site, endpoint and channel with target access. This retrospective check precedes computing a more restrictive necessary condition. Assume a single convex weight per storm pair, the same for both history orders and all sites. Even when allowed different weights across storms, this rule cannot beat the mean of the individual storm minima. Use only the three surviving fits. Do not optimize across excluded groups.
+
+For each storm compute the minimum wet-first, dry-first and contrast roughness error separately, each averaged across all 16 registered sites. A different minimizing weight for each score is an intentional relaxation. Check the piecewise linear minimum by enumerating the two boundaries and all scalar residual zero crossings, and independently by a weighted median of crossings with absolute slopes as weights, clipped to the unit interval. Include zero slopes, all-flat examples, tied medians and roots outside the interval. Require agreement within 10⁻¹¹.
+
+Average storm minima, compare to the three coarse error limits using the original 10⁻⁹ margin, and report every score. Any failure rules out all six simultaneous wins in the restricted class. If all three pass, classify as unresolved. This test addresses output interpolation with common time weights, not any physical solver intervention.
