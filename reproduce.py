@@ -1171,6 +1171,8 @@ def main():
         execute(work, 'contact/test_one_path.py')
         execute(work, 'contact/test_passive.py')
         execute(work, 'contact/test_transfer_panel.py')
+        execute(work, 'contact/test_changing_loss.py')
+        execute(work, 'contact/test_continuation_loss.py')
         execute(work, 'contact/test_contrast_window.py')
         execute(work, 'contact/test_shaded_window.py')
         execute(work, 'contact/test_shaded_score.py')

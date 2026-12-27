@@ -33,6 +33,8 @@ Each row gives two different past displacements that produce identical contrast 
 
 A joint search found 34 panels of eight sites that pass on all four surfaces. No smaller panel suffices. The first in index order uses sites 0, 1, 2, 3, 4, 8, 11 and 13. These sites were selected using the same surfaces on which success was measured. A transfer claim would require another evaluation.
 
+When [the missing site can change](ChangingLoss.md) between visits, the minimum rises from eight sites to nine across the same four surfaces.
+
 Run `python -B contact/test_transfer_panel.py`. The [search](transfer_panel.py) counts sites separating each pair. The [independent check](test_transfer_panel.py) reconstructs the network outputs from the saved weights and checks the rounded codes. It marks any subset of sites where a pair agrees as insufficient, then tests every possible site deletion. It also checks all reachable path intervals by propagating the current position and both extrema. On these four surfaces every roughness value was more than 10⁻¹² from an eight-bit rounding boundary.
 
 This calculation assumes a common displacement across sites and a known material table for each surface. It does not measure visibility, tracking error or performance on real surfaces.
