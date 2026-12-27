@@ -1,0 +1,7 @@
+# Timing precision instead of clock restrictions
+
+PatchJitter.md requires exact flags at allowed clock times. Now permit all observation times but measure worst-case error in the first liquid time, capped at the 11,040-second horizon. Record explicitly that a melt exactly at the endpoint and a later melt are equivalent under this convention. Check whether an endpoint tie occurs for continuous or held steps. Use the same grid, forcings, solver definitions and common physical representative with the 3 µm depth constraint. Preserve the exact minute requirement as a separately reported option.
+
+For continuous only, held ten-second only, and both solvers, with and without exact minute flags, compute the smallest worst-case melt-time displacement achievable within 12 bits. Repeat at 11 and 13 bits. If no cover fits even with timing unconstrained, report infeasibility. Restrict candidate tolerances to nonnegative integer milliseconds. Require an explicit covering assignment at the selected tolerance, verify the realized maximum against the same clock and report a witness pair with depth, representative, event and solver. Check the minimum counts one millisecond below every positive optimum. No unreported time shifts or state changes.
+
+Use an independent scalar heat calculation and reverse cover. For a nonzero optimum verify its realized witness with the actual transition code near the crossing where possible, and explain discontinuities caused by the ten-second hold. No inference of player timing requirements.

@@ -1,6 +1,6 @@
 # Three different freeze flags and no shading change during thaw
 
-We tried the [instantaneous records](PatchPair.md) as restart states on 26 previously selected synthetic training branches. During thaw, the eight-bit depth field changed whether ice was present at a sampled minute on three branches. **Every registered roughness and normal byte still agreed throughout thaw**, on both materials. Quantizing depth alone gave the same discrepancy count. Rime rounding alone gave none.
+We tried the [instantaneous records](PatchPair.md) as restart states on 26 previously selected synthetic training branches. During thaw, the eight-bit depth field changed whether ice was present at a sampled minute on three branches. **Every registered roughness and normal byte still agreed throughout thaw**, on both materials. Quantizing depth alone gave the same discrepancy count. Rime rounding alone gave none. A [timing check](PatchTiming.md) varies the observation offset within each minute.
 
 | Weather | Depth / rime bits | Peak future coverage / frost gaps | Branches with a different ice flag | Peak roughness / normal component gaps on each material |
 |---|---|---|---:|---|
