@@ -1,0 +1,3 @@
+# Does the isolated code difference reach the material?
+
+Use the largest matching K = 99 from the binary64 audit. This is a selected illustration. Keep heat −2, full coverage and the existing fixed neural material. Test steps 0 through 101, inclusive, at all 16 registered sites. Predict that only step 100 changes either material channel. Record the count of sites with absolute roughness difference or Euclidean normal difference above 1e−12 separately and their RMS distances across sites. If either channel stays constant, preserve the null. Check against a separate direct evaluation at bytes 108 and 109 in reverse order, and check the starting and final equality with identical-code controls. No image, visibility or frequency inference.

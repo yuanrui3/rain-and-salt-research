@@ -1,0 +1,5 @@
+# How often can a shared endpoint history reveal the original difference?
+
+In the exact two-goal setting of [the spacing audit](QuietSpacing.md), bound the number of differing frost bytes in a prefix of N readings including stamp zero. Derive an asymptotic upper bound from the odd displacement constraint. Use integer arithmetic to greedily obtain the largest count allowed by that pairwise necessary condition alone. Do not report it as an attainable number of disagreements.
+
+Before inspecting the table, fix N = 18, 48, 336 and 17,520 (half-hour readings over 365 days for the last case). Compare the relaxed count with exhaustive true maxima for every prefix ending through stamp 17, marking any slack. Check the relaxed optimum independently by a longest path recurrence using direct integer inequalities through N = 336. For the largest prefix check the chosen steps and their predecessors. Translate each bound to a fraction of the full mean contrast for the same two material inputs. Include the continuous midpoint control. Do not infer a frequency from an upper bound or extrapolate to a finite precision renderer.

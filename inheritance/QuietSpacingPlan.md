@@ -1,0 +1,7 @@
+# From possible snapshots to a time-averaged material contrast
+
+Extend the [successive-stamp example](QuietRun.md) in exact code units with starts 108 and 109. For a positive integer lag k, express the signed displacement from the half tie after k endpoint choices in units of 1/(2·4^k). Seek a nonzero lower bound by parity and a necessary gap for two splits separated by k. Test minimum absolute displacement for k = 1 through 12 with integer word enumeration and an independent forward set. Distinguish a sufficient exclusion time from the earliest actual exclusion.
+
+Use a four-stamp box average of material parameters. Before inspecting outcomes, enumerate all 2^17 length-17 endpoint histories and tabulate the largest number of splits achievable in a single history in windows starting at stamps 0 through 14. Check when the parity bound implies at most one split indefinitely for windows of this length. Verify sharpness with constructive pointwise witnesses. Compare with a continuous control fixed at 108.5.
+
+At stamps 14 through 17 compare average differences of roughness and raw normal vectors across the existing 16 fixed sites using the neural material at full coverage and bytes 108 and 109. Report RMS across sites of the largest attainable window contrast for both goal sets. Check against direct batched material evaluation for every attainable late four-bit disagreement pattern. No normal renormalization, pixel or human visibility interpretation. Retain contradictions and treat the arithmetic bound separately from floating neural evaluation.

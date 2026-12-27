@@ -1,6 +1,6 @@
 # The rounded 0.483% transfer still reverses both continuous comparisons
 
-Using the [same selected transfer](SharedMass.md) at exactly 483/100000 of total weight, the smaller continuous RMS change in magnitude was about 670 times the 10⁻⁹ reporting tolerance. Thickness drift stayed lower and both byte shading drifts stayed higher under the higher interaction weight.
+Using the [same selected transfer](SharedMass.md) at exactly 483/100000 of total weight, the smaller continuous RMS change in magnitude was about 670 times the 10⁻⁹ reporting tolerance. Thickness drift stayed lower and both byte shading drifts stayed higher under the higher interaction weight. Under these weights, [combining two lamps](TransferSky.md) gave a different ranking from averaging their individual scores.
 
 The four columns of letter and signed RMS change give the original weights, exact tie witness, interior witness and rounded interior witness in that order. L means lower, T tied and H higher. Each change subtracts the lower interaction weight's RMS from the higher weight's RMS. The exact tie witness refers to the minimum under exact signs. It need not minimize the mass required to reach a tolerance band.
 

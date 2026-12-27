@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
+<title id="title">When two lighting scores disagree</title>
+<desc id="desc">All four intervals include five percent tilted intensity. The separate score switches first in each direction.</desc>
+<rect width="960" height="450" fill="#f8f8f4"/>
+<g fill="#18313b" font-family="Arial, sans-serif">
+<text x="30" y="36" font-size="26" text-anchor="start" font-weight="700" fill="#18313b">When two lighting scores disagree</text>
+<text x="30" y="65" font-size="18" text-anchor="start" font-weight="400" fill="#18313b">Continuous frost with 0.483% of the storm weight transferred within one fold</text>
+<text x="30" y="98" font-size="15" text-anchor="start" font-weight="700" fill="#18313b">Tilted lamp</text>
+<text x="165" y="98" font-size="15" text-anchor="start" font-weight="700" fill="#18313b">Share of total light from the tilted lamp</text>
+<path d="M165 127V340" stroke="#ccd6d5"/>
+<text x="165" y="120" font-size="15" text-anchor="middle" font-weight="400" fill="#18313b">0%</text>
+<path d="M265 127V340" stroke="#ccd6d5"/>
+<text x="265" y="120" font-size="15" text-anchor="middle" font-weight="400" fill="#18313b">2%</text>
+<path d="M365 127V340" stroke="#ccd6d5"/>
+<text x="365" y="120" font-size="15" text-anchor="middle" font-weight="400" fill="#18313b">4%</text>
+<path d="M465 127V340" stroke="#ccd6d5"/>
+<text x="465" y="120" font-size="15" text-anchor="middle" font-weight="400" fill="#18313b">6%</text>
+<path d="M565 127V340" stroke="#ccd6d5"/>
+<text x="565" y="120" font-size="15" text-anchor="middle" font-weight="400" fill="#18313b">8%</text>
+<path d="M665 127V340" stroke="#ccd6d5"/>
+<text x="665" y="120" font-size="15" text-anchor="middle" font-weight="400" fill="#18313b">10%</text>
+<path d="M765 127V340" stroke="#ccd6d5"/>
+<text x="765" y="120" font-size="15" text-anchor="middle" font-weight="400" fill="#18313b">12%</text>
+<path d="M865 127V340" stroke="#ccd6d5"/>
+<text x="865" y="120" font-size="15" text-anchor="middle" font-weight="400" fill="#18313b">14%</text>
+<text x="30" y="164" font-size="18" text-anchor="start" font-weight="400" fill="#18313b">East</text>
+<path d="M197.765936 158H576.912843" stroke="#176d70" stroke-width="10"/>
+<circle cx="197.765936" cy="158" r="6" fill="#f8f8f4" stroke="#176d70" stroke-width="3"/>
+<text x="185.766" y="164" font-size="16" text-anchor="end" font-weight="700" fill="#18313b">0.66%</text>
+<circle cx="576.912843" cy="158" r="6" fill="#f8f8f4" stroke="#176d70" stroke-width="3"/>
+<text x="588.913" y="164" font-size="16" text-anchor="start" font-weight="700" fill="#18313b">8.24%</text>
+<text x="30" y="216" font-size="18" text-anchor="start" font-weight="400" fill="#18313b">West</text>
+<path d="M197.469156 210H549.312719" stroke="#176d70" stroke-width="10"/>
+<circle cx="197.469156" cy="210" r="6" fill="#f8f8f4" stroke="#176d70" stroke-width="3"/>
+<text x="185.469" y="216" font-size="16" text-anchor="end" font-weight="700" fill="#18313b">0.65%</text>
+<circle cx="549.312719" cy="210" r="6" fill="#f8f8f4" stroke="#176d70" stroke-width="3"/>
+<text x="561.313" y="216" font-size="16" text-anchor="start" font-weight="700" fill="#18313b">7.69%</text>
+<text x="30" y="268" font-size="18" text-anchor="start" font-weight="400" fill="#18313b">North</text>
+<path d="M237.406366 262H731.895566" stroke="#176d70" stroke-width="10"/>
+<circle cx="237.406366" cy="262" r="6" fill="#f8f8f4" stroke="#176d70" stroke-width="3"/>
+<text x="225.406" y="268" font-size="16" text-anchor="end" font-weight="700" fill="#18313b">1.45%</text>
+<circle cx="731.895566" cy="262" r="6" fill="#f8f8f4" stroke="#176d70" stroke-width="3"/>
+<text x="743.896" y="268" font-size="16" text-anchor="start" font-weight="700" fill="#18313b">11.34%</text>
+<text x="30" y="320" font-size="18" text-anchor="start" font-weight="400" fill="#18313b">South</text>
+<path d="M238.630058 314H782.079451" stroke="#176d70" stroke-width="10"/>
+<circle cx="238.630058" cy="314" r="6" fill="#f8f8f4" stroke="#176d70" stroke-width="3"/>
+<text x="226.630" y="320" font-size="16" text-anchor="end" font-weight="700" fill="#18313b">1.47%</text>
+<circle cx="782.079451" cy="314" r="6" fill="#f8f8f4" stroke="#176d70" stroke-width="3"/>
+<text x="794.079" y="320" font-size="16" text-anchor="start" font-weight="700" fill="#18313b">12.34%</text>
+<path d="M415 127V340" stroke="#a63717" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="415" y="361" font-size="16" text-anchor="middle" font-weight="700" fill="#a63717">5% tilted light</text>
+<text x="30" y="398" font-size="17" text-anchor="start" font-weight="400" fill="#18313b">Between the circles, drift rises under simultaneous light and falls when separate scores are averaged.</text>
+<text x="30" y="426" font-size="16" text-anchor="start" font-weight="400" fill="#18313b">At 5%, the same disagreement holds at every azimuth. The chart shows the first 14% of the range.</text>
+</g>
+</svg>

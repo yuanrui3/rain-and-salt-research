@@ -1,0 +1,7 @@
+# Can a fixed-cost sufficient test replace a per-step sign check?
+
+The [outward guard](LiquidGuard.md) iterated once per liquid step. Try an additional constant-work screen, then use the outward guard only for inconclusive proposals. Retain the original geometric proposal, strict frozen rule, synthetic replay and all tolerances. No modification of previously reported results.
+
+Take n = ceil(seconds / 1800) using integers. Restrict the screen to whole-second durations with 1 ≤ n ≤ 64, starting heat from 2⁻²⁰⁰ to 2²⁰⁰ inclusive, |a| ≤ 2²⁰⁰ and 0 < b ≤ 3/2. Accept when a ≥ 0 or H ≥ 2ⁿ⁺² |a|. Use exact power-of-two scaling. For negative a each pre-step heat should then exceed or equal 8|a| by induction if each step retains at least half the heat. Verify this implication for the exact and separate round-to-nearest binary64 update, accounting for exponent range. Do not use the shortcut outside this domain without the original guard.
+
+Report fast accepts split by forcing sign, fallback calls, remaining outward iterations and all previous replay counts for the hybrid. Check every fast acceptance with exact-ratio and ordinary scalar iteration. Test the previous boundary probes, including the 48-step continuation. Add inclusive thresholds and their neighbors, 64 and 65 steps, positive and negative forcing, an underflow-scale input and a constructed unsafe case for a weakened criterion. Report work counts separately, never equate the screen, an iteration and an active update with equal elapsed time. No timing or hardware conclusion.
