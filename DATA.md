@@ -93,6 +93,8 @@ The [isolated numerical contact pilot](contact/PilotResults.md) used nonpublic s
 
 The [bounded recovery calculation](contact/Budget.md) and its [future queries](contact/BudgetContrast.md) use invented unit changes and exact integer arithmetic. The counts describe possible functions of an unknown initial depth or pair of depths. They do not count observations or use pilot pressures. The [example check](contact/test_contrast_codec.py) verifies the guide’s three pilot times against the public summary. It does not replay the solver.
 
+The [fixed starting pair](contact/FixedPair.md) uses the same invented rule and varies the ordered starting depths. Its 65,536 starts form a complete integer grid. None are independent physical observations.
+
 The [changing-site comparison](contact/CohortResults.md) reuses the synthetic film at two of its nine times. Five methods and two channels yield ten comparisons on that single replay. The [individual coverage rankings](coverage/PairResults.md) reuse the same 164 storm pairs as the pooled analysis. The [coverage substitutions](coverage/SwitchResults.md) examine the one pair selected after seeing those rankings. Sixteen switch combinations give only two distinct coverage configurations. These analyses add no independent weather histories.
 
 The [turntable test](motion/README.md) uses invented object coordinates, rotations and lamps. The multiview reference discussion uses documentation only. No benchmark files or fitted estimates entered the calculation.

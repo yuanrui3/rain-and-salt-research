@@ -1159,6 +1159,8 @@ def main():
         execute(work, 'contact/test_budget_codec.py')
         execute(work, 'contact/test_budget_contrast.py')
         execute(work, 'contact/test_contrast_codec.py')
+        execute(work, 'contact/test_fixed.py')
+        execute(work, 'contact/test_fixed_codec.py')
         execute(work, 'contact/test_contrast_window.py')
         execute(work, 'contact/test_shaded_window.py')
         execute(work, 'contact/test_shaded_score.py')

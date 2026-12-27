@@ -1,0 +1,7 @@
+# Can the archive shrink when the two initial depths are known at save time?
+
+Prospective direction 2 synthetic comparison. Preserve the unknown-pair counts and protocol. Use the same shared clipped increments in {-1,0,+1}. Give encoder and decoder the two ordered initial depths before a record is encoded. Query the final signed difference after any common continuation of length at most h. Do not recover absolute heights, infer a solver response or assume that observed engine loads follow this law. Use fixed-width exact messages, with the cap, both budgets and starting pair as free shared information.
+
+At cap 255 and past length 16, report distinct reachable ordered endpoints, exact continuation classes and bits at h = 0, 4, 5, 16 and 255. Use starting pairs (0,0), (1,0), (16,0), (128,127), (144,111), (254,239), (255,0) and their reversals. Include the largest class count across every ordered pair at each horizon. Compare to the existing unknown-pair decoder without charging it for this changed information. State explicitly when an extremal pair is informative or atypical. Include a distinguishing continuation for any strict horizon increase, or explain why none exists.
+
+Validate a structural classification independently against literal reachability and full continuation equivalence for all caps 0 through 7, all initial pairs, past budgets 0 through 8 and h from 0 to cap. Check the large-case maxima with a second method or a matching analytic bound. Report discrepancies before repair. Keep unrelated contact pilot data out of this comparison.

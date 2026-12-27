@@ -83,6 +83,8 @@ In a [separate integer model](../contact/BudgetContrast.md), each tick adds one,
 
 These are fixed-width costs for describing a sequence’s effect across all allowed queries. The [numerical contact pilot](../contact/PilotResults.md) tested a different question. Sustained clearance began at tick 1507. The smaller queue dropped its record at tick 2700. The model explicitly retained the indentation through tick 3999. The pilot measured neither a recovery rate nor the storage cost of a game.
 
+A reader who [knows both initial depths before saving](../contact/FixedPair.md) can use a smaller record. With 16 past ticks and up to five future ticks, starting depths 128 and 127 always give a difference of one. The same initial difference at depths 1 and 0 needs three bits to answer all the allowed questions. The worst case over all starts needs seven bits, excluding the shared starting depths and decoder.
+
 ## Which record can check a location?
 
 If the reference is the exact input to a deterministic compressor, [reproducing its stored bytes](../hodge/Replay.md) can expose a location error. A sensor reading can disagree with a prediction precisely where the prediction fails. Keep independent observations and [check timing, location, support and quantity](../PROTOCOL.md) before scoring.
