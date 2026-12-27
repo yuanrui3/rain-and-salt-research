@@ -1,0 +1,5 @@
+# A direct record for the internal action
+
+The exact count in Marked.md suggests a dense integer rank. Construct a rank and inverse with no enumerated table, no unbounded history payload and at most logarithmic search in N for the width. Handle N=0 and 1, the excluded ramp configuration at width N−1, invalid rank and invalid response explicitly. Verify every endpoint and every rank against graph closure at caps 0 through 12. Independently check that every valid prefix block begins and ends at the predicted rank at caps 16, 255, 1023 and 65535. Test all inputs at cap 255 for 256 deterministically sampled ranks, seed 271225. Reject unused bit patterns. Count fixed-width bits and individual byte padding separately. No speed claim.
+
+Additionally test whether waiting until the end to apply the action is equivalent. Define a delayed guess as adding one after the entire baseline history, even when the marker occurred earlier. At caps 1 through 12, 16 and 255 report how many distinct paired maps this reproduces exactly for all starting states, with a proof independent of the codec. Uniform counts over maps are not a probability model for histories.

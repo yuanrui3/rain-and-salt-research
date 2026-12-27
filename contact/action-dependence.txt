@@ -1,0 +1,165 @@
+score id 8.091044142615e-06 1.339664685908e-04 -1.644736842105e-04 5.172962648557e-04 8070 58 6272
+witness id min 4 0 1 3 2 2 3 4 0 1
+witness id max 0 1 2 3 4 4 1 2 3 0
+integer -248 780 1507840
+offset -2 -2 -2 260 142
+offset -2 -2 -1 94 90
+offset -2 -2 0 207 219
+offset -2 -2 1 546 539
+offset -2 -2 2 1874 1463
+offset -2 -1 -2 113 104
+offset -2 -1 -1 20 25
+offset -2 -1 0 65 77
+offset -2 -1 1 208 221
+offset -2 -1 2 793 757
+offset -2 0 -2 128 155
+offset -2 0 -1 31 33
+offset -2 0 0 33 38
+offset -2 0 1 109 120
+offset -2 0 2 448 473
+offset -2 1 -2 230 236
+offset -2 1 -1 39 41
+offset -2 1 0 22 25
+offset -2 1 1 67 74
+offset -2 1 2 341 348
+offset -2 2 -2 582 461
+offset -2 2 -1 156 156
+offset -2 2 0 78 91
+offset -2 2 1 115 110
+offset -2 2 2 427 319
+offset -1 -2 -2 288 237
+offset -1 -2 -1 85 99
+offset -1 -2 0 156 181
+offset -1 -2 1 396 464
+offset -1 -2 2 1319 1276
+offset -1 -1 -2 238 246
+offset -1 -1 -1 41 41
+offset -1 -1 0 70 70
+offset -1 -1 1 200 200
+offset -1 -1 2 590 657
+offset -1 0 -2 271 316
+offset -1 0 -1 64 64
+offset -1 0 0 32 32
+offset -1 0 1 103 103
+offset -1 0 2 357 408
+offset -1 1 -2 462 506
+offset -1 1 -1 142 142
+offset -1 1 0 54 54
+offset -1 1 1 70 70
+offset -1 1 2 267 301
+offset -1 2 -2 798 818
+offset -1 2 -1 258 300
+offset -1 2 0 104 127
+offset -1 2 1 81 101
+offset -1 2 2 285 284
+offset 0 -2 -2 309 290
+offset 0 -2 -1 102 127
+offset 0 -2 0 149 173
+offset 0 -2 1 356 423
+offset 0 -2 2 1051 1122
+offset 0 -1 -2 279 297
+offset 0 -1 -1 69 69
+offset 0 -1 0 63 63
+offset 0 -1 1 183 183
+offset 0 -1 2 527 595
+offset 0 0 -2 349 399
+offset 0 0 -1 109 109
+offset 0 0 0 26 26
+offset 0 0 1 84 84
+offset 0 0 2 322 364
+offset 0 1 -2 551 623
+offset 0 1 -1 202 202
+offset 0 1 0 62 62
+offset 0 1 1 48 48
+offset 0 1 2 237 260
+offset 0 2 -2 963 1035
+offset 0 2 -1 318 371
+offset 0 2 0 109 127
+offset 0 2 1 55 69
+offset 0 2 2 227 226
+offset 1 -2 -2 363 319
+offset 1 -2 -1 126 130
+offset 1 -2 0 127 142
+offset 1 -2 1 271 315
+offset 1 -2 2 843 820
+offset 1 -1 -2 315 315
+offset 1 -1 -1 70 70
+offset 1 -1 0 44 44
+offset 1 -1 1 121 121
+offset 1 -1 2 416 462
+offset 1 0 -2 374 421
+offset 1 0 -1 107 107
+offset 1 0 0 25 25
+offset 1 0 1 58 58
+offset 1 0 2 273 303
+offset 1 1 -2 607 674
+offset 1 1 -1 218 218
+offset 1 1 0 76 76
+offset 1 1 1 38 38
+offset 1 1 2 194 204
+offset 1 2 -2 1253 1174
+offset 1 2 -1 420 418
+offset 1 2 0 153 159
+offset 1 2 1 63 57
+offset 1 2 2 208 176
+offset 2 -2 -2 508 373
+offset 2 -2 -1 146 125
+offset 2 -2 0 86 86
+offset 2 -2 1 132 146
+offset 2 -2 2 575 445
+offset 2 -1 -2 426 408
+offset 2 -1 -1 82 99
+offset 2 -1 0 38 39
+offset 2 -1 1 55 57
+offset 2 -1 2 254 253
+offset 2 0 -2 530 565
+offset 2 0 -1 115 147
+offset 2 0 0 21 29
+offset 2 0 1 28 29
+offset 2 0 2 161 165
+offset 2 1 -2 941 916
+offset 2 1 -1 242 282
+offset 2 1 0 69 86
+offset 2 1 1 27 26
+offset 2 1 2 111 112
+offset 2 2 -2 1892 1523
+offset 2 2 -1 606 546
+offset 2 2 0 179 179
+offset 2 2 1 62 52
+offset 2 2 2 187 103
+score add_level 3.751061120543e-05 5.206122665535e-05 -4.609242359932e-05 3.929462011885e-04 2475 76 11849
+witness add_level min 4 0 1 3 2 2 3 4 0 1
+witness add_level max 0 1 2 3 4 4 1 2 3 0
+score add_roughness 4.942614727502e-08 8.700553412204e-08 -6.238749169431e-08 5.310544164689e-07 2708 0 11692
+witness add_roughness min 4 0 1 3 2 2 3 4 0 1
+witness add_roughness max 0 1 2 3 4 4 1 2 3 0
+score add_normal 1.342499426218e-07 2.938765705106e-07 -8.174354414798e-08 6.987826379909e-07 1487 0 12913
+witness add_normal min 4 2 3 0 1 2 4 0 3 1
+witness add_normal max 0 1 2 3 4 4 2 3 1 0
+score half_level 3.733817911715e-05 8.057884125637e-05 -3.249681663837e-05 3.173413624788e-04 2066 72 12262
+witness half_level min 4 1 0 3 2 2 4 3 0 1
+witness half_level max 0 1 2 3 4 4 1 2 3 0
+score half_roughness 2.215567756639e-08 3.923030379391e-08 -1.927126224773e-08 2.125613327882e-07 1980 0 12420
+witness half_roughness min 4 0 1 3 2 2 3 4 0 1
+witness half_roughness max 0 1 2 3 4 4 2 3 1 0
+score half_normal 5.476901355216e-08 8.199829751803e-08 -6.799273246201e-08 4.715984764143e-07 1729 0 12671
+witness half_normal min 2 0 4 1 3 2 3 0 4 1
+witness half_normal max 0 1 2 3 4 4 3 2 1 0
+score dry_level 2.326506791171e-05 7.792603989813e-05 -8.290004244482e-06 1.326400679117e-04 1383 115 12902
+witness dry_level min 4 3 2 0 1 2 4 0 3 1
+witness dry_level max 0 1 2 3 4 4 1 2 3 0
+score dry_roughness 1.260219470299e-08 4.081023247478e-08 -5.572248576913e-09 6.853319823401e-08 970 0 13430
+witness dry_roughness min 4 0 3 1 2 2 3 0 4 1
+witness dry_roughness max 0 1 2 3 4 4 3 2 1 0
+score dry_normal 3.330845995459e-08 4.529822727708e-08 -3.179248733031e-08 2.665160831828e-07 1718 0 12682
+witness dry_normal min 3 0 4 1 2 2 3 0 4 1
+witness dry_normal max 0 1 3 2 4 4 1 3 2 0
+score clear_level 7.925244057725e-05 1.598312818336e-04 -6.632003395586e-05 6.698323429542e-04 1771 29 12600
+witness clear_level min 4 0 1 3 2 2 3 4 0 1
+witness clear_level max 0 1 2 3 4 4 1 2 3 0
+score clear_roughness 2.737934858407e-08 5.598766657741e-08 -1.622451388596e-08 2.274568496888e-07 1702 0 12698
+witness clear_roughness min 4 0 1 3 2 2 3 4 0 1
+witness clear_roughness max 0 1 3 2 4 4 1 2 3 0
+score clear_normal 1.907966282130e-07 2.394929056232e-07 -2.425539211980e-07 1.989044705853e-06 2164 0 12236
+witness clear_normal min 4 0 3 1 2 2 3 0 4 1
+witness clear_normal max 0 1 2 3 4 4 1 3 2 0

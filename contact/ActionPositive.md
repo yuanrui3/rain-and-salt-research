@@ -26,4 +26,4 @@ With the same calibrations and one-code noise only four assignments qualified ac
 
 [Plan](ActionPositivePlan.md) · [Calculation](action_positive.py) · [Counts and means](action-positive.txt)
 
-Bank rows give phase, error radius and number of readings followed by the six counts in table order. Loss rows give reversals, ties, agreements and mean neural minus analytic loss. The means use eligible assignments only.
+Bank rows give phase, error radius and number of readings followed by the six counts in table order. Loss rows give reversals, ties, agreements and mean neural minus analytic loss. The means use eligible assignments only. [Full means](ActionPopulation.md) include all assignments.

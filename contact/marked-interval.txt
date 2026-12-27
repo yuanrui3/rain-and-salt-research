@@ -1,0 +1,12 @@
+pairs 0 2
+pairs 1 24
+pairs 2 288
+pairs 3 1800
+pairs 4 7560
+pairs 5 24400
+pairs 6 65464
+pairs 7 153328
+pairs 8 323760
+histories 16 512 1 507 506 0
+histories 255 512 0 509 509 0
+histories 65535 512 0 509 509 0
