@@ -32,3 +32,5 @@ We used the [same five lamps](Axial.md) and retained four to minimize R. Each pa
 The factor compares lateral standard error with the smallest attainable among the five designs. Both three-direction panels selected the lateral optimum at every tested setting. The closing panel lost almost six orders of magnitude in λ without changing its choice. Its coverage gives a much weaker worst-case guarantee. Comparing raw mean variances across panels would also change the prediction targets.
 
 [Plan](DirectionalPlan.md) · [Complete results](directional.txt) · [Test](test_directional.py). Run `python -B staf/test_directional.py`. Exact rational scores determine all winners. Independent rectangular least squares checks the variances for all 60 panel and omission combinations. This idealized calculation assumes fixed visibility, known gains and a linear response. It does not certify a nonlinear renderer or a neural normal estimate.
+
+[A roughness ambiguity](RingGain.md) arises when all four synthetic lights share one unknown gain.

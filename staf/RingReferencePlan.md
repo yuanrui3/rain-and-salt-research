@@ -1,0 +1,7 @@
+# Is one reference patch enough?
+
+Motivation comes from the [rounding comparison](RingCodes.md). Retain its instance, simultaneous panel, history pairs, exact arithmetic, bounded gains and rounding law. Append one known linear signal shared across both histories, measured through the same panel gain as the material, with the same independent ±1% relative error and bit depth. Compare a dim patch of brightness 1/8 and a bright patch of brightness 4/5. Do not condition on a particular observed code or assume the two hypotheses have equal gain.
+
+For 4 and 5 lamps at 8, 10 and 12 bits, report the number of pairs admitting a match with no patch, each patch alone and both patches together. As a control include a fifth regime with exact shared gain anywhere in [0.95,1.05] and no patch. This last condition still permits rounding. Check that the shared-gain set lies within the two-patch set, each patch can only remove matches, and both agree with the two independent gain searches where applicable. Evaluate the earlier unit-gain test as a subset of shared gain.
+
+For every nonempty set report the first pair in the existing panel enumeration. Verify witnesses at all sites including the patches. Check the equal-gain decision separately by exhaustive gain breakpoints on low-bit invented signals including endpoint-only cases. Report failures. Do not assume the brighter patch is always stronger under rounding. No source or gain is fitted from new observations. No holdouts, change of panel or camera claims.

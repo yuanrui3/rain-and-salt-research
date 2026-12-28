@@ -1,0 +1,5 @@
+# Does an existing save survive a change of clock?
+
+Use the [period study](PulsePeriod.md) unchanged except that q is always saved by its equal-width K-cell index before the decoder clock is known. Optimize only the decoder for each B. Report exact first and permanent passes, last failure and number of later failures after first passing for K = 88 and at most one expected wrong symbol. Include B = 175, 176, 256, 764, 765 and the last failure and successor. Count disagreements with the fully optimized decision through the proven sufficient bound. Use the worst displacement of the cell midpoint from its nearest bin boundary to bound the tail.
+
+Check by independently integrating the smaller of the warm and cold areas in every message and time-bin rectangle for K = 1 to 16 and B = 1 to 32, plus every named large example. Require exact rational agreement. Check the optimized lower bound and nested doubling for all scanned counts. Do not infer robustness for adversarial timing or measured actions. Preserve failures.

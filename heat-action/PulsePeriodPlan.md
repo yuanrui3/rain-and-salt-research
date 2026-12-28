@@ -1,0 +1,7 @@
+# When does every finer clock meet the mean-error goal?
+
+The [clock study](PulseClock.md) showed a nonmonotone response at K = 88. Keep exactly that independent uniform timing law and the deterministic encoder optimized separately for each B. Distinguish the first passing count from the first count after which every equal-bin grid passes. Before examining any new outputs, derive a closed formula valid for arbitrary positive integers B and K. Try reducing B modulo 2K via the marginal costs of the gap objective. Allow duplicate switches if helpful. Prove which B attain the exact-time optimum, obtain a worst-residue bound and use it to limit the search for the final failure.
+
+Report the first passing and the smallest permanently passing B at K = 88 for a mean of at most one wrong timestamp. Report the last failure and its exact rational expectation. Give the number of failures after the first pass and the worst mean after that pass, with the earliest maximizing count. Include B = 175, 176 and 256 as checks. Do not generalize to a fixed unoptimized encoder.
+
+Check the formula against the earlier constructive encoder for B = 1 through 96 and K = 1 through 32, plus every count at K = 88 through the derived sufficient bound. Check selected large instances using an independent integer dynamic program at K = 88 for the first passing B, its successor, 256, the final failure and its successor. Verify the worst residue numerator across all residues for K from 1 to 128. Require exact rational agreement. Preserve any failures.

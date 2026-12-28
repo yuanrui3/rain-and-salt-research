@@ -1,0 +1,7 @@
+# How tightly must metadata constrain gain for a simple separation certificate?
+
+Extend the [reference check](RingReference.md) to all 16 previously inspected training instances. Compare all 36 opposing pairs within each instance at four lamps and with the vertical lamp added. Use the same simultaneous synthetic UVs, gains [0.95,1.05], ±1% error per signal, 8-bit linear rounding and no reference patch. No new surfaces or held-out groups.
+
+Model gain metadata by bounding the ratio between two admissible gains in either direction. For a single coordinate require that even the closest allowed readings stay at least one full quantization step apart. Derive a sufficient ratio bound. Use the strongest coordinate for each pair, then take the weakest pair. Contrast that result with choosing one common UV and lamp for every pair. Report both bounds per instance plus the overall weakest case and the best globally fixed coordinate for each lamp set. Show ties by first row-major coordinate and enumeration order. Give counts passing ratio limits 1, 1.005, 1.01, 1.02. Do not reinterpret failing a sufficient certificate as an ambiguous observation.
+
+Use exact rational comparisons on binary64 signals. Verify the four ratio cutoffs independently by minimizing signed brightness gaps at all vertices of the constrained gain polygon. Compare the equal-gain case with actual rounding feasibility for every pair, including any gap between the certificate and the exact result. Label fixed-coordinate selection as retrospective. Do not infer real metadata accuracy.

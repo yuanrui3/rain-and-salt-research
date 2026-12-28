@@ -1,0 +1,8 @@
+maximum 0 6 152 6 76
+maximum 1 5 153 6 77
+maximum least 6
+maximum most 82
+minimum 0 6 152 6 76
+minimum 1 6 153 5 76
+minimum least 6
+minimum most 82

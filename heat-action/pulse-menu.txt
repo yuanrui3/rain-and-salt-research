@@ -1,0 +1,15 @@
+exponent 3 changed 0 unresolved 0
+exponent 4 changed 0 unresolved 0
+exponent 5 changed 0 unresolved 0
+exponent 6 changed 0 unresolved 0
+exponent 7 changed 0 unresolved 0
+exponent 8 changed 0 unresolved 0
+exponent 9 changed 0 unresolved 0
+common prediction errors 175 176
+choices 1 messages 2 bits 1
+choices 2 messages 3 bits 2
+choices 256 messages 257 bits 9
+choices 2000 messages 2001 bits 11
+checked 2 3 3246
+checked 5 6 16230
+checked 32 33 571296

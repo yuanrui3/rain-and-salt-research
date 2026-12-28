@@ -1,0 +1,12 @@
+different 351
+radius 0 305 0
+radius 1 346 0
+radius 2 350 0
+radius 3 351 0
+radius 4 351 0
+radius 5 351 0
+radius 6 351 0
+radius 7 351 0
+radius 8 351 0
+radius 9 351 0
+largest tested 3 heat span lower 4.881892501671e-07

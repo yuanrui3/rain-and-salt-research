@@ -33,3 +33,7 @@ A [separate derivation](Range.md) gives exact boundary rules for a whole grid of
 ## If different symbol pairs produce the same contrast
 
 An [incidence vector test](Incidence.md) checks a chosen replay against every common scalar or unit normal lookup on the symbol alphabet. It can certify cases that have several changes. This result is about squared error on action differences. The partition comparison still counts paired changes directly.
+
+## If the pulse arrives after freezing begins
+
+[Waiting 30 minutes before the pulse](Delayed.md) exposes a discontinuity in the rule for retaining rime.

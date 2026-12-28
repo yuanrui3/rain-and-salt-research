@@ -32,3 +32,5 @@ The [sweep](clip_region.py) uses the [original exact sign calculation](ClipCross
 Run `python -B penalties/test_clip_region.py` for outward-rounded gain brackets, panel IDs 0 through 2 in the order matched, independent and opposite, and the six original gain checks. Negative signs favor higher weight. The [independent check](test_clip_region.py) uses a separate material and light calculation two millionths of a gain unit outside each bracket and in each intervening region. The [figure](clip_region_figure.py) uses rounded positions.
 
 [Plan](ClipRegionPlan.md) · [Two readouts with variable pairing](ClipPair.md). These numerical signs concern the original 164 synthetic pairs. They imply neither visible differences nor that a measured camera would preserve the narrow crossings.
+
+[How far apart were the scores?](ClipMargin.md) checks numerical separation between every pair of successive crossings.

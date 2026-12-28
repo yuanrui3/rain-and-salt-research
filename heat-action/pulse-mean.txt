@@ -1,0 +1,10 @@
+unrestricted and interval checks 35
+messages 1 continuous 351/4 menu 117117/1334
+messages 2 continuous 351/8 menu 117117/2668
+messages 16 continuous 351/64 menu 7319403/1334000
+messages 256 continuous 351/1024 menu 114309/333500
+messages 512 continuous 351/2048 menu 114309/667000
+messages 1024 continuous 351/4096 menu 114309/1334000
+messages 2000 continuous 351/8000 menu 117/1334000
+messages 2001 continuous 117/2668 menu 0
+at most one 88 88

@@ -48,6 +48,8 @@ A [different calibration](../acquisition/SweepBracket.md) used all four off-cent
 
 ## 3. Does a more accurate prediction get the direction of an action right?
 
+[What should a save remember before a future action?](PulseTiming.md) A pond example separates the effect of a melting rule from the precision of the saved heat and the clock.
+
 On [512 windshield nights](../chronology/README.md) we measured how reversing weather order changed the difference in frost between idling with automatic defrost and parking. With the two-second reference, adding a four-bit frost reading reduced mean absolute error in this interaction from 0.3014 to 0.1906. But on the 508 nights with a resolved sign, it recovered 14 negative signs and lost 21 positive ones.
 
 | With the same weather and order information | Correct signs | Accuracy with equal weight per sign |

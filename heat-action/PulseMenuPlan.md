@@ -1,0 +1,9 @@
+# Discrete timing menus and finite memory
+
+Use [the same experiment](DelayedTime.md) with the binary retention law. Replace continuous timing by N evenly spaced choices at the centers of N equal subintervals of [1800 − r, 1800 + r] seconds. Restrict initial heat to the image of this closed interval under h*. Try r = 0.001, 0.0001, …, 0.000000001 seconds in that order. The known moving limits at 351 stamps motivate a lower bound. We have not checked constancy of the other stamps across the full input rectangle.
+
+Question: for every positive integer N, is N + 1 the exact minimum number of deterministic fixed-length message values allowing at most 175 symbol mistakes for every input and every choice? Is the same count sufficient even for zero errors? Give the corresponding fixed bit widths for N = 1, 2, 256 and 2000. Keep all 541 original stamps, the pulse-first convention and exact real arithmetic. An encoder knows the menu, not the choice. No auxiliary input. Include exact melting.
+
+Before using the bound, enclose the full trajectories on each side using a shifted post-pulse clock. Require every limiting symbol within a side to agree at both endpoints and center after the initial stamp, with monotonicity and strict rounding checks. Bound the first stamp separately for pre-pulse and post-pulse cases. Report all failures and the largest passing tested radius. If none pass, restrict to a lower bound using the 351 stamps only. Test the 175/176 distinction by constructing a common response from two sequences.
+
+Independently evaluate actual cooling and deposition at high precision for N = 2, 5 and 32 on all N + 1 cut representatives (subinterval boundaries), every choice and every timestamp at the largest passing radius. Check the branch labels and compare full output sequences. These finite checks cannot certify the continuous domain. Keep the result separate from finite-precision storage and measured game behavior.

@@ -1,0 +1,6 @@
+4 counts 0 1 14 91 364 1001 2002 3003 3432 3003 2002 1001 364 91 14 1
+4 minimum 2 1,9
+4 forced 1,9 max-failure 15 single-removals-failed 2 nearest 2.32622671e-06
+5 counts 1 15 105 455 1365 3003 5005 6435 6435 5005 3003 1365 455 105 15 1
+5 minimum 1 9
+5 forced 9 max-failure 15 single-removals-failed 1 nearest 3.92251459e-07

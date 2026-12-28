@@ -1,0 +1,9 @@
+# Which parameter differences make the vertical lamp redundant?
+
+The [matched site result](RingLocal.md) found strict inclusion for every registered pair. Keep the same sites, schedules and histories. Assemble four material vectors at each UV by taking the normal and roughness independently from the reference and neural outputs. The two hybrids are interventions in the response formula, not observed or fitted materials.
+
+Compare six ordered edges. Use the notation first letter for normal, second for roughness, R for reference and N for neural. Test RR/NN, RN/NR, RR/RN, NR/NN, RR/NR and RN/NN. The last four change one parameter family at a time. No new lamps or sites. Compute the local shared-gain threshold for the same four and five readings.
+
+Report by edge over 96 site comparisons the number where the vertical ratio is below, inside or above the original local ratio range. Classify within 1e-11 of either edge as a boundary tie instead. Report median four- and five-reading thresholds separately, count increases above 1e-11 and give the maximum increase and its first index in schedule, history and zero-based UV order. For each edge count the six panels with any increase and preserve exceptions. Compare against the full-pair result without inferring additive contributions from nonlinear outputs.
+
+Independently check every brightness against a scalar expression and every local threshold against direct intersection of gain intervals to absolute tolerance 1e-11. Require swapping endpoints to leave thresholds unchanged. Include identity comparisons and a flat-normal control retaining each roughness pair, for which the four readings are identical within each material. Check the fifth reading is informative whenever the flat ring ratio differs from one by more than 1e-9. Retain any discrepancy. Avoid transferring findings to other training phases or real lighting.

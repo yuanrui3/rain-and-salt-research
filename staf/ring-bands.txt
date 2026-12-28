@@ -1,0 +1,11 @@
+slab 21/2 12 upper 0.615796997499
+slab 12 16 upper 0.600065223293
+slab 16 24 upper 0.565051308701
+slab 24 32 upper 0.514913710549
+slab 32 48 upper 0.489188975440
+grid rows 1980
+upper 0.615796997499 lower 0.705000000000 gap 0.089203002501
+threshold lower 0.033807222194
+percent 1 certified True gap 0.062802263078
+percent 2 certified True gap 0.036421372351
+percent 5 certified False gap -0.042760591220

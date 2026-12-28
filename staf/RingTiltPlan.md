@@ -1,0 +1,7 @@
+# Can diagonal tilt lower the five-reading collision threshold?
+
+The [unrestricted scalar bound and flat example](RingGap.md) bracket the five-reading threshold. Keep both exact endpoint roughnesses 0.4 and 0.6, relative errors chosen separately for each reading, and free common gain at each site. Test a restricted family only. Take rougher diagonal tangent lengths 0.025, 0.05, 0.075 and 0.1. For each solve for a smoother diagonal length in [0,0.1] that matches the ratio of the positive to negative ring lamps. Use positive x = y at each site. Preserve failures at the endpoints. No new search over azimuth, roughness or lighting.
+
+Derive the minimum common error allowance for each pair of exact vectors allowing arbitrary gains, using the maximum and minimum of componentwise ratios. Confirm that matching the positive-to-negative ratio makes the ring constraints coincide. Check whether any tested tilted pair requires strictly less error than the flat one, and compare to the known lower bound. Report every setting, the new upper bound if improved and the remaining interval. Do not imply optimality over other pairs.
+
+Use rational enclosures of the positive cosines, rational powers and the two ratio tests at each solved bracket endpoint, to width below 1e-16 in tilt and 1e-12 in the reported error threshold. Use the original four-light shader and independently evaluate the vertical signal. Check all five readings can be made equal to absolute tolerance 1e-11 at the displayed solution using unrounded parameters. Report any disagreement as unresolved.

@@ -1,0 +1,1 @@
+permutations 2400 minimum cutoff distance 6.64138e-09
