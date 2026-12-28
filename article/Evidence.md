@@ -18,6 +18,8 @@ Across [164 previously examined storm pairs](../penalties/Plan.md), increasing o
 
 Where does the memory live? In this test, the weather simulator supplies frost and the reference supplies ice coverage. The [material recomputes the shading](../normal-geometry/test_frame.py) at fixed locations. It carries no direction from the last visit. When each prediction instead [supplied its own ice coverage](../coverage/Results.md), both pooled shading drifts still rose. The normal ranking [reversed on one storm pair](../coverage/PairResults.md).
 
+**What changed when the score improved?** In a [check on the uncorrected solver](ReferenceBridge.md), we held the forecast and its coverage fixed. We used the continuous solution of the same equations as the physical reference. Switching only the reference material from analytic to neural reduced the mean error in normal contrast from 76.29 to 36.64 millionths. The smaller score measures agreement when both sides use the same material. The ice forecast stayed identical.
+
 The comparison also supplied a finely computed state at the start of the skip. A [separate solver test](../inheritance/Results.md) relaxed that assumption. Refining the earlier weather reduced the thickness error in the contrast more than refining the skip alone. This [held after removing any 20 pairs](../inheritance/Omissions.md) at the hourly coarse setting.
 
 What must a time skip preserve? In a separate [synthetic frost test](../inheritance/QuietOrder.md), two weather sequences shared every transition count and both endpoints. The two starting states produced different bytes at three readings under one sequence and ten under the other. Their bytes agreed at the end of both sequences.
@@ -93,6 +95,10 @@ On either channel considered separately, the ordering of the two materials depen
 
 Even knowing the horizontal and vertical error distributions and their correlation can leave the ranking uncertain. With the same uniform marginals, [two distributions with zero correlation](../registration-law/ZeroCov.md) gave the network four-way win rates of 0% and 48.05%. A four-way win requires smaller error on both channels at both eight and twelve seconds. [Bounding the joint density](../registration-law/CovRefine.md) limits how far these probabilities can move from independence.
 
+**Which sites count?** At 12 seconds in a [separate order comparison](ReaderAction.md), 17 sites carried film only when the wash came first. Restricting the score to sites wet in both orders excluded 45.66% of the summed normal distances. This is the response to changing the order of events. It measures neither prediction error nor visibility.
+
+**Which sites match?** From 8 to 10 seconds, roughness contrast fell at 41 of 110 retained sites and rose at none. Deliberately assigning [38 late observations to adjacent sites](../support/JoinBounds.md) gave 21 increases and 20 decreases without changing the mean or any absolute thickness contrast. The assignment was chosen to maximize increases. It gives no frequency estimate for real tracking errors.
+
 ## 5. How many drying histories should we retain?
 
 On the same simulated surface, different drying histories could explain the same readings. We compared averaging the responses at the two extreme feasible histories with using the feasible history nearest the middle. After one further second of drying, averaging reduced worst-case error in the change of the normal with the analytic material and increased it with the neural material at all 13 primary probe positions. Those positions represented just four distinct sets of histories. We used the analytic material as the reference in both comparisons.
@@ -109,7 +115,7 @@ In a [separate integer model](../contact/BudgetContrast.md), each tick adds one,
 | Difference after up to four more shared ticks | 511 | 9 |
 | Difference after up to five more shared ticks | 525 | 10 |
 
-These are fixed-width costs for describing a sequence’s effect across all allowed queries. The [numerical contact pilot](../contact/PilotResults.md) tested a different question. Sustained clearance began at tick 1507. The smaller queue dropped its record at tick 2700. The model explicitly retained the indentation through tick 3999. The pilot measured neither a recovery rate nor the storage cost of a game.
+These are fixed-width costs for describing a sequence’s effect across all allowed queries. The [numerical contact pilot](../contact/PilotResults.md) tested a different question. Sustained clearance began at tick 1507. The smaller queue dropped its record at tick 2700. The model explicitly retained the indentation through tick 3999. Each tick lasted one millisecond. No image was rendered. The pilot measured neither a recovery rate nor the storage cost of a game.
 
 Can an apparent end to a contact effect survive calibration drift? In a [separate synthetic test](../contact/ContactSlewDecision.md), 28 decisions identifying a last resolved second or no resolution were unique with fixed offsets. None remained unique when the contrast offset could change by 1 µm/s. [Extra calibration readings](../contact/ContactSlewRobust.md) helped under specific bounds. A true offset of zero and a sensor reporting zero gave different guarantees. These limits were invented for the test.
 

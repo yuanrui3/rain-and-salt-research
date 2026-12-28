@@ -1,0 +1,5 @@
+# Could one uniform ten-second replay and a balanced assignment reverse both comparisons?
+
+The [uniform shuffle](CoupledAuditUniform.md) produced no joint reversal and the separate [balanced maxima](CoupledAuditQuota.md) were positive. Test only the two archived ten-second maximizers. Use the same label on each night for both shaders and both forecasts. Verify exactly 32 of each of four labels, both orders and both actions on the same 64 registered points. Keep all 128 ordinary nights and the uniform ten-second analytic reference.
+
+Compute streaming minus coarse signed action contrast MAE differences for both shaders by exact summation over archived per-night costs and by direct scoring of the original endpoints. Require the maximizing score to match the archived fraction exactly. Require direct and archived scores within 10⁻¹² and both gaps above 10⁻¹² for a robust joint witness. Report all four values. If neither assignment works the existence question remains open. This selected example on previously examined simulated nights cannot estimate frequency and changes no decision.

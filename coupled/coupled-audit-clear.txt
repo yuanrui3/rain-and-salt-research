@@ -1,0 +1,32 @@
+test counts 6 6 97 90
+test scalar parts 0.008952579294 0.024864156568 -0.053862175970
+test scalar original -0.020045440109 0 128 0
+test scalar large -0.027861946447 5 122 1
+test scalar clear -0.032456585844 49 38 41
+test scalar both -0.032456585844 49 38 41
+test reference parts 0.003657921295 0.011273321917 -0.023204941158
+test reference original -0.008273697946 0 128 0
+test reference large -0.011342733469 5 122 1
+test reference clear -0.012807632067 47 38 43
+test reference both -0.012807632067 47 38 43
+test neural parts 0.003635103450 0.011119838010 -0.023204630526
+test neural original -0.008449689067 0 128 0
+test neural large -0.011524889827 5 122 1
+test neural clear -0.012978091704 47 38 43
+test neural both -0.012978091704 47 38 43
+longer counts 5 5 84 84
+longer scalar parts 0.006193861322 0.027751406628 -0.020897721755
+longer scalar original 0.013047546195 0 128 0
+longer scalar large 0.008458653205 3 123 2
+longer scalar clear 0.006127407258 40 44 44
+longer scalar both 0.006127407258 40 44 44
+longer reference parts 0.002663339006 0.012666836973 -0.008036646061
+longer reference original 0.007293529918 0 128 0
+longer reference large 0.005431599001 3 123 2
+longer reference clear 0.004788148359 38 44 46
+longer reference both 0.004788148359 38 44 46
+longer neural parts 0.002653473157 0.012593702297 -0.008043127031
+longer neural original 0.007204048422 0 128 0
+longer neural large 0.005348441665 3 123 2
+longer neural clear 0.004705543420 37 44 47
+longer neural both 0.004705543420 37 44 47

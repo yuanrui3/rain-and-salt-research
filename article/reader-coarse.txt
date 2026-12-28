@@ -1,0 +1,5 @@
+coarse schedules frost_changes 0 roughness_contrast_drift 0.0
+schedule endpoint_MAE contrast_MAE
+early 0.00057884588 0.00030610371
+late 0.00057884588 0.00030610371
+average 0.00057884588 0.00030610371

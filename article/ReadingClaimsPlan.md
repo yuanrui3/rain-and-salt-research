@@ -1,0 +1,10 @@
+# Checking which comparisons share a denominator
+
+This editorial audit uses published or previously computed synthetic results only. All aggregate findings are known. No new simulations, fitting, statistical tests or selection of outcomes. Check that the working paper distinguishes the following comparisons and preserves negative outcomes.
+
+* Keep the 32 alternative training assignments at the original feature draw separate from the 16 additional draws crossed with four assignments. Reconstruct joint directions from row-level changes using the existing absolute tolerance of 10⁻⁹. Count joint increases and decreases, mixed directions and ties. Check the original assignment separately in the second sweep. Use thickness errors against the ten-second replay, keeping both arms and the physical solver. A count of fits is never a count of independent storms.
+* In the original pond experiment distinguish endpoint roughness error from error in the weather contrast. Check the total number of active histories and the group with all active frost codes within the fitted range. Restrict the latter statement to squared drift contributions, with the same group for both methods.
+* The eight-step study starts from a different set of storm pairs with longer common blocks. Check pooled physical, final-only and all-step thickness errors against both duration rows and their sizes, and distinguish the frozen transition correction from the terminal fit.
+* For the windshield comparison keep one signed action contrast per order before aggregating. Check the ordinary and longer mean differences and paired intervals using the streaming minus coarse rows, rather than the comparison of two materials at fixed state. Check the sign using the analytic shader at the same two-second reference. Preserve the failed joint criterion and state that intervals cover zero if the archived bounds do.
+
+Check the working-paper sentences and linked sources together. Reject at least a wrong denominator, reversed error labels, swapped contrast signs, changed unit, and a substituted interval. Keep the papers' external validity limits.

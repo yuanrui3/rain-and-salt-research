@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 475" width="1000" height="475">
+<title>Roughness contrast at 110 retained sites</title>
+<desc>Correct matches show 41 decreases. Moving 38 matches by one grid step gives 21 increases and 20 decreases. The other 69 sites stay tied.</desc>
+<rect width="1000" height="475" fill="#f7f7f1"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#152f40">
+<text x="30" y="38" font-size="27" font-weight="700">How a one-step mismatch can reverse a count</text>
+<text x="30" y="68" font-size="19" font-weight="400">Change in absolute roughness contrast from 8 to 10 seconds on synthetic film</text>
+<text x="30" y="114" font-size="20" font-weight="700">Correct site matches</text>
+<text x="30" y="140" font-size="18" font-weight="400">0 increases   /   41 decreases</text>
+<path d="M102 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M127 377 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M127 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M127 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M127 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M127 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M152 377 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M152 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M152 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M152 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M152 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M177 402 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M177 377 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M177 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M177 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M177 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M177 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M177 252 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M202 402 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M202 377 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M202 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M202 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M202 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M202 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M202 252 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M227 402 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M227 377 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M227 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M227 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M227 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M227 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M227 252 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 427 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 402 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 377 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 252 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M252 227 l9 -16 h-18 Z" fill="#006973"/>
+<circle cx="277" cy="393" r="4" fill="#aab6be"/>
+<circle cx="277" cy="368" r="4" fill="#aab6be"/>
+<circle cx="277" cy="343" r="4" fill="#aab6be"/>
+<circle cx="277" cy="318" r="4" fill="#aab6be"/>
+<circle cx="277" cy="293" r="4" fill="#aab6be"/>
+<circle cx="277" cy="268" r="4" fill="#aab6be"/>
+<circle cx="277" cy="243" r="4" fill="#aab6be"/>
+<circle cx="277" cy="218" r="4" fill="#aab6be"/>
+<circle cx="277" cy="193" r="4" fill="#aab6be"/>
+<circle cx="277" cy="168" r="4" fill="#aab6be"/>
+<circle cx="302" cy="393" r="4" fill="#aab6be"/>
+<circle cx="302" cy="368" r="4" fill="#aab6be"/>
+<circle cx="302" cy="343" r="4" fill="#aab6be"/>
+<circle cx="302" cy="318" r="4" fill="#aab6be"/>
+<circle cx="302" cy="293" r="4" fill="#aab6be"/>
+<circle cx="302" cy="268" r="4" fill="#aab6be"/>
+<circle cx="302" cy="243" r="4" fill="#aab6be"/>
+<circle cx="302" cy="218" r="4" fill="#aab6be"/>
+<circle cx="302" cy="193" r="4" fill="#aab6be"/>
+<circle cx="302" cy="168" r="4" fill="#aab6be"/>
+<circle cx="327" cy="393" r="4" fill="#aab6be"/>
+<circle cx="327" cy="368" r="4" fill="#aab6be"/>
+<circle cx="327" cy="343" r="4" fill="#aab6be"/>
+<circle cx="327" cy="318" r="4" fill="#aab6be"/>
+<circle cx="327" cy="293" r="4" fill="#aab6be"/>
+<circle cx="327" cy="268" r="4" fill="#aab6be"/>
+<circle cx="327" cy="243" r="4" fill="#aab6be"/>
+<circle cx="327" cy="218" r="4" fill="#aab6be"/>
+<circle cx="327" cy="193" r="4" fill="#aab6be"/>
+<circle cx="327" cy="168" r="4" fill="#aab6be"/>
+<circle cx="352" cy="368" r="4" fill="#aab6be"/>
+<circle cx="352" cy="343" r="4" fill="#aab6be"/>
+<circle cx="352" cy="318" r="4" fill="#aab6be"/>
+<circle cx="352" cy="293" r="4" fill="#aab6be"/>
+<circle cx="352" cy="268" r="4" fill="#aab6be"/>
+<circle cx="352" cy="243" r="4" fill="#aab6be"/>
+<circle cx="352" cy="218" r="4" fill="#aab6be"/>
+<circle cx="352" cy="193" r="4" fill="#aab6be"/>
+<circle cx="352" cy="168" r="4" fill="#aab6be"/>
+<circle cx="377" cy="368" r="4" fill="#aab6be"/>
+<circle cx="377" cy="343" r="4" fill="#aab6be"/>
+<circle cx="377" cy="318" r="4" fill="#aab6be"/>
+<circle cx="377" cy="293" r="4" fill="#aab6be"/>
+<circle cx="377" cy="268" r="4" fill="#aab6be"/>
+<circle cx="377" cy="243" r="4" fill="#aab6be"/>
+<circle cx="377" cy="218" r="4" fill="#aab6be"/>
+<circle cx="377" cy="193" r="4" fill="#aab6be"/>
+<circle cx="377" cy="168" r="4" fill="#aab6be"/>
+<circle cx="402" cy="318" r="4" fill="#aab6be"/>
+<circle cx="402" cy="293" r="4" fill="#aab6be"/>
+<circle cx="402" cy="268" r="4" fill="#aab6be"/>
+<circle cx="402" cy="243" r="4" fill="#aab6be"/>
+<circle cx="402" cy="218" r="4" fill="#aab6be"/>
+<circle cx="402" cy="193" r="4" fill="#aab6be"/>
+<circle cx="402" cy="168" r="4" fill="#aab6be"/>
+<circle cx="427" cy="318" r="4" fill="#aab6be"/>
+<circle cx="427" cy="293" r="4" fill="#aab6be"/>
+<circle cx="427" cy="268" r="4" fill="#aab6be"/>
+<circle cx="427" cy="243" r="4" fill="#aab6be"/>
+<circle cx="427" cy="218" r="4" fill="#aab6be"/>
+<circle cx="427" cy="193" r="4" fill="#aab6be"/>
+<circle cx="427" cy="168" r="4" fill="#aab6be"/>
+<circle cx="452" cy="318" r="4" fill="#aab6be"/>
+<circle cx="452" cy="293" r="4" fill="#aab6be"/>
+<circle cx="452" cy="268" r="4" fill="#aab6be"/>
+<circle cx="452" cy="243" r="4" fill="#aab6be"/>
+<circle cx="452" cy="218" r="4" fill="#aab6be"/>
+<circle cx="452" cy="193" r="4" fill="#aab6be"/>
+<circle cx="452" cy="168" r="4" fill="#aab6be"/>
+<text x="520" y="114" font-size="20" font-weight="700">38 of 110 matches moved</text>
+<text x="520" y="140" font-size="18" font-weight="400">21 increases   /   20 decreases</text>
+<path d="M592 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M617 359 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M617 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M617 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M617 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M617 259 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M642 359 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M642 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M642 309 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M642 284 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M642 259 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M667 402 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M667 377 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M667 334 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M667 309 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M667 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M667 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M667 252 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M692 384 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M692 359 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M692 352 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M692 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M692 284 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M692 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M692 234 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M717 402 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M717 359 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M717 334 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M717 309 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M717 284 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M717 277 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M717 234 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M742 427 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M742 384 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M742 377 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M742 334 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M742 327 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M742 302 l9 -16 h-18 Z" fill="#006973"/>
+<path d="M742 259 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M742 234 l9 16 h-18 Z" fill="#ae4209"/>
+<path d="M742 227 l9 -16 h-18 Z" fill="#006973"/>
+<circle cx="767" cy="393" r="4" fill="#aab6be"/>
+<circle cx="767" cy="368" r="4" fill="#aab6be"/>
+<circle cx="767" cy="343" r="4" fill="#aab6be"/>
+<circle cx="767" cy="318" r="4" fill="#aab6be"/>
+<circle cx="767" cy="293" r="4" fill="#aab6be"/>
+<circle cx="767" cy="268" r="4" fill="#aab6be"/>
+<circle cx="767" cy="243" r="4" fill="#aab6be"/>
+<circle cx="767" cy="218" r="4" fill="#aab6be"/>
+<circle cx="767" cy="193" r="4" fill="#aab6be"/>
+<circle cx="767" cy="168" r="4" fill="#aab6be"/>
+<circle cx="792" cy="393" r="4" fill="#aab6be"/>
+<circle cx="792" cy="368" r="4" fill="#aab6be"/>
+<circle cx="792" cy="343" r="4" fill="#aab6be"/>
+<circle cx="792" cy="318" r="4" fill="#aab6be"/>
+<circle cx="792" cy="293" r="4" fill="#aab6be"/>
+<circle cx="792" cy="268" r="4" fill="#aab6be"/>
+<circle cx="792" cy="243" r="4" fill="#aab6be"/>
+<circle cx="792" cy="218" r="4" fill="#aab6be"/>
+<circle cx="792" cy="193" r="4" fill="#aab6be"/>
+<circle cx="792" cy="168" r="4" fill="#aab6be"/>
+<circle cx="817" cy="393" r="4" fill="#aab6be"/>
+<circle cx="817" cy="368" r="4" fill="#aab6be"/>
+<circle cx="817" cy="343" r="4" fill="#aab6be"/>
+<circle cx="817" cy="318" r="4" fill="#aab6be"/>
+<circle cx="817" cy="293" r="4" fill="#aab6be"/>
+<circle cx="817" cy="268" r="4" fill="#aab6be"/>
+<circle cx="817" cy="243" r="4" fill="#aab6be"/>
+<circle cx="817" cy="218" r="4" fill="#aab6be"/>
+<circle cx="817" cy="193" r="4" fill="#aab6be"/>
+<circle cx="817" cy="168" r="4" fill="#aab6be"/>
+<circle cx="842" cy="368" r="4" fill="#aab6be"/>
+<circle cx="842" cy="343" r="4" fill="#aab6be"/>
+<circle cx="842" cy="318" r="4" fill="#aab6be"/>
+<circle cx="842" cy="293" r="4" fill="#aab6be"/>
+<circle cx="842" cy="268" r="4" fill="#aab6be"/>
+<circle cx="842" cy="243" r="4" fill="#aab6be"/>
+<circle cx="842" cy="218" r="4" fill="#aab6be"/>
+<circle cx="842" cy="193" r="4" fill="#aab6be"/>
+<circle cx="842" cy="168" r="4" fill="#aab6be"/>
+<circle cx="867" cy="368" r="4" fill="#aab6be"/>
+<circle cx="867" cy="343" r="4" fill="#aab6be"/>
+<circle cx="867" cy="318" r="4" fill="#aab6be"/>
+<circle cx="867" cy="293" r="4" fill="#aab6be"/>
+<circle cx="867" cy="268" r="4" fill="#aab6be"/>
+<circle cx="867" cy="243" r="4" fill="#aab6be"/>
+<circle cx="867" cy="218" r="4" fill="#aab6be"/>
+<circle cx="867" cy="193" r="4" fill="#aab6be"/>
+<circle cx="867" cy="168" r="4" fill="#aab6be"/>
+<circle cx="892" cy="318" r="4" fill="#aab6be"/>
+<circle cx="892" cy="293" r="4" fill="#aab6be"/>
+<circle cx="892" cy="268" r="4" fill="#aab6be"/>
+<circle cx="892" cy="243" r="4" fill="#aab6be"/>
+<circle cx="892" cy="218" r="4" fill="#aab6be"/>
+<circle cx="892" cy="193" r="4" fill="#aab6be"/>
+<circle cx="892" cy="168" r="4" fill="#aab6be"/>
+<circle cx="917" cy="318" r="4" fill="#aab6be"/>
+<circle cx="917" cy="293" r="4" fill="#aab6be"/>
+<circle cx="917" cy="268" r="4" fill="#aab6be"/>
+<circle cx="917" cy="243" r="4" fill="#aab6be"/>
+<circle cx="917" cy="218" r="4" fill="#aab6be"/>
+<circle cx="917" cy="193" r="4" fill="#aab6be"/>
+<circle cx="917" cy="168" r="4" fill="#aab6be"/>
+<circle cx="942" cy="318" r="4" fill="#aab6be"/>
+<circle cx="942" cy="293" r="4" fill="#aab6be"/>
+<circle cx="942" cy="268" r="4" fill="#aab6be"/>
+<circle cx="942" cy="243" r="4" fill="#aab6be"/>
+<circle cx="942" cy="218" r="4" fill="#aab6be"/>
+<circle cx="942" cy="193" r="4" fill="#aab6be"/>
+<circle cx="942" cy="168" r="4" fill="#aab6be"/>
+<text x="30" y="449" font-size="17" font-weight="700">▲ Increase       ▼ Decrease       ● Tie</text>
+<text x="520" y="449" font-size="17" font-weight="400">Both maps have the same mean change.</text>
+</g>
+</svg>

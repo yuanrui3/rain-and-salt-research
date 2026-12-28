@@ -1,0 +1,16 @@
+source closed below within exact
+reference 143 59 126 2
+coarse_early 143 59 126 1
+coarse_late 143 59 126 1
+main_early 143 60 125 2
+main_late 143 59 126 2
+both_early 143 59 126 3
+both_late 143 59 126 1
+group pairs main_rough_ms main_normal_ms both_rough_ms both_normal_ms
+closed 63 0.000000000000e+00 0.000000000000e+00 0.000000000000e+00 0.000000000000e+00
+inside 58 3.265086792583e-07 7.148488623807e-09 4.627026479434e-07 1.057881932923e-08
+outside 43 1.097438335090e-07 3.241720944312e-09 1.298958761232e-07 3.902335786778e-09
+rms main rough 0.00066049414
+rms main normal 0.00010193238
+rms both rough 0.00076980421
+rms both normal 0.00012033767

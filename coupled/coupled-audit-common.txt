@@ -1,0 +1,3 @@
+assignment analytic neural joint
+reference 0.000579290566 0.000401551560 1
+neural 0.000566644024 0.000421214055 1

@@ -1,0 +1,9 @@
+Thickness drift 64 0 0
+Thickness error 60 0 4
+Roughness drift 29 0 35
+Normal drift 31 0 33
+partitions 6 8 9 9
+histogram 0 5 7 3 1
+mixed 15
+change partition 52 96
+change draw 250 480

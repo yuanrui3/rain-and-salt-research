@@ -8,7 +8,7 @@ Rain & Salt Research · Working paper · 21 December 2026
 
 Does stabilizing ice thickness across update schedules also stabilize shading? We reverse wet and dry periods, then measure the difference between histories at fixed sites. Moving one update during identical subsequent weather changes this difference. We call that change drift.
 
-On 164 previously inspected synthetic storm pairs, increasing the training weight on the interaction between weather order and update timing reduced drift in the predicted thickness contrast by 7.9%. Its error against a common reference rose slightly. An uncorrected solver estimated the contrast more accurately than all six learned corrections.
+On 164 previously inspected synthetic storm pairs, increasing the training weight on the interaction between weather order and update timing reduced drift in the predicted thickness contrast by 7.9%. Its error against a common reference rose slightly. This small increase depended on the fit. With 16 other draws of the regression features and four fold assignments, the higher weight reduced error in 60 of 64 combinations. An uncorrected solver estimated the contrast more accurately than all six learned corrections.
 
 For the fitted neural material with reference coverage, drift in roughness and shading normals rose by 16.5% and 18.1% with eight-bit frost and by 3.1% and 3.3% with continuous frost. The increase began in the material input. Only 12 pairs showed all three changes together with eight-bit frost. Removing one pair from scoring reversed both continuous increases. Refitting after each omission reversed at least one eight-bit shading comparison in 38 of 164 deletions. When we reassigned training folds, thickness drift fell in all 32 comparisons, while both eight-bit shading drifts rose in 18 and fell in 14. Moving one bend in an increasing roughness curve reversed which fit was steadier on all 164 pairs taken together.
 
@@ -25,6 +25,8 @@ The renderer introduces a second test. A common thickness error can push one his
 We cross two weather histories with two update schedules. Each history enters the final stretch of common weather with its own reference state. Only the timing of the intermediate numerical update changes between schedules. We follow the signed difference between histories through thickness, stored frost, roughness and shading normals. Moving an actual player action changes the physical experiment.
 
 Section 3.1 tests the training penalty and its sensitivity to individual storms. Sections 3.2 and 3.3 ask what an earlier reading adds when predicting a weather effect or the response to defrost. Sections 3.4 and 3.5 use a stamped film to ask when a change is measurable and what information must survive a gap. Each experiment isolates a different step. None follows one observed surface through the entire process.
+
+For a shorter account, see the [pond brief](article/PondBrief.md) and [main comparison](article/ShortPaper.md). The [cross-check](article/ReadingClaimsPlan.md) separates counts of storms, fits and nights throughout these comparisons.
 
 ### Relation to prior work
 
@@ -90,6 +92,8 @@ We compared weights (1, 5, 5, 1) with (1, 5, 5, 9), keeping the ridge coefficien
 
 A frozen [915-parameter material network](materials/README.md) received predicted frost at 16 fixed coordinates per branch. The frost input was 0.85 times the rime fraction multiplied by a smoothstep of thickness from zero to 1.6 mm, then rounded to the nearest multiple of 1/255. The ten-second reference supplied the coverage mask, which stayed fixed across schedules. The material target was analytic. A [retrospective audit](penalties/README.md#did-the-compared-runs-receive-matching-inputs) verified weather, state handoffs, coverage and frost inputs across the three physical controls and six learned methods. Supplying reference coverage isolates the material response and removes the need to predict where ice is visible.
 
+The [material calibration](materials/CalibrationAudit.md) supplied frost and full coverage. The pond reused one of those four evaluation phases, phase 100, and supplied simulated frost. Among 328 histories, 143 had zero reference coverage. Of the 185 with positive coverage, 59 had reference frost below the fitted minimum of 0.10. In [58 pairs](article/ReaderFrostSupport.md), every active input stayed within range across the reference, both weights, the uncorrected solver and both schedules. Those pairs contributed more squared drift at the higher weight in both eight-bit shading channels. Group membership depends on predictions, so this comparison cannot isolate the effect of extrapolation.
+
 ## 3. Results
 
 ### 3.1 Less thickness drift coincided with more material drift
@@ -101,15 +105,15 @@ A frozen [915-parameter material network](materials/README.md) received predicte
 | Roughness response drift | 0.00066049 | 0.00076980 | 0.00069781 | 0 |
 | Normal response drift | 0.00010193 | 0.00012034 | 0.00010608 | 0 |
 
-The higher weight reduced thickness drift relative to both weighting controls. Its thickness response error rose slightly against the lower weight and fell slightly against the scaled control. Both comparisons held with the two-second reference. Roughness response error decreased, while normal response error and both material endpoint errors increased. The correction failed the [joint decision rule](penalties/README.md).
+The higher weight reduced thickness drift relative to both weighting controls. Its thickness response error rose slightly against the lower weight and fell slightly against the scaled control. Both comparisons held when we refined only the common interval to two-second steps. Roughness response error decreased, while normal response error and both material endpoint errors increased. The correction failed the [joint decision rule](penalties/README.md).
 
-The uncorrected solver had lower thickness response error than all six fits. Its zero material drift has a different explanation. In a [replay of all 328 histories](visibility/Results.md), reversing the steps changed thickness and rime in six histories. Each change reached continuous frost. Rounding erased all six changes, and reference coverage independently masked all six. Zero drift therefore coexisted with nonzero shading error.
+The uncorrected solver had lower thickness response error than all six fits. Its zero material drift has a different explanation. In a [replay of all 328 histories](visibility/Results.md), reversing the steps changed thickness and rime in six histories. Each change reached continuous frost. Rounding erased all six changes, and reference coverage independently masked all six. Zero drift therefore coexisted with nonzero shading error. Mean absolute roughness error was [0.00057885 per endpoint and 0.00030610 per weather contrast](article/ReaderCoarse.md). A common bias cancels in the second score.
 
-The 7.9% reduction corresponds to 0.101 µm of RMS drift. The mean absolute error in the thickness contrast rose by 0.00128 µm against the ten-second reference and by the same amount to this precision against the two-second reference. Even giving each fixed fit its better timing on every pair and the coarse solver its worse timing cannot close the gap in mean thickness contrast error. The [short paper](article/ShortPaper.md#3-stability-and-accuracy-diverge) gives the timing bounds and shows why a small common thickness shift can change a frost byte even when the continuous frost contrast stays exactly fixed.
+The 7.9% reduction corresponds to 0.101 µm of RMS drift. The mean absolute error in the thickness contrast rose by 0.00128 µm against the ten-second reference and by the same amount to this precision when only the common interval used two-second steps. With [two-second replay throughout](article/ReferenceCross.md), the error instead fell by 0.000649 µm. Only one pair changed its individual preference. Updating the reference for [the other 163 pairs](article/ReferenceProjection.md) was sufficient to reverse the mean ranking. Against the [continuous solution](article/ReferenceLimit.md) of the same synthetic equations, the higher weight reduced the error by 0.001127 µm. The uncorrected solver still had lower error than either fit. These calculations change the scoring target while holding the forecasts fixed. Even giving each fixed fit its better timing on every pair and the coarse solver its worse timing cannot close the gap in mean thickness contrast error. The [short paper](article/ShortPaper.md#3-stability-and-accuracy-diverge) gives the timing bounds and shows why a small common thickness shift can change a frost byte even when the continuous frost contrast stays exactly fixed.
 
 Of the 67 pairs with less thickness drift, 36 had smaller errors and 31 had larger errors in the signed thickness contrast. Together these 67 pairs contributed a decrease in mean absolute error. The 44 pairs with more drift contributed a larger increase. The other 53 pairs tied on both measures. The [paired breakdown](penalties/StormInterval.md) separates the distance between the two predictions from the distance of the reference to the interval between them.
 
-How much accuracy did the reference starting states supply? In a [separate comparison](inheritance/Results.md), we used steps of at most an hour before and during the skip. Against a ten-second reference, mean absolute error in the thickness contrast was 14.751 µm. Replaying only the earlier weather at finer resolution reduced it to 0.320 µm. Refining only the skip increased it to 14.798 µm. For each update schedule the earlier repair won on 51 pairs, lost on one and tied on 112. It also won on average against the two-second and continuous references. The stages differed in duration, and we did not measure their computational costs.
+How much accuracy did the reference starting states supply? In a [separate comparison](inheritance/Results.md), we used steps of at most an hour before and during the skip. Against a ten-second reference, mean absolute error in the thickness contrast was 14.751 µm. Replaying only the earlier weather at finer resolution reduced it to 0.320 µm. Refining only the skip increased it to 14.798 µm. The [comparison across scoring methods](article/ReferenceBridge.md) separates the starting state, coverage and reference material. With continuous reference dynamics and the same forecast, changing only the target material from analytic to neural reduced normal contrast error from 76.29 to 36.64 millionths. For each update schedule the earlier repair won on 51 pairs, lost on one and tied on 112. It also won on average against the two-second and continuous references. The stages differed in duration, and we did not measure their computational costs.
 
 Despite the ties, [a retrospective bound](inheritance/Omissions.md) shows that removing any 20 of the 164 synthetic pairs still leaves the earlier repair ahead of both alternatives on average for each hourly comparison. This guarantee applies only to this sample.
 
@@ -318,7 +322,11 @@ Compared with a simulated target, [both material errors rose on five of those ni
 
 Each pair also contributed to training the corrections for three other folds. When we [refit after each deletion](deletion/Results.md), the three directions survived 126 of 164 deletions with eight-bit frost and 162 of 164 with continuous frost. The two continuous exceptions were pairs 30 and 106. Only three of the 38 eight-bit failures involved a pair that itself displayed the pooled pattern. Checking just the 12 individual examples would have missed the other 35. With [continuous frost](deletion/Overlap.md), one of the two failures involved an individual example. These overlapping deletions measure sensitivity to the sample.
 
-[Changing only the four training folds](fold-choice/Results.md) retained all 164 pairs and the weather group counts in each fold. Thickness drift fell in all 32 alternative assignments. In a [separate check](fold-choice/FeatureDraw.md) crossing 16 fresh feature draws with four assignments, thickness drift fell in all 64 combinations. Both fitted variants still had larger absolute contrast error than the coarse solver throughout. Even [bringing the two predictions to their midpoint](fold-choice/Midpoint.md) left the contrast error above the coarse solver in every combination for thickness and for [both registered material channels](fold-choice/VectorGap.md). With eight-bit frost, roughness and normal drift both rose in 18 assignments and both fell in 14. With continuous frost they rose together in 22 and fell together in eight. All assignments reused the same storms.
+[Changing only the four training folds](fold-choice/Results.md) retained all 164 pairs and the weather group counts in each fold. At the original feature draw, thickness drift fell in all 32 alternative assignments. With eight-bit frost, roughness and normal drift both rose in 18 assignments and both fell in 14. With continuous frost they rose together in 22 and fell together in eight. All assignments reused the same storms.
+
+A [separate check](fold-choice/FeatureDraw.md) crossed 16 fresh feature draws with four assignments. Thickness drift fell in all 64 combinations. The two eight-bit shading drifts rose together in 32 combinations, fell together in 28 and moved in opposite directions in four. With the original assignment alone, 6 of 16 draws reproduced the original increase in both shading drifts. These are counts of fits on the same data. Neither sweep estimates how often a new storm will show the effect.
+
+Thickness contrast error fell in 60 of 64 combinations. Both fitted variants still had larger absolute contrast error than the coarse solver throughout. Even [bringing the two predictions to their midpoint](fold-choice/Midpoint.md) left the contrast error above the coarse solver in every combination for thickness and for [both registered material channels](fold-choice/VectorGap.md).
 
 [Matching the same splits across precisions](fold-choice/Precision.md) showed that rounding reversed both material comparisons in 11 of 32 alternative splits. Eight went from greater drift to less drift in both channels, and three went the other way. In two other splits only one channel reversed. This retrospective count describes how sensitive the ranking was to storage precision. It leaves the accuracy of each fit open.
 
@@ -345,6 +353,12 @@ We then [averaged the light signals before scoring](area-average/JointResults.md
 Update timing changed which fit was more accurate. With a 50% chance of an early update, the higher weight lost three of four response comparisons against the lower weight. At 93% it won all four against both controls. The normal vector set the highest cutoff at about 92.53% against the lower weight. [Reweighting the same errors](article/Schedules.md) assumes timing independent of the storm. The eight failures on material drift and endpoint errors remained. The coarse solver won every response comparison at every mix.
 
 [Appendix B](Appendices.md#b-sensitivity) examines timing, predicted coverage, worst cases, rounding conventions and individual storm contributions.
+
+#### Which state does the next update inherit?
+
+The terminal correction above runs once. A [separate transition test](observations/Commit.md) used 56 training pairs with longer common blocks, 32 of 64 minutes and 24 of 128 minutes. We divided each block into eight equal steps. At each step the physical proposal and a learned correction started from the same incoming state. We varied which result became the next state while keeping the eight physical intervals fixed.
+
+Mean absolute error in the thickness contrast against ten-second replay was 0.000434 mm with physical proposals throughout, 0.003645 mm with a correction only at the end and 0.036862 mm with corrections at every step. Relative to correcting only at the end, retaining all corrections increased error in 43 pairs, decreased it in three and tied in ten. This tests the consequences of retaining an earlier correction. The state presented to later updates can change.
 
 ### 3.2 Earlier readings primarily reduced a shared error
 
@@ -468,6 +482,17 @@ At the original sites, Change reduced the mean squared error of the normal inter
 
 A [breakdown of the reversal](selector/Placement.md) held fixed the number of blocks of each type chosen by Level on each tile. Compared with randomly placing those same choices, Level saved 0.061 millionths at the original corner and 0.424 millionths across the sampled blocks. The latter saving outweighed the benefit of using the basis everywhere. Thirteen of sixteen positions favoured Level in the pooled comparison. These positions share the same blocks and weather histories.
 
+#### Can a different material explain an action error?
+
+In a [windshield comparison](coupled/CoupledAuditGuide.md), we scored idle minus parked roughness after three minutes. We took the absolute error of this signed difference at each site before averaging over sites and both weather orders. The reference used two-second simulated frost and analytic shading. Each group contained 128 synthetic nights.
+
+| Nights | Streaming minus coarse error, neural shading | Paired 95% interval | Same difference, analytic shading |
+|---|---:|---:|---:|
+| Ordinary | −0.0084497 | [−0.0185411, +0.0015632] | −0.0082737 |
+| Longer | +0.0072040 | [−0.0029681, +0.0173783] | +0.0072935 |
+
+Negative values favor the streaming predictor. The [shader substitution](coupled/CoupledAuditTransfer.md) preserved both sample signs at the original surface assignment. Both neural intervals include zero and the original joint criterion failed. The interval estimates concern the neural comparison alone. These results cannot locate the error before or during defrost, or establish a winner on new nights.
+
 ### 3.4 Recovering a contact effect and ranking materials require different precision
 
 A forecast can be useful even when the experiment cannot reliably distinguish two implementations. We tested this distinction on a [synthetic film](contact/README.md). We added a mark at three seconds in one branch, left it out of the other and applied the same partial wash at seven seconds. Both materials received the prescribed film state. A control predicted zero change between branches. This isolates the material comparison from prediction of physical recovery.
@@ -542,6 +567,8 @@ A shading test that compares only adjacent frames can miss a change made while a
 
 A simple example shows why we need the same sites on both visits. Two [constructed profiles](hodge/Offsets.md) have identical height histograms and identical distributions of signed slope at every integer spacing. A change from one to the other alters the normal on 16 of 31 intervals. A comparison of those distributions alone cannot distinguish this change from a return to the original surface. Before attributing a discrepancy to the material, check what the observations can resolve at each site.
 
+In a separate [synthetic registration test](support/JoinBounds.md), roughness contrast between stamp and wash orders fell at 41 of 110 retained sites and rose at none. Reassigning 38 late observations to adjacent sites produced 21 increases and 20 decreases. Each assigned site still matched the absolute thickness contrast. The mean change on the retained sites stayed at −0.001981. This worst-case assignment used the scores to choose the matches. It shows how a count can reverse even when both the thickness check and the mean pass.
+
 #### How encoding and recording time affect the reconstructed stamp
 
 A later discrepancy can come from the stored surface even when the simulated weather is identical. We held the physical trajectory fixed and varied two things separately. First we changed how a pair of complete maps was encoded. Then we changed when a single history was recorded.
@@ -599,6 +626,8 @@ When the recorded reference is the exact input to a deterministic compressor, we
 ## 4. Interpretation and limits
 
 Two stages pulled in different directions. The higher weight reduced drift in thickness and increased it slightly in rime. Applying reference coverage to the resulting frost signal amplified the relative increase in drift for continuous frost (from 0.82% to 2.94%) and reduced it for eight-bit frost (from 21.58% to 17.11%). Each percentage uses its own lower-weight baseline. Even after fixing each predictor’s frost values and coverage, [changing where the roughness curve steepens](spill/HingeResults.md) can reverse the ranking.
+
+The shading comparison cannot validate the physical shape of the ice. On a [fixed synthetic patch](materials/NormalFieldProof.md), the slopes implied by the analytic target have nonzero circulation around a closed square. A smooth height graph would give zero. Even a perfect shading fit would therefore be insufficient evidence of physical displacement in this chart.
 
 Three comparisons call for different controls.
 

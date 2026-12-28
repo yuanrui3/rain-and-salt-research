@@ -1,0 +1,9 @@
+# Which results survive a change in the fit?
+
+This is a retrospective display of the [existing 16 by 4 comparison](../fold-choice/FeatureDrawPlan.md). The marginal directions, changes by partition, per-channel sign changes within feature draws and variance shares are known. No refitting, additional pairs, training choices or independent samples enter this note.
+
+Keep seeds 18024 through 18039 and partitions 0 through 3 in published order. Use higher minus lower penalty, with the original absolute tie band of 10⁻⁹. Show every cell for thickness contrast drift, thickness contrast error, eight-bit roughness contrast drift and eight-bit normal contrast drift. Plot relative direction only. Check the ten-second reference error against both absolute errors and the coarse control.
+
+For each draw count partitions with the original joint direction (less thickness drift, more drift in both material channels). Report the histogram from zero to four. A draw with at least one occurrence and at least one nonoccurrence changes classification. Separately count within each draw how many of the six unordered pairs of partitions disagree about the joint direction. Sum over draws. Compare with disagreement when changing draws within a partition over all 120 unordered draw pairs per partition. Report raw numerators and denominators. Verify by direct pair enumeration and independently by k(n−k) from row and column counts. Use no independence assumption or significance test.
+
+Reconcile the primary table against the original reports. Test the display against numeric rows and header fields independently, including ties, permutations, duplicate records and malformed labels. Use the original inspected inputs only and retain the negative comparisons. No inference to other seeds, new weather, physical accuracy or perceived visibility.

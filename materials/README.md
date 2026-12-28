@@ -68,3 +68,5 @@ field = evaluate(uv, frost=0.7, instance=100, mask=[1, 0], model=model, mode="ne
 ```
 
 The ordered channels are nx, ny, nz and roughness. Use scalar or length-N frost and mask values in [0, 1]. Modes are `reference`, `base`, `linear`, `procedural` (quadratic), `frozen` and `neural`. For a history comparison, keep the same instance, coordinates and external support across alternative predictions for each trial. If the history supplies a pane-average frost intensity, treat its use at every UV as a synthetic scalar coupling exercise. It supplies no local frost boundary.
+
+[What was held out?](CalibrationAudit.md) · [Can shading normals stand in for height?](NormalField.md)

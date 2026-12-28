@@ -1,0 +1,7 @@
+# Is the last update exceptional?
+
+The [fixed-step comparison](Commit.md) found that retaining the final learned correction increased each mean error for every preceding choice. That result alone says nothing about the first seven steps. Use the same 256 paths, four scores and groups, with all inputs, forecasts and thresholds unchanged. No new fit, selection, physical observations or held-out data.
+
+For each step compare masks differing only by turning on that step. Hold the seven other choices fixed across both weather orders and every storm. Count negative, tied and positive mean error changes and report their extrema. The tie band is ±10⁻⁹ in the score's units. For each duration and pooled, count how many of the 255 nonempty masks beat, tie or lose to all physical for each measure and how many improve both ten-second thickness error and both material errors simultaneously. Also report how many one-bit changes improve all three, and the minimum number of subsequent retained corrections among such changes if any. These are descriptive existence checks over fixed synthetic pairs. No policy selection or generalization claim.
+
+If every step increases a measure for every setting of the others, verify that all physical is the unique minimum for that measure. A beneficial step in another setting need not imply that the all-physical control loses. Check by a separate traversal of masks, independently verify the last-step rows and count totals, and include constructed additive and nonmonotone controls.

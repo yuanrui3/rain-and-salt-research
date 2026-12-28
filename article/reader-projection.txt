@@ -1,0 +1,16 @@
+mm old_mean new_mean shift 1.284038259587e-06 -6.489660653325e-07 -1.933004324920e-06
+changed_gap early late pair 1 3 4
+preference_changes_1based 49
+contribution changed 1 3.108025784165e-07 -1.447025684210e-07 -4.555051468375e-07
+contribution same 163 9.732356811709e-07 -5.042634969115e-07 -1.477499178082e-06
+single 0 0 ties 0 positions
+replace 0 changed 8.285331127499e-07 1
+replace 0 same -1.934609184950e-07 -1
+single 1 1 ties 0 positions 6
+replace 1 changed -1.934609184950e-07 -1
+replace 1 same 8.285331127499e-07 1
+segments 6
+band 1
+band 4.823273906992e-01 4.827589076167e-01
+zero 1
+zero 4.825431491580e-01 4.825431491580e-01

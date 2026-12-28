@@ -8,7 +8,7 @@ Take two windshields through the same rain and cold. Reverse the order of those 
 
 This is the first evaluation pair, number 512, from the [synthetic windshield data](DATA.md). It illustrates what can go wrong when a predictor loses event order. All aggregate results below include both branches of every eligible pair.
 
-[Five questions and results](article/Evidence.md) · [Working paper](PAPER.md) · [Supporting analyses](Appendices.md) · [Supplementary evidence](SUPPLEMENT.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
+[Pond research brief and fit comparison](article/PondBrief.md) · [Five questions and results](article/Evidence.md) · [Working paper](PAPER.md) · [Supporting analyses](Appendices.md) · [Supplementary evidence](SUPPLEMENT.md) · [Prior work and scope](scope/README.md) · [Paper revision history](https://github.com/yuanrui3/rain-and-salt-research/commits/main/PAPER.md) · [Data and provenance](DATA.md) · [Study protocol](PROTOCOL.md) · [File checksums](SHA256SUMS)
 
 **[Short paper · When a steadier ice prediction yields less stable shading](article/ShortPaper.md)** follows the effect of weather order from a pond simulation to roughness and surface normals. It includes the failed comparison with the physical solver and the sensitivity to training folds.
 

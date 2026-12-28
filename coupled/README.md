@@ -2,7 +2,7 @@
 
 **The end-to-end comparison missed its goal.** The material network approximated the synthetic target well. It faithfully preserved some implausible frost that came from the weather predictor. Keep the physical solver as the default research baseline and retain the engine’s authority over where a material can appear.
 
-[Frozen plan](Plan.md) · [all 36 comparisons](results.txt) · [release diagnostic](melt.txt) · [Independent scoring check](CoupledAudit.md)
+[Frozen plan](Plan.md) · [all 36 comparisons](results.txt) · [release diagnostic](melt.txt) · [Independent scoring check](CoupledAudit.md) · [Which choices change the action result?](CoupledAuditGuide.md)
 
 Each split has 128 nights in both orders. After the two alternative three-minute decisions, the predicted intensities control the same synthetic ice material at the same surface points. All errors use two-second simulated intensity and the analytic material as reference. Order error is the mean absolute error of a signed roughness difference between weather orders. Action error uses the difference between idling and parking. Smaller values are better.
 

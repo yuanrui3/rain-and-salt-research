@@ -1,0 +1,13 @@
+method thickness_mm rough normal
+coarse 3.602875417723e-04 3.072829390570e-04 7.629414560484e-05
+main 1.620827194256e-03 4.303681965618e-04 8.787444208376e-05
+both 1.619700622506e-03 4.149951468185e-04 8.837330552589e-05
+higher_minus_lower -1.126571750706e-06 -1.537304974338e-05 4.988634421248e-07
+step 10 changed_coverage_gate_frost 2 2 0
+step 10 changed_preference 1 0 0
+step 10 loose_min exact_min exact_max loose_max -8.707129602502e-05 -1.126571750706e-06 1.284038259587e-06 8.481815252360e-05
+step 2 changed_coverage_gate_frost 1 1 0
+step 2 changed_preference 0 0 0
+step 2 loose_min exact_min exact_max loose_max -1.832088269014e-05 -1.126571752033e-06 -6.489660640056e-07 1.606773918873e-05
+outside_discrete_span_binary64 79
+outside_by_over_1e-9 52

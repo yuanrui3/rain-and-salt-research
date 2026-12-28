@@ -1,0 +1,9 @@
+sweep channel joint_count
+assignments byte ('LHH', 18) ('LLL', 14)
+assignments continuous ('LHH', 22) ('LLH', 2) ('LLL', 8)
+draws byte ('LHH', 32) ('LHL', 3) ('LLH', 1) ('LLL', 28)
+draws error ('H', 4) ('L', 60)
+draws byte LHH by partition 6 8 9 9
+ice10_mm physical final all 0.000433983764 0.003644797905 0.036862056675 lower tied higher 3 10 43
+action neural low high analytic test -0.0084497 -0.0185411 0.0015632 -0.008273697946
+action neural low high analytic longer 0.0072040 -0.0029681 0.0173783 0.007293529918

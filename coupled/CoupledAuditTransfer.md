@@ -14,3 +14,5 @@ We measured the absolute error in idle minus parked roughness at each registered
 Bounds are rounded toward zero to six decimals. For each night and surface, let D be the difference under analytic shading. Changing a predicted contrast by δ can change its absolute error by at most |δ|. Sum these magnitudes for both predictors and average over points and orders to obtain B. The neural difference lies between D−B and D+B. On longer nights, taking the smallest D−B across surfaces before averaging over nights gives 0.005471933271. The corresponding maximum of D+B on ordinary nights gives −0.006181636026.
 
 Individual rankings can still change. Switching shaders flipped 3 of 512 ordinary night and surface combinations and 0 of 512 longer combinations, with no ties. These combinations reuse nights. The bounds condition on the measured shader differences and the fixed synthetic inputs. They do not establish performance on new nights or identify the mechanism behind the state error.
+
+[Uniform and mixed numerical references](CoupledAuditSwitch.md)

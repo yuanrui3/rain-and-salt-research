@@ -1,0 +1,15 @@
+8 seconds signed mm all 0.046380090 shared 149
+10 seconds signed mm all 0.046380090 shared 110
+channel restriction min_up max_up min_down max_down
+mm identity 0 0 0 0
+mm step 0 8 0 8
+mm step+mm 0 0 0 0
+mm free 0 41 0 41
+roughness identity 0 0 41 41
+roughness step 0 25 20 41
+roughness step+mm 0 21 20 41
+roughness free 0 41 7 41
+normal identity 22 22 19 19
+normal step 15 34 11 29
+normal step+mm 15 30 11 26
+normal free 3 41 2 41

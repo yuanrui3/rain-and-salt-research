@@ -19,3 +19,5 @@ The signed physical contrast over all 221 anchors stayed at 0.046380 mm. The nor
 After complete clearing there is no common film. Both later comparisons with an empty endpoint retain the physical state result and withhold the material decomposition. The same rule applies to disjoint sets. Missing or nonfinite values on an eligible point invalidate the decomposition instead of changing its denominator.
 
 Run `python -B support/compare.py` from the package root using NumPy. The script checks the archived means, fixed event replays, alternative stratum calculation, reversal and missing-data controls. This descriptive analysis reuses an open synthetic example with known earlier means. It supplies no estimate of the size or frequency of the effect in a game or in photographs.
+
+[How a one-step registration error can reverse the count](JoinBounds.md) · [Single swaps](JoinSensitivity.md)

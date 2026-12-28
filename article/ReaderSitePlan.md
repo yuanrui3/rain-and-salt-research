@@ -1,0 +1,7 @@
+# Which 56 sites?
+
+Retrospective reading check on public reports. The 10-second stamp-omission comparison and the 12-second order comparison both report 56 jointly wet sites. The earlier reader note uses 56 for the 12-second omission effect as well. The counts and the likely overlap of 19 are already known. This check makes the definitions explicit. It supplies no new experimental evidence.
+
+Use only the archived counts in contact/results.txt, footprint/foot-boundary.txt, article/reader-action.txt and the geometry and units in contact/reference.py and footprint/replay.py. Derive exact spatial sets with horizontal strip widths. Cross-check their intersection, union, symmetric difference and the count of changed order sites admitted by each mask. Include 10 and 12 seconds and distinguish a shared-film mask from an action effect. Calculate the signed order contrast in millimetres at 12 seconds from the grid. If a set is empty, its conditional average is unavailable.
+
+Check that matching cardinality alone cannot license an exchange of sets. Give a compact rule for matching reference provenance before aggregating independent records. Use the intervention, branch pair, assessment time and units, site identity, and eligibility predicate. Reject a mismatched key even when its actual members coincide. This does not establish real contact, natural recovery, appearance in a view, or a failure of the archived readers.

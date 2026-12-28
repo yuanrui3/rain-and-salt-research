@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="476" viewBox="0 0 960 476" role="img" aria-labelledby="title desc">
+<title id="title">The reference material changes the score for an unchanged forecast</title>
+<desc id="desc">Each row fixes a forecast. Bars compare its shading normal contrast error under analytic and neural targets. Changing the target leaves thickness error unchanged.</desc>
+<rect width="960" height="476" fill="#faf9f4"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172f35">
+<text x="30" y="36" font-size="26" font-weight="700" text-anchor="start" fill="#172f35">One forecast per row, two ways to score it</text>
+<text x="30" y="63" font-size="16" font-weight="400" text-anchor="start" fill="#172f35">Continuous reference dynamics   /   164 synthetic storm pairs   /   Lower error is better</text>
+<rect x="30" y="85" width="18" height="12" fill="#006b69"/>
+<text x="56" y="97" font-size="15" font-weight="700" text-anchor="start" fill="#172f35">Analytic target</text>
+<rect x="213" y="85" width="18" height="12" fill="#a24927"/>
+<text x="239" y="97" font-size="15" font-weight="700" text-anchor="start" fill="#172f35">Neural target</text>
+<text x="30" y="141" font-size="16" font-weight="700" text-anchor="start" fill="#172f35">Forecast inputs</text>
+<text x="321" y="141" font-size="16" font-weight="700" text-anchor="middle" fill="#172f35">Thickness (µm)</text>
+<text x="455" y="141" font-size="16" font-weight="700" text-anchor="start" fill="#172f35">Normal contrast error (×10⁶)</text>
+<path d="M455 165 V402" stroke="#ced9d5"/>
+<text x="455" y="160" font-size="13" font-weight="400" text-anchor="middle" fill="#405955">0</text>
+<path d="M560 165 V402" stroke="#ced9d5"/>
+<text x="560" y="160" font-size="13" font-weight="400" text-anchor="middle" fill="#405955">20</text>
+<path d="M665 165 V402" stroke="#ced9d5"/>
+<text x="665" y="160" font-size="13" font-weight="400" text-anchor="middle" fill="#405955">40</text>
+<path d="M770 165 V402" stroke="#ced9d5"/>
+<text x="770" y="160" font-size="13" font-weight="400" text-anchor="middle" fill="#405955">60</text>
+<path d="M875 165 V402" stroke="#ced9d5"/>
+<text x="875" y="160" font-size="13" font-weight="400" text-anchor="middle" fill="#405955">80</text>
+<text x="30" y="197" font-size="17" font-weight="700" text-anchor="start" fill="#172f35">10 s prefix</text>
+<text x="30" y="220" font-size="15" font-weight="400" text-anchor="start" fill="#405955">10 s coverage</text>
+<text x="321" y="208" font-size="18" font-weight="700" text-anchor="middle" fill="#172f35">0.360288</text>
+<rect id="bar-0-0" x="455" y="179" width="400.54426" height="16" fill="#006b69"/>
+<text x="864" y="193" font-size="15" font-weight="700" text-anchor="start" fill="#006b69">76.29</text>
+<rect id="bar-0-1" x="455" y="203" width="192.35606" height="16" fill="#a24927"/>
+<text x="655" y="217" font-size="15" font-weight="700" text-anchor="start" fill="#a24927">36.64</text>
+<path d="M30 239 H930" stroke="#ced9d5"/>
+<text x="30" y="277" font-size="17" font-weight="700" text-anchor="start" fill="#172f35">Continuous prefix</text>
+<text x="30" y="300" font-size="15" font-weight="400" text-anchor="start" fill="#405955">10 s coverage</text>
+<text x="321" y="288" font-size="18" font-weight="700" text-anchor="middle" fill="#172f35">0.322292</text>
+<rect id="bar-1-0" x="455" y="259" width="390.83758" height="16" fill="#006b69"/>
+<text x="854" y="273" font-size="15" font-weight="700" text-anchor="start" fill="#006b69">74.45</text>
+<rect id="bar-1-1" x="455" y="283" width="189.29604" height="16" fill="#a24927"/>
+<text x="652" y="297" font-size="15" font-weight="700" text-anchor="start" fill="#a24927">36.06</text>
+<path d="M30 319 H930" stroke="#ced9d5"/>
+<text x="30" y="357" font-size="17" font-weight="700" text-anchor="start" fill="#172f35">Continuous prefix</text>
+<text x="30" y="380" font-size="15" font-weight="400" text-anchor="start" fill="#405955">Continuous coverage</text>
+<text x="321" y="368" font-size="18" font-weight="700" text-anchor="middle" fill="#172f35">0.322292</text>
+<rect id="bar-2-0" x="455" y="339" width="390.15709" height="16" fill="#006b69"/>
+<text x="853" y="353" font-size="15" font-weight="700" text-anchor="start" fill="#006b69">74.32</text>
+<rect id="bar-2-1" x="455" y="363" width="188.01616" height="16" fill="#a24927"/>
+<text x="651" y="377" font-size="15" font-weight="700" text-anchor="start" fill="#a24927">35.81</text>
+<path d="M30 399 H930" stroke="#ced9d5"/>
+<text x="30" y="439" font-size="16" font-weight="700" text-anchor="start" fill="#172f35">The neural target evaluates the same material function as the forecast.</text>
+<text x="30" y="462" font-size="15" font-weight="400" text-anchor="start" fill="#172f35">Each row uses identical predicted frost and coverage in both bars. The scoring target alone changes.</text>
+</g>
+</svg>

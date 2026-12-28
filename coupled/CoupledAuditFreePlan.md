@@ -1,0 +1,5 @@
+# Is balance required for the implication?
+
+The [equal-count proof](CoupledAuditNesting.md) leaves this open. Keep the 128 ordinary nights and ten-second reference and use one shared surface per night, including both methods, actions, orders and all registered points. Allow any counts. Let A and N be the analytic and neural action MAE differences, streaming minus coarse. Test whether N > 0 implies A > 0. Reuse the same binary64 costs.
+
+For nonnegative λ, sum each night's minimum of Aᵢⱼ − λNᵢⱼ and divide by 128. Maximize this bound on [0,2] by checking all within-night intersections and endpoints with exact arithmetic. A positive value exceeding (1+λ) times 10⁻¹² proves the implication. Verify by a second calculation using the extreme N values among the minimizing choices per row and replay the extreme assignments with original shader functions. If the bound fails report inconclusive unless an actual maximizing-bound assignment witnesses N positive and A nonpositive. Do not infer a discrete reversal from a fractional solution. The balanced converse witness remains admissible. Retrospective fixed synthetic inputs only.

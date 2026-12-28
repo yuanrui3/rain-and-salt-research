@@ -1,0 +1,5 @@
+training combinations rows 96 24576
+evaluation combinations unique_uv rows_per_method 16 16384 65536
+shared_uv 0 shared_phase 0 shared_level 0 interpolated 4
+network_parameters 915 checked_scores 75
+neural 0.0492933 0.0007067 0.0011977

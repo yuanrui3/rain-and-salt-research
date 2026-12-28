@@ -28,6 +28,8 @@ No changes tied within the specified tolerance. Shares describe squared variatio
 
 The cells reuse weather histories and training data. These counts give no probability for new weather or a different neural material. Continuous frost still shows reversals. Quantization alone cannot explain all the sensitivity.
 
+How often did the same comparison survive both choices of precision? In [a retrospective count](PairedDirection.md), 10 of the 64 comparisons showed higher roughness and normal drift at both precisions. Four kept that result after every single-pair omission from scoring. Twenty showed lower drift in both channels at both precisions and eleven kept that result after every omission. We held the fitted predictions fixed.
+
 ## Reproduction
 
 Run `python -B feature_draw.py` in this directory and compare stdout to `feature-draw.txt`. Run `python -B test_feature_draw.py` to check the archived numbers independently. The latter uses decimal pair differences and rectangular second differences to recover the three shares from the rounded grid.
