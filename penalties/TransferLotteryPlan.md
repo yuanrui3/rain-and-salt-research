@@ -1,0 +1,5 @@
+# Do overlapping envelopes imply the schedules can tie?
+
+Observed the earliest choices, extrema and mean omitted hits. The envelope comparison does not establish attainable totals between extrema. Keep the 13 grouped omissions and 34 ambiguous classes, full minute grid and the five budgets. Treat the tie breaker as an explicit finite randomization, uniform among training-optimal schedules and independent across folds and between the contiguous and free policies. The observations themselves are fixed.
+
+Count schedules at each omitted hit total for each policy and fold, convolve across folds and compare the two totals. Publish attainable sets, exact counts of window wins, ties and losses, and which totals are attainable under both policies. Check against the earlier fractions and extrema, by independent generating-polynomial evaluation and exhaustive small inputs. Distinguish strict reversals from equality and preserve impossible totals. This is a conditional arithmetic diagnostic, without uncertainty claims about other storms or a recommendation to randomize visits.

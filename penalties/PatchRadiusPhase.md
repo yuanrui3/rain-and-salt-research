@@ -1,0 +1,7 @@
+# Changing the target phase kept the one-level bound
+
+The [unchanged identity test](PatchRadius.md) used phase 100 for both materials. We kept the original phase-100 identity and switched the other material to phase 0, 142 or 251. In every case the worst class diameter was one byte level. Choosing the lowest-rime member of the old class kept every target component within one level. This held for normal-only, roughness-only and joint identities in both directions on the 26 swept families.
+
+The decoder knows the target phase. It predicts what that material would return for the original state. It does not try to match the old material's appearance. The test differs from [transferring approximate roughness representatives](PatchPhase.md), where the starting identity may already merge unequal roughness sequences. The present test requires an exact old identity for the requested channels.
+
+[Plan](PatchRadiusPhasePlan.md) · [Calculation](patch_radius_phase.py) · [Independent scalar scan](test_patch_radius_phase.py) · [Results](patch-radius-phase.txt). Each row lists target phase, old material, channel set, old class count, worst diameter, optimal integer radius, largest first-member error, the two counts of classes above one level, and number of affected families. The control at phase 100 reproduces the previous sweep. The scalar scan checks each changed target code within the old class without assuming monotonic target components. These four phases give no guarantee for arbitrary new materials or forecasts.

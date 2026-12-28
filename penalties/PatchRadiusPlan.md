@@ -1,0 +1,5 @@
+# What can an unchanged identity recover without a suffix?
+
+The exact suffix counts and two single-byte examples are known. Keep the same 26 families, phase 100, original grid and endpoint sweep, both transfer directions and same-channel roughness, normal and joint queries. The old identity is supplied with a free dictionary. The encoder has discarded all other information about the initial state within this family. No suffix, fitting or new storm data.
+
+For every old class calculate target byte diameter in the maximum norm over time, site and requested components. Compare optimal independent integer predictions (half the diameter rounded up) with restarting from the lowest-rime member. Report histogram of diameters over old classes, worst errors and counts exceeding one level for both decoders. Do not assume a radius-one result from the known single-step bound. Verify totals and nonzero counts against PatchSuffix, and cross-check by scalar component reconstruction over class endpoints after checking monotonicity. Include a constructed multi-level case where the first member loses. This does not test perceptibility or future queries beyond this dictionary.

@@ -1,0 +1,13 @@
+sample channel old radius first over1_radius over1_first diameter_counts
+grid rough reference 1 1 0 0 0=41215 1=14
+grid normal reference 1 1 0 0 0=10870 1=5679
+grid joint reference 1 1 0 0 0=41242 1=14
+grid rough neural 1 1 0 0 0=41227 1=8
+grid normal neural 1 1 0 0 0=13496 1=5030
+grid joint neural 1 1 0 0 0=41254 1=8
+sweep rough reference 1 1 0 0 0=47567 1=23
+sweep normal reference 1 1 0 0 0=11028 1=6405
+sweep joint reference 1 1 0 0 0=47605 1=23
+sweep rough neural 1 1 0 0 0=47591 1=11
+sweep normal neural 1 1 0 0 0=13961 1=5718
+sweep joint neural 1 1 0 0 0=47629 1=11

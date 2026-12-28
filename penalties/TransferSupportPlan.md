@@ -1,0 +1,5 @@
+# Separate the time window from directional order
+
+The three packet results are known. As a diagnostic, check all 34 ambiguous swept classes for a single changed minute. For each such minute, count lamps with at least one site above 1e-10 absolute separation. Keep any exception and do not generalize the single-minute formula to exceptions. Record the changed minute range, the omitted centre cases and the maximum common starts per direction.
+
+Add two controls with the same number of scalar queries. Repeat one overhead reading at every minute of the 33-minute window and repeat it 33 times at the centre only. Neither control models sensor noise. Use all 152 valid starts. Compare support with both sweeps and the original simultaneous query. Under a single changed minute and full directional support derive the predicted count for each row from the minute alone. Cross-check by explicit sampling. This tests the source of the observed schedule effect without changing the registered forecast or collecting new data.

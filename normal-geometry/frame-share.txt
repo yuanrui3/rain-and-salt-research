@@ -1,0 +1,18 @@
+direct byte +++++ +++++
+direct continuous ----- +++++
+share upper 91799937798 91799937851
+share E 95599711464 95599711517
+share C 95890156637 95890156690
+share A 95897285158 95897285211
+share lower 99409430947 99409431000
+inside E C 95744934077 +--+- +--+-
+inside C A 95893720924 ++-+- ++-+-
+rotation byte +++++ +++++
+rotation continuous ----- +++++
+share upper 91799937798 91799937851
+share E 95599711464 95599711517
+share C 95890156637 95890156690
+share A 95897285158 95897285211
+share lower 99409430947 99409431000
+inside E C 95744934077 +--+- +--+-
+inside C A 95893720924 ++-+- ++-+-

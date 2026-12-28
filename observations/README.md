@@ -56,3 +56,5 @@ At one millisecond the coarse update itself moved heat by only 0.000000072 mm eq
 ## Reproduce
 
 From the repository root run `python -B observations/study.py` and `python -B observations/verify.py`. The [plan](Plan.md) fixes the comparisons. The [report](results.txt) includes both references, counts, branch errors and maxima. The [study](study.py) checks 28 endpoints with a separate scalar solver. The [audit](verify.py) groups by duration and recomputes 43 rows using the same fit and physics. The data are training examples. We measured no player actions, real water, rendered frames or held-out performance.
+
+[How can the same predictions change rank when the lighting measurements move in time?](CrossFittedClock.md)

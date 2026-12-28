@@ -1,0 +1,5 @@
+# When can pooling hide an incorrect transport bound?
+
+The existing sign check already exhibits a failing site and verifies the full RMS reduction. This diagnostic freezes a different question. For equal half-opening a on one meridian, rotate the midpoint by b with all normals still upward. Mix ordinary and reversed late order at fixed geometry. Deliberately replace the absolute alignment allowance in the upper bound by the signed squared-distance correction. Compare this incorrect value to the measured arc at each site and after pooling. Leave the published certificate and all storm scores unchanged.
+
+Derive the exact local condition and the threshold fraction of reversed sites for aggregate failure. Use half-openings with sine 1/2 and 3/5 and a midpoint rotation with cosine 4/5. Check all reversed counts from 0 to 16 out of 16 with both transport implementations, repeated over 164 constructed pairs. Verify the correct interval endpoints even when the incorrect interval encloses the data. Report both a hidden and an exposed fault if present. Check the threshold with independent high-precision arithmetic. No fit or new measured data.

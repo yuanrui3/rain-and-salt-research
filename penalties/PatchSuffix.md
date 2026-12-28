@@ -2,7 +2,7 @@
 
 The [paired label](PatchRefinement.md) fits in the width of either original joint label if the encoder may reassign identities. Suppose the original label must stay unchanged. How much information should we save alongside it while the starting state is still known?
 
-On the phase-100 sweep, **23 of 47,628 reference joint labels** each corresponded to two neural sequences. The other 47,605 each gave a unique answer. In reverse, 11 of 47,640 neural labels each corresponded to two reference sequences and the remaining 47,629 each gave a unique answer. A one-bit suffix is necessary and sufficient in the worst case. If length can depend on the old label, the decoder already knows which classes need the bit. An old save containing only an ambiguous label cannot supply that bit after the fact.
+On the phase-100 sweep, **23 of 47,628 reference joint labels** each corresponded to two neural sequences. The other 47,605 each gave a unique answer. In reverse, 11 of 47,640 neural labels each corresponded to two reference sequences and the remaining 47,629 each gave a unique answer. A one-bit suffix is necessary and sufficient in the worst case. If length can depend on the old label, the decoder already knows which classes need the bit. An old save containing only an ambiguous label cannot supply that bit after the fact. Allowing [one level of target error](PatchRadius.md) removed the need for extra bits on these queries.
 
 | Original label | Split classes on grid | Split classes on sweep | Most alternatives on sweep | Worst suffix bits on sweep |
 |---|---:|---:|---:|---:|
