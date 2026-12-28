@@ -21,3 +21,5 @@ Each explanation uses one of five observation times for all lamps. For the two h
 For each type of metadata, connect two labels if a pair with those labels can match. A self-loop makes the metadata insufficient. Otherwise a color shared only by nonadjacent vertices identifies a valid group. The assignments in the [report](rank-band.txt) meet the lower bound from a clique in every case. Time labels follow 15, 85, 120, 155 and 225 seconds. Schedule labels refer to one step, four steps and continuous replay. Joint labels list schedules within time. Equality masks use the [pointwise convention](RankCause.md).
 
 The [plan](RankBandPlan.md) and [calculation](rank_band.py) concern full panels. The time bit does not by itself establish that a short record will work. The check excludes times between the five readings, independently drifting gains and uninspected surfaces.
+
+[How many raw bytes does the label save?](RankBit.md) The answer depends on [which schedule it identifies](RankGroup.md).

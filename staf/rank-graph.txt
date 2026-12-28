@@ -1,0 +1,9 @@
+diagonal 15360 constraints 79 minimum 7 0 3 4 6 22 41 61
+bytes 7 matches 1396 edges 50 components 1 labels 1
+edges 0-1 0-2 0-4 0-5 0-7 0-8 0-10 0-11 0-13 0-14 1-3 1-6 1-9 1-12 2-3 2-6 2-9 2-12 3-4 3-5 3-7 3-8 3-10 3-11 3-13 3-14 4-6 4-9 4-12 5-6 5-9 5-12 6-7 6-8 6-10 6-11 6-13 6-14 7-9 7-12 8-9 8-12 9-10 9-11 9-13 9-14 10-12 11-12 12-13 12-14
+class_size_0_to_7 0 0 0 0 0 1 0 0
+bytes 64 matches 4 edges 1 components 14 labels 8192
+edges 2-12
+class_size_0_to_7 0 2 26 156 572 1430 2574 3432
+substitution 3 bits 59 padded 8
+erasure 2 bits 58 padded 8

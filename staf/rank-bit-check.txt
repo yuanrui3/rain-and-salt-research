@@ -1,0 +1,5 @@
+time_bit verified_constraints 67 screened_in 46 rejected_size 11
+schedule_bit verified_constraints 57 screened_in 0 rejected_size 8
+both verified_constraints 86 screened_in 4 rejected_size 7
+time verified_constraints 90 screened_in 20 rejected_size 10
+schedule verified_constraints 82 screened_in 6 rejected_size 6

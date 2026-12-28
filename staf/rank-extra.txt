@@ -1,0 +1,6 @@
+colors 3 0 1 2 0 1 2 0 1 1 0 1 1 0 1 1 clique 0 2 13 bits 58 padded 8
+odd_lengths 1:9 3:49
+base 2 3 4 22 32 41 61 count 2 extras 42 43
+base 2 3 4 32 41 48 61 count 1 extras 43
+base 2 3 15 22 32 41 61 count 1 extras 42
+distinct 4 first 2 3 4 22 32 41 42 61

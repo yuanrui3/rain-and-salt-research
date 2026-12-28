@@ -1,0 +1,27 @@
+method seconds thickness frost closed open
+coarse 15 6 6 6 0
+coarse 85 6 6 6 0
+coarse 120 6 6 6 0
+coarse 155 6 6 6 0
+coarse 225 6 6 6 0
+learned 15 210 210 25 185
+learned 85 210 210 25 185
+learned 120 210 210 25 185
+learned 155 210 210 25 185
+learned 225 209 209 24 185
+mode metric rms pairs
+raw fixed 0.000116001843 98
+raw average 0.000116001947 98
+raw timing 0.000000034576 82
+raw fixed_raw 0.000000000000 0
+raw average_raw 0.000000034576 82
+byte fixed 0.000553415898 26
+byte average 0.000423943494 53
+byte timing 0.000677340512 53
+byte fixed_raw 0.000541943481 98
+byte average_raw 0.000388644857 98
+blend fixed 0.000116010279 98
+blend average 0.000115973785 98
+blend timing 0.000000843954 82
+blend fixed_raw 0.000000879323 89
+blend average_raw 0.000000626433 90

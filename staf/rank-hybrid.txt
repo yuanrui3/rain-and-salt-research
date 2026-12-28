@@ -1,0 +1,30 @@
+source 0 normal 0 roughness 1
+nominal 0 0 0 0 0
+unit 0 0 0 0 0
+known 70 70 1 14 1
+unknown 76 76 1 16 1
+uncovered 13 overlap 0 either 89
+survivors 76 76 76 76 76 76 76 76 76 76 0 76 76 76 76 76
+drop 76 surfaces 10
+tie 0 0 222 0 1477180677777522688/1476113499671268787 999/1000 61 61 62 61 62 62 62
+source 0 normal 1 roughness 0
+nominal 0 0 0 0 0
+unit 0 0 0 0 0
+known 0 0 0 0 0
+unknown 0 0 0 0 0
+uncovered 15 overlap 0 either 15
+source 1 normal 0 roughness 1
+nominal 0 0 0 0 0
+unit 0 0 0 0 0
+known 70 70 1 14 1
+unknown 80 80 1 16 1
+uncovered 9 overlap 1 either 88
+survivors 80 80 80 80 80 80 80 80 80 80 0 80 80 80 80 80
+drop 80 surfaces 10
+tie 0 0 222 0 14771806777775226880/14764486695907699641 999/1000 61 61 62 61 62 62 62
+source 1 normal 1 roughness 0
+nominal 0 0 0 0 0
+unit 0 0 0 0 0
+known 0 0 0 0 0
+unknown 0 0 0 0 0
+uncovered 18 overlap 0 either 18

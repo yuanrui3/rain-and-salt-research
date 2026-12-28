@@ -1,0 +1,9 @@
+# Can the schedule give away weather order?
+
+Use the existing synthetic bank and seven positions 2, 3, 4, 22, 32, 41 and 61. Distinguish (a) exact gain supplied to the observer from (b) an unknown gain fixed for one observation within [0.999,1.001]. Keep 1% independent linear errors. No fresh surfaces. Previous pair counts are known. Before scoring single candidates freeze the following checks.
+
+Reconstruct all 960 candidate records directly from named histories, times, solver schedules, surfaces and material sources. Use the acquisition states, scalar reference for the frost values and direct material evaluation. Compare all raw interval endpoints to the indexed bank. Check both histories have the same multiplicities for every full metadata tuple. Count the best number of guaranteed correct candidates using metadata alone. Include a deliberately leaked label and a corrupted schedule assignment as negative controls.
+
+For each gain condition compare no context, the one-step flag, exact schedule, and exact time. Connect two opposing candidates if their sets of supplied observations intersect, including all metadata available to that decoder. A candidate is guaranteed only if classified correctly at every allowed reading, error and gain. Report edges, number of incident candidates on each side, and the maximum number of candidates that one deterministic rule can guarantee simultaneously. No abstentions and equal weight per candidate. Certify losses with a matching and verify a vertex cover of equal size. Independently check each edge by gain-cell inversion and direct construction. Test a star, a matching of equal edge count and a graph with no ambiguity.
+
+Do not treat guaranteed counts as accuracy on a random observation. The schedule is preassigned here. Inspect potential leakage under history-dependent schedule selection separately from the actual experiment. No claims about held-out scenes or a deployable decoder.

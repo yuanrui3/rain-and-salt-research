@@ -1,0 +1,4 @@
+designs 58 bipartite 3 nonbipartite 55 partitions 1
+partitions_per_design 0:55 1:3
+ones 1,2,4,5,7,8,10,11,13,14 smaller 5 designs 3 first 2 3 4 22 32 41 61
+assignments_by_smaller_size 0 0 0 0 0 3 0 0

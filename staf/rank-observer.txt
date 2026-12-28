@@ -1,0 +1,10 @@
+metadata_only 480 leak 960 forced_one_step_BA 800
+gain label edges AB_incident BA_incident loss guaranteed
+known none 1396 69 108 51 909
+known flag 0 0 0 0 960
+known schedule 0 0 0 0 960
+known time 268 69 52 45 915
+unknown none 1562 69 115 51 909
+unknown flag 10 5 2 2 958
+unknown schedule 0 0 0 0 960
+unknown time 302 69 61 49 911

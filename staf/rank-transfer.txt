@@ -1,0 +1,13 @@
+source bank scope guaranteed nominal first_failure
+0 matched same 480 480 none
+0 both same 480 480 none
+0 other same 440 480 0 82 61 61 61 62 61 61 61
+0 matched all 480 480 none
+0 both all 480 480 none
+0 other all 461 480 1 6 64 63 61 61 63 61 62
+1 matched same 480 480 none
+1 both same 480 480 none
+1 other same 426 480 0 13 61 61 61 61 61 62 61
+1 matched all 480 480 none
+1 both all 480 480 none
+1 other all 459 480 0 415 61 61 60 60 61 61 60

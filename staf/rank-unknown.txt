@@ -1,0 +1,9 @@
+bytes 7 screen 1562
+all shared 1396 unknown 1562 first 2 0 45035996273704960000/45071927648965327209 999/1000
+context shared 0 unknown 0 first none
+flag shared 0 unknown 10 first 58 441 45035996273704960000/45005752504427913123 999/1000
+bytes 64 screen 37
+all shared 4 unknown 37 first 46 139 1801439850948198400/1800047128969383363 999/1000
+context shared 0 unknown 0 first none
+flag shared 0 unknown 0 first none
+designs 58 context 42 binary 0 flag 0
