@@ -23,3 +23,5 @@ A separate descending calculation starts from the highest gains. It reduces each
 The [implementation](ring_ratio.py) compares both passes with exhaustive code enumeration on 750 small cases. An additional post-collection check forces one gain to reach at least 1.01 and the other to remain strictly below one. A ratio cap of 1.01 fails. Increasing it by 10⁻²⁰ succeeds. Closing the excluded edge incorrectly admits equality.
 
 The [plan](RingRatioPlan.md) follows inspection of the sufficient bound. These are feasibility counts under a specified synthetic error model. They give neither error rates nor requirements for real camera metadata.
+
+[Exact ambiguity boundaries](RingCut.md) distinguish how many pairs can match from when the first match becomes possible.

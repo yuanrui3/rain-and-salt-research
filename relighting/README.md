@@ -25,3 +25,5 @@ This constructed example uses a simple highlight function. Its width parameter i
 ## Reproduce
 
 From the repository root run `python -B relighting/study.py` and `python -B relighting/verify.py`. The [vector calculation](study.py) uses the [fixed design](Plan.md). The [scalar check](verify.py) expands the formulas at 55-digit precision and checks all 105 quantities in both the computed and archived rows to absolute tolerance 1e−12.
+
+[Pooling registered sites](LightWeights.md) can reverse both error rankings even with identical predictions.

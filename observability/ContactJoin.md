@@ -34,3 +34,5 @@ In a separate occlusion control, losing sight of the site in one branch made the
 Run `python -B observability/test_contact_join.py`. The [output](contact_join.txt) lists the assignment counts followed by each fault and the acceptance flags in table order by column. The tests also check reordered inputs, both shader bindings, initial levels, integer clocks and zero film.
 
 A [separate check of applied commands](Dispatch.md) tests whether a press occurred on schedule even when total duration and endpoint state agree.
+
+[A synthetic camera check](ContactProjection.md) asks whether a projected feature shift could also be explained by an error in registration.

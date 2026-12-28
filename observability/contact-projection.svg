@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="535" viewBox="0 0 1080 535" role="img" aria-labelledby="name description">
+<title id="name">Which shifts rule out a flat surface?</title>
+<desc id="description">At half a metre both comparisons rule out the flat alternative. At one and a half metres, only the known projection does. At five metres neither does.</desc>
+<rect width="1080" height="535" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="46" fill="#183147" font-size="32" font-weight="700" text-anchor="start">Can registration explain the shift?</text>
+<text x="38.00" y="80" fill="#445e71" font-size="18" font-weight="400" text-anchor="start">Synthetic lowering of 209.903 µm   ·   Tracking error up to 1/16 pixel per reading   ·   Oblique view</text>
+<circle cx="46.00" cy="124" r="8" fill="#183147"/>
+<text x="66.00" y="130" fill="#183147" font-size="18" font-weight="700" text-anchor="start">Projected shift</text>
+<line x1="309.00" y1="109" x2="309.00" y2="139" stroke="#185f98" stroke-width="5"/>
+<text x="329.00" y="130" fill="#185f98" font-size="18" font-weight="700" text-anchor="start">Known camera limit</text>
+<line x1="665.00" y1="109" x2="665.00" y2="139" stroke="#9b4e13" stroke-width="5"/>
+<line x1="659.00" y1="109" x2="671.00" y2="109" stroke="#9b4e13" stroke-width="4"/>
+<text x="685.00" y="130" fill="#9b4e13" font-size="18" font-weight="700" text-anchor="start">Three-anchor limit</text>
+<line x1="155.00" y1="162" x2="155.00" y2="408" stroke="#d5e2ea" stroke-width="1"/>
+<text x="155.00" y="438" fill="#445e71" font-size="16" font-weight="400" text-anchor="middle">0.0</text>
+<line x1="315.00" y1="162" x2="315.00" y2="408" stroke="#d5e2ea" stroke-width="1"/>
+<text x="315.00" y="438" fill="#445e71" font-size="16" font-weight="400" text-anchor="middle">0.1</text>
+<line x1="475.00" y1="162" x2="475.00" y2="408" stroke="#d5e2ea" stroke-width="1"/>
+<text x="475.00" y="438" fill="#445e71" font-size="16" font-weight="400" text-anchor="middle">0.2</text>
+<line x1="635.00" y1="162" x2="635.00" y2="408" stroke="#d5e2ea" stroke-width="1"/>
+<text x="635.00" y="438" fill="#445e71" font-size="16" font-weight="400" text-anchor="middle">0.3</text>
+<line x1="795.00" y1="162" x2="795.00" y2="408" stroke="#d5e2ea" stroke-width="1"/>
+<text x="795.00" y="438" fill="#445e71" font-size="16" font-weight="400" text-anchor="middle">0.4</text>
+<line x1="955.00" y1="162" x2="955.00" y2="408" stroke="#d5e2ea" stroke-width="1"/>
+<text x="955.00" y="438" fill="#445e71" font-size="16" font-weight="400" text-anchor="middle">0.5</text>
+<text x="116.00" y="201" fill="#183147" font-size="20" font-weight="700" text-anchor="end">0.5 m</text>
+<line x1="155.00" y1="195" x2="955.00" y2="195" stroke="#c5d4df" stroke-width="2"/>
+<circle cx="928.53" cy="195" r="8" fill="#183147"/>
+<line x1="355.00" y1="180" x2="355.00" y2="210" stroke="#185f98" stroke-width="5"/>
+<line x1="710.00" y1="180" x2="710.00" y2="210" stroke="#9b4e13" stroke-width="5"/>
+<line x1="704.00" y1="180" x2="716.00" y2="180" stroke="#9b4e13" stroke-width="4"/>
+<text x="928.53" y="178" fill="#183147" font-size="17" font-weight="700" text-anchor="middle">0.483</text>
+<text x="116.00" y="289" fill="#183147" font-size="20" font-weight="700" text-anchor="end">1.5 m</text>
+<line x1="155.00" y1="283" x2="955.00" y2="283" stroke="#c5d4df" stroke-width="2"/>
+<circle cx="412.90" cy="283" r="8" fill="#183147"/>
+<line x1="355.00" y1="268" x2="355.00" y2="298" stroke="#185f98" stroke-width="5"/>
+<line x1="739.76" y1="268" x2="739.76" y2="298" stroke="#9b4e13" stroke-width="5"/>
+<line x1="733.76" y1="268" x2="745.76" y2="268" stroke="#9b4e13" stroke-width="4"/>
+<text x="412.90" y="266" fill="#183147" font-size="17" font-weight="700" text-anchor="middle">0.161</text>
+<text x="116.00" y="377" fill="#183147" font-size="20" font-weight="700" text-anchor="end">5 m</text>
+<line x1="155.00" y1="371" x2="955.00" y2="371" stroke="#c5d4df" stroke-width="2"/>
+<circle cx="232.38" cy="371" r="8" fill="#183147"/>
+<line x1="355.00" y1="356" x2="355.00" y2="386" stroke="#185f98" stroke-width="5"/>
+<line x1="751.82" y1="356" x2="751.82" y2="386" stroke="#9b4e13" stroke-width="5"/>
+<line x1="745.82" y1="356" x2="757.82" y2="356" stroke="#9b4e13" stroke-width="4"/>
+<text x="232.38" y="354" fill="#183147" font-size="17" font-weight="700" text-anchor="middle">0.048</text>
+<text x="555.00" y="472" fill="#183147" font-size="18" font-weight="700" text-anchor="middle">Horizontal position change in pixels</text>
+<text x="38.00" y="512" fill="#445e71" font-size="16" font-weight="400" text-anchor="start">A dot to the right of a limit rules out that flat alternative. Distance is measured along the viewing direction.</text>
+</g>
+</svg>

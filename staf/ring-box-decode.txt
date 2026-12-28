@@ -1,0 +1,20 @@
+lamps actual bank nominal_C_T_W worst_C_T_W all_correct_instances min union schedule combined
+4 R R 96 0 0 96 0 0 16 1 96 96 96
+4 R N 96 0 0 79 17 0 5 0 55 51 96
+4 N R 96 0 0 81 15 0 7 0 56 55 96
+4 N N 96 0 0 96 0 0 16 1 96 96 96
+witness 4 own then opposing 1 1 1 2 3 3
+witness 5 own then opposing 3 3 3 2 3 3
+max UV lamp reading nominal template bounds 5 4 201 204 204 201 206
+witness codes 62 62 61 62 202 61 61 61 61 202 61 62 61 62 202 61 61 61 60 202 60 61 61 61 202 61 60 61 61 201 60 61 61 61 202 61 60 61 61 201 60 62 61 61 201 62 61 62 61 202 61 61 61 61 202 61 61 62 61 202 61 61 61 61 202 61 61 61 62 202 61 61 61 61 202 60 61 60 61 201
+nominal codes 62 62 62 62 204 61 61 61 61 204 61 62 61 62 204 62 61 62 61 204 61 61 61 61 204 62 61 61 61 204 61 62 61 61 204 62 61 61 61 203 61 62 61 62 203 62 61 62 61 204 61 61 61 61 204 62 62 62 61 204 61 61 61 61 204 61 62 61 62 204 61 61 61 61 204 61 62 61 62 203
+changed original vertical 20 16
+lamps actual bank nominal_C_T_W worst_C_T_W all_correct_instances min union schedule combined
+5 R R 96 0 0 96 0 0 16 1 96 96 96
+point vertical only R R 26 56 14
+5 R N 96 0 0 72 24 0 2 0 42 38 96
+point vertical only R N 29 53 14
+5 N R 96 0 0 75 21 0 4 0 46 44 96
+point vertical only N R 27 56 13
+5 N N 96 0 0 96 0 0 16 1 96 96 96
+point vertical only N N 30 54 12

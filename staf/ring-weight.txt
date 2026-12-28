@@ -1,0 +1,51 @@
+group interval correct tie wrong
+RR [0,1/3] 89 7 0
+RR (1/3,1/2] 89 4 3
+RR (1/2,2/3) 89 0 7
+RR [2/3,2/3] 60 29 7
+RR (2/3,1) 61 15 20
+RR [1,1] 6 70 20
+check RR 0 89 7 0
+check RR 1/3 89 7 0
+check RR 1 6 70 20
+improves without errors RR False
+RN [0,1/3] 89 7 0
+RN (1/3,1/2] 89 4 3
+RN (1/2,2/3) 89 0 7
+RN [2/3,2/3] 55 34 7
+RN (2/3,1) 56 20 20
+RN [1,1] 6 70 20
+check RN 0 89 7 0
+check RN 1/3 89 7 0
+check RN 1 6 70 20
+improves without errors RN False
+NR [0,1/3] 89 7 0
+NR (1/3,1/2] 89 4 3
+NR (1/2,2/3) 89 0 7
+NR [2/3,2/3] 58 31 7
+NR (2/3,1) 60 17 19
+NR [1,1] 4 73 19
+check NR 0 89 7 0
+check NR 1/3 89 7 0
+check NR 1 4 73 19
+improves without errors NR False
+NN [0,1/3] 89 7 0
+NN (1/3,1/2] 89 4 3
+NN (1/2,2/3) 89 0 7
+NN [2/3,2/3] 57 32 7
+NN (2/3,1) 59 18 19
+NN [1,1] 5 72 19
+check NN 0 89 7 0
+check NN 1/3 89 7 0
+check NN 1 5 72 19
+improves without errors NN False
+all [0,1/3] 356 28 0
+all (1/3,1/2] 356 16 12
+all (1/2,2/3) 356 0 28
+all [2/3,2/3] 230 126 28
+all (2/3,1) 236 70 78
+all [1,1] 21 285 78
+check all 0 356 28 0
+check all 1/3 356 28 0
+check all 1 21 285 78
+improves without errors all False

@@ -1,0 +1,15 @@
+sites light method contrast_nested contrast_pool branch_nested branch_pool
+8 signal X 3/2 3/4 3/4 3/8
+8 signal Y 1/2 5/4 1/4 5/8
+8 null X 0 0 0 0
+8 null Y 0 0 0 0
+8 average X 3/4 3/8 3/8 3/16
+8 average Y 1/4 5/8 1/8 5/16
+total_variation 8 3/8
+13 signal X 3/2 6/13 3/4 3/13
+13 signal Y 1/2 20/13 1/4 10/13
+13 null X 0 0 0 0
+13 null Y 0 0 0 0
+13 average X 3/4 3/13 3/8 3/26
+13 average Y 1/4 10/13 1/8 5/13
+total_variation 13 27/52

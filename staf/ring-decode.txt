@@ -1,0 +1,17 @@
+lamps actual bank nominal_C_T_W worst_C_T_W all_correct_instances min first overlap_same overlap_either
+4 R R 96 0 0 89 7 0 9 0 3/1/0 0 0
+4 R N 96 0 0 89 7 0 9 0 3/1/0 0 0
+4 N R 96 0 0 89 7 0 9 0 3/1/0 0 0
+4 N N 96 0 0 89 7 0 9 0 3/1/0 0 0
+4 same_to_other R 89 0 0 0 7 0 0 0 0
+4 same_to_other N 89 0 0 0 7 0 0 0 0
+5 R R 96 0 0 6 70 20 0 -1 1/0/1 0 0
+5 R N 96 0 0 6 70 20 0 -1 1/1/0 0 0
+5 N R 96 0 0 4 73 19 0 -1 1/0/1 0 0
+5 N N 96 0 0 5 72 19 0 -1 1/1/0 0 0
+5 same_to_other R 6 0 0 0 67 3 0 3 17
+5 same_to_other N 4 1 0 0 69 3 0 3 16
+fifth R R 0 0 96
+fifth R N 0 0 96
+fifth N R 0 0 96
+fifth N N 0 0 96

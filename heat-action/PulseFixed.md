@@ -22,3 +22,5 @@ Measure length in units of 1/(2BK). Each cell has half-width B. If the chosen bo
 The displacement d never exceeds K. For B ≥ K the expected count is at most 351/(4K) times (1 + K²/B²). For K = 88 this guarantees a pass from B = 1,649 onward. Checking every count through that bound suffices.
 
 The [check](pulse_fixed.py) also computes the smaller area on either side of the diagonal in each message and clock rectangle without assuming a switch. The [plan](PulseFixedPlan.md) specifies the small grid and large examples for that test. This average under independent uniform timing gives no worst-case guarantee.
+
+[Clock offsets](PulseOffset.md) test the same save when the grid boundaries shift.

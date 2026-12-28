@@ -1,0 +1,12 @@
+R R all never 76 cost:count 1:14 2:2 7:1 9:2 10:1
+R R vertical never 82 cost:count 1:14
+R R first vertical 1 0 1 5 204 201 1 0 1 2 3 3 3 3 3 2 3 3
+R N all never 76 cost:count 1:14 2:2 7:1 9:2 10:1
+R N vertical never 82 cost:count 1:14
+R N first vertical 1 1 0 3 203 206 0 1 1 2 2 2 3 3 3 2 2 2
+N R all never 77 cost:count 1:13 2:2 7:1 9:3
+N R vertical never 83 cost:count 1:13
+N R first vertical 1 0 1 5 203 201 1 1 1 2 3 3 3 3 3 2 3 3
+N N all never 77 cost:count 1:12 2:3 7:1 9:3
+N N vertical never 84 cost:count 1:12
+N N first vertical 1 1 0 3 203 206 0 1 1 2 2 2 3 3 3 2 2 2

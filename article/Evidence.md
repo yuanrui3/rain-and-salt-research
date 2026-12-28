@@ -4,6 +4,8 @@ A pond freezes, a windshield clears and a wet footprint dries. Each experiment c
 
 [Follow one pond through a return visit](ReturnVisit.md) to see when a difference in stored heat reaches the coverage byte, the mask and finally the material.
 
+[What does the decoder get for free?](ReadingMetadata.md) The same surface and the same save can yield different answers when gain or clock information changes.
+
 ## 1. Does a steadier ice prediction give steadier shading?
 
 **It did not in the pond comparison.** Take the predicted thickness after a wet interval followed by a dry one and subtract the thickness after the opposite order. Move an intermediate update without changing the physical weather. The change in that difference is drift. A simulator that always forgets the order has zero drift, so we also measure accuracy against the same reference for both schedules.
@@ -106,6 +108,8 @@ In a [separate integer model](../contact/BudgetContrast.md), each tick adds one,
 | Difference after up to five more shared ticks | 525 | 10 |
 
 These are fixed-width costs for describing a sequence’s effect across all allowed queries. The [numerical contact pilot](../contact/PilotResults.md) tested a different question. Sustained clearance began at tick 1507. The smaller queue dropped its record at tick 2700. The model explicitly retained the indentation through tick 3999. The pilot measured neither a recovery rate nor the storage cost of a game.
+
+Would a second camera help? In a [synthetic example](../observability/Opposed.md) with two opposed views, a flat surface could mimic the projected indentation if the views were aligned separately. Requiring one translation for both views ruled out that explanation with 25 µm of vertical uncertainty. Allowing 50 µm brought it back. So did keeping the 25 µm limit and allowing each camera to turn inward or outward by up to 1.83 arcseconds in opposite directions.
 
 A reader who [knows both initial depths before saving](../contact/FixedPair.md) can use a smaller record. With 16 past ticks and up to five future ticks, starting depths 128 and 127 always give a difference of one. The same initial difference at depths 1 and 0 needs three bits to answer all the allowed questions. The worst case over all starts needs seven bits, excluding the shared starting depths and decoder.
 

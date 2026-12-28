@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+<title id="title">When can the weather order be recovered?</title>
+<desc id="desc">The same fourteen surfaces lose separation at the same gain thresholds under four or five lamps. With gains free, 566 candidate pairs can match under four lamps and 395 under five.</desc>
+<rect width="1100" height="560" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="46.00" fill="#142e45" font-size="29" font-weight="700" text-anchor="start">An extra lamp removes matches but leaves the first ambiguity</text>
+<text x="38.00" y="80.00" fill="#142e45" font-size="18" font-weight="400" text-anchor="start">16 synthetic surfaces   ·   36 opposing pairs per surface   ·   8-bit readings   ·   1% relative error allowance</text>
+<text x="38.00" y="139.00" fill="#142e45" font-size="22" font-weight="700" text-anchor="start">Surfaces with no ambiguous pair</text>
+<text x="38.00" y="169.00" fill="#245aa2" font-size="17" font-weight="400" text-anchor="start">The four- and five-lamp results coincide.</text>
+<line x1="86.00" y1="418.00" x2="576.00" y2="418.00" stroke="#dce5eb" stroke-width="1.5"/>
+<text x="71.00" y="423.00" fill="#142e45" font-size="16" font-weight="400" text-anchor="end">0</text>
+<line x1="86.00" y1="362.00" x2="576.00" y2="362.00" stroke="#dce5eb" stroke-width="1.5"/>
+<text x="71.00" y="367.00" fill="#142e45" font-size="16" font-weight="400" text-anchor="end">4</text>
+<line x1="86.00" y1="306.00" x2="576.00" y2="306.00" stroke="#dce5eb" stroke-width="1.5"/>
+<text x="71.00" y="311.00" fill="#142e45" font-size="16" font-weight="400" text-anchor="end">8</text>
+<line x1="86.00" y1="250.00" x2="576.00" y2="250.00" stroke="#dce5eb" stroke-width="1.5"/>
+<text x="71.00" y="255.00" fill="#142e45" font-size="16" font-weight="400" text-anchor="end">12</text>
+<line x1="86.00" y1="194.00" x2="576.00" y2="194.00" stroke="#dce5eb" stroke-width="1.5"/>
+<text x="71.00" y="199.00" fill="#142e45" font-size="16" font-weight="400" text-anchor="end">16</text>
+<text x="86.00" y="444.00" fill="#142e45" font-size="15" font-weight="400" text-anchor="middle">1.0000</text>
+<text x="208.50" y="444.00" fill="#142e45" font-size="15" font-weight="400" text-anchor="middle">1.0025</text>
+<text x="331.00" y="444.00" fill="#142e45" font-size="15" font-weight="400" text-anchor="middle">1.0050</text>
+<text x="453.50" y="444.00" fill="#142e45" font-size="15" font-weight="400" text-anchor="middle">1.0075</text>
+<text x="576.00" y="444.00" fill="#142e45" font-size="15" font-weight="400" text-anchor="middle">1.0100</text>
+<polyline stroke="#245aa2" stroke-width="3.5" fill="none" points="86.000,222.000 121.632,222.000 121.632,236.000 136.552,236.000 136.552,250.000 143.724,250.000 143.724,264.000 158.657,264.000 158.657,278.000 261.019,278.000 261.019,292.000 284.342,292.000 284.342,306.000 295.060,306.000 295.060,320.000 300.000,320.000 300.000,334.000 333.545,334.000 333.545,348.000 356.035,348.000 356.035,362.000 405.469,362.000 405.469,376.000 431.723,376.000 431.723,390.000 452.937,390.000 452.937,404.000 472.919,404.000 472.919,418.000 576.000,418.000"/>
+<text x="331.00" y="480.00" fill="#142e45" font-size="17" font-weight="700" text-anchor="middle">Largest allowed ratio of two gains</text>
+<line x1="613.00" y1="120.00" x2="613.00" y2="488.00" stroke="#dce5eb" stroke-width="1.5"/>
+<text x="650.00" y="139.00" fill="#142e45" font-size="22" font-weight="700" text-anchor="start">Ambiguous pairs out of 576</text>
+<text x="650.00" y="169.00" fill="#142e45" font-size="17" font-weight="400" text-anchor="start">Each gain can range from 0.95 to 1.05.</text>
+<text x="650.00" y="230.00" fill="#142e45" font-size="18" font-weight="700" text-anchor="start">Four lamps</text>
+<text x="1050.00" y="230.00" fill="#245aa2" font-size="20" font-weight="700" text-anchor="end">566</text>
+<rect x="650" y="243" width="400.000" height="37" fill="#dce5eb"/>
+<rect x="650" y="243" width="393.056" height="37" fill="#245aa2"/>
+<text x="650.00" y="340.00" fill="#142e45" font-size="18" font-weight="700" text-anchor="start">Five lamps</text>
+<text x="1050.00" y="340.00" fill="#07705a" font-size="20" font-weight="700" text-anchor="end">395</text>
+<rect x="650" y="353" width="400.000" height="37" fill="#dce5eb"/>
+<rect x="650" y="353" width="274.306" height="37" fill="#07705a"/>
+<text x="650.00" y="452.00" fill="#07705a" font-size="21" font-weight="700" text-anchor="start">171 fewer ambiguous pairs</text>
+<text x="38.00" y="529.00" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">The left panel shows the first loss of separation. At each drop the upper value applies at exact equality.</text>
+</g>
+</svg>

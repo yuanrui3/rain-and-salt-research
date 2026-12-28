@@ -1,0 +1,115 @@
+lamps group surface min_erasures min_corruptions first_AB first_BA
+4 reading 0 11 6 2 0
+4 reading 1 13 7 2 0
+4 reading 2 9 5 2 0
+4 reading 3 5 3 2 0
+4 reading 4 9 5 4 0
+4 reading 5 9 5 2 0
+4 reading 6 10 5 2 0
+4 reading 7 4 2 4 0
+4 reading 8 3 2 2 0
+4 reading 9 3 2 2 0
+4 reading 10 9 5 2 0
+4 reading 11 12 6 4 0
+4 reading 12 9 5 0 0
+4 reading 13 11 6 0 0
+4 reading 14 3 2 2 0
+4 reading 15 8 4 4 0
+survive_one 4 reading 16 16
+erasures 4 reading 3:20 4:12 5:10 6:12 7:2 8:4 9:52 10:42 11:36 12:36 13:41 14:38 15:47 16:26 17:12 18:28 19:46 20:22 21:42 22:48
+corruptions 4 reading 2:32 3:22 4:6 5:94 6:72 7:79 8:73 9:40 10:68 11:90
+4 site 0 5 3 2 0
+4 site 1 6 3 0 0
+4 site 2 6 3 2 0
+4 site 3 3 2 2 0
+4 site 4 4 2 4 0
+4 site 5 5 3 0 0
+4 site 6 6 3 0 0
+4 site 7 2 1 4 0
+4 site 8 2 1 2 0
+4 site 9 1 1 2 0
+4 site 10 4 2 2 0
+4 site 11 5 3 4 0
+4 site 12 5 3 0 0
+4 site 13 6 3 0 0
+4 site 14 2 1 2 0
+4 site 15 5 3 4 0
+survive_one 4 site 15 12
+erasures 4 site 1:8 2:20 3:12 4:56 5:96 6:186 7:48 8:54 9:96
+corruptions 4 site 1:28 2:68 3:282 4:102 5:96
+4 lamp 0 4 2 0 0
+4 lamp 1 4 2 0 0
+4 lamp 2 4 2 0 0
+4 lamp 3 3 2 0 0
+4 lamp 4 4 2 0 0
+4 lamp 5 4 2 0 0
+4 lamp 6 3 2 2 0
+4 lamp 7 3 2 2 0
+4 lamp 8 3 2 0 0
+4 lamp 9 3 2 2 0
+4 lamp 10 4 2 0 0
+4 lamp 11 4 2 0 0
+4 lamp 12 4 2 0 0
+4 lamp 13 4 2 0 0
+4 lamp 14 3 2 0 0
+4 lamp 15 4 2 0 0
+survive_one 4 lamp 16 16
+erasures 4 lamp 3:58 4:518
+corruptions 4 lamp 2:576
+5 reading 0 11 6 2 0
+5 reading 1 13 7 2 0
+5 reading 2 9 5 2 0
+5 reading 3 5 3 2 0
+5 reading 4 9 5 4 0
+5 reading 5 9 5 2 0
+5 reading 6 10 5 2 0
+5 reading 7 4 2 4 0
+5 reading 8 3 2 2 0
+5 reading 9 3 2 2 0
+5 reading 10 9 5 2 0
+5 reading 11 12 6 4 0
+5 reading 12 9 5 0 0
+5 reading 13 11 6 0 0
+5 reading 14 3 2 2 0
+5 reading 15 8 4 4 0
+survive_one 5 reading 16 16
+erasures 5 reading 3:20 4:12 5:10 6:12 7:2 8:4 9:52 10:42 11:36 12:36 13:41 14:38 15:47 16:26 17:12 18:28 19:46 20:22 21:42 22:48
+corruptions 5 reading 2:32 3:22 4:6 5:94 6:72 7:79 8:73 9:40 10:68 11:90
+5 site 0 5 3 2 0
+5 site 1 6 3 0 0
+5 site 2 6 3 2 0
+5 site 3 3 2 2 0
+5 site 4 4 2 4 0
+5 site 5 5 3 0 0
+5 site 6 6 3 0 0
+5 site 7 2 1 4 0
+5 site 8 2 1 2 0
+5 site 9 1 1 2 0
+5 site 10 4 2 2 0
+5 site 11 5 3 4 0
+5 site 12 5 3 0 0
+5 site 13 6 3 0 0
+5 site 14 2 1 2 0
+5 site 15 5 3 4 0
+survive_one 5 site 15 12
+erasures 5 site 1:8 2:20 3:12 4:56 5:96 6:186 7:48 8:54 9:96
+corruptions 5 site 1:28 2:68 3:282 4:102 5:96
+5 lamp 0 4 2 0 0
+5 lamp 1 4 2 0 0
+5 lamp 2 4 2 0 0
+5 lamp 3 3 2 0 0
+5 lamp 4 4 2 0 0
+5 lamp 5 4 2 0 0
+5 lamp 6 3 2 2 0
+5 lamp 7 3 2 2 0
+5 lamp 8 3 2 0 0
+5 lamp 9 3 2 2 0
+5 lamp 10 4 2 0 0
+5 lamp 11 4 2 0 0
+5 lamp 12 4 2 0 0
+5 lamp 13 4 2 0 0
+5 lamp 14 3 2 0 0
+5 lamp 15 4 2 0 0
+survive_one 5 lamp 16 16
+erasures 5 lamp 3:58 4:518
+corruptions 5 lamp 2:576
