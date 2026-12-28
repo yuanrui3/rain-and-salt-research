@@ -14,3 +14,5 @@ This concerns the evidence needed after inspecting the record. It does not tell 
 For the eleven invented curves, two calibration groupings and eleven residual bounds, 192 of 242 conditions were ambiguous. Of the other 50, 22 needed one reading to establish censoring, 25 needed a bracket suffix and three needed all eleven readings to certify no resolution. These counts exclude the two baseline samples.
 
 In a separate grid of final triples, 96 of 343 required two readings to establish censoring with stable offsets and a 1 µm residual bound. At zero residual with an offset reset at second 6, 204 required two. These are counts of constructed cases. We [checked](test_loss_certificate.py) every one of the 2,048 post-baseline subsets for each archive condition and every final subset for each constructed triple. See the [plan](LossCertificatePlan.md) and [all results](loss-certificate.txt).
+
+[How fast would calibration have to drift to change the decision?](ContactSlew.md)

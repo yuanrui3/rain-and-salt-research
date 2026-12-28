@@ -14,6 +14,8 @@ Across [164 previously examined storm pairs](../penalties/Plan.md), increasing o
 
 ![The higher weight reduced thickness drift but increased shading drift. The uncorrected solver had lower drift and error on all six measures.](response.svg)
 
+**What carries over to other inputs?** The [order argument](DriftOrder.md) gives a condition for preserving every ranking when inputs can vary freely. A [one-code test](DriftOrderStorage.md) probes the fixed material and its storage precision. The storm counts above describe the inspected histories. Cross-fitting keeps a pair out of its own fit but cannot establish how often the same pattern occurs on new weather.
+
 Where does the memory live? In this test, the weather simulator supplies frost and the reference supplies ice coverage. The [material recomputes the shading](../normal-geometry/test_frame.py) at fixed locations. It carries no direction from the last visit. When each prediction instead [supplied its own ice coverage](../coverage/Results.md), both pooled shading drifts still rose. The normal ranking [reversed on one storm pair](../coverage/PairResults.md).
 
 The comparison also supplied a finely computed state at the start of the skip. A [separate solver test](../inheritance/Results.md) relaxed that assumption. Refining the earlier weather reduced the thickness error in the contrast more than refining the skip alone. This [held after removing any 20 pairs](../inheritance/Omissions.md) at the hourly coarse setting.
@@ -108,6 +110,8 @@ In a [separate integer model](../contact/BudgetContrast.md), each tick adds one,
 | Difference after up to five more shared ticks | 525 | 10 |
 
 These are fixed-width costs for describing a sequence’s effect across all allowed queries. The [numerical contact pilot](../contact/PilotResults.md) tested a different question. Sustained clearance began at tick 1507. The smaller queue dropped its record at tick 2700. The model explicitly retained the indentation through tick 3999. The pilot measured neither a recovery rate nor the storage cost of a game.
+
+Can an apparent end to a contact effect survive calibration drift? In a [separate synthetic test](../contact/ContactSlewDecision.md), 28 decisions identifying a last resolved second or no resolution were unique with fixed offsets. None remained unique when the contrast offset could change by 1 µm/s. [Extra calibration readings](../contact/ContactSlewRobust.md) helped under specific bounds. A true offset of zero and a sensor reporting zero gave different guarantees. These limits were invented for the test.
 
 Would a second camera help? In a [synthetic example](../observability/Opposed.md) with two opposed views, a flat surface could mimic the projected indentation if the views were aligned separately. Requiring one translation for both views ruled out that explanation with 25 µm of vertical uncertainty. Allowing 50 µm brought it back. So did keeping the 25 µm limit and allowing each camera to turn inward or outward by up to 1.83 arcseconds in opposite directions.
 

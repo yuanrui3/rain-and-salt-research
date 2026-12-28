@@ -1,0 +1,7 @@
+# Can a single rounding threshold reverse the raw normal comparison?
+
+The [independent table extrema](DriftOrderRound.md) are known. Keep the registered sites, keys, adjacent binary16 numbers, same binary64 inputs and summed squared contrasts. For a nonexact input x between a and b, choose b if (x − a)/(b − a) > t and a otherwise. Exact inputs remain fixed. Fix a common t in [0,1] over all keys and sites, including all three normal coordinates. This rule rounds halfway cases down at t = 1/2. Compare with nearest-even separately.
+
+Enumerate every distinct interval by sweeping exact dyadic breakpoints and changing equal fractions simultaneously. Include t = 0, 1 and 1/2. For each channel group report interval count, minimum, maximum, earliest minimizing and maximizing thresholds, score at 1/2, fraction of threshold length giving a strictly negative score and count of distinct intervals with negative score. Report the extrema when the three normal coordinates may instead use three separate thresholds. Distinguish this sensitivity measure from an empirical probability. Do not infer outcomes after normalization.
+
+Verify with an independent exact method using full per-coordinate cell contrasts or block updates, plus a direct reconstruction at each named threshold. Include duplicated breaks, both signs of components, exact inputs, simultaneous changes and a halfway case. Preserve failures and ties. No tuning of the network or data.

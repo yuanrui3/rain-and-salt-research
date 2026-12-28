@@ -1,0 +1,7 @@
+# Can a small change in adjacent slopes reverse the pooled result?
+
+We know the [monotone examples](DriftOrderSteps.md). Keep all 164 inspected pairs and the exact reference gates. Use one function f on bytes with f(0) = 0 and f(255) = 1. At every positive gate the scalar lookup remains 1/4 + gate × f(byte)/2. Write 255 times each adjacent difference of f as 1 + δᵢ, with sum δᵢ = 0 and |δᵢ| ≤ r. Test radii k/10000 for k from 0 through 9999. Use exact arithmetic for all decisions.
+
+Form the quadratic matrix H on these increments for the summed squared drift of both minus main. A common positive scale is immaterial. With C the sum of entries, h the row sums and m their median, let L = 2 Σ|hᵢ − m| and B = Σ|Hᵢⱼ|. Report the greatest tested radius with C − rL − r²B > 0. For a feasible direction put +1 on the first 127 indices sorted by increasing (hᵢ,i), zero on the next and −1 on the last 127. Find the first tested radius with strictly negative score in this direction or report none. Report the ramp score and ratios L/C and B/C. This direction need not minimize the quadratic.
+
+Independently reconstruct the matrix by direct schedule contrasts, verify the exact grid boundaries and replay the witness with the original scalar evaluation. Require fixed endpoints, strictly positive slopes, and consistency with a toy control having tied row sums. This is a retrospective bound for these synthetic inputs only.

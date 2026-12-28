@@ -36,7 +36,7 @@ For each fitted output, write the four errors in wet early, dry early, wet late,
     schedule              − − + +
     interaction           − + + −
 
-Twice the last projection equals the signed drift before taking RMS because the reference cancels. We weight the squared projections by (1, 5, 5, 1) or (1, 5, 5, 9). A third fit scales all four lower weights by 5/3 to match the higher total. The penalty operates on heat and rime before clipping. Any improvement in thickness or shading must be measured downstream.
+Twice the last projection equals the signed drift before taking RMS because the reference cancels. The [score table](../penalties/weather.txt) uses a different normalization. Its column I reports the RMS of the interaction coefficient formed by dividing the signed sum by four. Reported drift is four times that column. We weight the squared projections by (1, 5, 5, 1) or (1, 5, 5, 9). A third fit scales all four lower weights by 5/3 to match the higher total. The penalty operates on heat and rime before clipping. Any improvement in thickness or shading must be measured downstream.
 
 ## 3. Stability and accuracy diverge
 
@@ -120,6 +120,18 @@ Even one scalar input suffices. Suppose the dry and wet states x and y shift by 
     f(y+b) − f(y) − f(x+b) + f(x).
 
 For f(z) = z² this is 2b(y−x). More generally, only affine continuous maps on a convex domain preserve zero drift for every such quadruple. Set y halfway between x and x+2b. Zero output drift requires f(y) to equal the mean of the endpoint values. Repeated bisection and continuity give affinity on every segment. The converse follows by substitution. This [identity](../penalties/Curvature.md) assumes one common map. Branch-specific coverage and a second state variable provide additional ways for the shading comparison to change.
+
+Preserving zero drift is weaker than preserving a ranking. A linear map that triples the first coordinate changes the lengths of (1, 0) and (0, 2) from 1 and 2 to 3 and 2. With freely varying states in a convex domain and continuous branch maps fixed across schedules, [universal preservation of strict rankings](DriftOrder.md) requires a shared linear part that scales every length equally. The branch offsets may differ. This argument need not apply on the subset of states a weather solver can reach.
+
+To separate the mathematical condition from the fitted storm results, we compared constructed frost inputs at full coverage. Changing one late code sometimes increased input drift from zero to one code while reducing normal drift. This occurred in 51 of 11,772 neural comparisons and none of the analytic comparisons for that change. After [binary16 storage and normalization](DriftOrderStorage.md), 44 of those 51 remained and 11 new cases appeared. These counts describe the chosen grid.
+
+On the [164 inspected storm pairs](DriftOrderPairs.md), storage changed no labels. [Repeated inputs](DriftOrderKeys.md) force 136 ties for any deterministic lookup at fixed sites. Even so, a [single shared scalar table](DriftOrderForm.md) can give either pooled ordering if its entries are free. For a [shared increasing response](DriftOrderSteps.md) blended by the reference gate, we bounded adjacent slopes relative to a linear ramp. The joint arm retains higher pooled drift within 11.96% of the ramp slope. At 11.97% [a reversal is possible](DriftOrderBox.md). This does not imply a reversal for the trained material.
+
+For the trained outputs, [independent rounding choices](DriftOrderRound.md) between adjacent binary16 levels can reverse the pooled squared drift difference for raw normals, while the difference for roughness stays positive. Each repeated key keeps its choice at each site and component. With one [shared threshold](DriftOrderCut.md), both differences stay positive throughout the sweep. The sign ambiguity for raw normals disappears [after exact normalization](DriftOrderUnit.md). Even independent neighboring choices keep the squared drift difference positive at all 16 sites. A [uniform error bound](DriftOrderError.md) extends this result for the pooled score to small errors in the normalized outputs.
+
+[Normalization in binary32](DriftOrderArithmetic.md) preserves the sign even with subsequent half storage. Using half throughout permits a reversal for some tables, although nearest-even and [all common thresholds](DriftOrderHalf.md) preserve the sign. Under a specified law of [independent table draws](DriftOrderTail.md), the reversal probability is bounded above by 2.025 × 10⁻⁴⁵. This bound depends on independence and describes no measured device frequency.
+
+Across the [32 fold reassignments](DriftOrderFolds.md), storing raw half normals changed the normal ranking on assignment 29 alone. The [length error](DriftOrderProjection.md) explained the change. Storing only two half components and [reconstructing positive z in binary32](DriftOrderXY.md) retained all 32 normal rankings. None of these arithmetic choices changed the joint decision.
 
 Can the reversal survive averaging over all 164 pairs? Keep the continuous frost predictions z and reference masks m fixed. Replace the neural roughness law by
 

@@ -1,0 +1,10 @@
+active 42 unused 213
+radius 1221 negative nodes 1 root_fixed 37
+radius 1140 positive nodes 1 root_fixed 37
+radius 1180 positive nodes 1 root_fixed 37
+radius 1200 negative nodes 11 root_fixed 37
+radius 1190 positive nodes 31 root_fixed 37
+radius 1195 positive nodes 107 root_fixed 37
+radius 1197 negative nodes 38 root_fixed 37
+radius 1196 positive nodes 239 root_fixed 37
+safe 1196 negative 1197 unresolved 0

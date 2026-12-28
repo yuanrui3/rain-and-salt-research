@@ -1,0 +1,46 @@
+group r s0 s0.5 s1 s2 s4 s40 first_positive
+channel 0 316 196 162 132 74 0 1/11
+channel 1 96 80 36 26 0 0 1/2
+channel 2 0 0 0 0 0 0 -
+channel 3 0 0 0 0 0 0 -
+channel 4 0 0 0 0 0 0 -
+channel 5 0 0 0 0 0 0 -
+channel 6 0 0 0 0 0 0 -
+channel 7 0 0 0 0 0 0 -
+channel 8 0 0 0 0 0 0 -
+channel 9 0 0 0 0 0 0 -
+channel 10 0 0 0 0 0 0 -
+reset 0 204 196 162 132 74 0 1/2
+reset 1 96 80 36 26 0 0 1/2
+reset 2 0 0 0 0 0 0 -
+reset 3 0 0 0 0 0 0 -
+reset 4 0 0 0 0 0 0 -
+reset 5 0 0 0 0 0 0 -
+reset 6 0 0 0 0 0 0 -
+reset 7 0 0 0 0 0 0 -
+reset 8 0 0 0 0 0 0 -
+reset 9 0 0 0 0 0 0 -
+reset 10 0 0 0 0 0 0 -
+case group release_by_r_0_to_10
+delayed channel 0 0 0 0 0 0 0 0 0 0 0
+delayed reset 0 0 0 0 0 0 0 0 0 0 0
+delta-limit channel 0 0 0 0 0 0 0 0 0 0 0
+delta-limit reset 0 0 0 0 0 0 0 0 0 0 0
+early channel 0 0 0 0 0 0 0 0 0 0 0
+early reset 0 0 0 0 0 0 0 0 0 0 0
+half channel 0 0 0 0 0 0 0 0 0 0 0
+half reset 0 0 0 0 0 0 0 0 0 0 0
+late-return channel inf inf inf inf inf inf inf inf inf inf inf
+late-return reset inf inf inf inf inf inf inf inf inf inf inf
+none channel 0 0 0 0 0 0 0 0 0 0 0
+none reset 0 0 0 0 0 0 0 0 0 0 0
+offset channel 0 0 0 0 0 0 0 0 0 0 0
+offset reset 0 0 0 0 0 0 0 0 0 0 0
+ordinary channel 0 0 0 0 0 0 0 0 0 0 0
+ordinary reset 0 0 0 0 0 0 0 0 0 0 0
+return channel 0 0 0 0 0 0 0 0 0 0 0
+return reset 0 0 0 0 0 0 0 0 0 0 0
+reverse channel 0 0 0 0 0 0 0 0 0 0 0
+reverse reset 0 0 0 0 0 0 0 0 0 0 0
+threshold channel 0 0 0 0 0 0 0 0 0 0 0
+threshold reset 0 0 0 0 0 0 0 0 0 0 0

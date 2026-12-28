@@ -1,0 +1,6 @@
+zero 0 linear 1
+sign -1 count 11 first 26
+mix -1 1
+sign 0 count 225 first 1
+sign 1 count 19 first 5
+mix 1 1

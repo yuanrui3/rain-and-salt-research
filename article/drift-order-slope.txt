@@ -1,0 +1,3 @@
+ramp 3.1880980173e-05
+linear 8.51447831 quadratic 8.71594909
+grid 10000 safe 1059 negative 1222
