@@ -24,6 +24,8 @@ On the 56 sites with film in only one reference branch, the reconstruction fault
 
 The independent check uses integer film arithmetic and a separate scalar evaluation of the trained weights. It checks the reported response errors against the same synthetic material. It cannot establish material accuracy, real contact, visual quality or storage behavior in any game. The early removal time and reconstruction fault were chosen by design. The [future test](Plan.md#prospective-contact-test) requires separate evidence of contact, retained physical state and storage pressure.
 
+In a [fixed-site comparison](FixedRestart.md), all 54 originally eligible sites improved in thickness, roughness and normal distance. All three means rose when eligibility was recomputed at 12 seconds. Eleven of the 19 entrants had larger normal errors.
+
 ## Reproduction
 
 From the repository root run `python -B restart/check.py` and `python -B restart/audit.py` with NumPy and assertions enabled. The first prints the report, the second checks the archived numbers. The full reproduction also compares the live and archived reports.
