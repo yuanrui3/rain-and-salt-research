@@ -1,0 +1,7 @@
+# Can simultaneous transfers fail earlier?
+
+The [pairwise sweep](LampCohortShift.md) found a witness near total moved weight 0.001812758634. Freeze a retrospective sufficient test before comparing arbitrary mixtures. For each lamp use the stored signed binary64 intensity difference as an exact dyadic input, on the same 201 synthetic phases and fixed shared sets. Allow any common nonnegative weights summing to one within total variation distance t from uniform (half the sum of absolute weight changes). The decision margins remain 10⁻¹².
+
+For t at most 1/12 the ball is the convex hull of the uniform mixture and the 132 individual transfers of mass t. For each desired margin, replace every positively weighted absolute value by its linear lower bound using its sign at uniform (zero sign if zero). Keep the negative terms exact. The resulting function is concave. A strictly positive lower bound at every vertex certifies that margin on the whole ball.
+
+Test t = 0.0018127586 and t = 0.0018127587 with integer arithmetic. Report minimum lower margins and actual vertex margins, first minimizing phase and ordered lamp pair, and nonpositive counts for both conditions. A failed lower bound alone is inconclusive. If necessary, bisect the lower certificate on the 10⁻¹⁰ grid between zero and the lower candidate. Report the largest tested certified radius and smallest witnessed failure. Require independent reconstruction of the bounds before publication. Keep this provisional until checked. No claim about field lighting.

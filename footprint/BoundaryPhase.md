@@ -9,4 +9,4 @@ The [original example](BoundaryCohort.md) used phase 100. For the other 200 inte
 | Roughness | +0.00403550 to +0.00734674 | −0.00155141 to −0.00084201 | 200 | 0 | 154 |
 | Normal distance | +0.00027239 to +0.00133125 | −0.00035832 to +0.00027768 | 117 | 0 | 0 |
 
-For normals, the original example showed no reversal. Changing detail alone produced one in 117 alternatives. Every seed here uses the same film, event sequence and trained material. The counts describe variation within this single constructed example. They cannot establish a frequency across environments. [Rounding the roughness output](BoundaryBits.md) affects the mean and individual decisions differently.
+For normals, the original example showed no reversal. Changing detail alone produced one in 117 alternatives. Every seed here uses the same film, event sequence and trained material. The counts describe variation within this single constructed example. They cannot establish a frequency across environments. [Does the reversal survive lighting?](LampCohort.md) [Rounding the roughness output](BoundaryBits.md) affects the mean and individual decisions differently.

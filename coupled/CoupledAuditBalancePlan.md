@@ -1,0 +1,9 @@
+# How often does a balanced shuffle differ from the original assignment?
+
+The [optimization study](CoupledAuditSurface.md) found that two longer-night signs can be reversed separately. Keep all 128 longer nights, their signed streaming-minus-coarse idle errors, the same four surfaces and 32 nights per surface. Do not change the original bootstrap or touch new groups. Test whether one assignment can reverse both signs, and distinguish constructed sensitivity from frequency under a stated design.
+
+Enumerate each unordered pair of nights with different assigned surfaces and swap their surfaces. Count strict roughness reversals, strict normal reversals, simultaneous reversals, exact ties in either component and the lexicographically first witness for each nonempty category. Use zero-based indices within the longer split. If a simultaneous reversal is absent this single-swap study alone cannot rule out simultaneous reversals.
+
+Separately draw 32,768 balanced assignments by independent permutations of the original labels using NumPy PCG64 seed 27411 and one permutation per draw. Count the same outcomes and replay the first simultaneous witness if present. Compare signs to the original assignment using exact dyadic costs or certified integer intervals and exact fallback. Never treat the fixed surfaces or the draws as independent weather samples. Report the finite draw counts without extrapolating to real nights.
+
+Derive the exact mean, standard deviations and correlation of both means under uniform balanced assignment using double centering over nights and surfaces and sampling without replacement. Verify covariance by a second formula based on distinct-night joint assignment probabilities and by complete enumeration on small fixtures. Check the draws against independently reconstructed scores. Report sample moments separately. Preserve all negatives, including whether the original joint rule can change.

@@ -1,0 +1,4 @@
+radius_decimal terms interior endpoint flat attained
+0.00181275863355 48 0 0 0 1
+radius_fraction 44670827990068294403329/24642457723393264160156250
+actual_margin 0

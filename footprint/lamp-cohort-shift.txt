@@ -1,0 +1,7 @@
+group condition total ever end recovered phase donor recipient f total_share
+all observed 26532 0 0 0 na na na na na
+all retained 26532 9550 9550 0 83 7 5 0.021753103603 0.001812758634
+all either 26532 9550 9550 0 83 7 5 0.021753103603 0.001812758634
+original observed 132 0 0 0 na na na na na
+original retained 132 54 54 0 100 10 5 0.130299229757 0.010858269146
+original either 132 54 54 0 100 10 5 0.130299229757 0.010858269146
