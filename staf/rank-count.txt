@@ -1,0 +1,3 @@
+choices 23328 1003104
+diagonal 24 necessary 3 4 41 53 repair 54 60 62
+grid 18 necessary 3 4 41 53 repair 54 60

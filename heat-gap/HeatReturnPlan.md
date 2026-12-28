@@ -1,0 +1,5 @@
+# How long can the event mismatch remain hidden?
+
+Take the two discrete endpoints from [the step check](HeatAlignment.md). They both have zero thickness contrast. The following continuation was chosen after deriving when those states return to ice. This is a constructed counterexample only.
+
+Apply the same additional cooling event, with the original negative rate and damping, using either a single implicit update or exact continuous evolution from each stored heat pair. In units of T vary duration u from 0 to 2. Derive the signed difference in thickness contrasts between the two saved states as a function of u under each continuation law, including first departure from zero and plateau. Evaluate the public cell at u = 0, 1/2, log(5/3), log(17/9), 2/3, 3/4, 8/9, 1, 2 and 201 equally spaced points on [0,2]. Compare to the formulas in mm of ice equivalent to absolute tolerance 1e−10. Check direct composition against the original cooling and warming sequence. Report zeros and boundary conventions. Keep the continuation law common to both states and distinguish the implicit single endpoint for each duration from a trajectory of many implicit updates.

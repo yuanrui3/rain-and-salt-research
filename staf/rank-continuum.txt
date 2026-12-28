@@ -1,0 +1,4 @@
+positions 3 4 6 21 40 41 53
+evaluations 436 max_depth 8 outlying_leaf_coordinates 0
+widened_coordinates 0 of 1344
+unresolved_pairs 0 of 9216 minimum_gap 1

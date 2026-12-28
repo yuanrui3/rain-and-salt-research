@@ -1,0 +1,4 @@
+0 retained 18 smaller_rejected 6 checked 3 4 6 21 40 41 53
+100 retained 0 smaller_rejected 7 checked 2 3 4 6 21 40 41 53
+500 retained 0 smaller_rejected 9 checked 0 1 3 7 9 22 32 41 51 53
+1000 full_match 45035996273704960000/45004052844647550063 709.790053080

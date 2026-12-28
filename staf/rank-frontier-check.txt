@@ -1,0 +1,7 @@
+0.000000000 at 7 verified_constraints 41
+83.926056502 after 8 verified_constraints 42
+171.440187601 at 9 verified_constraints 43
+491.801858863 at 10 verified_constraints 62
+648.161823681 at 11 verified_constraints 57
+688.839676561 at 12 verified_constraints 53
+709.790053080 at impossible verified_constraints 1

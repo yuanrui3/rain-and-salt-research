@@ -1,0 +1,80 @@
+design 255 4 timed 4 distinct 4 time_pairs 1 schedule_pairs 1 min_positive 210
+require 0 4 15 225 46 42 1801439850948198400/1800047128969383363
+require 1 4 15 225 46 42 1801439850948198400/1800047128969383363
+require 2 0
+require 3 0
+require 4 2 15 225 46 42 1801439850948198400/1800047128969383363
+require 5 2 15 225 46 42 1801439850948198400/1800047128969383363
+require 6 0
+require 7 0
+require 8 0
+require 9 0
+require 10 0
+require 11 0
+require 12 0
+require 13 0
+require 14 0
+require 15 0
+labels time 2 00001 clique 0,4
+labels schedule 2 001 clique 0,2
+labels joint 2 000000000000100 clique 2,12
+design 255 5 timed 4 distinct 4 time_pairs 1 schedule_pairs 1 min_positive 210
+require 0 4 15 225 46 42 1801439850948198400/1800047128969383363
+require 1 4 15 225 46 42 1801439850948198400/1800047128969383363
+require 2 0
+require 3 0
+require 4 2 15 225 46 42 1801439850948198400/1800047128969383363
+require 5 2 15 225 46 42 1801439850948198400/1800047128969383363
+require 6 0
+require 7 0
+require 8 0
+require 9 0
+require 10 0
+require 11 0
+require 12 0
+require 13 0
+require 14 0
+require 15 0
+labels time 2 00001 clique 0,4
+labels schedule 2 001 clique 0,2
+labels joint 2 000000000000100 clique 2,12
+design 511 4 timed 0 distinct 0 time_pairs 0 schedule_pairs 0 min_positive none
+require 0 0
+require 1 0
+require 2 0
+require 3 0
+require 4 0
+require 5 0
+require 6 0
+require 7 0
+require 8 0
+require 9 0
+require 10 0
+require 11 0
+require 12 0
+require 13 0
+require 14 0
+require 15 0
+labels time 1 00000 clique 0
+labels schedule 1 000 clique 0
+labels joint 1 000000000000000 clique 0
+design 511 5 timed 0 distinct 0 time_pairs 0 schedule_pairs 0 min_positive none
+require 0 0
+require 1 0
+require 2 0
+require 3 0
+require 4 0
+require 5 0
+require 6 0
+require 7 0
+require 8 0
+require 9 0
+require 10 0
+require 11 0
+require 12 0
+require 13 0
+require 14 0
+require 15 0
+labels time 1 00000 clique 0
+labels schedule 1 000 clique 0
+labels joint 1 000000000000000 clique 0

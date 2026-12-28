@@ -1,0 +1,15 @@
+lamps record pairs ordered_surfaces AB BA first edges labels bits bytes
+4 two 68 8 8 2 0,2/8,0 8 2 17 3
+labels 1 0 1 0 0 0 1 1 0 0 1 1 1 0 0 1 clique 0 8
+4 top 12 2 2 1 7,4/9,0 2 2 65 9
+labels 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 clique 7 9
+4 sorted 12 2 2 1 7,4/9,0 2 2 513 65
+labels 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 clique 7 9
+4 registered 0 0 0 0 none 0 1 512 64
+labels 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 clique 0
+5 top 12 2 2 1 7,4/9,0 2 2 81 11
+labels 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 clique 7 9
+5 sorted 12 2 2 1 7,4/9,0 2 2 641 81
+labels 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 clique 7 9
+5 registered 0 0 0 0 none 0 1 640 80
+labels 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 clique 0

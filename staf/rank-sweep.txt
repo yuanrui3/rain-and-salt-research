@@ -1,0 +1,37 @@
+record mode ambiguous first_AB_BA AB_times BA_times codes
+full forward_reverse_same 0 -
+full forward_reverse_free 0 -
+full permutation_same 0 -
+full permutation_free 0 -
+full repeat_four 0 -
+full repeat_five 0 -
+first forward_reverse_same 0 -
+first forward_reverse_free 0 -
+first permutation_same 0 -
+first permutation_free 0 -
+first repeat_four 0 -
+first repeat_five 0 -
+six forward_reverse_same 87 0,0/10,1 225,155,85,15 225,155,85,15 61,62,62,61,62,62
+six forward_reverse_free 87 0,0/10,1 15,85,155,225 225,155,85,15 61,62,62,61,62,62
+six permutation_same 88 0,0/10,1 225,155,15,85 225,155,15,85 61,62,62,61,62,62
+six permutation_free 88 0,0/10,1 15,85,155,225 225,155,15,85 61,62,62,61,62,62
+six repeat_four 88 0,0/10,1 15,15,15,15 225,155,15,15 61,62,62,61,62,62
+six repeat_five 88 0,0/10,1 15,15,15,15 225,155,15,15 61,62,62,61,62,62
+add54 forward_reverse_same 0 -
+add54 forward_reverse_free 0 -
+add54 permutation_same 0 -
+add54 permutation_free 0 -
+add54 repeat_four 0 -
+add54 repeat_five 0 -
+add60 forward_reverse_same 0 -
+add60 forward_reverse_free 0 -
+add60 permutation_same 0 -
+add60 permutation_free 0 -
+add60 repeat_four 0 -
+add60 repeat_five 0 -
+summary forward_reverse_same 18 0 0
+summary forward_reverse_free 18 0 0
+summary permutation_same 18 0 0
+summary permutation_free 18 0 0
+summary repeat_four 18 0 0
+summary repeat_five 18 0 0

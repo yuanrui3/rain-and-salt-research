@@ -1,0 +1,5 @@
+# Independent check of seven-position counts
+
+The [time-grid search](RankRepair.md) reported 24 smallest designs on the diagonal and 18 on the full grid. Audit these published-style counts before release by a different enumeration. Keep the original six disjoint central constraints. Every size-seven cover must contain one position per constraint and one further position, possibly in a previously hit constraint. Enumerate every distinct such set. Recover the six central constraints as actual rows, verify all claimed smaller designs fail, count working seven-position designs and compare with prior counts. Report the intersection of all minimal designs and every single-byte repair of the first six. Check that the complete-grid designs form a subset of the diagonal designs.
+
+Build the coverage table directly from every candidate pair and every timestamp using attainable endpoint codes. Do not use the prior constraint reduction, search recursion or optimality checker. Check prior counts and record every discrepancy. This arithmetic audit has no new holdout or continuous-time inference.

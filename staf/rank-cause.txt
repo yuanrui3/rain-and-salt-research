@@ -1,0 +1,19 @@
+gain 1 levels 255
+lamps 4 untimed 0 first none separators 2 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+lamps 5 untimed 0 first none separators 2 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+gain 1 levels 511
+lamps 4 untimed 0 first none separators 7 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+lamps 5 untimed 0 first none separators 7 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+gain 1 levels 0
+lamps 4 untimed 0 first none separators 11 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+lamps 5 untimed 0 first none separators 11 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+gain 45035996273704960000/45004052844647550063 levels 255
+half_step 13 1 63
+lamps 4 untimed 2 first 15/225:47/42 separators 0 counts 2 2 0 0 1 1 0 0 0 0 0 0 0 0 0 0
+lamps 5 untimed 2 first 15/225:47/42 separators 0 counts 2 2 0 0 1 1 0 0 0 0 0 0 0 0 0 0
+gain 45035996273704960000/45004052844647550063 levels 511
+lamps 4 untimed 0 first none separators 7 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+lamps 5 untimed 0 first none separators 7 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+gain 45035996273704960000/45004052844647550063 levels 0
+lamps 4 untimed 0 first none separators 11 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+lamps 5 untimed 0 first none separators 11 counts 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

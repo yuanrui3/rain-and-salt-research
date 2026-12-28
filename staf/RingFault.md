@@ -21,3 +21,5 @@ To attain that bound, split the d groups as evenly as possible. In one part copy
 Surface 9 has a pair differing at just one site. Surfaces 7, 8 and 14 each need two erasures but can still become ambiguous with one unknown faulty site. The calculation does not say which sites a real tracker would lose or how often.
 
 The [check](ring_fault.py) enumerates attainable byte codes using half-open cells, verifies a common vector at every claimed corruption threshold and checks small panels exhaustively. The report lists the earliest minimizing pair per surface, with candidate index twice the zero-based schedule index plus zero for reference or one for neural. Histograms count 576 opposing pairs per design. The same training surfaces and histories recur throughout. This is an information bound for registered synthetic panels and assumes no model outside the candidate bank.
+
+[Shuffling entire rows](RingMatching.md) preserves their values. Can that alone hide the weather order?

@@ -1,0 +1,22 @@
+lamps 4
+disjoint 1,3,28 24,41,42 21,22,29,48 4,13,15,49,51,59,61,62 5,6,8,25,26,27,32,35,52 9,10,33,36,38,39,44,53,54
+positions 6 6 optima 9 first 3 4 6 22 41 53
+sites 5 20 optima 20 first 0 1 5 10 13
+lamps 1 16 optima 1 first 1
+drop 3 site_lamp 0 3 AB_BA 0 0 8 0
+drop 4 site_lamp 1 0 AB_BA 0 0 4 0
+drop 6 site_lamp 1 2 AB_BA 0 0 5 0
+drop 22 site_lamp 5 2 AB_BA 0 0 3 0
+drop 41 site_lamp 10 1 AB_BA 0 0 9 0
+drop 53 site_lamp 13 1 AB_BA 0 0 0 0
+lamps 5
+disjoint 1,3,35 30,51,52 26,27,36,60 5,16,18,61,63,73,76,77 6,7,10,31,32,33,40,43,65 11,12,41,45,47,48,55,66,67
+positions 6 6 optima 9 first 3 5 7 27 51 66
+sites 5 25 optima 20 first 0 1 5 10 13
+lamps 1 16 optima 1 first 1
+drop 3 site_lamp 0 3 AB_BA 0 0 8 0
+drop 5 site_lamp 1 0 AB_BA 0 0 4 0
+drop 7 site_lamp 1 2 AB_BA 0 0 5 0
+drop 27 site_lamp 5 2 AB_BA 0 0 3 0
+drop 51 site_lamp 10 1 AB_BA 0 0 9 0
+drop 66 site_lamp 13 1 AB_BA 0 0 0 0

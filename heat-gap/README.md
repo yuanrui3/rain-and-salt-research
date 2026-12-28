@@ -68,3 +68,5 @@ The [audit design](Plan.md) uses only invented inputs. Run `python -B heat-gap/t
 Finite precision can erase a positive gap. For example, start at heats 0 and 2⁻⁵⁵ and apply a unit pulse with c = 1. Exact arithmetic leaves a gap of 2⁻⁵⁶. In binary64 both pre-damping sums round to 1 and the two stored outputs coincide. The nonvanishing result concerns the equations.
 
 The variables are unrounded heat and thickness. No part of this argument recovers absolute heats, rime, roughness, visual coverage or the true history of a natural pond. The order assumption applies to common forcing after the histories differ. It need not hold during a player action applied to just one branch.
+
+[A cooling and warming test](HeatAlignment.md) shows how identical thickness checks can miss a solver difference.
