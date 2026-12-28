@@ -33,3 +33,5 @@ For each pair with different labels, mark every time at which at least one obser
 These sparse schedules cannot establish the labels of an arbitrary new history. They cannot replace collision and release evidence, synchronized event identifiers, separate retention logs or independently sampled surface response. In the [isolated solver pilot](PilotResults.md), permanent deformation was imposed and no image was rendered. That pilot supplies no evidence about the lifetime of a visible mark. None of its measurements entered this dictionary.
 
 [Plan](ContactReadPlan.md) · [Calculation](contact_read.py) · [Independent check](test_contact_read.py) · [All 90 conditions](contact-read.txt). Each row gives the task, view, error, first eligible second, different-label pairs, unresolved pairs, minimum length, number of minimum schedules, earliest schedule and first unresolved pair. The signed and level views each receive their own stated readings.
+
+[Which errors share an offset?](ContactBias.md) · [What can we certify outside this dictionary?](ContactBiasBounds.md) · [Could an effect have returned?](ContactBiasLoss.md)

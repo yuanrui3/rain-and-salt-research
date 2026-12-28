@@ -1,0 +1,5 @@
+# Did integer rounding create any extremal assignments?
+
+The [rounding-based matching results](SweepSlack.md) and all observed floating costs are already known. Preserve the previous experiment and its decisions. Represent each of the existing 164 × 4 paired binary64 loss differences by an exact rational number, with no rounding for the optimizer. This isolates the last conversion to integer costs. It does not remove numerical error from fitting, evolution or lighting.
+
+For every one of the twelve comparisons, count rows flat across four orders before and after rounding, check whether rounding can remove any tied row minimum or maximum, and compute how many of the 48 allowed quota tables attain the two unconstrained endpoints, individually and together. Use the same independent subset feasibility check and certified optimization for exact binary costs. Report sign changes and require the exact folded means to fall within the previously specified half-unit rounding bound before formatting. Check all matrices, including any failures. Keep original thresholds and withhold conclusions on numerical disagreement.

@@ -1,0 +1,13 @@
+input control metric changed max_difference original_flat original_rounded alternate_flat alternate_rounded
+byte main error 0 0.0000000000e+00 105 105 105 105
+byte main squared_drift 98 8.4703294725e-22 104 105 105 105
+byte scaled error 0 0.0000000000e+00 104 104 104 104
+byte scaled squared_drift 100 8.4703294725e-22 104 104 104 104
+byte coarse error 0 0.0000000000e+00 86 86 86 86
+byte coarse squared_drift 105 8.4703294725e-22 86 86 86 86
+raw main error 0 0.0000000000e+00 63 63 63 63
+raw main squared_drift 209 4.2351647363e-22 63 65 63 65
+raw scaled error 0 0.0000000000e+00 63 63 63 63
+raw scaled squared_drift 186 8.4703294725e-22 63 65 63 65
+raw coarse error 0 0.0000000000e+00 63 63 63 63
+raw coarse squared_drift 152 8.4703294725e-22 63 64 63 64

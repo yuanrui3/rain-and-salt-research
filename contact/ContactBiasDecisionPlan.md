@@ -1,0 +1,5 @@
+# Can we certify a unique decision in one pass?
+
+The [loss sets](ContactBiasLoss.md) are known. Derive a constant-memory decision for a single ample contrast series in the same integer additive model. Given observations only, return one exact final label if all possible responses share it, ambiguous otherwise. Assume complete, independently eligible histories, observed zero baseline readings, and exact zero baseline truth at seconds 0 and 1. Use all subsequent samples with stable offsets or a reset at second 6. End at second 12. Require three final quiet samples. No independent calibration changes inside that final group.
+
+Cross-check all complete given-record rows in the existing synthetic table. Separately enumerate final readings in {−14, −11, −10, 0, 10, 11, 14}³ with all earlier readings zero, for both calibration groupings and r = 0 to 10. Check against all feasible shared integer offsets and a forward state oracle. Count guaranteed censoring cases missed by requiring an individually forced resolved reading in the last three. Test invalid length and inconsistent baseline. Do not use these constructed triples to estimate any real frequency.

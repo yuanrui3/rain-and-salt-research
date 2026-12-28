@@ -20,3 +20,5 @@ Against scaled, packed error also reversed on all five delays. Packed drift was 
 When the early endpoint was copied to both visits, all fixed, matched and averaged drift values were zero to tolerance. Opposite orders alone gave positive drift in every arm and precision. Thus measurement timing can generate apparent visit sensitivity even without an endpoint difference. A zero in this control cannot certify accuracy.
 
 The [full table](cross-clock.txt) includes all scores, signs, ties and reversals. Run `python -B observations/cross_clock_study.py` at the repository root to regenerate it and `python -B observations/test_cross_clock_results.py` to check the summary. These comparisons share trajectories and a fixed material phase. They do not estimate reversal rates on new storms or demonstrate visible or hardware effects.
+
+[Why can order affect drift?](SweepGeometry.md) · [What if each order gets 41 pairs?](BalancedSweep.md) · [Can the same assignment reverse all comparisons?](SweepWitness.md)

@@ -1,0 +1,14 @@
+pairs 164 folds 45 42 39 38 scalar endpoints 20
+input control loss flat_binary flat_rounded low high both sign_changes
+byte main error 105 105 48 48 48 0
+byte main squared_drift 104 105 48 48 48 0
+byte scaled error 104 104 48 48 48 0
+byte scaled squared_drift 104 104 48 48 48 0
+byte coarse error 86 86 0 0 0 0
+byte coarse squared_drift 86 86 48 48 48 0
+raw main error 63 63 0 0 0 0
+raw main squared_drift 63 65 0 0 0 0
+raw scaled error 63 63 36 36 24 0
+raw scaled squared_drift 63 65 0 0 0 0
+raw coarse error 63 63 0 0 0 0
+raw coarse squared_drift 63 64 0 0 0 0

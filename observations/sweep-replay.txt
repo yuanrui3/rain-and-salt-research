@@ -1,0 +1,13 @@
+input control metric flat_binary flat_rounded low high both radius_units_1e-24
+byte main error 105 105 48 48 48 5108512299925891587
+byte main squared_drift 104 105 48 48 48 83159236317209022
+byte scaled error 104 104 48 48 48 3696532671047103824
+byte scaled squared_drift 104 104 48 48 48 63975163441200626
+byte coarse error 86 86 0 0 0 41978149130919117723
+byte coarse squared_drift 86 86 48 48 48 45828834144510023
+raw main error 63 63 0 0 0 12559310453328990360
+raw main squared_drift 63 65 0 0 0 8592659121724071
+raw scaled error 63 63 36 36 24 11866541794782659543
+raw scaled squared_drift 63 65 0 0 0 6514982653943347
+raw coarse error 63 63 0 0 0 61882696381841261593
+raw coarse squared_drift 63 64 0 0 0 75367680214484677

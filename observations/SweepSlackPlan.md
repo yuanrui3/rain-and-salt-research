@@ -1,0 +1,5 @@
+# How much freedom is left after balancing?
+
+The global and [within-fold ranges](SweepFolds.md) are known. Diagnose whether the retained widths reflect rows that can fill any quota without changing the measured gap. Keep the same 164 pairs, losses and integer rounding. Use all twelve comparisons. A row is flat when its four rounded costs are identical. This does not imply an invisible change or a zero loss.
+
+Report flat row counts per fold and pooled. Bound the mean by independently minimizing or maximizing each row. For each of the 48 admissible quota tables, check whether the exact folded bound reaches each independent end. Report the number attaining both ends separately, allowing different assignments at the two ends. Also report whether the stronger sufficient condition holds that any choices for all nonflat rows in a fold can be completed using only flat rows for every quota. Verify using a separate feasibility calculation on row extremizers with no cost optimizer. Check all extrema against the saved folded table. No optimization across multiple gaps or changes to fits or score rules.
