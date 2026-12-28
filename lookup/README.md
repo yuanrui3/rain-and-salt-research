@@ -31,6 +31,8 @@ On ordinary nights the network’s roughness error increased by .034038 when the
 
 The network and table both showed zero predicted order contrast with history-blind inputs. Full thaw and absent support removed the table residual exactly. These controls cannot establish that the predicted state will actually clear on time.
 
+An [independent score check](TablePairAudit.md) recomputes all 24 paired differences and their interval endpoints using whole-night counts.
+
 ## Reproduction
 
 Run from the project root. The table is fitted in memory. The script checks the stored pilot means, equivalent dense and interpolated evaluations, coordinate reordering, material limits and controls. A second run reproduced every printed value.

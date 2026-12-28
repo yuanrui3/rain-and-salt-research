@@ -18,6 +18,8 @@ Both summaries have a use. The moving group answers how large the error is where
 
 This is one retrospective example with a prescribed deposit, a deliberately faulty storage policy and a fixed synthetic material. Each measurement concerns a change in response. None estimates real material accuracy, visibility, collision quality or the frequency of such reversals.
 
+Why did normal error increase at eleven of the nineteen new sites? The [analytic comparison](Entrant.md) finds the same eleven increases without a network and separates the effect of normalizing a vector from changes in its slope.
+
 ## Reproduction
 
 From the repository root, run `python -B restart/fixed_restart.py` and `python -B restart/check_fixed_restart.py` with NumPy and assertions enabled. We inspected the time-specific averages and derived the fixed thickness and roughness directions before resolving the normal direction at individual sites. The scalar and vector checks share the calibration weights and phase generator. They compare the registered locations in different traversal orders, check thickness exactly and allow absolute differences of 1e−12 for material errors. The moving means must agree with the rounded [original report](results.txt) within 5.01e−10.

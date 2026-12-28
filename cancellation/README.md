@@ -35,6 +35,8 @@ The two-second neural result without the arrival reading illustrates the distinc
 
 All eight roughness cross terms were positive. Every fitted material increased roughness mean squared error. Across both channels, the ordering of the two fitted materials by mean squared residual always matched their ordering by total mean squared error. The neural material had lower squared error for normals with WeatherFlag at both steps. The table had lower squared error in the remaining six comparisons. This check found no ranking reversal.
 
+A [comparison of shared and independent material choices](MaterialChoice.md) holds the distribution at every forecast endpoint fixed. Six apparent improvements in squared normal interaction error disappear when a separate material is drawn on each branch.
+
 ## Verification and limits
 
 Run `python cancellation/measure.py` from the repository root. The script checks each point and the aggregate, computes the cross term again by polarization and reproduces the earlier neural distances. It checks analytic shading with scalar equations at the first and last probe and an alternate arrangement at every point. The network is evaluated again with transposed matrices and the table with a dense basis. The [figure script](figure.py) checks the printed identities, decisions and counts using decimal arithmetic.
