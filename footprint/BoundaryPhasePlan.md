@@ -1,0 +1,5 @@
+# Does the reversal depend on a single material phase?
+
+The [11 to 12 second result](BoundaryCohort.md) at phase 100 motivated this exploratory check. Hold the synthetic film, coordinates, order, time pair, model weights and support rule fixed. Change only the deterministic material detail seed. Evaluate the integers 0 through 200 in order, reserving 100 as a known positive check. Use the same seed throughout each pair of orders and times. No refitting or new weather groups.
+
+For roughness and normal distance separately, store each seed’s change in the two shared means, change at the 56 retained sites, and number of retained increases, decreases and ties. Use 1e-12 for sign and tie decisions. Across the 200 alternatives summarize ranges, both reversal directions, and how many reversals with rising observed contrast have no individual retained increase. Require the phase-100 row to match the previous report. Independently check against integer film, reversed site traversal and separate scalar accumulation. The phases reuse one model and one film history. Counts describe the sweep only.

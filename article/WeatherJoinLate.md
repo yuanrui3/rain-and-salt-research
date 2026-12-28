@@ -15,6 +15,6 @@ With correct IDs, the reference contrast cancels between schedules. A changing j
 
 A reversal means that the higher penalty yields lower RMS drift than the main fit. We tested every single swap of two dry-first rows in one storm and separately optimized all 164 permutations together. The two experiments answer different questions.
 
-The coarse solver had zero registered drift. Requiring it to stay at zero excluded every reversal in this late-only test. Even then, 9,000 single swaps passed the check. It is a control for a particular failure, not proof that the sites match. A wrong join shared across both schedules can pass while reversing the normal result.
+The coarse solver had zero registered drift. Requiring it to stay at zero excluded every reversal in this late-only test. Even then, 9,000 single swaps passed the check. [All 9,000](WeatherJoinBlind.md) came from pairs with zero dry-first coverage. It is a control for a particular failure, not proof that the sites match. A wrong join shared across both schedules can pass while reversing the normal result.
 
 [Can rounding hide the coarse drift?](WeatherJoinFloor.md)

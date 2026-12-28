@@ -1,0 +1,11 @@
+residual zero_gate 0 distinct 16 storms 89
+residual zero_gate 1 distinct 1 storms 75
+residual swaps 9000
+residual main changed_links 0 first -
+residual both changed_links 0 first -
+raw zero_gate 0 distinct 16 storms 89
+raw zero_gate 1 distinct 1 storms 75
+raw swaps 9000
+raw main changed_links 0 first -
+raw both changed_links 0 first -
+disagreeing_links 0

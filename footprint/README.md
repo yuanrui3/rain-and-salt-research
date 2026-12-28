@@ -15,7 +15,7 @@ All 64 replays agreed with an independent spatial formula at 221 positions. They
 | 14 s | 0 | 0 | 0 | 221 | unavailable | unavailable |
 | 16 s | 0 | 0 | 0 | 221 | unavailable | unavailable |
 
-The signed difference is wash first minus stamp first. Its mean across the plane at eight and ten seconds is 41 × 0.25 / 221 = 0.046380 mm. Both [frozen neural material](../materials/README.md) channels use the same coordinates and surface phase across histories. We average their contrasts over shared positive film only. That set shrinks between eight and ten seconds, so the larger means cannot establish an increase in contrast at a given location. Full removal at fourteen seconds precedes record eviction at sixteen. There is no shared-film material score at either time.
+The signed difference is wash first minus stamp first. Its mean across the plane at eight and ten seconds is 41 × 0.25 / 221 = 0.046380 mm. Both [frozen neural material](../materials/README.md) channels use the same coordinates and surface phase across histories. We average their contrasts over shared positive film only. That set shrinks between eight and ten seconds, so the larger means cannot establish an increase in contrast at a given location. Full removal at fourteen seconds precedes record eviction at sixteen. [Intermediate observations](Boundary.md) reveal a change in support between those samples. There is no shared-film material score at either time.
 
 ## Deliberate faults
 

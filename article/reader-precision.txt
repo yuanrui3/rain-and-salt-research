@@ -1,0 +1,12 @@
+ice table 1 1 -7.8800789571 -7.8785770405
+ice archive 1 1 -7.8794673850 -7.8794673835
+ice digits --DDPPPPP
+error table 1 na 0.0785148427 0.0797421262
+error archive 1 na 0.0787622294 0.0787634567
+error digits ---DDDD??
+rough table 1 0 16.5481949144 16.5514735384
+rough archive 1 1 16.5497407998 16.5497408001
+rough digits --DDDDPPP
+normal table 1 1 18.0507185952 18.0721118469
+normal archive 1 1 18.0563764540 18.0563764561
+normal digits --DDDPPPP
