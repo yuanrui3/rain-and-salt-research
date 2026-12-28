@@ -1,0 +1,7 @@
+# What if we store the filtered normal directly?
+
+The [filter order results](DriftOrderFilter.md) are known. Compare one texture lookup per aligned block with the decoded average of all sites. Reuse the 33 assignments, two block sizes, two grids, bit widths, filtered targets, thresholds and reporting groups of that plan. No new data or fitted parameters.
+
+For each block size h compute two alternatives. Direct encodes the normalized mean of uncompressed normals. Rebuilt encodes the normalized mean of decoded base texels in the same format. Both start at the original 4 × 4 tile for each h. Neither downsamples recursively. Each stores a pair per block, then decodes it with the existing pointwise decoder and binary32 positive z. Reject support violations. Report changes versus the same target, lost and new counts and maximum errors using the earlier conventions. Verify all four archive controls for each width and size against the previous report (sites and codes on each grid). Compare all reads to explicit block indexing and a scalar rational decoder.
+
+Count logical bits for the two added levels if stored alongside the base tile. Keep level transitions, bilinear reads, alignment, illumination, device timing and visual quality out of scope. Assess whether either construction improves on averaging codes in both maximum vector error and maximum pair drift error, and whether that is enough to preserve all rankings and zero statuses. Do not select a replacement winner or infer general behavior.

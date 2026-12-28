@@ -12,3 +12,5 @@ All inspected normals had positive z. We stored x and y as nearest-even half val
 Errors are maxima across all 33 assignments, including assignment 0, against the binary64 vector and length one respectively. Direction counts use the signed RMS drift difference relative to the binary64 baseline. The same counts hold relative to the widened three-component path. Both variants preserved assignment 0 and every joint decision.
 
 On assignment 29, retaining binary32 z gave a normal RMS difference of −6.987 × 10⁻⁷. Rounding z to half returned the raw positive difference. In fact the latter reproduced every raw z on the inspected inputs. The outcome suggests a specific test for a renderer that keeps the reconstructed component in registers. A normal with negative z would require an additional sign or a different representation. No timing, device fidelity or visibility result follows from these CPU tests.
+
+[How many bits?](DriftOrderFixed.md)

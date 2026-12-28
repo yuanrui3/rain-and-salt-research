@@ -1,0 +1,5 @@
+# How many different signals drive the rate result?
+
+After the rate grid, inspection of the eleven named records revealed only five distinct ample signed series. Seven names share one series. Under the primary calibration (continuous, s = 1), collapse only exact equality of the entire observed sequence. Report all nine grid outcomes on five series × eleven allowances. Never collapse by the predicted decision. Check equality within each group before counting. Contrast inconsistency counts and changes from ambiguity with the original weighted counts. Treat both denominators as constructed.
+
+For each series prove a minimum physical rate for any feasible response. Predict zero for a flat zero, max(0, 19 − 4r) for the threshold series, and max(40, 79 − 4r) for each 80 µm series over the eleven integer residual allowances. Check matching witnesses and impossibility via a one-step lower bound independent of the graph code. Test all reported feasibility flags. Include misses and failed predictions. This is a retrospective accounting check.

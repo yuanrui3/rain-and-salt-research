@@ -75,3 +75,5 @@ For heat, rime and the small-contrast subset we only need nonnegative errors. Le
 The ten columns comprise five endpoint errors, three contrast errors, a second thickness contrast reference and a thickness contrast on 120 pairs with absolute reference contrast at most 0.02 mm. Each comparison uses its own units and population. The three table bounds use all 164 pairs. Changing fits across storms or combining predictions before scoring falls outside this argument. A mean advantage need not hold on every pair.
 
 Run `python -B article/schedule.py` and `python -B article/test_schedule.py`, then verify the tables with `python -B article/test_schedule_text.py` from the repository root.
+
+[What if the update time depends on the storm?](ScheduleOracle.md)

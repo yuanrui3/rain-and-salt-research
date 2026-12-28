@@ -1,0 +1,16 @@
+records minimum_K_r0_to_r10
+none 0 0 0 0 0 0 0 0 0 0 0
+threshold 19 15 11 7 3 0 0 0 0 0 0
+late-return 79 75 71 67 63 59 55 51 47 43 40
+return 79 75 71 67 63 59 55 51 47 43 40
+delayed,delta-limit,early,half,offset,ordinary,reverse 79 75 71 67 63 59 55 51 47 43 40
+K definite_invalid ambiguous_invalid definite_kept resolved ambiguous
+0 11 27 0 2 15
+5 11 26 0 0 18
+10 11 25 0 0 19
+20 11 22 0 0 22
+40 10 20 1 1 23
+60 5 10 6 0 34
+80 0 0 11 1 43
+120 0 0 11 0 44
+free 0 0 11 0 44

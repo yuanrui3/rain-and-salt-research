@@ -1,0 +1,3 @@
+# Does detecting drift also recover its size?
+
+After observing the zero counts on the power grid, check all 30 previously documented [linear losses](DriftOrderLoss.md). Use their three [known signatures](DriftOrderGate.md) with original coverage. At 12 and 16 bits per component on the power grid report decoded drift RMS divided by original RMS, and the Euclidean error of the full schedule contrast vector divided by its original length across all sites. A ratio outside [0.5, 2] or relative vector error above 0.5 fails a loose numerical fidelity screen. These thresholds are illustrative and have no perceptual interpretation. Cross-check every occurrence against the full assignment replay. No adjustment of the grid or the selection.

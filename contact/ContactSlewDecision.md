@@ -28,3 +28,5 @@ For never, every reading must be guaranteed quiet. For a bracket, the left endpo
 A forced bracket can be lost at equality. With r = 0, a single reading of 11 at second 5 and all others zero, s = 1/4 µm/s first permits an offset of 1 at that second. The true contrast may then be exactly 10. The independent check tracks possible last resolved times with unions of intervals, retaining strict and inclusive endpoints.
 
 [Would extra calibration readings help?](ContactSlewAnchor.md)
+
+[Can a physical rate limit make the recorded history impossible?](ContactRate.md)
