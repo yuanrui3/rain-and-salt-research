@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="550" viewBox="0 0 1070 550" role="img">
+<title>Which wrong joins can reverse the material comparison?</title>
+<desc>Without the check, five of eight state and phase combinations permit a reversal. No checked maximum crosses zero.</desc>
+<rect width="1070" height="550" fill="white"/>
+<text x="30" y="39" font-size="27" font-family="sans-serif" font-weight="700" fill="#142e42" text-anchor="start">A wrong join can reverse the ranking on some materials</text>
+<text x="30" y="69" font-size="17" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="start">Table minus neural normal error, in millionths. Each maximum allows a different one-step assignment.</text>
+<circle cx="38.0000" cy="104" r="5" fill="#142e42"/>
+<text x="54" y="110" font-size="16" font-family="sans-serif" font-weight="400" fill="#142e42" text-anchor="start">Correct site IDs</text>
+<rect x="245.0000" y="99" width="10" height="10" fill="#00645b"/>
+<text x="266" y="110" font-size="16" font-family="sans-serif" font-weight="400" fill="#142e42" text-anchor="start">Maximum with code check</text>
+<path d="M572.0000 97 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="588" y="110" font-size="16" font-family="sans-serif" font-weight="400" fill="#142e42" text-anchor="start">Maximum without check</text>
+<text x="128" y="157" font-size="19" font-family="sans-serif" font-weight="700" fill="#142e42" text-anchor="start">3 seconds</text>
+<rect x="388" y="185" width="130" height="267" fill="#fff4e8"/>
+<path d="M148 185 V452" stroke="#d4dfe5"/>
+<text x="148" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">−120</text>
+<path d="M228 185 V452" stroke="#d4dfe5"/>
+<text x="228" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">−80</text>
+<path d="M308 185 V452" stroke="#d4dfe5"/>
+<text x="308" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">−40</text>
+<path d="M388 185 V452" stroke="#142e42"/>
+<text x="388" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">0</text>
+<path d="M468 185 V452" stroke="#d4dfe5"/>
+<text x="468" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">40</text>
+<text x="452" y="178" font-size="14" font-family="sans-serif" font-weight="700" fill="#b44710" text-anchor="middle">Reversal</text>
+<text x="110" y="223" font-size="16" font-family="sans-serif" font-weight="600" fill="#142e42" text-anchor="end">100</text>
+<circle cx="189.2328" cy="204" r="5" fill="#142e42"/>
+<rect x="193.8612" y="213" width="10" height="10" fill="#00645b"/>
+<path d="M459.9686 225 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="110" y="289" font-size="16" font-family="sans-serif" font-weight="600" fill="#142e42" text-anchor="end">101</text>
+<circle cx="282.9443" cy="270" r="5" fill="#142e42"/>
+<rect x="296.7391" y="279" width="10" height="10" fill="#00645b"/>
+<path d="M504.4348 291 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="110" y="355" font-size="16" font-family="sans-serif" font-weight="600" fill="#142e42" text-anchor="end">102</text>
+<circle cx="158.2539" cy="336" r="5" fill="#142e42"/>
+<rect x="156.0262" y="345" width="10" height="10" fill="#00645b"/>
+<path d="M409.8067 357 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="110" y="421" font-size="16" font-family="sans-serif" font-weight="600" fill="#142e42" text-anchor="end">103</text>
+<circle cx="138.5877" cy="402" r="5" fill="#142e42"/>
+<rect x="134.1389" y="411" width="10" height="10" fill="#00645b"/>
+<path d="M308.7710 423 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="628" y="157" font-size="19" font-family="sans-serif" font-weight="700" fill="#142e42" text-anchor="start">7 seconds</text>
+<rect x="888" y="185" width="130" height="267" fill="#fff4e8"/>
+<path d="M648 185 V452" stroke="#d4dfe5"/>
+<text x="648" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">−120</text>
+<path d="M728 185 V452" stroke="#d4dfe5"/>
+<text x="728" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">−80</text>
+<path d="M808 185 V452" stroke="#d4dfe5"/>
+<text x="808" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">−40</text>
+<path d="M888 185 V452" stroke="#142e42"/>
+<text x="888" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">0</text>
+<path d="M968 185 V452" stroke="#d4dfe5"/>
+<text x="968" y="476" font-size="14" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="middle">40</text>
+<text x="952" y="178" font-size="14" font-family="sans-serif" font-weight="700" fill="#b44710" text-anchor="middle">Reversal</text>
+<text x="610" y="223" font-size="16" font-family="sans-serif" font-weight="600" fill="#142e42" text-anchor="end">100</text>
+<circle cx="738.7885" cy="204" r="5" fill="#142e42"/>
+<rect x="739.7592" y="213" width="10" height="10" fill="#00645b"/>
+<path d="M895.5331 225 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="610" y="289" font-size="16" font-family="sans-serif" font-weight="600" fill="#142e42" text-anchor="end">101</text>
+<circle cx="764.2602" cy="270" r="5" fill="#142e42"/>
+<rect x="767.0809" y="279" width="10" height="10" fill="#00645b"/>
+<path d="M939.2458 291 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="610" y="355" font-size="16" font-family="sans-serif" font-weight="600" fill="#142e42" text-anchor="end">102</text>
+<circle cx="655.0937" cy="336" r="5" fill="#142e42"/>
+<rect x="652.8659" y="345" width="10" height="10" fill="#00645b"/>
+<path d="M838.9920 357 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="610" y="421" font-size="16" font-family="sans-serif" font-weight="600" fill="#142e42" text-anchor="end">103</text>
+<circle cx="727.7633" cy="402" r="5" fill="#142e42"/>
+<rect x="722.7633" y="411" width="10" height="10" fill="#00645b"/>
+<path d="M847.8703 423 l7 7 -7 7 -7 -7Z" fill="#b44710"/>
+<text x="30" y="156" font-size="15" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="start">Phase</text>
+<text x="30" y="521" font-size="16" font-family="sans-serif" font-weight="400" fill="#425a6c" text-anchor="start">Synthetic grid, 221 sites. The eight-second state repeats seven seconds. Rankings describe error, not visibility.</text>
+</svg>

@@ -1,0 +1,9 @@
+# Does subtracting the pre-contact residual protect a comparison?
+
+This follow-up uses the same nine timestamps, synthetic contact and five methods. A baseline before the stamp is available at 2 s. Preserve one fixed wrong join through time, identical complete paired depth histories and at most one axial centimetre per link. No adjustment of weights, training or panels.
+
+At a baseline with identical branches, define the residual of each method as predicted material minus reference. For a link from omitted site i to stamped site j, subtract the signed baseline residual difference (stamped j minus omitted i) from the corresponding signed residual difference at each time, before taking the usual length or absolute value. This diagnostic requires both reference materials at baseline. It is not a deployable repair. The correctly joined response should be unchanged at every time.
+
+For each time and method record the maximum and minimum adjusted action errors separately in each channel, the properly paired score and the adjusted score for the previously verified 44-row witness. For the normal table minus neural comparison at each time also maximize the adjusted gap using one permutation per comparison. Report whether a strict reversal above 1e−12 remains possible at 3, 7 and 8 s. Each objective may choose a different permutation, always preserving all nine paired depths.
+
+Test the predicted invariance at 3 s when the omitted state still matches baseline. Inspect 14 and 16 s explicitly for spurious residuals after clearance. Verify extrema with integer assignment duals and direct signed prediction and reference changes, check the witness by replay and require 1e−12 agreement. Preserve failures, especially at controls. This is an in-sample diagnostic, not an estimate of visual error in the game.

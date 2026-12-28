@@ -7,3 +7,5 @@ The [first four orders](RegistrationTrace.md) missed a simultaneous reversal. We
 The table minus neural normal error gap became **+2.560 millionths** at three seconds and **+3.670 millionths** at both seven and eight seconds. The registered gaps were negative. The last two states are identical.
 
 This order was deliberately selected using the errors. It proves a ranking can change even if the same mistaken join is used throughout. It gives neither a minimum count nor an estimate of the risk in a real pipeline.
+
+[How many rows are necessary?](Linkage.md)

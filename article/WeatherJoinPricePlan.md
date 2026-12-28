@@ -1,0 +1,5 @@
+# Can pooled coarse limits settle the last two precisions?
+
+Keep the [precision test](WeatherJoinFloor.md) fixed. Only revisit residual normal at five decimals and raw roughness at three decimals. For decimal count d let L = 2624/(4·10^(2d)). A hidden reversal requires a negative total squared gap G and each pooled coarse sum of squares R and N strictly below L.
+
+First discard links with either individual cost at least L. Then minimize G + p C for each of C = R, N and (R+N)/2, with p taking powers of two from 2⁻²⁰ through 2²⁰ in increasing order per channel, skipping repeated prices only within a channel. An optimum at least p L proves exclusion. A returned order passing both coarse budgets and G < 0 proves possibility. Stop at first certificate, keeping an open result if none occurs. Report attempts, final price, exact objective in unscaled units, gap, both coarse RMS values and assignment. Verify the inequalities, dual certificate and signed endpoint totals. No claim to have found the smallest detectable drift.

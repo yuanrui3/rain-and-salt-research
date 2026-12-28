@@ -1,0 +1,7 @@
+# First tolerance for a persistent reversal
+
+Use the [separate tolerance thresholds](LinkageTolerance.md) as lower bounds by geometry. Keep the checks, predictions and thresholds fixed. A new success requires table minus neural normal gaps strictly above 1e−12 for all three times using one permutation fixed for the full nine timestamps. At each geometry begin with the largest separate threshold. If the saved optimum for any one of the three times already wins jointly, use the first such witness at that tolerance.
+
+Otherwise consider the two distinct times, 3 and 7, after checking 7 and 8 exactly coincide. For weights k=0 through 100 maximize the mixture of gaps with weights k and 100−k divided by 100 on legal links. Stop at the first simultaneous witness or at the first mixture with optimum no greater than threshold. The latter excludes a joint reversal even for a mixture of permutations. Only if excluded increment the tolerance by one and repeat up to 255. If neither event occurs after all weights at a given tolerance, report that case unresolved. Never infer a joint reversal solely from positive separate maxima.
+
+Report the original lower bound, every attempted tolerance and weight, weighted bound, both constituent gaps and the decisive assignments. Verify certificates on all allowed edges, replay the reported orders from original signed branch contrasts, and check the controls. Interpret only within the inspected synthetic grid.

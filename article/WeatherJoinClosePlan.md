@@ -1,0 +1,5 @@
+# Can fifteen links suffice on three storms?
+
+Only the triple 12,31,95 still permits a count below 16 after the [three-storm bounds](WeatherJoinBudget.md). Retain the same price, matrices, sample, threshold and identity elsewhere. At exactly 15 moves the priced cost must be strictly below 15 times the price. Subtract feasible row and column potentials from the priced matrices. The total slack must be strictly smaller than the difference between this budget and the prior intercept. Exclude every edge exceeding or equalling that slack allowance.
+
+For each storm process rows in increasing number of remaining columns then index order. Keep the smallest accumulated slack for each used column set and move count, discarding partial sums at the allowance and counts over 15. Combine the three completed count tables by adding slacks. Stop at 500,000 distinct states in any layer. Report layer sizes, admissible edge counts and a witness if one exists. Otherwise certify exclusion by an independent reverse-order calculation and dual feasibility check. Retain unresolved status at the cap. No inference about the other per-triple intervals.
