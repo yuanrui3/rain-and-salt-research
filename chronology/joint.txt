@@ -1,0 +1,13 @@
+from_step from_arm to_step to_arm group ++ +- +0 -+ -- -0 0+ 0- 00
+2 WeatherFlag 10 WeatherFlag positive 486 0 0 0 0 0 0 0 0
+2 WeatherFlag 10 WeatherFlag negative 21 1 0 0 0 0 0 0 0
+2 WeatherFlag 10 WeatherFlag unresolved 4 0 0 0 0 0 0 0 0
+2 Combined 10 Combined positive 464 1 0 2 15 0 0 0 4
+2 Combined 10 Combined negative 8 0 0 0 14 0 0 0 0
+2 Combined 10 Combined unresolved 2 1 0 0 1 0 0 0 0
+2 WeatherFlag 2 Combined positive 465 17 4 0 0 0 0 0 0
+2 WeatherFlag 2 Combined negative 8 14 0 0 0 0 0 0 0
+2 WeatherFlag 2 Combined unresolved 3 1 0 0 0 0 0 0 0
+10 WeatherFlag 10 Combined positive 466 16 4 0 0 0 0 0 0
+10 WeatherFlag 10 Combined negative 8 13 0 0 1 0 0 0 0
+10 WeatherFlag 10 Combined unresolved 2 2 0 0 0 0 0 0 0

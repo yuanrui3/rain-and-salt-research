@@ -17,7 +17,7 @@ The [reference sign rule](../forecast/Signs.md) classified 486 nights as positiv
 | 10 s | Omitted | 486/486 | 1/22 | 487/508 | 95.87% | 52.27% |
 | 10 s | Four bits | 466/486 | 14/22 | 480/508 | 94.49% | 79.76% |
 
-At two seconds the reading recovered 14 negatives. It lost 21 positives, reversing 17 and predicting zero on four. At ten seconds it gained 13 correct negatives in aggregate and lost 20 positives. The class totals alone cannot tell us whether the single negative already correct at ten seconds stayed correct.
+At two seconds the reading recovered 14 negatives. It lost 21 positives, reversing 17 and predicting zero on four. At ten seconds it gained 13 correct negatives in aggregate and lost 20 positives. The class totals alone cannot tell us whether the single negative already correct at ten seconds stayed correct. [Matching the nights](Joint.md) showed that it did.
 
 ## Why the scores disagree
 

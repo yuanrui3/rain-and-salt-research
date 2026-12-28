@@ -1,6 +1,6 @@
 # Does the frost reading improve forecasts when order is known?
 
-Yes for this predictor. On the two-second replay, weather and order alone predicted a positive interaction on every night. Adding a four-bit arrival reading cut mean absolute interaction error by 36.8% and recovered 14 of the 22 negative signs. Eight still went the wrong way.
+The four-bit arrival reading cut mean absolute interaction error by 36.8% on the two-second replay. It also cost seven correct signs out of 508 resolved nights. Weather and order alone predicted a positive interaction every time. The extra reading recovered 14 of the 22 negatives but lost 21 positives. The [same 14 negatives](Joint.md) were correct at ten seconds.
 
 ## Comparison
 

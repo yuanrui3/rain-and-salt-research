@@ -123,7 +123,8 @@ def compare_lines(actual, expected, name):
                 'availability/variance.txt', 'penalties/counts.txt', 'penalties/test_threshold.txt',
                 'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
                 'penalties/tails.svg', 'penalties/archive.txt',
-                'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt'):
+                'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt',
+                'chronology/joint.txt'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
         return
@@ -2486,6 +2487,9 @@ def main():
         execute(work, 'flag-reliability/surface.py', report='flag-reliability/spatial.txt')
         execute(work, 'flag-reliability/check_surface.py')
         execute(work, 'chronology/weights.py', report='chronology/weights.txt')
+        execute(work, 'chronology/test_joint.py')
+        execute(work, 'chronology/joint.py', report='chronology/joint.txt')
+        execute(work, 'chronology/check_joint.py')
         execute(work, 'availability/test_evidence.py', report='availability/results.txt')
         execute(work, 'availability/smoothing.py')
         execute(work, 'availability/capillary.py')
