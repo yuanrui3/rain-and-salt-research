@@ -1,0 +1,8 @@
+fits first second weight lower status ids
+endpoint,history endpoint_r history_n 1476114395638455/14760574572070327 7.66386691065757e-07 excluded -
+endpoint,schedule endpoint_n schedule_n 4880560557828751/9563072145520451 -1.29413674545898e-06 open -
+endpoint,both endpoint_r both_n 304013224205097/2942962203445897 2.51729820603892e-06 excluded -
+history,schedule history_n schedule_n 26204495470579178/51795617202586739 -2.43076210520532e-07 open -
+history,both history_n both_n 1/2 -6.93663595711415e-07 open -
+schedule,both schedule_n both_n 1/2 -1.13167354101859e-06 open -
+endpoint,history,schedule,both endpoint_r both_n 304013224205097/2942962203445897 2.51729820603892e-06 excluded -

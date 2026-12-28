@@ -1,0 +1,7 @@
+omit status nodes pruned active late gaps
+25 excluded 128999 64500 65
+47 excluded 112813 56407 65
+71 excluded 10311 5156 66
+94 excluded 28725 14363 65
+112 excluded 3563 1782 66
+129 excluded 2065 1033 65

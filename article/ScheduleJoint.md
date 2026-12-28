@@ -26,3 +26,7 @@ For the pair-specific calculation, consider a weighted sum of the two relative c
 The independent check starts at the roughness optimum. It trades roughness error for normal improvement in order of increasing cost per unit gained, allowing a fractional last trade until the two relative changes meet or no useful trade remains. A more expensive trade before a cheaper available one could be exchanged for the same improvement at lower cost. This also checks the fractional optimum.
 
 These are bounds on previously inspected synthetic storms. A decision based on pair identity has access to the errors being scored. The result provides no evidence that an online controller can recover those choices.
+
+[Would a wrong timing decision undo the gain?](ScheduleFault.md)
+
+[Can a history choose its own timing without seeing the target?](ScheduleProxy.md)
