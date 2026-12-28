@@ -21,4 +21,4 @@ Errors are in roughness byte levels. First-minute changes include nonappearance.
 
 [Plan](PatchMemoryPlan.md) · [Calculation](patch_memory.py) · [Independent check](test_patch_memory.py) · [Results](patch-memory.txt)
 
-Lookup rows list ties, largest gap and integer radius. Restart rows follow the table order of statistics. The check reconstructs the initializations, solves minute by minute, verifies the initial probes and all subsequent bytes and checks each lookup radius by integer midpoints. These selected development cases do not establish a minimum save format.
+Lookup rows list ties, largest gap and integer radius. Restart rows follow the table order of statistics. The check reconstructs the initializations, solves minute by minute, verifies the initial probes and all subsequent bytes and checks each lookup radius by integer midpoints. These [selected training cases](PatchSource.md) do not establish a minimum save format.

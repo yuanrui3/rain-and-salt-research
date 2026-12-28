@@ -1,6 +1,6 @@
 # Coverage hides code differences in synthetic storm pairs
 
-Across the 164 original development pairs, 98 pairs ended the common block with different packed frost codes. In **13 of those 98 pairs**, the two branches returned identical roughness bytes at all 16 sites, even when queried at the current code and its two clipped neighbours. The count held separately for the learned and analytic materials. A [membership and rounding check](PatchCollision.md) traced the same pairs in both materials. Setting coverage to one throughout removed all such collisions in both. This is a controlled change to the observation, with the simulated endpoints fixed.
+Across the [164 selected training pairs](PatchSource.md), 98 pairs ended the common block with different packed frost codes. In **13 of those 98 pairs**, the two branches returned identical roughness bytes at all 16 sites, even when queried at the current code and its two clipped neighbours. The count held separately for the learned and analytic materials. A [membership and rounding check](PatchCollision.md) traced the same pairs in both materials. Setting coverage to one throughout removed all such collisions in both. This is a controlled change to the observation, with the simulated endpoints fixed.
 
 ## Two different questions
 

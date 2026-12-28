@@ -1,0 +1,5 @@
+# Which distinctions survive a material swap?
+
+After the phase-100 roughness sweep, hold the same paths, forecast and samples fixed. Study all 26 original grids and the corresponding rational sweeps. For each family compute independent exact sequence partitions for the reference, neural and paired outputs. Compare roughness only, normal bytes only and both channels. Use the original byte conventions at all 16 centres and 184 minutes. Count distinct sequences even across nonadjacent repeats.
+
+A prediction label for one material suffices for the other precisely when adding the other leaves its count unchanged. Report both directions, counts of families with a strict width increase, largest message counts and a reproducible first counterexample by family and lower then upper row for each direction on swept joint outputs if available. Check the paired grid against PatchNormal and swept roughness against PatchSweep. Cross-check via scalar material reconstruction and a second grouping algorithm. No continuous lighting, visual similarity, retraining or real asset claims.

@@ -1,0 +1,2 @@
+family 3 rows 1296 1297 minute 38 frost 23 24 tied reference distinct neural count 1 first 5 R 28 29
+family 3 rows 1430 1431 minute 31 frost 17 18 tied neural distinct reference count 1 first 12 R 26 27

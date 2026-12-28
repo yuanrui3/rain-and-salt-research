@@ -1,0 +1,9 @@
+train pairs 512 selected 164 by duration 38 33 43 25 25
+actual reference current 16 triple 13 below tolerance 3
+actual neural current 16 triple 13 below tolerance 3
+unit reference current 6 triple 0 below tolerance 0
+unit neural current 6 triple 0 below tolerance 0
+cold reference ever 13 maximum 30 radius 15
+cold neural ever 13 maximum 30 radius 15
+thaw reference ever 0 maximum 0 radius 0
+thaw neural ever 0 maximum 0 radius 0

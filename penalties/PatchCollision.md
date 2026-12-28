@@ -2,7 +2,7 @@
 
 [Thirteen different-code pairs](PatchStorm.md) returned the same 48 roughness bytes in each material. Checking membership showed that the two sets were identical. **Ten of those pairs still differed before rounding.** The other three had zero coverage on both branches. [A cold continuation](PatchReturn.md) later separated even these three. Their roughness was fixed by the material gate regardless of frost code.
 
-The comparison uses 98 different-code pairs from the original 164 synthetic development storms. A single current reading per centre left 16 pairs tied under reference coverage and six under unit coverage in each material. Adding one alternative on each side reduced those counts to 13 and zero respectively. The alternatives change the frost code while holding each branch's gate fixed.
+The comparison uses 98 different-code pairs from the [164 selected synthetic training pairs](PatchSource.md). A single current reading per centre left 16 pairs tied under reference coverage and six under unit coverage in each material. Adding one alternative on each side reduced those counts to 13 and zero respectively. The alternatives change the frost code while holding each branch's gate fixed.
 
 ## Where information was lost
 

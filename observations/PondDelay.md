@@ -25,3 +25,5 @@ Start all pairs on the short sweep. For each pair compute how much its cost woul
 With read-only previews the average canceled the apparent change exactly. With learned commits and unrounded frost the largest RMS error of the average was 3.46 × 10⁻⁸. Neither result implies that an average of two readings generally recovers an instantaneous value.
 
 The [report](pond-delay.txt) gives RMS in the first three rows for each condition. The two difference rows use mean squared error. Their final columns count individual losses above 10⁻²⁴ in squared units. The [plan](PondDelayPlan.md) and [calculation](pond_delay.py) concern the same training examples as the [original lighting comparison](PreviewLight.md).
+
+[Could matching the lamp order avoid a second sweep?](PondPairing.md)

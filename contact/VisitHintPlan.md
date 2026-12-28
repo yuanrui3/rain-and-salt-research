@@ -1,0 +1,5 @@
+# Partial advance notice for one visit
+
+Keep the published cap 255, 65 unrestricted chunks, 64 signed doses, final depth and one pre-dose visit chosen by the reader. The archived fixed-set widths are known. Before encoding, disclose b bits about the visit index alone to both parties, for b from 0 through 6. The mapping is fixed independently of the history, starting state and doses. The full index and query are supplied to the decoder later. Count only worst-case record bits. Also report record plus b for a separately transmitted fixed-width hint.
+
+Lower bound by the minimum product width for 64 / 2^b designated visits, using the largest hint class. Compare two explicit partitions of the zero-based indices, low bits (residue) and high bits (contiguous groups). Use exact products and round once. Claim optimality only where the best upper bound meets the lower bound. Show all gaps. Cross-check with a second implementation of the count and dynamic program, archive widths and exhaustive small partitions. No learned policy or expected code length.

@@ -1,0 +1,5 @@
+# Audit of the storm sample
+
+The public summaries and code have already been read. This is a retrospective reproduction with known counts. The phrase “development storms” could imply a separate partition. Trace the generator actually used, rejecting calls outside training before they execute. Preserve both original plans.
+
+Check both branches of every training pair for event reversal, select common durations in [24,60) minutes without the study mask and compare the ordered endpoints after four blocks of ten-second steps with the original source. Recompute coverage, gates and frost codes. Compare byte ties on the current reading and three probes at all 16 sites under original and unit gates, including pair membership across both materials. Count gaps below 1e-10 byte separately. Verify cold and thaw return counts and the largest byte gap at minute resolution against the archive using the ten-second control. Report discrepancies before changing any claim. Reuse the generator, evolution law and material evaluators. No new fit or independent physical validation.

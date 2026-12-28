@@ -1,0 +1,13 @@
+sample channel old classes split maximum bits histogram
+grid rough reference 41229 14 2 1 1=41215 2=14
+grid rough neural 41235 8 2 1 1=41227 2=8
+grid normal reference 16549 5679 9 4 1=10870 2=3685 3=1285 4=447 5=183 6=56 7=16 8=6 9=1
+grid normal neural 18526 5030 6 3 1=13496 2=3748 3=895 4=317 5=62 6=8
+grid joint reference 41256 14 2 1 1=41242 2=14
+grid joint neural 41262 8 2 1 1=41254 2=8
+sweep rough reference 47590 23 2 1 1=47567 2=23
+sweep rough neural 47602 11 2 1 1=47591 2=11
+sweep normal reference 17433 6405 9 4 1=11028 2=4052 3=1497 4=535 5=223 6=67 7=22 8=7 9=2
+sweep normal neural 19679 5718 6 3 1=13961 2=4172 3=1089 4=368 5=70 6=19
+sweep joint reference 47628 23 2 1 1=47605 2=23
+sweep joint neural 47640 11 2 1 1=47629 2=11
