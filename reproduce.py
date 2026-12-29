@@ -84,6 +84,7 @@ def compare_lines(actual, expected, name):
                 'contact/offset.txt', 'contact/slopes.txt', 'contact/paired.txt',
                 'contact/track.txt', 'contact/wheel_scan.txt',
                 'contact/lag.txt',
+                'decision-cover/delay.txt',
                 'display/results.txt',
                 'display/settling.txt',
                 'display/predecessor.txt',
@@ -846,6 +847,8 @@ def main():
         execute(work, 'forecast-branch/score.py', report='forecast-branch/Results.md')
         execute(work, 'forecast-branch/check_results.py')
         execute(work, 'decision-cover/ordered.py')
+        execute(work, 'decision-cover/test_delay.py')
+        execute(work, 'decision-cover/delay.py', report='decision-cover/delay.txt')
         execute(work, 'decision-cover/lottery.py')
         execute(work, 'finite-save/test_layout.py')
         execute(work, 'finite-save/test_differences.py')
