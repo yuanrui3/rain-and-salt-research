@@ -28,6 +28,8 @@ A single uniformly chosen probe also gives a coherent initial heat across foreca
 
 The reconstruction exchanges a stored probability stream for queries. It retains the shared boundary table, simulator, forecast and temporary working memory. A third symbol at a queried point falsifies the premise. Passing the search alone cannot establish it. Two changes can be entirely invisible at all queried points. The [between-tick counterexample](../free-clock/README.md) makes the restriction to certified observation times important. This analysis does not cover an evolving forecast, continuous return times or another player action.
 
+A [finite-grid check](Gap.md) gives the largest undetected count error and the probe cost of verifying a tolerance when one extra excursion is possible.
+
 ## What a shared draw preserves
 
 Consider the joint vector of all changed symbols for one saved interval. Each coordinate changes once. Label its lower-heat side 1 and its upper-heat side 0, even when the original symbols differ from coordinate to coordinate. Write pᵢ for the true switch position and qᵢ = cᵢ / S for the rounded probability. Coordinates can share a switch.

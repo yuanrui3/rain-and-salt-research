@@ -86,6 +86,7 @@ def compare_lines(actual, expected, name):
                 'contact/lag.txt',
                 'decision-cover/delay.txt',
                 'decision-cover/response.txt',
+                'quantile-replay/gap.txt',
                 'display/results.txt',
                 'display/settling.txt',
                 'display/predecessor.txt',
@@ -870,6 +871,8 @@ def main():
         execute(work, 'finite-save/figure.py', report='finite-save/rounding.svg')
         execute(work, 'finite-save/evaluate.py', report='finite-save/Results.md')
         execute(work, 'finite-save/check_report.py')
+        execute(work, 'finite-save/test_edge_count.py')
+        execute(work, 'finite-save/edge_count.py')
         execute(work, 'grid-cover/test_construct.py')
         execute(work, 'grid-cover/test_precision.py')
         execute(work, 'grid-cover/test_edge_cover.py')
@@ -961,6 +964,8 @@ def main():
         execute(work, 'quantile-replay/test_query_study.py')
         execute(work, 'quantile-replay/test_stream_check.py')
         execute(work, 'quantile-replay/test_query_report.py')
+        execute(work, 'quantile-replay/test_gap.py')
+        execute(work, 'quantile-replay/gap.py', report='quantile-replay/gap.txt')
         execute(work, 'quantile-replay/test_direct_query.py')
         execute(work, 'quantile-replay/evaluate_queries.py', report='quantile-replay/Results.md')
         execute(work, 'quantile-replay/check_query_report.py')
@@ -983,6 +988,7 @@ def main():
         execute(work, 'phase-blocks/test_blocks.py')
         execute(work, 'phase-blocks/test_indexed.py')
         execute(work, 'phase-blocks/test_uniform.py')
+        execute(work, 'phase-blocks/test_group_sizes.py')
         execute(work, 'phase-blocks/test_validation.py')
         execute(work, 'quantile-replay/test_accounting.py')
         execute(work, 'return-risk/tradeoff_figure.py', report='return-risk/tradeoff.svg')
@@ -2342,6 +2348,7 @@ def main():
         execute(work, 'angular-shape/test_angular_witness.py')
         execute(work, 'angular-shape/report.py', report='angular-shape/counts.txt')
         execute(work, 'angular-shape/test_report.py')
+        execute(work, 'joint-shape/test_joint_family.py')
         execute(work, 'joint-shape/test_joint.py')
         execute(work, 'joint-shape/measure_joint.py', report='joint-shape/counts.txt')
         execute(work, 'joint-shape/test_results.py')

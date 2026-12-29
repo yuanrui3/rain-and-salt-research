@@ -33,6 +33,8 @@ Consider six paths in increasing initial heat. At each of five boundaries, a dif
 
 Moving that boundary a little to the left sends part of path 2 to path 4. Moving it to the right sends part of path 3 to path 1. Both increase the worst error from one to two, even if the affected interval is tiny. This invented example explains why we measure both the worst error and the length of the affected heat intervals. The example uses no pond data.
 
+A [count based on the failure lengths](EdgeCount.md) shows that at least 10,609 boundary movements contribute at 48 bits.
+
 ## Interfaces for reproduction
 
 * A heat value has two rational bounds (low, high). Reuse a single tuple for each certified boundary wherever it appears. Distinct enclosures that overlap are ambiguous. For a known rational value use `layout.point`.

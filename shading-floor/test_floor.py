@@ -19,3 +19,17 @@ for bad in [[],[1],[-1,0,1],[0,1,4]]:
         continue
     raise AssertionError('Invalid support accepted')
 print('PASS reachable midpoint, missing symbol, distinct sites and unit normals')
+
+# Each projection can hide a different exceptional site.
+for sites in (2, 3, 16):
+    for exceptional in (.5, .75, 1.):
+        fields = np.full((sites + 2, sites, 1), .5)
+        fields[0] = 0.
+        fields[1] = 1.
+        np.fill_diagonal(fields[2:, :, 0], exceptional)
+        support = range(len(fields))
+        assert floor(distances(fields), 0, 1, support)[:2] == (.5, exceptional)
+        for omitted in range(sites):
+            visible = np.delete(fields, omitted, axis=1)
+            assert floor(distances(visible), 0, 1, support)[:2] == (.5, .5)
+print('PASS whole-field bounds against every single-site omission')

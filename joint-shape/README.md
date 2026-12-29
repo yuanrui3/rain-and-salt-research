@@ -2,9 +2,12 @@
 
 Suppose one angular comparison needs the middle reading to rise while another needs it to fall. Each comparison may pass on its own even when a single material cannot make both corrections. The [plan](Plan.md) states a joint test with a short proof and a five-reading example.
 
+The [five-node family](JointFamily.md) gives an exact interval of synthetic examples where the two decisions differ at 1%. No measured decision changed at that threshold.
+
 Run the synthetic checks from the repository root with assertions enabled.
 
 ```sh
+python -B joint-shape/test_joint_family.py
 python -B joint-shape/test_joint.py
 ```
 

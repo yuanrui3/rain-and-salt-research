@@ -58,4 +58,6 @@ When importing an archive, [validate the entire byte sequence](validate.py) once
 
 The four-byte entry is a design choice. Within a full group of sixteen blocks, store the number of bytes saved relative to sixteen worst-case blocks. The largest possible savings are 208, 128 and 80 bytes respectively. Each fits in one byte. At every sixteenth group store an absolute four-byte start instead. The following fifteen entries hold the savings of the immediately preceding group. Its size is known because only the last group can be partial.
 
+The [exact set of possible group sizes](GroupSizes.md) permits a packed directory of 12 or 16 bytes per sixteen full groups, including the four-byte anchor.
+
 This gives a second directory design with 19 bytes per sixteen groups instead of 64. For G groups its length is G + 3⌈G/16⌉ bytes. Group starts take at most fifteen extra byte additions to reconstruct. Finding a cell within the group still takes up to fifteen block skips. The [address test](test_uniform.py) checks the calculation against actual payload offsets. This is directory accounting only. At one group it changes nothing, and for all-mixed blocks it still costs more than fixed addressing.

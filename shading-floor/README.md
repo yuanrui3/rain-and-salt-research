@@ -12,6 +12,14 @@ Suppose a transition changes a registered roughness value from 0.30 to 0.40. Bot
 
 For normals, even the midpoint of two unit vectors need not have unit length. We therefore compare a general half-distance bound with a search through the fields actually reachable at that time. This example is invented. No measurement of shading on the optimized table enters the protocol.
 
+## Can almost every site suffice?
+
+Even checking every group of 15 out of 16 sites can underestimate the required error by a factor of two if each group chooses its own field. Consider a synthetic support with two consecutive targets, all zero and all one. Include 16 other fields. Each is 0.5 everywhere except at a different single site where it equals one. On omitting any one site, the field with its exception there attains error 0.5. On the full set, every candidate has error one against at least one target.
+
+This factor is sharp for unrestricted finite supports containing both targets. Let D be the greatest target separation at any site, measured by absolute difference or normal chord. Some group retains a site attaining D. The triangle inequality forces that group's error to be at least D/2. Using the first target everywhere gives full error at most D. If D is zero, both errors vanish.
+
+This is an example about the support available to the decoder. It does not assert that the frost model produces these fields. The [synthetic test](test_floor.py) also varies the exceptional value between 0.5 and one. To certify that a proposed error is achievable, one field must meet it at every site.
+
 ## Why a local calculation can constrain a whole table
 
 For any save code assigned to both sides, its prediction at the changing observation has to serve both targets. Allowing the decoder to choose a different center field for each observation gives it more freedom than restoring a single heat. If even this relaxed problem incurs error at least E for one transition, then every common-heat table on that grid incurs a peak error at least E. Maximizing over transitions collects the strongest of these bounds. A gap between this lower bound and a tested table does not show that any better table exists.

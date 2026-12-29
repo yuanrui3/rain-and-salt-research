@@ -1,0 +1,4 @@
+bits count_of_transcripts longest_gap extra_queries_at_tolerances_0_1_3_7_15
+1 2 0 0 0
+4 16 7 11 4 1 0 0
+8 256 127 247 120 57 26 11

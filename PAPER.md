@@ -284,6 +284,8 @@ Compared with probing every interior position, binary search reduced the interio
 
 The [forecast sensitivity calculation](median-replay/Mixture.md) reweights the three existing rows after the comparison. Starting from equal thirds, reversing the midpoint advantage in either channel requires moving about 61.5% of the total probability mass. This is a property of these three synthetic forecasts.
 
+**Checking the switch assumption.** A [constructed binary example](quantile-replay/Gap.md) allows up to three transitions including the endpoints. After eight binary-search probes, a hidden excursion can change 127 of 255 midpoint symbols at one coordinate. On a consistent transcript, 26 extra probes suffice to bound the count error by seven, and fewer cannot guarantee that bound. This result does not measure a failure rate in the replay.
+
 A separate question is whether one restored state can predict the difference made by a later action. Even if both runs individually have a single switch, their difference can switch twice. Our [paired symbol test](heat-action/README.md) asks how many interval boundaries suffice to prevent this failure for one optional input.
 
 A [material-independent check](heat-action/Incidence.md) can also handle repeated changes. For example, at one observation time, draw a directed edge from the symbol without the action to the symbol with it. Weight each edge by the probability of that pair. If incoming and outgoing weights balance at every symbol, the mean contrast vanishes for every common lookup. Any attainable replay yielding identical symbols in both runs then minimizes squared contrast error. This is an algebraic statement about a finite alphabet. We have not measured how often balance occurs in the simulation.
