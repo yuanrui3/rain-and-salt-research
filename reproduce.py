@@ -841,6 +841,8 @@ def main():
         execute(work, 'forecast-branch/test_audit_branch.py')
         execute(work, 'forecast-branch/score.py', report='forecast-branch/Results.md')
         execute(work, 'forecast-branch/check_results.py')
+        execute(work, 'decision-cover/ordered.py')
+        execute(work, 'decision-cover/lottery.py')
         execute(work, 'finite-save/test_layout.py')
         execute(work, 'finite-save/test_differences.py')
         execute(work, 'finite-save/test_lengths.py')
