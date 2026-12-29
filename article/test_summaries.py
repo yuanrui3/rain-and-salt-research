@@ -76,7 +76,39 @@ def check(data, page, main, extra):
     assert f"eight-bit material comparison in {flips} cases" in extra
     assert f"removing pair {removed} from scoring alone reversed both" in page
     assert "Its error against a common reference rose slightly." in abstract
+    weather = rows('penalties/weather.txt')
+    drift = {r[1]: D(r[-1]) for r in weather if r[:1]==['modes'] and r[2]=='ice'}
+    error = {r[1]: D(r[6]) for r in weather if r[:1]==['errors'] and r[2]=='average'}
+    delta = 1000*(drift['main']-drift['both'])
+    ratio = error['both']/error['coarse']
+    assert f'({delta:.3f} µm)' in abstract and f'{ratio:.2f} times the solver' in abstract
+    weights = {r[0]: list(map(D, r[1:5])) for r in rows('penalties/results.txt')
+               if r[0] in ('main','both')}
+    assert weights['main'][:3] == weights['both'][:3]
+    assert weights['both'][3] == 9*weights['main'][3] and 'ninefold' in abstract
+    assert 'failed the planned joint criterion' in abstract
+    fits = [r for r in rows('fold-choice/feature-draw.txt') if len(r)==10 and r[0].isdigit()]
+    assert len(fits)==len({(r[0],r[1]) for r in fits})==64
+    assert all(min(D(r[8]), D(r[9]))>error['coarse']+TOL for r in fits)
+    assert 'Both fits had larger errors than the uncorrected solver in all 64.' in abstract
+
     assert "failed the planned joint criterion" in extra
+    # Separate rounding from masking and verify the scope of the contact evidence.
+    visibility = rows('visibility/results.txt')
+    assert ['all','328','6','6','6','6'] in visibility
+    assert ['changed_raw','closed','tied','6'] in visibility
+    affected = {(r[1],r[2]):int(r[3]) for r in visibility if r[0]=='input'}
+    assert affected == {('raw','open'):6, ('byte','open'):0,
+                        ('raw','reference'):0, ('byte','reference'):0}
+    measured = [r for r in visibility if r[:4]==['render','byte','reference','neural']]
+    assert {r[4] for r in measured} == {'rough','normal'}
+    assert all(D(r[6])==0 for r in measured)
+    pilot = (ROOT/'contact/PilotResults.md').read_text()
+    assert 'No image was rendered' in pilot and 'explicitly retains plastic deformation' in pilot
+    end = main.split('### What would justify either learned component?')[1].split('## Reproducibility')[0]
+    assert 'Rounding alone hid all six changes. The coverage gate alone did too.' in end
+    assert 'No image was rendered.' in end and 'retained the indentation by construction' in end
+
 
 
 if __name__ == "__main__":
@@ -85,6 +117,8 @@ if __name__ == "__main__":
     check(facts, *docs)
     for index, phrase in ((0, "16.5%"), (0, "38 of 164"), (0, "removing pair 30"),
                           (1, "reference coverage"), (1, "7.9%"), (1, "interaction between"),
+                          (1, "0.101 µm"), (1, "5.09 times"), (1, "ninefold"),
+                          (1, "failed the planned joint criterion"), (1, "solver in all 64"), (1, "Rounding alone hid"), (1, "No image was rendered."),
                           (2, "67 of 328"), (2, "in 126 comparisons"), (2, "both rose in 162")):
         altered = docs.copy()
         altered[index] = altered[index].replace(phrase, "?")
@@ -93,4 +127,4 @@ if __name__ == "__main__":
         except AssertionError:
             continue
         raise AssertionError(phrase)
-    print(f"All {5*facts[0]} deletion rows, three summaries and nine rejected edits verified")
+    print(f"All {5*facts[0]} deletion rows, three summaries and sixteen rejected edits verified")

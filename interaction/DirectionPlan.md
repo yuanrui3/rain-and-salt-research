@@ -1,0 +1,9 @@
+# Can the sign of a defrost interaction tell us whether idling left less frost?
+
+Retrospective training-only audit. The [interaction counts](results.txt) and sign scores in [the matched comparison](../chronology/Joint.md) were inspected earlier. Before reading the joint action directions we fix the following.
+
+Retain exactly the paired training prefix of 512 nights. Compare idling with automatic defrost to staying parked after each weather order. Let W be idle minus parked at the rain-first endpoint, C the same difference at the cold-first endpoint and I = W − C. A negative W or C means less frost than in the parked branch. It does not compare against the state at arrival. A positive I can occur with either sign of W or C.
+
+For I, W and C separately classify a signed response as resolved when its two-second magnitude strictly exceeds both 1e−12 and its absolute discrepancy from the ten-second response. Otherwise label it unresolved. Reuse the original I classes. Report all 27 cells, including zeros, and retain unresolved cases in the denominator. Primary count is how many of the 486 positive interactions have both actions resolved negative. Report each remaining class, including any positive actions. The thresholds describe step sensitivity only.
+
+As a separate arithmetic check classify both actions directly at each of 2, 10 and 60 seconds using only the 1e−12 zero band. Keep the same I reference classes across these tables. Count nights with any direct action sign change between 2 and 10 and between 2 and 60 seconds. Check matched IDs, orders, bounded endpoints, identical coarse labels, group sizes and all three published scalar error averages. Cross-check sign labels with exact decimal arithmetic on the printed training endpoints and independent regrouping of I. Halt on disagreement. Verify signs and equality boundaries on constructed examples. No extra weather, tuning, new observations or claim about a real heater.

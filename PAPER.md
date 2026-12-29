@@ -6,15 +6,17 @@ Rain & Salt Research · Working paper · 21 December 2026
 
 ## Abstract
 
-Does stabilizing ice thickness across update schedules also stabilize shading? We reverse wet and dry periods, then measure the difference between histories at fixed sites. Moving one update during identical subsequent weather changes this difference. We call that change drift.
+Steadier ice predictions can yield less stable shading. We reversed wet and dry periods, then moved one numerical update during identical subsequent weather. Each history started that interval from its own reference state. Drift measures how much the difference between histories changes across schedules.
 
-On 164 previously inspected synthetic storm pairs, increasing the training weight on the interaction between weather order and update timing reduced drift in the predicted thickness contrast by 7.9%. Its error against a common reference rose slightly. This small increase depended on the fit. With 16 other draws of the regression features and four fold assignments, the higher weight reduced error in 60 of 64 combinations. An uncorrected solver estimated the contrast more accurately than all six learned corrections.
+On 164 previously inspected synthetic storm pairs, we increased the training weight on the interaction between weather order and update timing ninefold. This reduced drift in the predicted thickness contrast by 7.9% (0.101 µm). For the fitted neural material with reference coverage, drift in roughness and shading normals rose by 16.5% and 18.1% with eight-bit frost and by 3.1% and 3.3% with continuous frost. Only 12 pairs showed all three changes together with eight-bit frost. Moving one bend in an increasing roughness curve reversed which fit was steadier on all 164 pairs taken together.
 
-For the fitted neural material with reference coverage, drift in roughness and shading normals rose by 16.5% and 18.1% with eight-bit frost and by 3.1% and 3.3% with continuous frost. The increase began in the material input. Only 12 pairs showed all three changes together with eight-bit frost. Removing one pair from scoring reversed both continuous increases. Refitting after each omission reversed at least one eight-bit shading comparison in 38 of 164 deletions. When we reassigned training folds, thickness drift fell in all 32 comparisons, while both eight-bit shading drifts rose in 18 and fell in 14. Moving one bend in an increasing roughness curve reversed which fit was steadier on all 164 pairs taken together.
+The higher-weight correction failed the planned joint criterion. Its error against a common reference rose slightly. The uncorrected solver estimated the thickness contrast more accurately than all six learned corrections. The higher-weight correction had 5.09 times the solver’s mean absolute contrast error.
 
-A second test used synthetic contact marks. Averaging two possible drying responses reduced worst-case normal error with the exact material but increased it with the network at all 13 primary probe positions, representing four distinct sets of histories. The largest increase in root mean square error was 9.01 × 10⁻⁷.
+Across 16 other feature draws and four fold assignments on these same storms, the higher weight reduced error in 60 of 64 combinations relative to the lower weight. Both fits had larger errors than the uncorrected solver in all 64. With the original features and reassigned folds, thickness drift fell in all 32 comparisons, while both eight-bit shading drifts rose in 18 and fell in 14. Refitting after each omission reversed at least one eight-bit shading comparison in 38 of 164 deletions. Removing one pair from scoring reversed both continuous increases.
 
-A stability test must specify its material and check accuracy separately. Visibility remains untested.
+For synthetic contact marks, averaging two drying responses reduced worst-case normal error with the exact material but increased it with the network at all 13 primary probe positions, representing four distinct sets of histories. The largest increase in root mean square error was 9.01 × 10⁻⁷.
+
+These tests establish neither visibility nor generalization to new weather.
 
 ## 1. The problem
 
@@ -381,7 +383,7 @@ A bank of 128 candidates passed all six development tolerances. Two roughness to
 
 ### 3.3 An action exposed errors that weather order alone missed
 
-On [512 synthetic windshield nights](chronology/README.md), we subtracted frost after 180 seconds parked from frost after 180 seconds idling with automatic defrost. We then subtracted the cold-first response from the rain-first response. This difference measures how the preceding weather changed the effect of the action.
+On [512 synthetic windshield nights](chronology/README.md), we subtracted frost after 180 seconds parked from frost after 180 seconds idling with automatic defrost. We then subtracted the cold-first response from the rain-first response. This difference measures how the preceding weather changed the effect of the action. A [comparison of replay steps](interaction/Direction.md) found that idling never left more frost than parking in either history at any of the three step sizes. Even so, the 60-second replay reversed which history had the larger reduction on 18 of 486 nights with a resolved positive interaction.
 
 What if we require the same history to get the same arrival code at both solver resolutions? A shared [five-bit threshold table](memory/StableResults.md) separated the two orders on 510 of 512 nights. It failed the requirement to separate every night. One pair of reading ranges overlapped directly. A chain of ranges from other nights connected a second pair. Neither collision can be resolved by adding thresholds while keeping the code nondecreasing and stable. An explicit order bit distinguishes the histories by construction.
 
@@ -779,13 +781,24 @@ A [retrospective check](acquisition/Proxy.md) found that the two pooled rankings
 
 The choice of exposure scale matters even for perfectly registered images. In a [two-site example](observability/RegisteredAppearance.md), fitting a separate gain to each image introduced drift when the two histories shared an additive error. It erased drift when their errors were multiplicative. An absolute response test therefore needs a common scale calibrated independently of the targets.
 
-A decisive test needs independent material measurements, verified correspondence during camera motion and observations of real contact. The [prospective protocol](PROTOCOL.md) compares ordinary, fitted and learned shading at the same physical state before varying the state predictor. If ordinary shading matches the learned material on held-out lights, motion and blind comparisons, the neural component has no demonstrated benefit. The [supplement](SUPPLEMENT.md) records failures, coverage and contact checks, source limitations and the remaining measurements.
-
 In a [retrospective compression test](snow-code/Results.md), one angular curve with a separate offset and gain for each of nine snow sweeps could reproduce all 63 red reflectances within 2%. The half-precision table took 46 bytes with 1.825% maximum relative error, compared with 126 bytes and 0.030% for direct storage. At 1%, even exact arithmetic could not fit one shared curve. Separate curves for the three specimens worked in exact arithmetic, but our rounding choice missed the target for one specimen. This measures representation at the sampled angles only. In a [finite search](snow-code/LatticeResults.md), changing gains and curve values alone could not correct that miss. Changing the stored baselines as well let all three specimens meet 1% in 66 bytes total. The worst error was 0.999976% under exact decoding. A [rounding bound](snow-code/Decode.md) preserves the 1% guarantee when binary16 inputs are decoded with one correctly rounded binary32 multiply-add.
 
 The table and the material answer different questions. The [specified flat material](cross-view/Results.md) predicts that the 700 nm reading at 45° viewing zenith and 0° relative azimuth cannot exceed the reading at 70° and 60°, respectively, with illumination 30° from vertical. The table can retain the observed reversal because its baseline and gain vary with viewing zenith. Even after allowing for binary32 decoding, the [66-byte table preserves the 5% exclusion for all three specimens](snow-code/Transfer.md). The error bound for the 46-byte table fitted at 2% certifies two specimens. The third remains open under that error bound.
 
 We varied detector weighting, normal tilt and calibration separately from compression. On the original measurements, [unrestricted detector weights](receiver/Results.md) or a [shared tilt up to 2° with point rays](normal-tilt/Results.md) each permit a fit to this pair at 5% in all three specimens. With nominal rays, a vertical normal and an additional [allowance of up to 2% per view](aperture-balance/Gain.md) shared across specimens, only the first specimen still excludes a fit. These sensitivity tests do not establish how the instrument behaved.
+
+### What would justify either learned component?
+
+The uncorrected solver estimated the pond’s thickness contrast more accurately than every fitted correction in the original comparison. Its zero shading drift at the sampled sites needs care. In six histories, moving an update changed thickness and rime. Rounding alone hid all six changes. The coverage gate alone did too.
+
+In the contact pilot the load ended, a queue later discarded the record, and the simulation retained the indentation by construction. No image was rendered. Neither release nor eviction tells us when a player would stop seeing the mark.
+
+The [prospective protocol](PROTOCOL.md) separates two decisions on held-out groups.
+
+* **State prediction.** Keep the renderer fixed. Compare signed weather and action effects with an independent reference at matched sites. Include the cost of summarizing events during a skip. If the coarse solver matches the full system at equal or lower cost, the experiment gives no reason to require learned dynamics.
+* **Material choice.** Supply the same physical state to ordinary, fitted and neural materials. Track surface points through camera motion, inspect errors before and after masking, and compare randomized clips under held-out lighting. A preferred clip fails if detail slides or contact changes. Equal performance from ordinary shading leaves the neural advantage unestablished.
+
+The [supplement](SUPPLEMENT.md) records the negative results and missing measurements. Neither learned component has demonstrated a perceptual advantage here.
 
 ## Reproducibility
 

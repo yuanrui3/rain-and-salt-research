@@ -124,7 +124,7 @@ def compare_lines(actual, expected, name):
                 'penalties/exclusions.txt', 'penalties/paired.svg', 'penalties/stages.svg',
                 'penalties/tails.svg', 'penalties/archive.txt',
                 'development/interpretation.txt', 'development/shared.svg', 'chronology/weights.txt',
-                'chronology/joint.txt'):
+                'chronology/joint.txt', 'interaction/direction.txt', 'interaction/order-sign.txt'):
         if actual.splitlines() != expected.splitlines():
             raise ValueError(f'{name} exact report changed')
         return
@@ -2445,6 +2445,11 @@ def main():
         execute(work, 'moments/verify_moments.py')
         execute(work, 'moments/figure.py', report='moments/risk.svg')
         execute(work, 'interaction/contrast.py', report='interaction/results.txt')
+        execute(work, 'interaction/test_direction.py')
+        execute(work, 'interaction/direction.py', report='interaction/direction.txt')
+        execute(work, 'interaction/check_direction.py')
+        execute(work, 'interaction/order_sign.py', report='interaction/order-sign.txt')
+        execute(work, 'interaction/check_direction_text.py')
         execute(work, 'memory/bound.py', report='memory/results.txt')
         execute(work, 'memory/audit.py')
         execute(work, 'memory/separate.py', report='memory/separation.txt')

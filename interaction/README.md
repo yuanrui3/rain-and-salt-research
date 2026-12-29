@@ -6,6 +6,8 @@ A predictor can learn separate average effects of rain order and defrost and sti
 
 In the two-second simulation the mean absolute interaction was 0.65503 on the unitless frost scale. Comparing signs to the observed step sensitivity left **486 positive, 22 negative and 4 unresolved**. Nothing was discarded. The 10-second and 60-second simulations had mean absolute interaction errors of 0.03067 and 0.19299 respectively. This tests the combined response over the entire replay. The exports cannot isolate integration error during defrost alone.
 
+[Checking the individual actions](Direction.md) shows why the sign needs care. Changing replay resolution never changed whether idling left less frost than parking in either history. Yet the 60-second replay reversed which history had the larger reduction on 18 of the 486 nights with a resolved positive interaction.
+
 ## What reached the material?
 
 We held surface coordinates fixed within a night. The target combines two-second states with an analytic material. Each row measures error in the four-way contrast. Normal error is the length of the difference between two vector contrasts.

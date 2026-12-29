@@ -1,0 +1,15 @@
+step group negative zero positive
+2 - 22 0 0
+2 0 2 0 2
+2 + 0 0 486
+exact_then_band 2 0 15 0 15
+10 - 22 0 0
+10 0 4 0 0
+10 + 0 0 486
+exact_then_band 10 0 15 0 15
+60 - 22 0 0
+60 0 4 0 0
+60 + 18 0 468
+exact_then_band 60 0 15 0 15
+unresolved_same_sign_then_doubled wet 55 55
+unresolved_same_sign_then_doubled cold 0 0
