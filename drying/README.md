@@ -18,6 +18,8 @@ Each triple gives the ranks for the first two, first three and all five columns.
 
 Analytic derivatives agreed with central differences within 1e-7. We removed a deliberately exchanged light and view from the fitting set at every time in the first two designs. The code also rejected 25 malformed inputs. This includes checks of the clock, channel convention and calibration metadata. A source label cannot prove that a calibration was independent.
 
+[A three-ring follow-up](ThreeRings.md) keeps 12 lights and varies the spacing between rings. Three distinct rings recover all five columns in exact arithmetic. At 0.01° spacing the numerical screen still lost the width column at every tested exponent.
+
 ## Separating time from direction
 
 The four-camera layout with varied lighting gives 32 eligible fitting queries and 12 held queries per scan. These are directions, not independent physical repeats.

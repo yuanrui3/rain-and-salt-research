@@ -1,6 +1,6 @@
 # A fresh light every night still changes which material wins
 
-**The probability of reversing at least one of 12 table versus neural material rankings is at least 15.18%** under the specified random lighting design. Even after drawing separately for each of 512 nights, the shortcut fails the proposed 95% reliability criterion. We do not know the actual nightly probability.
+**Across a full 512-night assignment, the probability of at least one strict reversal among 12 table versus neural material rankings is at least 15.18%** under the specified independent lighting design. This exceeds the 5% tolerance. The exact probability for the full experiment is unknown. The bound does not give a failure rate per night.
 
 ![Exact probabilities for global and per-fold choices are 43.75% and 72.47%. The nightly lower bound is 15.18% and the upper bound is 100%.](risk.svg)
 
@@ -26,6 +26,8 @@ The largest in-plane bound was 0.0683055 with two-second replay and a forecast w
 
 Within a group, taking the largest individual lower bound allows for complete overlap among the six reversal events. The groups draw independently, so the combined lower bound is one minus the product of their two complementary bounds. Using unrounded inputs gives 0.1518585 to seven decimal places.
 
+What if the two light groups share randomness? As long as each group retains its full assignment distribution, a reversal in either group still counts. The larger individual bound alone gives **at least 8.96%** for the family, rounded down. This also exceeds 5%. The product calculation above requires independence between groups. Uniform probabilities for individual nights alone do not preserve the within-group distribution. For example, drawing one uniform light for the entire study gives those same one-night probabilities but corresponds to the first row of the table.
+
 This is a retrospective sensitivity check on fixed synthetic responses. It measures sign stability under a prescribed choice of directions. It cannot establish the size of a perceptible difference, the frequency of illumination in a game, a speedup or how either method would rank on natural ice.
 
 ## Reproduction
@@ -37,6 +39,7 @@ python -B moments/witness.py
 python -B moments/test_kernel.py
 python -B moments/measure.py
 python -B moments/verify_moments.py
+python -B moments/test_coupling.py
 python -B moments/figure.py
 ```
 
