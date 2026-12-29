@@ -35,7 +35,7 @@ Every fair rule has mean error vector M = S + ½ Σ dᵢ. Its expected squared e
 
     ‖M‖² + ¼ Σ_G ‖Σ_{i in G} dᵢ‖².
 
-The mean vector is the same, but the second term depends on which residuals meet before squaring. With one draw for all four branches, the expected score change is exactly half the [previously reported](results.txt) change from always using the fitted material. The arithmetic midpoint has no choice variance. It improves the normal score in all eight conditions, even in the two where every fair random choice makes it worse. This midpoint is an average of interaction predictions. It need not arise from four unit normals produced by either renderer.
+The mean vector is the same, but the second term depends on which residuals meet before squaring. With one draw for all four branches, the expected score change is exactly half the [previously reported](results.txt) change from always using the fitted material. The arithmetic midpoint has no choice variance. It improves the normal score in all eight conditions, even in the two where every fair random choice makes it worse. This midpoint is an average of interaction predictions. It need not arise from four unit normals produced by either renderer. A [separate test](Unit.md) normalizes the blend at each endpoint before subtraction. It changes the endpoint distribution.
 
 ## Sharp limits from eight pairs
 

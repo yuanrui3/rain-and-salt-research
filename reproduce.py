@@ -255,6 +255,10 @@ def compare_lines(actual, expected, name):
         atol, rtol = 1e-11, 1e-9
     if name == 'material-modes/results.txt':
         atol, rtol = 1e-15, 0.
+    if name == 'sensitivity/offset.txt':
+        atol, rtol = 1e-8, 0.
+    if name in ('cancellation/unit-blend.txt', 'cancellation/unit-distance.txt'):
+        atol, rtol = 1e-7, 0.
     a, b = actual.splitlines(), expected.splitlines()
     if name in ('metrics.txt', 'dynamics/results.txt'):
         # Numeric library versions are informational.
@@ -2163,6 +2167,11 @@ def main():
         execute(work, 'staf/test_site_text.py')
         execute(work, 'sensitivity/measure.py', report='sensitivity/results.txt')
         execute(work, 'sensitivity/audit.py')
+        execute(work, 'sensitivity/test_offset.py')
+        execute(work, 'sensitivity/offset.py', report='sensitivity/offset.txt')
+        execute(work, 'sensitivity/check_offset.py')
+        execute(work, 'sensitivity/offset_threshold.py')
+        execute(work, 'sensitivity/check_offset_text.py')
         execute(work, 'sensitivity/transfer.py', report='sensitivity/transfer.txt')
         execute(work, 'sensitivity/omit.py', report='sensitivity/omit.txt')
         execute(work, 'sensitivity/identity.py', report='sensitivity/identity.txt')
@@ -2526,6 +2535,10 @@ def main():
         execute(work, 'cancellation/test_material_choice.py')
         execute(work, 'cancellation/check_material_choice.py')
         execute(work, 'cancellation/check_material_text.py')
+        execute(work, 'cancellation/test_unit_blend.py')
+        execute(work, 'cancellation/unit_blend.py', report='cancellation/unit-blend.txt')
+        execute(work, 'cancellation/unit_distance.py', report='cancellation/unit-distance.txt')
+        execute(work, 'cancellation/check_unit_text.py')
         execute(work, 'cancellation/figure.py', report='cancellation/normal.svg')
         execute(work, 'article/check.py')
         execute(work, 'article/test_check.py')

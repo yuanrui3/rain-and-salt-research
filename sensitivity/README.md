@@ -24,7 +24,9 @@ Full adds four lights outside the original plane. Noisy uses the identical direc
 
 ## What changed the decision?
 
-At p = 16 in the full layout with noise .010, fixed brightness gave a minimum of 1.247. Allowing brightness to change reduced it to 0.669. The same threshold crossing occurred at p = 64. Five more crossings occurred on the ring where amplitude could exactly imitate a width change. All seven went from above to below one. The remaining 23 cases kept the same decision. The cases share layouts and do not constitute independent trials.
+At p = 16 in the full layout with noise .010, fixed brightness gave a minimum of 1.247. Allowing brightness to change reduced it to 0.669. The same threshold crossing occurred at p = 64. Five more crossings occurred on the ring where amplitude could exactly imitate a width change. All seven went from above to below one. The remaining 23 cases kept the same decision. The cases share layouts and do not constitute independent trials. Only two cases belong to both groups of seven. Five of the seven weak full-rank measurements were already weak with brightness fixed.
+
+An [additive camera offset](Offset.md) shared by both branches cancels. Allowing an arbitrary difference between branches weakened one more full-rank case below the threshold. A smaller offset uncertainty equal to the base reading noise changed no decisions.
 
 We also evaluated the original nonlinear intensity at two endpoints along each of the twelve full-rank weakest directions. We allowed different endpoint brightnesses with a fixed mean. Neither the full displacement nor one hundredth of it changed any decision after dividing the signal by the displacement fraction. Both endpoint amplitudes stayed nonnegative. These probes do not give a global minimum over nonlinear changes.
 

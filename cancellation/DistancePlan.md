@@ -1,0 +1,5 @@
+# Does a lower squared error mean a smaller average miss?
+
+This secondary check follows the squared-error table. The unit blend raised squared endpoint error and lowered squared action and interaction errors in all eight rows. We also knew that the original fitted alternative raised mean interaction distance throughout. We have not evaluated mean distances for the unit blend.
+
+Use the [same rows and outputs](UnitPlan.md). For all three methods and all three estimands, report the change from the same analytic forecast in the mean Euclidean length of the error, without squaring or taking a root of the mean square. Independently calculate lengths with nested hypot and regroup the subtraction. Require agreement within 1e−12. Verify the eight fitted interaction changes against meanT minus meanS in [the original archive](results.txt). Keep the same threshold and report both counts and numerical changes, including any disagreement with the squared metric. Do not select a method or a new weight.
