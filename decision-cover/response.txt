@@ -1,0 +1,7 @@
+event count and A payoff 5 -17/27
+event count and A payoff 21 5/9
+full, shared, plug-in 16/27 1/27 -1/27
+paired event probability 1/2
+paired event probability 0
+5 3003 792 792 8
+6 8008 1716 1716 36

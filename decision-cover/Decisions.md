@@ -19,6 +19,8 @@ For A, taking risk with probability p gives regrets 5p/6 and (1−p)/3 at the tw
 
 A [separate timing example](Delay.md) considers what happens when a forecast and a delay rate are both known, but their dependence is uncertain.
 
+A [forecast summary example](Response.md) instead compresses the forecast itself. The information required depends on whether the decoder must choose an action or recover a probability.
+
 ## Checking the minimum
 
 For ordered states assume every column of expected gains increases weakly. At tolerance e, a risky choice is acceptable where gain is at least −e. Safety is acceptable where gain is at most e. For a fixed action table, intersecting these sets across forecasts gives an interval. A block admits some table unless one column goes from strictly below −e to strictly above e. When a representative is required, test only the action tables induced by admissible states, breaking zero-gain ties toward safety.

@@ -41,7 +41,7 @@ Hold the entry heat of each history fixed and solve only the last 32 minutes on 
 
 The reference roughness contrast at minute 32 is zero for each clock. Both coarse contrasts are positive, and the early one is larger. The three references agree on these codes despite differing freeze times. The two-schedule lower bound does not apply to predicting this common target. A constant zero contrast solves this particular reference comparison. This says nothing about predicting other weather.
 
-Which schedule looks more accurate depends on the question. Under a shared readout, the early schedule is closer for each history's roughness but about 4.19% worse for their difference. The [error comparison](Ranking.md) proves the same ranking for nonflat unit normals and shows why the endpoint claim needs the shared readout.
+Which schedule looks more accurate depends on the question. Under a shared readout, the early schedule is closer for each history's roughness but about 4.19% worse for their difference. The percentage uses the late absolute contrast error as its denominator. The reference contrast is zero, so a percentage relative to that reference would be undefined. The [error comparison](Ranking.md) proves the same ranking for nonflat unit normals and shows why the endpoint claim needs the shared readout.
 
 **The mask matters.** The example uses each prediction's own coverage. The [training study](../penalties/Plan.md) supplies reference coverage to both schedules. Doing that here would replace all four coverage codes with 33. The frost codes already agree. Both schedules would then predict zero response even if the material still made an endpoint error.
 
