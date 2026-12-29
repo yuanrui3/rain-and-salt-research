@@ -1,0 +1,9 @@
+# Does matching one plane fix which material samples are visible?
+
+Constructed sensitivity example, specified before running. The geometry and errors were chosen to test a reversal. The plane is a synthetic ice material with constant reference roughness 1/2. This is separate from all fitted material comparisons. No new weather, fitted predictors or camera data enter.
+
+Use a pinhole camera with focal length 1000 pixels, a 24 by 42 raster and principal point (12,21). Place the target at 2 m axial depth. Its projection spans [10,14) by [20,22). A foreground strip at 1 m projects to [9,93/8) by [20,22). Translate the camera horizontally by d from 0 through 1/2000 m and increase the horizontal principal point by 500d pixels. No other motion. Require exact target registration including axial depth. Compare the foreground edge and compute the projection of a second reference point at 1 m.
+
+Use two stipulated prediction fields. A has roughness 7/8 on the target strip projecting to [11,12), otherwise 1/2. B has roughness 5/8 on [12,14), otherwise 1/2. For each camera compare mean absolute error over visible target pixel centres. Independently compare mean absolute error integrated over continuous visible area. These are different observation rules. Keep the same camera and support for both predictors within a comparison.
+
+Use exact arithmetic. Check the two endpoints, the centre crossing itself and both sides of the crossing. Report the sign of A minus B on the whole allowed interval and on the intersection of the visible centre sets. Independently trace rays against both planes and integrate by clipped unit cells. Test occluder removal, a same-depth projection control and a second-depth calibration constraint. Report any failed comparison. This example cannot establish the distribution of pose errors, accuracy of an actual renderer or a perceptual preference.

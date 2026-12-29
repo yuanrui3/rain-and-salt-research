@@ -80,7 +80,7 @@ def compare_lines(actual, expected, name):
                 'availability/boundary.txt', 'contact/witness.txt', 'contact/rounded.txt', 'contact/gaps.txt',
                 'interaction/carryover.txt', 'interaction/balance.txt', 'interaction/derived.txt',
                 'interaction/pairing.txt',
-                'observability/shared.txt',
+                'observability/shared.txt', 'observability/parallax.txt', 'observability/parallax.svg',
                 'contact/offset.txt', 'contact/slopes.txt', 'contact/paired.txt',
                 'contact/track.txt', 'contact/wheel_scan.txt',
                 'contact/lag.txt',
@@ -415,6 +415,9 @@ def main():
         execute(work, 'observability/contact_projection.py', report='observability/contact-projection.txt')
         execute(work, 'observability/projection_figure.py', report='observability/contact-projection.svg')
         execute(work, 'observability/test_projection_invariant.py')
+        execute(work, 'observability/parallax.py', report='observability/parallax.txt')
+        execute(work, 'observability/test_parallax.py')
+        execute(work, 'observability/parallax_figure.py', report='observability/parallax.svg')
         execute(work, 'observability/opposed.py', report='observability/opposed.txt')
         execute(work, 'observability/test_opposed.py')
         execute(work, 'observability/toe_angle.py', report='observability/toe-angle.txt')

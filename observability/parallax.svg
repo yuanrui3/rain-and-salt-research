@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" role="img" aria-labelledby="title desc">
+<title id="title">A quarter pixel reveals two more samples</title>
+<desc id="desc">The blue foreground covers four target centres at left and two at right. Exact visible area grows only from 4.75 to 5.25 square pixels.</desc>
+<rect width="800" height="350" fill="#fbfaf6"/>
+<g font-family="sans-serif" font-size="16" fill="#122c39">
+<text x="36" y="36" font-size="23">The target stays fixed. The foreground edge moves left.</text>
+<text x="36" y="76" font-size="18">Camera shift 0 mm</text>
+<rect x="36" y="92" width="320" height="160" fill="#ffd690"/>
+<rect x="36" y="92" width="130" height="160" fill="#285879"/>
+<path d="M36 92v160" stroke="#809191"/>
+<path d="M116 92v160" stroke="#809191"/>
+<path d="M196 92v160" stroke="#809191"/>
+<path d="M276 92v160" stroke="#809191"/>
+<path d="M356 92v160" stroke="#809191"/>
+<path d="M36 92h320" stroke="#809191"/>
+<path d="M36 172h320" stroke="#809191"/>
+<path d="M36 252h320" stroke="#809191"/>
+<circle cx="76" cy="132" r="5" fill="#d3e4ee"/>
+<circle cx="76" cy="212" r="5" fill="#d3e4ee"/>
+<circle cx="156" cy="132" r="5" fill="#d3e4ee"/>
+<circle cx="156" cy="212" r="5" fill="#d3e4ee"/>
+<circle cx="236" cy="132" r="5" fill="#182d33"/>
+<circle cx="236" cy="212" r="5" fill="#182d33"/>
+<circle cx="316" cy="132" r="5" fill="#182d33"/>
+<circle cx="316" cy="212" r="5" fill="#182d33"/>
+<text x="36" y="280" font-size="16">4 visible centres. Predictor A wins.</text>
+<text x="36" y="305" font-size="16">4.75 px² visible. Area favours A.</text>
+<text x="436" y="76" font-size="18">Camera shift 0.5 mm</text>
+<rect x="436" y="92" width="320" height="160" fill="#ffd690"/>
+<rect x="436" y="92" width="110" height="160" fill="#285879"/>
+<path d="M436 92v160" stroke="#809191"/>
+<path d="M516 92v160" stroke="#809191"/>
+<path d="M596 92v160" stroke="#809191"/>
+<path d="M676 92v160" stroke="#809191"/>
+<path d="M756 92v160" stroke="#809191"/>
+<path d="M436 92h320" stroke="#809191"/>
+<path d="M436 172h320" stroke="#809191"/>
+<path d="M436 252h320" stroke="#809191"/>
+<circle cx="476" cy="132" r="5" fill="#d3e4ee"/>
+<circle cx="476" cy="212" r="5" fill="#d3e4ee"/>
+<circle cx="556" cy="132" r="5" fill="#182d33"/>
+<circle cx="556" cy="212" r="5" fill="#182d33"/>
+<circle cx="636" cy="132" r="5" fill="#182d33"/>
+<circle cx="636" cy="212" r="5" fill="#182d33"/>
+<circle cx="716" cy="132" r="5" fill="#182d33"/>
+<circle cx="716" cy="212" r="5" fill="#182d33"/>
+<text x="436" y="280" font-size="16">6 visible centres. Predictor B wins.</text>
+<text x="436" y="305" font-size="16">5.25 px² visible. Area favours A.</text>
+<text x="36" y="335" font-size="15">Blue covers the ice. Dark dots mark visible samples. Each square represents one pixel.</text>
+</g></svg>
