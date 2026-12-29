@@ -1,0 +1,23 @@
+own starts
+5/13X 6 2 6
+5/13Y+ 39 37 39
+5/13Y- 39 37 39
+3/5X 2 2 5
+3/5Y+ 26 23 26
+3/5Y- 26 23 26
+4/5X -18 -21 -18
+4/5Y+ 8 7 8
+4/5Y- 8 7 8
+agree tie opposite 81 0 0
+reference starts
+5/13X 6 2 4
+5/13Y+ 39 37 39
+5/13Y- 39 37 39
+3/5X 2 4 4
+3/5Y+ 26 23 26
+3/5Y- 26 23 26
+4/5X -18 -20 -19
+4/5Y+ 8 7 8
+4/5Y- 8 7 8
+agree tie opposite 81 0 0
+independent minimum with same start on both samples (-2, (255, 0, 0), (31, 33, 28))

@@ -1,0 +1,2 @@
+5/13X relaxed minimum 1
+PASS all nine strict winners preserved under the stated common histories

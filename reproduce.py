@@ -85,6 +85,10 @@ def compare_lines(actual, expected, name):
                 'contact/track.txt', 'contact/wheel_scan.txt',
                 'contact/lag.txt',
                 'display/results.txt',
+                'display/settling.txt',
+                'display/predecessor.txt',
+                'display/invariant.txt',
+                'display/crossing_support.txt',
                 'moments/risk.svg',
                 'snow-angle/counts.txt', 'angular-shape/counts.txt', 'joint-shape/counts.txt',
                 'cross-view/counts.txt', 'receiver/results.txt',
@@ -2210,6 +2214,11 @@ def main():
         execute(work, 'relighting/light_weights.py', report='relighting/light-weights.txt')
         execute(work, 'display/study.py', report='display/results.txt')
         execute(work, 'display/verify.py')
+        execute(work, 'display/test_settling.py')
+        execute(work, 'display/settling.py', report='display/settling.txt')
+        execute(work, 'display/predecessor.py', report='display/predecessor.txt')
+        execute(work, 'display/invariant.py', report='display/invariant.txt')
+        execute(work, 'display/crossing_support.py', report='display/crossing_support.txt')
         execute(work, 'display/reverse.py')
         execute(work, 'display/test_balanced.py')
         execute(work, 'display/balanced.py', report='display/balanced.txt')

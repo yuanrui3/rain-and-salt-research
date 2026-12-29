@@ -393,6 +393,8 @@ A renderer can retain earlier illumination even at a perfectly registered site. 
 
 The [matched filter test](display/README.md) reversed the instantaneous ranking for some history weight in 46 of 81 light pairs. In 30 of those, both individual frames favored the same candidate. Opposite signed errors can cancel before scoring. This motivates separating a linear current-frame measurement from a display comparison with specified history.
 
+Sampling just four weights [missed 11 of those 46 pairs](display/crossing_support.txt). With [repeated identical lighting](display/Settling.md) and rounding after each half blend, even 64 draws could leave two possible bytes at every sample. But if all models began with their own rounded responses to the same light and experienced the same sequence from this nine-light set, eight repeats of the final light preserved every strict winner. The comparison can settle while the bytes still depend on history.
+
 #### 5.3.2 Can the instantaneous ranking be recovered from displayed images?
 
 [Reversing a pair of lights](display/Reverse.md) can leave two different rankings compatible with the same observations. With three lights and a blend weight unchanged by reversing each pair, the six second frames recover the three instantaneous intensities exactly. A fourth light can reveal inconsistent pair sums. We also construct an asymmetric blend that passes every such check while changing one inferred intensity. Independent calibration of the history response remains necessary if this method is used instead of direct measurement.
