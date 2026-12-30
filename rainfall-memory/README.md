@@ -8,6 +8,8 @@ The [first archive check](Identifiers.md) stopped at the group labels. The corre
 
 The [survey transfer design](Forecast.md) asks whether one earlier measurement helps predict relief after a gap. The [results](Transfer.md) show a pooled improvement but inconsistent transfer across textures. The offline checks cover [invented comparisons](test_forecast.py) and [reported aggregates](check_forecast.py).
 
+A [synthetic visit swap](VisitOrder.md) shows why matching the static report alone cannot validate the survey order used for forecasting.
+
 ## Reproduce the controls
 
 From the project root run the following with Python 3.11 or later and the standard library.

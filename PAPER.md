@@ -250,6 +250,8 @@ In a [separate outcome check](decision-cover/Links.md), two planners each succee
 
 In a [synthetic resampling check](decision-cover/Resampling.md), keeping all pairs intact but changing their order moved a finite lower percentile from zero to .1. The exact percentile stayed at zero. To reproduce the finite calculation, preserve the mapping from block identities to sampling columns alongside the random draws.
 
+Even complete pairwise forecasts can leave a decision unresolved. In a [seven-scenario example](decision-cover/JointGates.md), every pair of photographic requirements has the same distribution under two forecasts. All three hold together in three scenarios under one forecast and four under the other. With equal rewards and penalties, the preferred choice switches between staying home and taking the trip.
+
 **Precision of the shared table.** The two-byte cell index excludes table storage. [Rounding the fixed table](finite-save/Results.md) to 16, 24, 32 and 48 bits per entry gave worst errors of 9, 4, 3 and 3 timestamps. At 48 bits, rounding the restored heats alone retained the two-mismatch guarantee. Rounding the lookup boundaries alone broke it. With both columns rounded, the set of initial heats failing in at least one forecast had length below 1.885 × 10⁻¹¹ on the unit interval. The worst normal chord and absolute roughness errors agreed across all 13 configurations to twelve decimal places. Counting changed timestamps and measuring the largest shading difference answer different questions. Neither establishes visibility.
 
 **Choosing representable values from the start.** Optimizing both table columns on a [32-bit grid](grid-cover/Results.md) restored the two-mismatch guarantee with **30,723 records**. The shared table cost 245,780 bytes, less than the 326,598 bytes of the rounded 48-bit table that missed the guarantee. This comparison keeps the cell index at two bytes. It changes both the design and the precision.
@@ -544,6 +546,8 @@ Even with perfect alignment, the area being compared mattered. When we averaged 
 A [point identity check](forecast/Locations.md) used invented action responses to test the forecast scorer. Moving both responses together preserved every pooled error. Moving only one doubled the rain-first roughness error sum in one case and left it unchanged in another. The score alone could not verify the point labels.
 
 Even at fixed geometry, two sample patterns can differ in what they detect. For [one triangular patch](observability/Phase.md), shifting a second point lattice horizontally by half a cell gave a 10.8% chance of missing the overlap with the ground. A vertical shift gave 25.2%. These probabilities use a uniform translation of both lattices and describe ideal point samples.
+
+Rejecting a point and agreeing on the reason are separate checks. At [23 of 384 constructed depth samples](observability/DepthBoundary.md), rounding changed the rejection reason without changing eligibility. A comparison that requires the same reason as a fixed reference can still fail.
 
 We then [shaded the sites before averaging](area-average/LitResults.md). The same reversal appeared in all four comparisons of two light groups at two times and in 19 of 24 individual light and time pairs. Both models were much less accurate when only the reference was averaged. Their mean squared errors were about 493 to 1,694 times the matched errors. These probes use a synthetic light response and the same surface throughout.
 
