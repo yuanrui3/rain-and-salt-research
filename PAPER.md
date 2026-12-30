@@ -260,6 +260,10 @@ For a [fixed forecast](decision-cover/FixedPrefix.md), a change of 1/31 in the p
 
 When only joint success bits are available, a [minimum edit calculation](decision-cover/ChoiceCost.md) asks how much forecast weight would have to change to select a particular trip. Two trips with the same score can differ in this sensitivity because indistinguishable inputs must move together.
 
+In a [two-member example](decision-cover/IntervalKeys.md), equal rounded rain totals concealed unequal rates at the time of a photograph. Preserving the rates let a deterministic rule distinguish the scenarios, reducing the smallest possible edit cost from one to three quarters.
+
+When [switching between two fixed predictors](decision-cover/Replacement.md), switching more scenarios can reverse an earlier change of plan. In one synthetic forecast the recommendation alternated between home and a trip at every step.
+
 **Precision of the shared table.** The two-byte cell index excludes table storage. [Rounding the fixed table](finite-save/Results.md) to 16, 24, 32 and 48 bits per entry gave worst errors of 9, 4, 3 and 3 timestamps. At 48 bits, rounding the restored heats alone retained the two-mismatch guarantee. Rounding the lookup boundaries alone broke it. With both columns rounded, the set of initial heats failing in at least one forecast had length below 1.885 × 10⁻¹¹ on the unit interval. The worst normal chord and absolute roughness errors agreed across all 13 configurations to twelve decimal places. Counting changed timestamps and measuring the largest shading difference answer different questions. Neither establishes visibility.
 
 **Choosing representable values from the start.** Optimizing both table columns on a [32-bit grid](grid-cover/Results.md) restored the two-mismatch guarantee with **30,723 records**. The shared table cost 245,780 bytes, less than the 326,598 bytes of the rounded 48-bit table that missed the guarantee. This comparison keeps the cell index at two bytes. It changes both the design and the precision.
@@ -373,6 +377,8 @@ A single change of slope allowed either ranking even with all 164 pairs. [Moving
 A test of one bend can miss a reversal even if we also test every mixture of two curves that bend at sampled frost levels. In [five invented pairs](spill/ThreeDrops.md), the difference in mean squared drift was positive along every edge of a triangle of such curves and negative at its center. Averaging the curves introduces cross terms when we square the drift. We therefore [test the sign over mixtures](spill/ConcavityPlan.md) and allow an unresolved answer when neither a bound nor a counterexample settles it.
 
 An angular curve can also look admissible at every sampled direction and fail a constraint between directions. In a [seven-angle synthetic example](angular-shape/Origin.md), all 120 sampled divided differences are nonnegative. A derivative bound at zero requires at least 2.47% relative tolerance for a smooth curve with nonnegative first and fourth derivatives. This tests a restriction of the flat reflection model without fitting a shader.
+
+[Quantization changed the conclusion](angular-shape/Levels.md) at a 2% tolerance. For the first example at 12 bits, treating decoded values as exact required 2.333% tolerance. Allowing original values consistent with the codes lowered the infimum to 1.975%. One common cubic satisfied all seven bins within 2%.
 
 For the [164 synthetic pairs with eight-bit frost](spill/ConcavityResults.md), the higher weight gave more roughness drift for every increasing concave curve whose secant slopes stayed between 0.18 and 0.66. Every entry in the difference of the two matrices of mean products was positive. A constant slope of 0.18 attained the minimum difference in mean squared drift, 2.51938 × 10⁻⁸. The ordering survived omission of pair 30 from scoring. This result depends on precision and shape. With continuous frost a single decrease in slope could reverse the ordering.
 
@@ -822,6 +828,8 @@ In a [retrospective compression test](snow-code/Results.md), one angular curve w
 The table and the material answer different questions. The [specified flat material](cross-view/Results.md) predicts that the 700 nm reading at 45° viewing zenith and 0° relative azimuth cannot exceed the reading at 70° and 60°, respectively, with illumination 30° from vertical. The table can retain the observed reversal because its baseline and gain vary with viewing zenith. Even after allowing for binary32 decoding, the [66-byte table preserves the 5% exclusion for all three specimens](snow-code/Transfer.md). The error bound for the 46-byte table fitted at 2% certifies two specimens. The third remains open under that error bound.
 
 We varied detector weighting, normal tilt and calibration separately from compression. On the original measurements, [unrestricted detector weights](receiver/Results.md) or a [shared tilt up to 2° with point rays](normal-tilt/Results.md) each permit a fit to this pair at 5% in all three specimens. With nominal rays, a vertical normal and an additional [allowance of up to 2% per view](aperture-balance/Gain.md) shared across specimens, only the first specimen still excludes a fit. These sensitivity tests do not establish how the instrument behaved.
+
+Even [one shared distribution of angular weights](aperture-balance/Roll.md) permits a fit at 5% in each specimen for aligned local axes at 2.05°. With a half-turn between axes, two specimens exclude the family and one remains unresolved.
 
 ### What would justify either learned component?
 

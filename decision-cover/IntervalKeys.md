@@ -1,0 +1,9 @@
+# A photograph halfway through an interval
+
+The [minimum edit calculation](ChoiceCost.md) needs to know which scenarios a deterministic predictor can distinguish. Equal rounded precipitation totals need not give equal inputs. Conversely a difference late in a forecast need not reach the decision.
+
+Consider two invented scenarios of weights one and three. In both, the starting rainfall rate is zero. Over one hour it stays zero in the first and rises linearly to one micrometre per hour in the second. The one-hour totals are zero and half a micrometre. Both round to zero in whole micrometres with ties to even. At a shutter time halfway through the hour the actual accumulated depths in this construction are zero and **one eighth of a micrometre**. The latter is the area of a triangle with base half an hour and height half a micrometre per hour.
+
+A predictor receiving only the rounded total and otherwise identical inputs must make the same prediction on both members. A predictor receiving the issued endpoint rates can distinguish them. The [test](test_interval_keys.py) enumerates every binary assignment to one safe trip. A strict majority wins against home. With distinct inputs the least weight that must change to reverse a decision is 3/4, since the heavier member decides. With a single common input the least weight is one. A predictor that ignores the additional information can remain more constrained.
+
+If the two paths differ only in the second hour's final rate, their permitted prefixes agree through the first hour, including its endpoint. At 90 minutes the prefixes differ under the declared linear interpolation. The same check applies to a local temperature forecast. These are issued values available to the predictor, never a future observation. This example tests information availability and does not assert that such a small change in rain affects a subject.
