@@ -33,6 +33,8 @@ An exact observation below q fixes the previous gap. An exact observation equal 
 
 ## What cannot be discarded
 
+[One shared parameter](Linked.md) can suffice to make every contrast necessary when the initial gap is fixed and the cold trace varies. If all cold thicknesses instead move monotonically in the same direction with that parameter, two selected readings still suffice under the stated continuity assumptions.
+
 **Missing cold thickness.** Start both examples at heats 0 and 0.8. Let c = 1 twice. Pulses −1 and +1 give a final gap of 0.4. Two zero pulses give 0.2. The initial heats, final cold heat, final thickness contrast and damping all agree. Without the pulses or intermediate cold thickness, those data do not determine the final separation. A measured cold trace with arbitrary common pulses is sufficient provided the trace is feasible. For a zero-duration step it must be unchanged.
 
 **Uncertainty in the cold readings.** With unknown common pulses and even very small uncertainty about the cold trace, [every measured contrast may be necessary](Uncertainty.md) to demonstrate a contradiction. The two-reading result requires exact cold thickness at each step.
