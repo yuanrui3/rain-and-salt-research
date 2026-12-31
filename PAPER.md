@@ -839,6 +839,8 @@ At four of [sixteen sampled detector rolls](aperture-balance/Ring.md), construct
 
 [A continuous range of rolls](aperture-balance/Sector.md) also admits a constructive fit for this pair at 5%. A shared response confined to a small patch near the rim suffices throughout 43°–47° of roll. This construction gives no estimate of the detector’s actual angular sensitivity.
 
+On this patch, the [ratio of the two detector averages](aperture-balance/Slope.md) falls strictly with squared width. Even a mixture has to allocate enough light to narrower lobes. For specimen S1, at least [47.04% of the modeled response in view B](aperture-balance/Share.md) must come from lobes with α below 1/4 to fit both readings at 700 nm within 5%. For S3 this test gives no positive guarantee at the same cutoff.
+
 ### What does a predictor know at the time of a visit?
 
 A separate [two-store pilot](hydrology/README.md) tested whether a learned predictor can answer questions inside a time skip. The model tracks soil water, groundwater and cumulative release during a manufactured 24-hour storm. A shared physics-informed operator sees input rates at the start, noon and end of the day. A separate physics-informed network fits each history using the actual rates at its equation samples.
@@ -848,6 +850,8 @@ On [six quadratic inputs](hydrology/Results.md), the shared operator’s mean ab
 The shared operator also [changed its noon estimate](hydrology/Causality.md) by −0.441 mm when only the afternoon forecast changed. Both forecasts could have been available at decision time. A model for the physical state at noon must still exclude the afternoon revision. The ordinary error screen therefore gave insufficient evidence for using this operator to plan a visit.
 
 A separate [hourly model with saturation](hydro-cap/README.md) shows why the forecast itself must retain storm trajectories. Two ensembles agree on the rainfall-depth distribution for every interval considered separately. Yet a fixed soil and runoff rule gives a [success probability of 3/7 or 4/7](hydro-cap/Continuous.md), switching the choice between home and a trip. The result depends on the [starting water stock](hydro-cap/Stock.md). A [paired input check](hydro-cap/Swap.md) also exposes a constructed error that passes both a final water balance and a distributional test of the responses. These checks are independent of the ice experiments and make no claim about actual vegetation or player choices.
+
+**When does storm order pay off?** In a [constructed comparison](decision-cover/Order.md), a storm and its reversal differ in whether a trip succeeds. Pooling identical member predictions costs at least 1/6 in mean utility over three equally represented forecast weights. Distinguishing the two outcomes helps only if the planner gets their direction right. Swapping them can give a better probability score than predicting two failures while doubling the regret. These statements assume one feasible trip and symmetric payoffs.
 
 ### What would justify either learned component?
 
