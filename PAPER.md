@@ -266,6 +266,8 @@ When [switching between two fixed predictors](decision-cover/Replacement.md), sw
 
 [Dropping an unavailable scenario](decision-cover/Missing.md) can select an action impossible under every consistent completion. We also asked whether [choosing the next forecast query](decision-cover/Queries.md) based on previous answers could reduce calls while preserving the choice. Adaptive ordering never improved on the best fixed order with early stopping in the three-scenario cases. With four scenarios it improved 72 of 900 partition and weight combinations, including 14 of 420 nested cases. These are exact counts over synthetic tables.
 
+When [shared forecast histories](decision-cover/Reuse.md) cost one unit per distinct stage, adaptive ordering helped in 103 of 360 strictly nested four-scenario cases, compared with 14 under a flat cost per query. Even a small retrieval cost erased the advantage of a fixed ordering in a selected example. We measured abstract costs only.
+
 **Precision of the shared table.** The two-byte cell index excludes table storage. [Rounding the fixed table](finite-save/Results.md) to 16, 24, 32 and 48 bits per entry gave worst errors of 9, 4, 3 and 3 timestamps. At 48 bits, rounding the restored heats alone retained the two-mismatch guarantee. Rounding the lookup boundaries alone broke it. With both columns rounded, the set of initial heats failing in at least one forecast had length below 1.885 × 10⁻¹¹ on the unit interval. The worst normal chord and absolute roughness errors agreed across all 13 configurations to twelve decimal places. Counting changed timestamps and measuring the largest shading difference answer different questions. Neither establishes visibility.
 
 **Choosing representable values from the start.** Optimizing both table columns on a [32-bit grid](grid-cover/Results.md) restored the two-mismatch guarantee with **30,723 records**. The shared table cost 245,780 bytes, less than the 326,598 bytes of the rounded 48-bit table that missed the guarantee. This comparison keeps the cell index at two bytes. It changes both the design and the precision.
@@ -832,6 +834,8 @@ The table and the material answer different questions. The [specified flat mater
 We varied detector weighting, normal tilt and calibration separately from compression. On the original measurements, [unrestricted detector weights](receiver/Results.md) or a [shared tilt up to 2° with point rays](normal-tilt/Results.md) each permit a fit to this pair at 5% in all three specimens. With nominal rays, a vertical normal and an additional [allowance of up to 2% per view](aperture-balance/Gain.md) shared across specimens, only the first specimen still excludes a fit. These sensitivity tests do not establish how the instrument behaved.
 
 Even [one shared distribution of angular weights](aperture-balance/Roll.md) permits a fit at 5% in each specimen for aligned local axes at 2.05°. With a half-turn between axes, two specimens exclude the family and one remains unresolved.
+
+At four of [sixteen sampled detector rolls](aperture-balance/Ring.md), constructive examples fit the pair in all three specimens. Failure to construct a fit on a finite ring leaves the full aperture question open unless a separate upper bound rules it out.
 
 ### What would justify either learned component?
 
