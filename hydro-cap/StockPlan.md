@@ -1,0 +1,5 @@
+# How sensitive is the sliding-window example to the starting state?
+
+Keep the [seven-hour construction](Continuous.md), including its exact one-pulse midpoint cutoff. The stated initial excess 50.4 mm exceeds the weather initialization ceiling. First test whether a two-hour warm prefix with rates 0, h, 0 can reach it from excess 45.9 mm. This addresses feasibility in the reduced update only.
+
+Then allow a common initial perturbation bounded by e in [0,0.2] mm and a nonnegative withdrawal bounded by l in [0,0.03] mm per hour. This is an explicit variation. At each hour apply the original cap before the withdrawal, then apply the original recharge. Withdrawals can vary by hour. Check nonnegative excess, the single pulse cap and the runoff exclusion for all multi-pulse cases throughout this box. Determine the exact region where both decisions are guaranteed unchanged under every disturbance. Include endpoint ties and the smallest one-sided perturbations that can change either choice. Give independent scalar inequalities rather than a trajectory sweep. Do not tune the original cutoff or infer an evaporation rate or a stored precision in a real game.

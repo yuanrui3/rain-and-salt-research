@@ -1,0 +1,5 @@
+# Can every fractional window also agree?
+
+After the [five-hour counterexample](Knots.md) was distinguished by one fractional window, separate the two outer triangular pulses from the two central ones. Keep the same four-bit laws, but place the possible pulses at hours 1, 3, 4 and 6 with zero rates at all other integer knots on [0,7]. Use peak 9 mm/h rather than 8 so that even six possible recharge increments leave more than 1 mm runoff on any multiple-pulse history. Initialize at C−9. The photo threshold is again the midpoint of the two inner single-pulse terminal excesses. Keep home and payoff conventions. Return at minute 450 before sunset at minute 480.
+
+Prove or reject equality in distribution of the integral over each individual interval with arbitrary endpoints. Check whether the decisions can still differ. As a diagnostic, test whether a single upper-tail event for a strictly time-weighted integral distinguishes the laws. Use integer histogram identities and analytic bounds, no dense interval sampling, fitting or simulations. The placement and changed peak are selected to exhibit an effect. No claim of minimal horizon.

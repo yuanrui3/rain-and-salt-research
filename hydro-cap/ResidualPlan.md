@@ -1,0 +1,7 @@
+# Supplementary reliability questions before any H1 numerical fit
+
+Keep H1 and H2 comparisons unchanged. Study analytical error guarantees for an approximate physical trajectory, with special attention to two non-equivalences. A mass defect need not equal a component error. A small component error need not preserve the chosen action.
+
+1. For the continuous H1 equations including cumulative release, try to bound errors of sums over subsets of coordinates in terms of initial errors and the signs of the differential residuals. Distinguish true forcing from the reconstruction and full-time residuals from collocation losses. Construct a smooth balance-preserving perturbation missed by the fixed 32 nodes. No requirement that it be a member of the H1 network class.
+2. For H2 use the full state including runoff and cumulative release. Check whether an analogous bound holds for one-hour defects, including both capacity ties and the rate limit. Keep the physics parameters fixed. Check whether residuals in cumulative outputs should affect predicted soil.
+3. Given certified intervals on moisture and runoff, specify a sufficient condition for the binary trip choice to be determined, preserving the home tie rule. Use the pair already specified in Width.md at x = C−47 and runoff threshold equal to the center forecast. Compare probabilities for reversed weights 3 and 1. Check only the exact symbolic signs and the independent decision calculation before any powered numerical test.

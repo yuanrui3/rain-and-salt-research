@@ -837,6 +837,18 @@ Even [one shared distribution of angular weights](aperture-balance/Roll.md) perm
 
 At four of [sixteen sampled detector rolls](aperture-balance/Ring.md), constructive examples fit the pair in all three specimens. Failure to construct a fit on a finite ring leaves the full aperture question open unless a separate upper bound rules it out.
 
+[A continuous range of rolls](aperture-balance/Sector.md) also admits a constructive fit for this pair at 5%. A shared response confined to a small patch near the rim suffices throughout 43°–47° of roll. This construction gives no estimate of the detector’s actual angular sensitivity.
+
+### What does a predictor know at the time of a visit?
+
+A separate [two-store pilot](hydrology/README.md) tested whether a learned predictor can answer questions inside a time skip. The model tracks soil water, groundwater and cumulative release during a manufactured 24-hour storm. A shared physics-informed operator sees input rates at the start, noon and end of the day. A separate physics-informed network fits each history using the actual rates at its equation samples.
+
+On [six quadratic inputs](hydrology/Results.md), the shared operator’s mean absolute soil error was 0.000210 mm, compared with 0.0279 mm for an hourly Euler update. Solving the quadratic reconstructed from those same three readings was more accurate still. On two cubic inputs with identical readings and daily totals, operator error rose to 0.687 mm, versus 0.0236 mm for Euler. Euler observed the forcing at 24 hourly midpoints. The change in ranking reflects both the information supplied and the numerical method. These deterministic examples do not estimate field accuracy.
+
+The shared operator also [changed its noon estimate](hydrology/Causality.md) by −0.441 mm when only the afternoon forecast changed. Both forecasts could have been available at decision time. A model for the physical state at noon must still exclude the afternoon revision. The ordinary error screen therefore gave insufficient evidence for using this operator to plan a visit.
+
+A separate [hourly model with saturation](hydro-cap/README.md) shows why the forecast itself must retain storm trajectories. Two ensembles agree on the rainfall-depth distribution for every interval considered separately. Yet a fixed soil and runoff rule gives a [success probability of 3/7 or 4/7](hydro-cap/Continuous.md), switching the choice between home and a trip. The result depends on the [starting water stock](hydro-cap/Stock.md). A [paired input check](hydro-cap/Swap.md) also exposes a constructed error that passes both a final water balance and a distributional test of the responses. These checks are independent of the ice experiments and make no claim about actual vegetation or player choices.
+
 ### What would justify either learned component?
 
 The uncorrected solver estimated the pond’s thickness contrast more accurately than every fitted correction in the original comparison. Its zero shading drift at the sampled sites needs care. In six histories, moving an update changed thickness and rime. Rounding alone hid all six changes. The coverage gate alone did too.

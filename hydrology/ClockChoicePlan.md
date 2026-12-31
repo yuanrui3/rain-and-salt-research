@@ -1,0 +1,5 @@
+# Before checking a decision with bounded rate errors
+
+Use the earlier pair and payoffs from Choice.md. Forecast evidence at the start of the day, with the four proposed pre-shutter member rates at 0, 4, 8 and 12 h. Use the noon soil weights from ClockPlan.md including the known initial response. Compute the supremal input perturbation that always preserves the 90 mm criterion for each history. Include the different treatment of equality for late and early. Compare the two ordered issues at bounds 0.09 and 0.10 mm/h and one common positive bias of 0.10, including the option of staying home. A common sensor error is allowed by the componentwise box.
+
+Give a distinct calculation for a decoder promised in advance that the early and late inputs are the only two possibilities. Determine the smallest perturbation bound at which their observation boxes meet. Keep that promise separate from general cubic reconstruction. No fitted model, replacement score, observed weather or policy change. For exact checks use rational enclosures of noon soil and the constant response. Verify the selector separately from those mathematical checks.

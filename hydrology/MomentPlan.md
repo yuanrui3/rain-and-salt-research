@@ -1,0 +1,7 @@
+# H1 supplement · endpoint sufficiency and internal queries
+
+After the sensor impossibility calculation, before any numerical model outcome, derive the minimum number of linear summaries of the input sufficient for all three terminal quantities in the continuous unsaturated regime. Keep the horizon and starting state known. No change to the trained comparison, sample counts, forcings, endpoint errors or decision rules.
+
+Use 24 hours, four equal six-hour segments and input rates in [0,1]. Derive an exact pair of nonnegative piecewise constant histories with equal summaries, equal terminal states and different hour-six storage. Certify difference sign and the equality algebraically. Check by constructing the three linear rows for the last three segments, verifying the determinant and a null vector with independent arithmetic. Check summary composition in both parenthesizations, cover the zero-duration identity and show that reversing unequal blocks changes the exponentially weighted component but not the total. This is an illustration for the manufactured model. Keep nonlinear saturation, changing land area, varying coefficients, spatial routing, real weather and learned performance outside this claim.
+
+In a separate powered check, compare the implementation on piecewise constant inputs to continuous high-order quadrature at all four segment ends. Require maximum absolute difference below 1e−9 mm for every quantity. Retain failures. Do not infer implementation accuracy from the algebra alone.

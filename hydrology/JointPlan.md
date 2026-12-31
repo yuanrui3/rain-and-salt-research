@@ -1,0 +1,7 @@
+# Can three stable estimates conserve the same water?
+
+[The componentwise construction](Dual.md) minimizes each row gain independently. Ask what changes if we also require conservation of the total after a restart. Use the same estimator of the morning forcing, known physical initial condition, single global cubic and six times as in the [memory calculation](Memory.md). Keep affine continuation and the componentwise protection against errors in the six readings.
+
+Require nonnegative coefficients W on the saved estimates and column sums of one. Thus adding an error to any saved component changes the total by exactly that error. Require summed direct weights (2,8,2) in hours at the three afternoon times, the Simpson weights on 12 hours. Minimize the largest row sum of W, the worst terminal component error per unit bound on each independent saved error. Three conserved columns imply a lower bound of one. Check whether that bound is attainable, including positive effective sample weights. Also ask what happens when saved cumulative release is carried forward without feedback into the stocks.
+
+The additional triangular case, motivated by inspecting the two preceding constructions, is exploratory. Disallow a change to saved groundwater affecting final soil. Verify constructions by rational interval arithmetic. These are conditions on perturbations and conservation, with no claim that the affine continuation is the physical flow or works on arbitrary storms.

@@ -1,0 +1,5 @@
+# Checks before testing the rate-limited extension
+
+Keep the original numerical verification unchanged. Independently implement the analytical construction and a flux ledger. Use exact rational stocks, C = 10, r = 9/10, integer raw inputs and block lengths one through four. Fix (U,K) to (0,4), (4,4), (6,4), (2,1/2), (1,4) and starting excess to 0, 8, 9, 19/2 or 10. Keep every achievable integer total. These cases include initial states outside the original range, intake below nominal hourly recharge at capacity, and direct bypass. No fitted outputs.
+
+Compare extrema with the exhaustive integer schedules. Require exact agreement when the extremal witness is integral. Otherwise require containment and direct verification of the rational witness by a separate ledger. Check all amounts against hourly and total constraints and record all construction branches encountered. Spot check all positive integer totals over the half-rate case on a half-mm grid. Check the analytical two-hour failure at 6 mm and exact ties including a one-hour starting state at capacity. The new script is a separate powered check and does not supersede timing_verify.py.

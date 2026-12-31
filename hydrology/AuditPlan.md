@@ -1,0 +1,10 @@
+# Independent H1 checks before the first powered fit
+
+H1 is unchanged. These supplementary checks verify the numerical comparison and limit its interpretation. No new training data or application gate. Freeze the original input files by digest before running. Preserve any failure and withhold numerical claims until resolved.
+
+1. Verify the printed reference by an independent integral for the total forcing, direct scalar updates for hourly Euler, and the original power series for the state. Verify all three errors, bound counts, balance defect and ordinary screen by scalar aggregation. Compare printed metrics to 5e−9 mm absolute plus 5e−8 relative, counts and screen exactly. Use the independent lower bound in check_bound.py.
+2. Verify that the 108-coefficient operator gives the same predictions as four separately fitted 27-coefficient histories combined by the unique affine coordinates of the sensor vector, to 1e−7 mm at all 24 reports. Check both the six quadratic histories and the two matched histories. Also compare against individual PINNs evaluated on the quadratic reconstructed from sensor data, with the same tolerance. Reject interpretation on disagreement. Affine coordinates may be negative. This is an algebraic implementation test, not a second held-out accuracy test.
+3. Check the aliased pair's unavoidable 1.5 mm midpoint mass defect and 0.312913446 mm terminal soil error floor before rounding. Use the exact rational expansion for the latter. Test a deliberately incorrect scorer that only checks terminal mass on a common constant-forcing reconstruction. It should miss a positive intermediate error. This is a negative control for the scorer, independent of both fitted models.
+4. Separately distinguish the continuous equations from the fixed-step recharge and release order. For a constant, warm, unit input with no losses other than groundwater release, derive the signed soil difference after one step. No claim of a native trajectory or gameplay effect.
+
+No result from these checks changes the H1 comparison. No decision, label, geometry, power rule or release gate is altered.
