@@ -2977,6 +2977,8 @@ def main():
         execute(work, 'vision-replay/test_label_join.py')
         execute(work, 'vision-replay/test_reader_agreement.py')
         execute(work, 'vision-replay/verify_resample.py')
+        execute(work, 'vision-replay/test_grid_audit.py')
+        execute(work, 'vision-replay/test_grid_reader.py')
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
         execute(work, 'article/test_reading.py')
