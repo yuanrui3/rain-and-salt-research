@@ -38,6 +38,8 @@ These tests establish neither visibility nor generalization to new weather.
 
 **How many rows have an available observation?** In an [invented irregular replay](vision-replay/GridAudit.md), 43 of 73 ticks fell within a continuous capture run. Only 28 already had a model message from that run. An [optional reader check](vision-replay/GridReader.md) preserves both denominators. It has been exercised with an injected reader only.
 
+**Can the camera tell which cause persists?** The [same synthetic flags](vision-replay/Cause.md) can come from a lingering obstruction or a lingering nuisance. One history rule lowers Brier loss from .10714 to .07543 in the first case and raises it to .18641 in the second. Current alone minimizes worst-case loss across that pair. With a [hypothetical glass cue](vision-replay/Cue.md) available to both arms, the previous frame reduces loss from .08077 to .07909 and .07995 respectively. It leaves every alarm unchanged and hurts when neither cause persists. No real camera cue was measured.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem
