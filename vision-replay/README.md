@@ -2,9 +2,10 @@
 
 The question is whether the data used to evaluate a model were available at the claimed time. The examples use the dual-camera conventions in [openpilot's model publisher](https://github.com/commaai/openpilot/blob/df68acc52d5acbe3cebcd71ff9e20e4064ca56b8/openpilot/selfdrive/modeld/modeld.py#L465-L469) and [message fields](https://github.com/commaai/openpilot/blob/df68acc52d5acbe3cebcd71ff9e20e4064ca56b8/openpilot/selfdrive/modeld/fill_model_msg.py#L79-L87). This work is independent of comma.ai.
 
-* [Association](align.py) matches each road camera ID separately and checks capture times and availability. [Comparison](pairing.py) counts how often ordinal and timestamp shortcuts select a different pair. In the [invented example](test_pairing.py) the first prediction precedes the recorded camera ranges. Both later predictions have valid pairs, yet both ordinal and nearest-message joins select later records on both occasions. Preserve the missing record and keep the original denominator.
+* [Association](align.py) matches each road camera ID separately and checks capture times and availability. [Comparison](pairing.py) counts how often ordinal and timestamp shortcuts select a different pair. In the [invented example](test_pairing.py) the first prediction precedes the recorded camera ranges. Both later predictions have valid pairs, yet both ordinal and nearest-message joins select camera messages logged after the prediction timestamp on both occasions. Preserve the missing record and keep the original denominator.
 * [Windows](Windows.md) distinguish when each capture occurred from when the prediction was reported. [Clearance](Clearance.md) tests the effect of an uncertain reference event on a paired comparison. These are manufactured examples, not measurements of a vehicle.
 * [Exposure audit](ExposureAudit.md) separates recorded frame identity, message time and exposure phase for both cameras. Append `--exposures` to the optional local command below. Five synthetic timelines have identical pairing reports even though the selected exposures can be unstarted, open or ended.
+* [Mismatch placement](Placement.md) and [annotation joins](LabelJoin.md) show how a single wrong frame can reverse a comparison, and how to check image receipts before scoring. The synthetic tests below need no recording.
 * Read the [protocol](Protocol.md) before attempting an application. A lane-line probability is not a measure of independent lane accuracy or glass condition. No vehicle control or on-road performance claim is involved.
 
 Run the following checks from this directory using Python's standard library. None downloads data or requires openpilot.
@@ -14,6 +15,12 @@ python3 -IB test_align.py
 python3 -IB test_pairing.py
 python3 -IB test_segment.py
 python3 -IB test_exposure_audit.py
+python3 -IB test_bridge.py
+python3 -IB slot_time.py
+python3 -IB test_support_clock.py
+python3 -IB test_support.py
+python3 -IB placement.py
+python3 -IB test_label_join.py
 python3 -IB test_windows.py
 python3 -IB test_clearance.py
 ```

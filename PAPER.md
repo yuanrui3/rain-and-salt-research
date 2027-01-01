@@ -32,6 +32,8 @@ These tests establish neither visibility nor generalization to new weather.
 
 **Can we tell when the image was exposed?** In [five manufactured timelines](vision-replay/ExposureAudit.md) the same shortcut always picked a later camera message. For every eligible pair the selected exposure could be unstarted, in progress or complete at prediction time, depending on the timeline. The original pairing counts could not distinguish these cases. A new optional diagnostic reports the joint exposure phases of both cameras alongside identity and message availability.
 
+**Does matching the totals protect the comparison?** A [manufactured label substitution](vision-replay/Placement.md) reversed a Brier ranking on five anchors while the aggregate camera reports stayed identical between placements. In a [separate identity check](vision-replay/LabelJoin.md), six of eight mismatched annotation sets preserved every binary label. The exact join rejected all eight and accepted all 240 correctly keyed sets. These constructed counts show why label provenance matters even on clear frames.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem
