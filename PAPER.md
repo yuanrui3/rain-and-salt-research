@@ -24,6 +24,8 @@ These tests establish neither visibility nor generalization to new weather.
 
 **How quickly does a prediction clear?** A [binary sensor example](vision-memory/README.md) separates average error from lingering false alarms. With independent errors on one quarter of observations, weighting recent history reduced expected Brier loss from 0.1875 to 0.1628 relative to a calibrated current-only forecast. The expected false-positive rate over the first two clear seconds rose from 25% to 40.625%. The calibrated comparison was added after the first table. [Uncertain clearance time](vision-replay/Clearance.md) can also change the sign of a comparison.
 
+**Does timing change that conclusion?** In a [matched comparison](vision-memory/Phase.md), moving clearance across one intermediate observation left all six current readings unchanged. With a 50% chance of copying each preceding sensor error, the recent-history rule passed all three criteria for early clearance. For late clearance it had higher Brier loss and more post-clear false positives than the calibrated current-only rule. Reversing the past also passed in the early case. The comparison does not establish a benefit specific to chronological order.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem

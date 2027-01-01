@@ -2960,6 +2960,8 @@ def main():
         execute(work, 'vision-replay/test_clearance.py')
         execute(work, 'vision-memory/verify_table.py')
         execute(work, 'vision-memory/memory_audit.py')
+        execute(work, 'vision-memory/verify_phase.py')
+        execute(work, 'vision-memory/phase_audit.py')
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
         execute(work, 'article/test_reading.py')

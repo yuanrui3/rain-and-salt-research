@@ -1,0 +1,5 @@
+# Exploratory follow-up after the phase table
+
+The recent rule passed the joint comparison at two early-phase grid points and no late-phase points. Determine whether a narrow interval of passing late-phase values was missed. This is a retrospective check of the same artificial process.
+
+Condition on exactly k of the three links copying the previous error bit. Given k, average uniformly over link positions. At each fresh draw enumerate four equally likely symbols with one designated as an error. Use a hand list of clean bit patterns and the threshold rule in the [earlier algebra](MemoryAuditPlan.md). Do not import the earlier mask or covariance code. The four conditional expectations for each metric are its cubic Bernstein coefficients on the copy probability interval [0,1]. Check against the complete table at all four original rates. Equal signs or strict ordering of coefficients can certify bounds and monotonicity. If inconclusive, report the limitation. Isolate a crossing only with proven uniqueness. Check the two phases separately, without supposing a real distribution of clearance times.
