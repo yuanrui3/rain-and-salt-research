@@ -2968,6 +2968,7 @@ def main():
         execute(work, 'vision-order/suffix.py')
         execute(work, 'vision-replay/verify_cadence.py')
         execute(work, 'vision-replay/verify_timed_count.py')
+        execute(work, 'vision-replay/test_exposure_audit.py')
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
         execute(work, 'article/test_reading.py')
