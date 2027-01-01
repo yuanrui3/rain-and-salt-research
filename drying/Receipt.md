@@ -1,0 +1,3 @@
+# Independent substitution for the lighting calculation
+
+Recheck the derived candidate amplitudes as fixed rational inputs. A second check should not solve for any parameter, compute the H ratios or reuse any gain from the solver. Cross-multiply the two level equations at each direction. Test the 1% and 5% envelopes by bounding the original first exposure between scaled versions of the candidate first exposure. Include the proposed two changed exponents and the fourth-direction solution. Require the exact mismatch at the next direction for each. As a negative control perturb only the second amplitude at the later time by 1/1000 and require each former equality to fail. This is a post-derivation calculation with invented readings only.

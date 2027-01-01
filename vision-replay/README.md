@@ -1,0 +1,25 @@
+# Evaluating paired cameras and model outputs offline
+
+The question is whether the data used to evaluate a model were available at the claimed time. The examples use the dual-camera conventions in [openpilot's model publisher](https://github.com/commaai/openpilot/blob/df68acc52d5acbe3cebcd71ff9e20e4064ca56b8/openpilot/selfdrive/modeld/modeld.py#L465-L469) and [message fields](https://github.com/commaai/openpilot/blob/df68acc52d5acbe3cebcd71ff9e20e4064ca56b8/openpilot/selfdrive/modeld/fill_model_msg.py#L79-L87). This work is independent of comma.ai.
+
+* [Association](align.py) matches each road camera ID separately and checks capture times and availability. [Comparison](pairing.py) counts how often ordinal and timestamp shortcuts select a different pair. In the [invented example](test_pairing.py) the first prediction precedes the recorded camera ranges. Both later predictions have valid pairs, yet both ordinal and nearest-message joins select later records on both occasions. Preserve the missing record and keep the original denominator.
+* [Windows](Windows.md) distinguish when each capture occurred from when the prediction was reported. [Clearance](Clearance.md) tests the effect of an uncertain reference event on a paired comparison. These are manufactured examples, not measurements of a vehicle.
+* Read the [protocol](Protocol.md) before attempting an application. A lane-line probability is not a measure of independent lane accuracy or glass condition. No vehicle control or on-road performance claim is involved.
+
+Run the following checks from this directory using Python's standard library. None downloads data or requires openpilot.
+
+```sh
+python3 -IB test_align.py
+python3 -IB test_pairing.py
+python3 -IB test_segment.py
+python3 -IB test_windows.py
+python3 -IB test_clearance.py
+```
+
+For a trusted local single full rlog, in a compatible openpilot environment, the optional [reader](audit_segment.py) calls [LogReader.from_bytes](https://github.com/commaai/openpilot/blob/df68acc52d5acbe3cebcd71ff9e20e4064ca56b8/openpilot/tools/lib/logreader.py) and prints aggregate alignment counts. It requires independent confirmation that narrow and wide are the main and additional road cameras respectively. Its interface was exercised with an injected reader only. Native parity remains unverified. It does not automatically create study windows or run the driving model.
+
+```sh
+python3 -B audit_segment.py --narrow-main-wide-extra /path/to/rlog.zst
+```
+
+Do not substitute a decimated qlog or combine recordings with different frame ID origins. A complete full-segment audit may disqualify a recording for scoring. That retrospective status must never enter the causal feature history.

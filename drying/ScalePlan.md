@@ -1,0 +1,3 @@
+# Remove the fixed initial diffuse calibration
+
+For the previous three-direction and fourth-direction coincidences in [the lighting example](Gain.md), keep the starting exponent, both exposure readings and positive amplitudes. Allow all incident-normalized amplitudes in the alternative to have an arbitrary common positive scale. For t = 0.49, 0.51, 0.5 and the special four-direction value 22/53, derive the least maximum absolute lamp deviation from unit gain. Decide compatibility with a ±1% envelope including equality. Check whether a freely rescaled alternative can retain all amplitudes below one and whether the endpoint lamps determine the bound. No new data or parameter search.

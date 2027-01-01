@@ -18,6 +18,14 @@ For synthetic contact marks, averaging two drying responses reduced worst-case n
 
 These tests establish neither visibility nor generalization to new weather.
 
+## Offline camera evaluation
+
+**Which observation was available?** The [dual-camera checks](vision-replay/README.md) use the field conventions of openpilot. In an invented segment the cameras and predictions have equal row counts, yet matching by row position or nearest message selects later camera records for both eligible predictions. A [second example](vision-replay/Windows.md) shows how an image can predate a decision even when its prediction arrives later. The recorded identities and exposure clocks serve different purposes.
+
+**How quickly does a prediction clear?** A [binary sensor example](vision-memory/README.md) separates average error from lingering false alarms. With independent errors on one quarter of observations, weighting recent history reduced expected Brier loss from 0.1875 to 0.1628 relative to a calibrated current-only forecast. The expected false-positive rate over the first two clear seconds rose from 25% to 40.625%. The calibrated comparison was added after the first table. [Uncertain clearance time](vision-replay/Clearance.md) can also change the sign of a comparison.
+
+These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
+
 ## 1. The problem
 
 Consider a pond after rain followed by a freeze. What would it look like if the freeze had come first? A simulator that predicts the same thickness in both cases can be perfectly stable across time steps while erasing the effect of weather order. Another simulator might add the same thickness error to both cases and preserve their difference exactly.
@@ -862,6 +870,8 @@ A [different construction](redistribution/KnotWindow.md) respects this station c
 **What counts as water already lost?** On a [falling rain ramp](export/Irreversible.md), the smallest uniform difference between provisional hourly surplus and irreversible export is 289/560 mm if the final export can vary. Matching the final amount doubles that difference. This distinction can change a [choice between two times](export/Choice.md) even with unchanged weather information. The example holds everything except one threshold fixed.
 
 **One shared measurement can affect many horizons.** In a separate [three-light calculation](drying/Reference.md), independent level errors with equal variance become correlated when every change uses the same reference. Treating the 15 changes as independent understates the variance of their mean eightfold under those assumptions. No clay measurements were fitted.
+
+**What can a measurement establish?** [Unknown fixed lamp gains](drying/Gain.md) can hide whether a material changed its highlight width. [Allowing a common brightness adjustment](drying/Scale.md) changes the required calibration precision. For a geometric survey, [the positions of hits](quadrature/Certificate.md) can matter more than the count. [Sharing a sampling offset](quadrature/Offset.md) removes strict reversals in a two-cap example without improving the average choice after ties. In a [separate decision example](scope/MatchedLoss.md), two methods have identical distributions of matched squared loss yet favor different trips.
 
 ### What would justify either learned component?
 

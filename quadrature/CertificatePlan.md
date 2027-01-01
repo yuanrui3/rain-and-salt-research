@@ -1,0 +1,3 @@
+# Which additional assumptions would certify a site preference?
+
+Assume an opaque region u < t(a) on the horizontal unit disk, with azimuth a in units of π/8 and u squared radius. Bound directional slope of the periodic function t by λ per unit a. Use λ = 0 and 1/8 as assumed controls, never inferred from the sampled hits. Examine the original masks for centered 0.39, 0.61 and 0.70 caps. Derive sharp projected-area bounds for masks with one, two or three fully covered rings and no other hits. Test a reversed radial observation and consistency across the azimuth seam. Decide when the interval method suffices to order two sites, accounting for open boundaries.
