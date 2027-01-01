@@ -26,6 +26,8 @@ These tests establish neither visibility nor generalization to new weather.
 
 **Does timing change that conclusion?** In a [matched comparison](vision-memory/Phase.md), moving clearance across one intermediate observation left all six current readings unchanged. With a 50% chance of copying each preceding sensor error, the recent-history rule passed all three criteria for early clearance. For late clearance it had higher Brier loss and more post-clear false positives than the calibrated current-only rule. Reversing the past also passed in the early case. The comparison does not establish a benefit specific to chronological order.
 
+**How much does the sequence add beyond a count?** In a [symmetric two-state model](vision-order/README.md), four ordered observations give strictly lower expected Brier loss than the current observation plus the number of earlier positives, yet every binary decision agrees. The proof assumes equal spacing, a balanced prior, independent symmetric bit errors and switching and error probabilities strictly between zero and one half. In an exploratory extension with switching probability 1/8 and error probability 1/4, every window of five or more observations yields a classification-error advantage of at least 31/8192 for the ordered rule. This is a model-specific calculation.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem

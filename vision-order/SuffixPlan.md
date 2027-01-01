@@ -1,0 +1,5 @@
+# Exploratory extension after the five-observation example
+
+A hand derivation suggested a uniform lower bound at p = 1/4 and q = 1/8. Check independently before including it. For a fixed prefix and the paired six-bit suffixes 010001 and 000011, calculate the signed conditional joint mass of each suffix with final state one minus that with final state zero. Check the two extreme hidden states before the suffix. Interpolation in the prefix posterior is affine. Check the complementary words, the length-five pair 10001 and 00011 at the balanced prior, and the complete optimal count and ordered risks at lengths five through eight.
+
+Use a direct sum over hidden suffix paths, with a transition before the first bit. Cross-check by forward filtering for an invented interior prefix probability and both endpoints. The hypothesized lower bound on the absolute increase in classification error from discarding order is 31/8192 at every length of at least five. A finite scan alone cannot establish it. Retain disconfirming results and distinguish any proof from the original grid.
