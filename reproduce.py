@@ -2966,6 +2966,8 @@ def main():
         execute(work, 'vision-order/vote.py')
         execute(work, 'vision-order/length_check.py')
         execute(work, 'vision-order/suffix.py')
+        execute(work, 'vision-replay/verify_cadence.py')
+        execute(work, 'vision-replay/verify_timed_count.py')
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
         execute(work, 'article/test_reading.py')

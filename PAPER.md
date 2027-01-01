@@ -28,6 +28,8 @@ These tests establish neither visibility nor generalization to new weather.
 
 **How much does the sequence add beyond a count?** In a [symmetric two-state model](vision-order/README.md), four ordered observations give strictly lower expected Brier loss than the current observation plus the number of earlier positives, yet every binary decision agrees. The proof assumes equal spacing, a balanced prior, independent symmetric bit errors and switching and error probabilities strictly between zero and one half. In an exploratory extension with switching probability 1/8 and error probability 1/4, every window of five or more observations yields a classification-error advantage of at least 31/8192 for the ordered rule. This is a model-specific calculation.
 
+**What difference does the clock make?** For [the same four observations spanning 150 ms](vision-replay/Cadence.md), reversing the three intervals can flip the ordered decision. With [both forecasts given identical times](vision-replay/TimedCount.md), order and count agreed on every decision for 27 manufactured schedules at the primary switch rate. They disagreed for three schedules at one of three sensitivity rates. These are conditional calculations under specified laws. No schedule frequencies or transition rates were inferred from a car.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem
