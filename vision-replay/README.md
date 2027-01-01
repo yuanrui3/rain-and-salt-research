@@ -6,6 +6,7 @@ The question is whether the data used to evaluate a model were available at the 
 * [Windows](Windows.md) distinguish when each capture occurred from when the prediction was reported. [Clearance](Clearance.md) tests the effect of an uncertain reference event on a paired comparison. These are manufactured examples, not measurements of a vehicle.
 * [Exposure audit](ExposureAudit.md) separates recorded frame identity, message time and exposure phase for both cameras. Append `--exposures` to the optional local command below. Five synthetic timelines have identical pairing reports even though the selected exposures can be unstarted, open or ended.
 * [Mismatch placement](Placement.md) and [annotation joins](LabelJoin.md) show how a single wrong frame can reverse a comparison, and how to check image receipts before scoring. The synthetic tests below need no recording.
+* [Reader agreement](ReaderAgreement.md) checks timing fields separately from event order. [Resampling](Resample.md) distinguishes the time a table describes from the time its inputs become available. In one manufactured case a 40 ms apparent lead disappeared after accounting for those inputs.
 * Read the [protocol](Protocol.md) before attempting an application. A lane-line probability is not a measure of independent lane accuracy or glass condition. No vehicle control or on-road performance claim is involved.
 
 Run the following checks from this directory using Python's standard library. None downloads data or requires openpilot.
@@ -21,6 +22,8 @@ python3 -IB test_support_clock.py
 python3 -IB test_support.py
 python3 -IB placement.py
 python3 -IB test_label_join.py
+python3 -IB test_reader_agreement.py
+python3 -IB verify_resample.py
 python3 -IB test_windows.py
 python3 -IB test_clearance.py
 ```

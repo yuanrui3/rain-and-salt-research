@@ -34,6 +34,8 @@ These tests establish neither visibility nor generalization to new weather.
 
 **Does matching the totals protect the comparison?** A [manufactured label substitution](vision-replay/Placement.md) reversed a Brier ranking on five anchors while the aggregate camera reports stayed identical between placements. In a [separate identity check](vision-replay/LabelJoin.md), six of eight mismatched annotation sets preserved every binary label. The exact join rejected all eight and accepted all 240 correctly keyed sets. These constructed counts show why label provenance matters even on clear frames.
 
+**When was a table entry knowable?** In one [synthetic conversion from 20 to 100 Hz](vision-replay/Resample.md), a linear estimate marked the glass clear at 1.035 s. The first clear input arrived at 1.075 s. Waiting for both inputs preserved the estimate and removed its apparent 40 ms lead. A [separate reader check](vision-replay/ReaderAgreement.md) detected a one-unit shift in an exposure clock even when aggregate pairing counts agreed. Native reader agreement remains untested.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem
