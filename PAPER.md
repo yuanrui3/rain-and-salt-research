@@ -40,6 +40,8 @@ These tests establish neither visibility nor generalization to new weather.
 
 **Can the camera tell which cause persists?** The [same synthetic flags](vision-replay/Cause.md) can come from a lingering obstruction or a lingering nuisance. One history rule lowers Brier loss from .10714 to .07543 in the first case and raises it to .18641 in the second. Current alone minimizes worst-case loss across that pair. With a [hypothetical glass cue](vision-replay/Cue.md) available to both arms, the previous frame reduces loss from .08077 to .07909 and .07995 respectively. It leaves every alarm unchanged and hurts when neither cause persists. No real camera cue was measured.
 
+**Can recovery still be scored if a reviewer cannot see the glass?** In a [two-reviewer simulation](vision-replay/ReviewScore.md), retaining a known pre-clearance timestamp kept recovery scoreable despite an unknown glass label. Removing the timestamp left room for an additional exposure during recovery. The initial index rule missed that ambiguity in 144 of 864 nominally complete schedules. These are manufactured coverage checks.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem

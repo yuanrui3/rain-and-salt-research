@@ -9,6 +9,7 @@ The question is whether the data used to evaluate a model were available at the 
 * [Reader agreement](ReaderAgreement.md) checks timing fields separately from event order. [Resampling](Resample.md) distinguishes the time a table describes from the time its inputs become available. In one manufactured case a 40 ms apparent lead disappeared after accounting for those inputs.
 * [Grid audit](GridReader.md) optionally compares five conversions on a fixed schedule, preserving missing camera pairs and run boundaries. In the [manufactured trace](GridAudit.md), 43 of 73 ticks have continuous capture support and 28 also have a logged model output from the same run.
 * [Hidden causes](Cause.md) can produce identical flags with opposite effects of history. A [second cue](Cue.md) can change a probability estimate while leaving every alarm unchanged. Both studies use invented observations.
+* [Two independent reviews](Review.md) preserve glass, glare and blade disagreements. The [recovery test](ReviewScore.md) shows why losing a timestamp can prevent scoring even if losing a label would not. Synthetic controls only.
 * Read the [protocol](Protocol.md) before attempting an application. A lane-line probability is not a measure of independent lane accuracy or glass condition. No vehicle control or on-road performance claim is involved.
 
 Run the following checks from this directory using Python's standard library. None downloads data or requires openpilot.
@@ -30,6 +31,8 @@ python3 -IB test_grid_audit.py
 python3 -IB test_grid_reader.py
 python3 -IB test_cause.py
 python3 -IB test_cue.py
+python3 -IB test_review_pair.py
+python3 -IB test_review_score.py
 python3 -IB test_windows.py
 python3 -IB test_clearance.py
 ```

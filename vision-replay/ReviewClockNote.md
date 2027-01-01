@@ -1,0 +1,7 @@
+# An omitted timestamp changes the comparison
+
+Follow-up written after the first O1z assertion failure and before counting all failures. Preserve the original [plan](ReviewScorePlan.md). The first test expected a recovery comparison whenever slots 7 and 8 both had agreed glass labels and ready predictions. The existing evaluator declined at least one such comparison. No change to the evaluator or inputs.
+
+The proposed explanation is a missing image in the 6 s slot. The original full fixture has an exposure ending at exactly 6 s. Dropping that image removes the evidence for that end time. A different allowed capture could end at 6.040 s, after clearance at 6.025 s. The other retained records would be identical. The full 50 ms slot therefore matters.
+
+Continue the original index comparison over all 7,776 combinations. Report every disagreement count. Separately test the explanation by considering the earliest and latest permitted main exposure ends in each missing slot, using 4 ms exposures. The only missing slot outside the two planned indices that could overlap recovery should be 6 s. Predict 6 × 1 × 2 × 2 × 6 = 144 additional censored schedules. Require both a missing record and uncertain membership in these cases. A blade dispute with a retained 6 s timestamp must behave differently. Keep all other score checks and the actual replay controls. Do not present this explanation as the original prediction.
