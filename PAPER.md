@@ -853,6 +853,8 @@ A separate [hourly model with saturation](hydro-cap/README.md) shows why the for
 
 **When does storm order pay off?** In a [constructed comparison](decision-cover/Order.md), a storm and its reversal differ in whether a trip succeeds. Pooling identical member predictions costs at least 1/6 in mean utility over three equally represented forecast weights. Distinguishing the two outcomes helps only if the planner gets their direction right. Swapping them can give a better probability score than predicting two failures while doubling the regret. These statements assume one feasible trip and symmetric payoffs.
 
+**An hourly test through saturation.** The [learned local correction](hydro-step/Results.md) passed the prefix check and conserved total water to within 6 × 10⁻¹⁴ mm, but violated physical bounds in 18 of 640 hours. It disagreed with the reference on two of 120 synthetic decisions. Both involved the same storm and starting soil. The direct analytical update had no disagreements. Exact runoff equalities triggered the [predeclared warning](hydro-step/Boundary.md), leaving the decision comparison inconclusive. The result gives no evidence for replacing the known analytical law. The reproduction compares both tables at printed precision, so numerical library differences in the last digits can trigger a review.
+
 ### What would justify either learned component?
 
 The uncorrected solver estimated the pond’s thickness contrast more accurately than every fitted correction in the original comparison. Its zero shading drift at the sampled sites needs care. In six histories, moving an update changed thickness and rime. Rounding alone hid all six changes. The coverage gate alone did too.

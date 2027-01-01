@@ -286,6 +286,59 @@ def compare_lines(actual, expected, name):
                                    atol=atol, rtol=rtol, err_msg=f'{name} row {i}')
 
 
+def check_hourly_report(text, article):
+    """Compare both H3 tables and the negative findings against the same replay."""
+    import math
+    lines = text.splitlines()
+    names = ('held', 'uncapped', 'smooth', 'hinge', 'analytical')
+    if len(lines) != 27 or lines[:6] != [
+        'fit smooth columns 11 rank 11',
+        'fit hinge columns 1 rank 1',
+        'rate and capacity rejections 20 38 minimum boundary gap 0.0',
+        'paired starts with different outcomes 6 mixed issues 18 reference ties 6 reference trips 30',
+        'issues with a near threshold 24 other issues 96',
+        'model soil groundwater runoff release balance invalid peak_overfill clipped peak_error'
+    ] or lines[11] != 'model wrong regret excess_Brier light capacity bypass second':
+        raise ValueError('H3 design or accounting changed')
+    if lines[-5:] != [
+        'smooth mechanical screen False',
+        'decision interpretation inconclusive at boundary',
+        'PASS reference, prefix, deterministic reuse, restart and home controls',
+        'rate-certified tie paths 12 other near paths 2',
+        'PASS overflow envelope, second score calculation and groundwater exclusion'
+    ] or '**failed the physical screen**' not in article or '**inconclusive**' not in article:
+        raise ValueError('H3 screening, conservation or boundary interpretation changed')
+    rows = [[s.strip() for s in row.strip('|').split('|')]
+            for row in article.splitlines() if row.startswith('| ') and not row.startswith('| Model ')]
+    if len(rows) != 10:
+        raise ValueError('H3 table lengths changed')
+    for i, name in enumerate(names):
+        row = lines[6+i].split()
+        if len(row) != 10 or row[0] != name or not all(
+                math.isfinite(float(v)) and float(v) >= 0 for v in row[1:]):
+            raise ValueError('Invalid hourly accounting for ' + name)
+        # Compare at printed precision. Skip only the unreported maximum
+        # coordinate error, which is bounded separately for the smooth fit.
+        if rows[i] != row[:6] + [row[7], row[6], row[8]]:
+            raise ValueError('H3 physical table changed for ' + name)
+        if name == 'smooth' and not (float(row[5]) < 6e-14 and float(row[9]) < 0.397):
+            raise ValueError('H3 bounds used to explain the pulse no longer hold')
+        choice = lines[12+i].split()
+        if len(choice) != 8 or choice[0] != name or sum(map(int, choice[4:])) != int(choice[1]):
+            raise ValueError('Invalid H3 family totals for ' + name)
+        if (len(rows[5+i]) != 9 or rows[5+i][:-1] != choice or
+                lines[17+i] != f'away from boundaries {name} {rows[5+i][-1]} of 96'):
+            raise ValueError('H3 decision table changed for ' + name)
+
+
+def execute_hourly(work):
+    name = 'hydro-step/check_hourly.py'
+    run = subprocess.run([sys.executable, '-B', name], cwd=work, env=ENV,
+                         stdout=subprocess.PIPE, encoding='utf8', check=True)
+    check_hourly_report(run.stdout, (work/'hydro-step/Results.md').read_text(encoding='utf8'))
+    print(f'PASS  {name}', flush=True)
+
+
 def execute(work, script, *args, report=None):
     result = subprocess.run([sys.executable, '-B', script, *args], cwd=work,
                             env=ENV, stdout=subprocess.PIPE, encoding='utf8', check=True)
@@ -2873,6 +2926,7 @@ def main():
         execute(work, 'aperture-balance/width_share.py')
         execute(work, 'aperture-balance/test_width_tables.py')
         execute(work, 'decision-cover/blind_order.py')
+        execute_hourly(work)
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
         execute(work, 'article/test_reading.py')
