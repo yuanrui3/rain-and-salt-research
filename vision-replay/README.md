@@ -18,6 +18,7 @@ The question is whether the data used to evaluate a model were available at the 
 * [Camera coverage](Opportunities.md) retains unreferenced records even if every model message has a valid pair.
 * [Video positions](Video.md) link an exposure to a declared picture position and illustrate a substitution that metadata cannot detect.
 * [Blinded review cards](Display.md) test whether each answer belongs to the picture pair actually presented.
+* [Paired alarms](RecoveryWords.md) preserve decision order and check which clearance events were included.
 * Read the [protocol](Protocol.md) before attempting an application. A lane-line probability is not a measure of independent lane accuracy or glass condition. No vehicle control or on-road performance claim is involved.
 
 Run the following checks from this directory using Python's standard library. None downloads data or requires openpilot.
@@ -52,6 +53,8 @@ python3 -IB test_inventory_log.py
 python3 -IB test_decoder_contract.py
 python3 -IB test_video_index.py
 python3 -IB test_display_join.py
+python3 -IB test_recovery_words.py
+python3 -IB test_recovery_batch.py
 python3 -IB test_windows.py
 python3 -IB test_clearance.py
 ```

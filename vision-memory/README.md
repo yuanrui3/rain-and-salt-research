@@ -26,6 +26,8 @@ The rule fails the proposed recovery requirement in the entire range of lower lo
 
 See the [single-deletion comparison](Dropout.md) to test which recovery estimates survive a missing input and which use a fallback.
 
+The [joint recovery check](JointRecovery.md) shows which apparent ties hide a difference in repeated alarms.
+
 ## Reproduction
 
 Run [memory_control.py](memory_control.py) and [memory_audit.py](memory_audit.py) here with Python and `-IB`. The first enumerates 16 possible flip masks for each marginal expectation, checks the result against bias and variance and includes always-clear and one-artifact controls. Shared observations across anchors preclude treating these as independent samples. The second checks every threshold vote, both recovery instants, 33 noise levels and both root brackets. The event comparisons use exact fractions. Rounding is for display only.
