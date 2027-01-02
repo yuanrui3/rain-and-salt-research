@@ -14,6 +14,8 @@ This is the first evaluation pair, number 512, from the [synthetic windshield da
 
 [What should a pond remember when you leave?](normal-geometry/RestartGuide.md) follows two identical-looking saves through two hours of cooling and explains when two bytes are enough. In the [three-forecast study](forecast-branch/README.md), saving before the weather is known doubles the smallest worst-case error from one mismatched observation to two out of 721.
 
+[Independent offline evaluation for openpilot](vision-replay/FieldGuide.md) · [Try the camera inventory with synthetic inputs](vision-replay/Inventory.md)
+
 ## What we found
 
 **One bit for weather order helped more than finer frost bins.** In a [five-bit comparison](forecast/README.md), saving which event happened first reduced error in the predicted response to idling with defrost by 61.8% relative to uniform bins. Adaptive bins reduced it by 3.9%. We excluded each night from its own fit within the 512 simulated training pairs.

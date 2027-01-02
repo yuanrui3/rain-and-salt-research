@@ -44,6 +44,12 @@ These tests establish neither visibility nor generalization to new weather.
 
 **Can unknown labels change the winner?** In a [three-frame example](vision-replay/Unknown.md), the candidate leads by 1/32 on known glass labels. With both predictions retained on the unknown frame, the complete loss difference could be −17/48 or +5/16. An [independent grouping check](vision-replay/Component.md) preserves recording identity even when local keys collide. The sensitivity calculation treats unknown labels as unconstrained and applies only to ready inputs.
 
+**When did the evaluator know which images to use?** A later message can identify an earlier camera pair. If the evaluator relies on those IDs to choose its images, the message time matters even when a predictor reads only pixels. The [selection example](vision-replay/Selection.md) checks that distinction. A separate [dependency check](vision-replay/WorldModel.md) asks whether cached features retain information from later observations.
+
+The [single-log walkthrough](vision-replay/Inventory.md) illustrates a different omission. All model outputs can have valid camera pairs while an invalid camera record goes unreferenced. Counts alone cannot tell us how many outputs were due. The [coverage design](vision-replay/Opportunities.md) requires a separately established schedule to answer that question.
+
+In a [decoder comparison](vision-replay/Decoder.md), two readers can both reject a list of probabilities while disagreeing on its length. Record the length and range check separately before relying on agreement.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem

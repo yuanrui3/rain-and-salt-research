@@ -1,0 +1,7 @@
+# O1ac · Can a received pair fail the study filter?
+
+January 1, 2027. Design after reading the [pinned source](Publisher.md), before numerical checks. No raw recording, upstream code execution or control logic. Build an independent synthetic timing diagnostic for the two stated receive inequalities only. Use integer nanoseconds and a nonempty, strictly increasing hypothetical sequence of successful camera receipts. Never infer actual buffer order from a historical log.
+
+Set a fixed previous extra start and try main candidates one nanosecond before, exactly at and one nanosecond after a 25 ms separation. For each, give a second later candidate 50 ms after the first. Relative to the chosen main, try a new extra at −25 ms and its two immediate integer neighbors, each followed by a frame 50 ms later. Separately cover both ±10 ms boundaries and their immediate integer neighbors. Keep the selected pair available in time and otherwise valid for the existing offline audit. Include matching numeric IDs as well as different IDs. Compare the signed separation to a hand-specified selection table and compare absolute skew to the actual inventory rule. Count only manufactured outcomes. No timing tolerances are changed by the result.
+
+Check one delayed camera message with the same selected pair as a separate reason for exclusion. Refuse a missing eligible receipt and malformed clocks. Keep stream mode out of the synthetic selection. Explain why neither ID equality nor the mere presence of two numeric fields establishes dual-camera provenance.

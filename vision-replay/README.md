@@ -1,5 +1,7 @@
 # Evaluating paired cameras and model outputs offline
 
+Start with the [single-log example](Inventory.md) or the [evidence guide](FieldGuide.md). Run `python3 -IB inventory_log.py --example` here for invented inputs without a recording.
+
 The question is whether the data used to evaluate a model were available at the claimed time. The examples use the dual-camera conventions in [openpilot's model publisher](https://github.com/commaai/openpilot/blob/df68acc52d5acbe3cebcd71ff9e20e4064ca56b8/openpilot/selfdrive/modeld/modeld.py#L465-L469) and [message fields](https://github.com/commaai/openpilot/blob/df68acc52d5acbe3cebcd71ff9e20e4064ca56b8/openpilot/selfdrive/modeld/fill_model_msg.py#L79-L87). This work is independent of comma.ai.
 
 * [Association](align.py) matches each road camera ID separately and checks capture times and availability. [Comparison](pairing.py) counts how often ordinal and timestamp shortcuts select a different pair. In the [invented example](test_pairing.py) the first prediction precedes the recorded camera ranges. Both later predictions have valid pairs, yet both ordinal and nearest-message joins select camera messages logged after the prediction timestamp on both occasions. Preserve the missing record and keep the original denominator.
@@ -11,6 +13,9 @@ The question is whether the data used to evaluate a model were available at the 
 * [Hidden causes](Cause.md) can produce identical flags with opposite effects of history. A [second cue](Cue.md) can change a probability estimate while leaving every alarm unchanged. Both studies use invented observations.
 * [Two independent reviews](Review.md) preserve glass, glare and blade disagreements. The [recovery test](ReviewScore.md) shows why losing a timestamp can prevent scoring even if losing a label would not. Synthetic controls only.
 * [Missing glass labels](Unknown.md) can change which method has lower loss. [Recording identity](Component.md) keeps the two reviews and both forecasts tied to their original components. These examples are synthetic.
+* [Decoder checks](Decoder.md) separate field shape, value range and event order.
+* [Camera roles](Publisher.md) and [pair selection](Selection.md) affect when an evaluator can identify both inputs. [Recorded anchors](WorldModel.md) can also enter cached representations.
+* [Camera coverage](Opportunities.md) retains unreferenced records even if every model message has a valid pair.
 * Read the [protocol](Protocol.md) before attempting an application. A lane-line probability is not a measure of independent lane accuracy or glass condition. No vehicle control or on-road performance claim is involved.
 
 Run the following checks from this directory using Python's standard library. None downloads data or requires openpilot.
@@ -36,6 +41,13 @@ python3 -IB test_review_pair.py
 python3 -IB test_review_score.py
 python3 -IB test_unknown.py
 python3 -IB test_component.py
+python3 -IB test_receipt_clock.py
+python3 -IB test_anchor_inputs.py
+python3 -IB test_anchor_contract.py
+python3 -IB test_selection_clock.py
+python3 -IB test_opportunities.py
+python3 -IB test_inventory_log.py
+python3 -IB test_decoder_contract.py
 python3 -IB test_windows.py
 python3 -IB test_clearance.py
 ```
