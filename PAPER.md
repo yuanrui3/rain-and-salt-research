@@ -54,6 +54,8 @@ In a [decoder comparison](vision-replay/Decoder.md), two readers can both reject
 
 **Which picture did the reviewer see?** In a [three-picture example](vision-replay/Video.md), the camera messages and encoder indices agreed on every exposure, but two presentation positions fell outside the file. A substituted picture with the original declared identity and count escaped detection. The synthetic check tests metadata consistency and requires an independent source for the file identity.
 
+**What if both reviewers saw the wrong picture?** In a [five-card test](vision-replay/Display.md), eleven incorrect assignments kept every binary judgment unchanged. Checking independently supplied display positions caught all 119 incorrect permutations, including those eleven. Falsely reporting the planned pictures as displayed could conceal the error.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem

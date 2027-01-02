@@ -1,0 +1,7 @@
+# Follow-up on reused review cards
+
+January 2, 2027. Recorded after the first [display tests](DisplayPlan.md) passed and before adding a cross-segment control. The first implementation checked each track against the source and logger segment. Its panels carried only the anonymous reviewer, the card IDs, the two video tags and positions, and the associated answers. The original wrong-source test changed the declared segment while keeping both tracks fixed.
+
+**What that missed.** Two distinct recordings can each contain a locally named left and right file with the same picture positions. If the card IDs are reused too, a complete earlier panel can have precisely the expected display metadata for a later segment. A check of local names alone cannot distinguish them. This is the same identity issue as the [recording comparison](Component.md) at a different step.
+
+Require an independent source, numeric logger segment and replay segment label on the private envelope of each panel. Keep that envelope out of the reviewer's task and predictor inputs. Retain the original five-card test. Make a second coherent set of track identities and scope with all local card fields unchanged. Old panels must fail even if both agree. Panels with the correct new origin should work. Vary the source, logger number and replay label individually on both sides. Reject Boolean or floating-point segment substitutions. A copied answer or a falsely rewritten receipt inside an otherwise valid envelope can still evade detection.

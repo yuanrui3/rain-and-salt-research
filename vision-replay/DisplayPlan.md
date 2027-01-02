@@ -1,0 +1,17 @@
+# O1al · Was each blinded judgment attached to the intended picture?
+
+January 2, 2027. Synthetic integration design before implementation or results. Keep [O1](Protocol.md), the [track check](Video.md) and the [review rules](Review.md) unchanged. No images, recordings, predictions, new participants or empirical outcomes.
+
+## Counterexample and check
+
+Use the existing [five-anchor fixture](LabelJoin.md) at 5 through 9 seconds, with two positive labels followed by three negative ones. Give each pair an opaque card ID before review. Suppose both reviewers are shown the 7 s pair on the card intended for 6 s and vice versa. If a spreadsheet assigns judgments to the intended camera records, the apparent sequence becomes 1, 0, 1, 0, 0. Both tracks, both complete sets of capture keys and reviewer agreement can survive the error. Later checks of monotone clearance might detect this particular sequence. Exchanging the 7 and 8 s pairs leaves even the binary sequence unchanged.
+
+Require a separately frozen source, logger segment number, replay schedule with its string segment name, and distinct narrow and wide assets. Check each supplied track using the prior whole-track rule. Every image-bearing replay key, even with short history, requires exactly one assignment from an opaque ID to a scheduled tick and two ordered presentation positions. Preserve every unavailable slot without a card. Check each position against the index of the specified asset, derive both frame IDs and all four exposure times from those indices, and compare with the replay image **at that tick**. Preserve the original binding between a camera message and the model availability bound. Camera or encoder order alone cannot assign a judgment.
+
+Independently collect actual display receipts carrying the opaque ID and both asset and position pairs, separately from the answers keyed by ID. Require separate panels with distinct anonymous reviewer tags. Validate both complete display rosters against each card before reading either set of judgments. Then hand the derived [capture identities](label_join.py) and reviews to the original inventory. No predictor receives display metadata. Do not export identifiers, labels or positions. Failure blocks the batch. Preserve affected schedules for audit.
+
+## Fixed controls
+
+Use the existing synthetic clock with camera positions 40, 60, 80, 100 and 120 and the original reference threshold. Keep card assignment fixed and permute the five displayed picture pairs together in all 120 ways for both reviewers. Only the identity should pass. A deliberately incorrect comparison using intended capture keys and shared swapped judgments should accept all 120 panels at the inventory layer. Exactly 2! × 3! = 12 permutations preserve every binary label, including identity. No downstream score or clearance test is part of this comparison.
+
+Test a unilateral display error, swapped camera roles at equal positions, two swapped assignments with matching displays, reversed row order, handoff across sources or segment numbers, missing and repeated rows, noninteger positions, duplicate reviewer tags, invalid track support and a one-nanosecond clock change. Also preserve a missing slot, a visible short history, an explicit unknown and blade overlap. Verify that false display receipts or altered answers under the correct IDs can escape the diagnostic. Consistency cannot establish provenance, blindness or independence.
