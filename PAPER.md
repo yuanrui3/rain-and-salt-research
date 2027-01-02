@@ -52,6 +52,8 @@ The [single-log walkthrough](vision-replay/Inventory.md) illustrates a different
 
 In a [decoder comparison](vision-replay/Decoder.md), two readers can both reject a list of probabilities while disagreeing on its length. Record the length and range check separately before relying on agreement.
 
+**Which picture did the reviewer see?** In a [three-picture example](vision-replay/Video.md), the camera messages and encoder indices agreed on every exposure, but two presentation positions fell outside the file. A substituted picture with the original declared identity and count escaped detection. The synthetic check tests metadata consistency and requires an independent source for the file identity.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem

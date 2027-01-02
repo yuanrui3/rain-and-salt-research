@@ -2993,6 +2993,7 @@ def main():
         execute(work, 'vision-replay/test_opportunities.py')
         execute(work, 'vision-replay/test_inventory_log.py')
         execute(work, 'vision-replay/test_decoder_contract.py')
+        execute(work, 'vision-replay/test_video_index.py')
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
         execute(work, 'article/test_reading.py')
