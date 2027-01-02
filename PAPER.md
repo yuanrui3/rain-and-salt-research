@@ -42,6 +42,8 @@ These tests establish neither visibility nor generalization to new weather.
 
 **Can recovery still be scored if a reviewer cannot see the glass?** In a [two-reviewer simulation](vision-replay/ReviewScore.md), retaining a known pre-clearance timestamp kept recovery scoreable despite an unknown glass label. Removing the timestamp left room for an additional exposure during recovery. The initial index rule missed that ambiguity in 144 of 864 nominally complete schedules. These are manufactured coverage checks.
 
+**Can unknown labels change the winner?** In a [three-frame example](vision-replay/Unknown.md), the candidate leads by 1/32 on known glass labels. With both predictions retained on the unknown frame, the complete loss difference could be −17/48 or +5/16. An [independent grouping check](vision-replay/Component.md) preserves recording identity even when local keys collide. The sensitivity calculation treats unknown labels as unconstrained and applies only to ready inputs.
+
 These independent synthetic studies use no vehicle recordings or trained driving models. They establish no change in lane accuracy or driving safety. The proposed [field evaluation](vision-replay/Protocol.md) requires separately verified labels. This work is unaffiliated with comma.ai.
 
 ## 1. The problem

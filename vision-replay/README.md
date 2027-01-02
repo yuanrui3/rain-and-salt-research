@@ -10,6 +10,7 @@ The question is whether the data used to evaluate a model were available at the 
 * [Grid audit](GridReader.md) optionally compares five conversions on a fixed schedule, preserving missing camera pairs and run boundaries. In the [manufactured trace](GridAudit.md), 43 of 73 ticks have continuous capture support and 28 also have a logged model output from the same run.
 * [Hidden causes](Cause.md) can produce identical flags with opposite effects of history. A [second cue](Cue.md) can change a probability estimate while leaving every alarm unchanged. Both studies use invented observations.
 * [Two independent reviews](Review.md) preserve glass, glare and blade disagreements. The [recovery test](ReviewScore.md) shows why losing a timestamp can prevent scoring even if losing a label would not. Synthetic controls only.
+* [Missing glass labels](Unknown.md) can change which method has lower loss. [Recording identity](Component.md) keeps the two reviews and both forecasts tied to their original components. These examples are synthetic.
 * Read the [protocol](Protocol.md) before attempting an application. A lane-line probability is not a measure of independent lane accuracy or glass condition. No vehicle control or on-road performance claim is involved.
 
 Run the following checks from this directory using Python's standard library. None downloads data or requires openpilot.
@@ -33,6 +34,8 @@ python3 -IB test_cause.py
 python3 -IB test_cue.py
 python3 -IB test_review_pair.py
 python3 -IB test_review_score.py
+python3 -IB test_unknown.py
+python3 -IB test_component.py
 python3 -IB test_windows.py
 python3 -IB test_clearance.py
 ```

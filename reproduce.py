@@ -2983,6 +2983,8 @@ def main():
         execute(work, 'vision-replay/test_cue.py')
         execute(work, 'vision-replay/test_review_pair.py')
         execute(work, 'vision-replay/test_review_score.py')
+        execute(work, 'vision-replay/test_unknown.py')
+        execute(work, 'vision-replay/test_component.py')
         execute(work, 'article/test_traces.py')
         execute(work, 'article/test_memory.py')
         execute(work, 'article/test_reading.py')
