@@ -2962,6 +2962,7 @@ def main():
         execute(work, 'vision-memory/memory_audit.py')
         execute(work, 'vision-memory/verify_phase.py')
         execute(work, 'vision-memory/phase_audit.py')
+        execute(work, 'vision-memory/test_dropout.py')
         execute(work, 'vision-order/verify_order.py')
         execute(work, 'vision-order/vote.py')
         execute(work, 'vision-order/length_check.py')

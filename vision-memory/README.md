@@ -24,6 +24,8 @@ The quadratic is negative between roots in (0.1096, 0.1097) and (0.3697, 0.3698)
 
 The rule fails the proposed recovery requirement in the entire range of lower loss. This counterexample motivates reporting both endpoints. It cannot tell us how often real obstruction clears, how noisy a camera is, or which method wins on independent drives. In particular, the signal here is unrelated to logged lane probabilities.
 
+See the [single-deletion comparison](Dropout.md) to test which recovery estimates survive a missing input and which use a fallback.
+
 ## Reproduction
 
 Run [memory_control.py](memory_control.py) and [memory_audit.py](memory_audit.py) here with Python and `-IB`. The first enumerates 16 possible flip masks for each marginal expectation, checks the result against bias and variance and includes always-clear and one-artifact controls. Shared observations across anchors preclude treating these as independent samples. The second checks every threshold vote, both recovery instants, 33 noise levels and both root brackets. The event comparisons use exact fractions. Rounding is for display only.
